@@ -9,3 +9,5 @@
 - Cilt 1, Sayfa 15 (2:45 ve 2:48): `2:45 · 2 Yeni Kök` başlığı sol sütun dibinde, `2:48 · 5 Yeni Kök` başlığı sağ sütun dibinde yetim kalmış; içerikleri bir sonraki sütuna/sayfaya taşmış.
 - Cilt 1, Sayfa 15 (2:45 ve 2:47 mealleri): `o,(Allah'a)` virgül sonrası boşluk eksik; `ni'met (ler) imi` parantez çevresinde gereksiz boşluk var.
 - Cilt 1, Sayfa 16 (sağ sütun alt): Sayfa dibinde bir sonraki âyetin (`وَإِذْ قُلْتُمْ...`) Arapça harf uçları kırpılmış hâlde görünüyor.
+- Cilt 1, Sayfa 17 (2:53): Kutu düzeni yerine yalnız ham `Kökler: موسى, ءتي, اذ, هدي, لعل, فرق, كتب` satırı anlamları olmadan basılmış.
+- Cilt 1, Sayfa 17 (2:55 ve 2:57): 2:55 kutusu sol sütun dibinde yalnız başlık ve âyetle bölünmüş, kelimeleri sağ sütuna taşmış; 2:57 sağ sütun dibinde kesilmiş ve en altta kırpık Arapça harf uçları görünüyor.
