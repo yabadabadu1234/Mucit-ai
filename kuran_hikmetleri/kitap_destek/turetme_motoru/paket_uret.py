@@ -35,8 +35,8 @@ def digerleri(d, og):
             elif m.get('metin'):
                 og.append({'adres': 'lugat.%s[%d].metin' % (e, i), 'sozluk': e, 'baglam': b, 'metin': m['metin']})
     ea = d.get('etymarab') or {}
-    if ea.get('kok_maddesi') and not ea.get('yer_tutucu'):
-        og.append({'adres': 'etymarab.kok_maddesi', 'sozluk': 'EtymArab', 'baglam': '', 'metin': ea['kok_maddesi']})
+    if ea.get('temiz') and not ea.get('bos'):
+        og.append({'adres': 'etymarab.temiz', 'sozluk': 'EtymArab', 'baglam': '', 'metin': ea['temiz']})
 
 
 def kamus_vankulu(d, og):
