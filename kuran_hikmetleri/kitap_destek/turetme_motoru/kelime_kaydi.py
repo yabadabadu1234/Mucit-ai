@@ -465,6 +465,8 @@ def yaz():
         dugum['kaliplar'] = {str(i): d['kaliplar'][i] for i in used}
         dugum['kelimeler'] = gruplar.get(k, [])
         yol = os.path.join(klasor, k + '.json')
+        if os.path.exists(yol) and not os.environ.get('KOK_ZORLA'):
+            raise SystemExit('Kök dosyaları elle düzeltilmiş, işaretlenmiş ve yerleştirilmiştir; bu üretici onları ham kaynaktan yeniden yazıp bozar. Durduruldu: %s (bilerek yazmak için KOK_ZORLA=1)' % yol)
         with open(yol, 'w', encoding='utf-8') as f:
             f.write(KS.okunur(KS.donustur(dugum, esas, ek_lugat, etim)) + '\n')
         toplam[ad] += os.path.getsize(yol)

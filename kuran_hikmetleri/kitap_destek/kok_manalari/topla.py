@@ -18,7 +18,7 @@ def ekle(L, x):
     if all(sade(p).strip() in var for p in x.split(',')): return
     L.append(x)
 def etym(m):
-    t = m.get('kok_maddesi', '') if isinstance(m, dict) else ''
+    t = (m.get('temiz') or m.get('kok_maddesi', '')) if isinstance(m, dict) else ''
     return [q.strip() for q in re.findall(r'‘([^’]+)’', t) if q.strip() and q.strip() != '…']
 def mekayis_asil(L):
     for x in L or []:

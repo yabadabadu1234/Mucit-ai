@@ -33,8 +33,8 @@ def topla(j):
             if x.get(a) and not x.get(a + '_tr'):
                 liste.append(x[a]); yer.append(('onto', i, a))
     e = j.get('etymarab')
-    if e and e.get('kok_maddesi') and not e.get('kok_maddesi_tr'):
-        liste.append(e['kok_maddesi']); yer.append(('etym', 0, 'kok_maddesi'))
+    if e and (e.get('temiz') or e.get('kok_maddesi')) and not e.get('kok_maddesi_tr'):
+        liste.append(e.get('temiz') or e['kok_maddesi']); yer.append(('etym', 0, 'temiz' if e.get('temiz') else 'kok_maddesi'))
     for i, x in enumerate(j.get('vikisozluk') or []):
         if isinstance(x.get('anlam'), list) and not x.get('anlam_tr'):
             for k, g in enumerate(x['anlam']):
@@ -99,7 +99,7 @@ def yaz(j, yer, tr):
         elif kaynak == 'onto':
             j['ontoloji'][i][a + '_tr'] = v
         elif kaynak == 'etym':
-            j['etymarab'][a + '_tr'] = v
+            j['etymarab']['kok_maddesi_tr'] = v
         else:
             j['vikisozluk'][i].setdefault('anlam_tr', []).append(v)
     return j
