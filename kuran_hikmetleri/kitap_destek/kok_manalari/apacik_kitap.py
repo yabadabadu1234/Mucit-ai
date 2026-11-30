@@ -189,7 +189,7 @@ def lugat_metinleri(d):
     if cm:
         o.append('<p><b class="et">Cebel (Köken Sözlüğü):</b> %s</p>' % ar(ham(cm)))
     ea = d.get('etymarab') or {}
-    if ea.get('kok_maddesi_tr') and not ea.get('bos') and ehemmiyetli(ea['kok_maddesi_tr']):
+    if ea.get('kok_maddesi_tr') and not ea.get('bos') and not ea.get('yer_tutucu') and ehemmiyetli(ea['kok_maddesi_tr']):
         o.append('<p><b class="et">EtymArab (Oslo Üniversitesi):</b> %s</p>' % ar(ehemmiyetli(ea['kok_maddesi_tr'])))
     return ''.join(o)
 
