@@ -21,7 +21,7 @@ SERIF = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', 1
 AMIRI_L = ImageFont.truetype(str(HERE / 'yazi' / 'Amiri-Regular.ttf'), 100)
 def genis(t, f=1.0): return SERIF.getlength(t) / 100.0 * f
 E = html.escape
-def kisa(s, n=70): s = ' '.join(str(s).split()); return s if len(s) <= n else s[:n - 1].rstrip() + '…'
+def kisa(s, n=None): return ' '.join(str(s).split())
 
 # ---------------------------------------------------------------- veri düzeni
 SU = {int(r[4].split(' ')[0]): r for r in R['SU']}                      # sûre odaları
@@ -539,7 +539,7 @@ def sayfalar_kisim(s, i):
         ek = ''
         if j == 0:
             ek = '<div class="ic"><div class="ozt"><b>%s</b><br>âyet %s – %s · %d âyet<br>yeni kök getiren âyet: <b>%d</b> · yeni kök: <b>%d</b></div><div class="lk">%s</div></div>' % (E(k[4]), keys[0], keys[-1], len(keys), len(yk), sum(len(YENI[x]) for x in keys), konum_haritasi((SU[s][0], SU[s][1], SU[s][2], SU[s][3]), 28))
-        ics = ek + h.serit_html() + '<div class="gr">%s Âyet sayfaları: %s</div>' % ('Parça %d / %d. ' % (j + 1, len(P)) if len(P) > 1 else '', ' · '.join('%s s. %s' % (x, ref('A' + x.replace(':', '_'))) for x in yk[:6]) + ('…' if len(yk) > 6 else '') if yk else 'bu kısımda yeni kök getiren âyet yoktur')
+        ics = ek + h.serit_html() + '<div class="gr">%s Âyet sayfaları: %s</div>' % ('Parça %d / %d. ' % (j + 1, len(P)) if len(P) > 1 else '', ' · '.join('%s s. %s' % (x, ref('A' + x.replace(':', '_'))) for x in yk) if yk else 'bu kısımda yeni kök getiren âyet yoktur')
         o.append(sf('KS%d_%d_%d' % (s, i, j + 1), 4, yol_kisim(k) + (' › parça %d/%d' % (j + 1, len(P)) if len(P) > 1 else ''), ics, 'kisim'))
     return ''.join(o)
 
@@ -669,7 +669,7 @@ def sayfalar_bolge():
             for k in KI[s]: h.dik(k[0], k[1], k[2], k[3], k[7], '#4a3f28', 0.15, 0.3)
             if not h.sigdir(SLAT[s] + ' · %d' % s, r[0], r[1], r[2], r[3], bold=True, alt_mm=1.7, ust_mm=3.4): h.sigdir('%d' % s, r[0], r[1], r[2], r[3], bold=True, alt_mm=1.7, ust_mm=3.4)
         ss = sorted(s for s, r in SU.items() if not (r[0] > x + w or r[0] + r[2] < x or r[1] > y + hh or r[1] + r[3] < y))
-        o.append(sf('B%d' % (j + 1), 2, 'Harita › bölge %d/%d' % (j + 1, len(P)), '<h1 class="sb">Bölge %d / %d</h1><div class="ic"><div class="ozt">bu parçadaki sûreler: %d–%d (%d sûre)</div><div class="lk">%s</div></div>%s<div class="gr">Sûre kapıları: %s</div>' % (j + 1, len(P), ss[0], ss[-1], len(ss), konum_haritasi((x, y, w, hh), 30), h.serit_html(36), ' · '.join('%d s. %s' % (s, ref('S%d' % s)) for s in ss[:14]) + ('…' if len(ss) > 14 else '')), 'bolge'))
+        o.append(sf('B%d' % (j + 1), 2, 'Harita › bölge %d/%d' % (j + 1, len(P)), '<h1 class="sb">Bölge %d / %d</h1><div class="ic"><div class="ozt">bu parçadaki sûreler: %d–%d (%d sûre)</div><div class="lk">%s</div></div>%s<div class="gr">Sûre kapıları: %s</div>' % (j + 1, len(P), ss[0], ss[-1], len(ss), konum_haritasi((x, y, w, hh), 30), h.serit_html(36), ' · '.join('%d s. %s' % (s, ref('S%d' % s)) for s in ss)), 'bolge'))
     return ''.join(o)
 
 def sayfalar_kume():
