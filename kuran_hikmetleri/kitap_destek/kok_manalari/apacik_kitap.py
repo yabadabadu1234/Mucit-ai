@@ -7,6 +7,8 @@ import lugat_sayfa as LS
 import mesmu as MS
 from ehemmiyet_isaretle import ehemmiyetli
 from agac_oku import oku as agac_oku
+import morfo as MO_M
+MO_H = MO_M.kok_isimleri_h()
 
 E = html.escape
 CIKTI = HERE / 'apacik_kitap'
@@ -152,47 +154,46 @@ def ayet_gruplari(s):
 
 
 GUVENLI = {0, 3, 4}
-HAREKE_SIL = re.compile('[\u064b-\u064d\u0640\u0670\u06e1]')
+SON_HAREKE = re.compile('[\u064b-\u0650\u0652]+$')
+KOKLU = {'fâil': 3, 'mef‘ûl': 4, 'masdar': 0}
 
 
-def hareke_norm(x):
-    return HAREKE_SIL.sub('', (x or '').replace('ٱ', 'ا'))
-
-
-def hareke_esit(a, b):
-    return hareke_norm(a) == hareke_norm(b)
+def govde(x):
+    x = (x or '').replace('\u0640', '').replace('\u0670', 'ا')
+    for a_, b_ in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ٱ', 'ا'), ('ى', 'ي')):
+        x = x.replace(a_, b_)
+    x = re.sub('[\u0610-\u061a\u06d6-\u06ed]', '', x)
+    return SON_HAREKE.sub('', x)
 
 
 def turev_satirlari(k):
     d = KK.kok_json(k)
     G = MS.mustak_tam(d) if d else {}
     G = sorted(G.items(), key=lambda kv: ('bâb' in kv[0] or 'Rubâ' in kv[0], list(G).index(kv[0])))
-    kur = KK.KOK_ISIM.get(k, {})
     motor = collections.defaultdict(list)
     lugat = []
+    tum = []
     for g, L in G:
         for ci, (ad, f) in enumerate(KK.CESIT):
             if f(g):
                 for row in L:
                     motor[KK.MF.iskelet(row[2])].append((ci, row[2], row[4]))
+                    tum.append((ci, govde(row[2]), row[4]))
                     if row[5] == 'lugat':
                         lugat.append((ci, row[2], row[4]))
     kuran = []
     gor = set()
-    for (lem, c), (n, ilk) in kur.items():
-        eş = motor.get(KK.MF.iskelet(lem), [])
-        if c:
-            ci = {'fâil': 3, 'mef‘ûl': 4, 'masdar': 0}[c]
-            kuran.append((ci, lem, next((t for cj, b, t in eş if cj == ci), ''), ilk))
-            gor.add((ci, KK.MF.iskelet(lem)))
+    for (lem, c), (n, ilk, yuzey) in MO_H.get(k, {}).items():
+        bicim = yuzey.most_common(1)[0][0]
+        gb = govde(bicim)
+        tam = sorted({cj for cj, b, t in tum if b == gb})
+        if tam:
+            ci = KOKLU[c] if c and KOKLU[c] in tam else tam[0]
         else:
-            tam = sorted({cj for cj, b, t in eş if hareke_esit(b, lem)})
-            if tam:
-                cj = tam[0]
-                kuran.append((cj, lem, next((t for ck, b, t in eş if ck == cj and hareke_esit(b, lem)), '') if cj in GUVENLI else '', ilk))
-                gor.add((cj, KK.MF.iskelet(lem)))
-            else:
-                kuran.append((-1, lem, '', ilk))
+            ci = KOKLU[c] if c else -1
+        t = next((t for cj, b, t in tum if cj == ci and b == gb), '') if ci in GUVENLI and len(tam) == 1 else ''
+        kuran.append((ci, SON_HAREKE.sub('', bicim), t, ilk))
+        gor.add((ci, KK.MF.iskelet(lem)))
     ozel = [x for x in lugat if (x[0], KK.MF.iskelet(x[1])) not in gor]
     return sorted(kuran, key=lambda x: x[0]), sorted(ozel, key=lambda x: x[0])
 
