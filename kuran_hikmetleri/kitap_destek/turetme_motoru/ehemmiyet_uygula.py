@@ -52,7 +52,7 @@ def calis(paket, yaz=False):
         degisti = False
         for o in p['ogeler']:
             kap, anahtar = yol_coz(d, o['adres'])
-            ham = kap[anahtar]
+            ham = kap[anahtar].replace('✅', '').replace('❌', '')
             if o['metin'].replace('✅', '').replace('❌', '') != ham:
                 hatalar.append((p['kok'], o['adres'], 'ham metin tutmuyor'))
                 continue

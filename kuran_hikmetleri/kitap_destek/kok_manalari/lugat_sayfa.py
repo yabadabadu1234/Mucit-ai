@@ -84,8 +84,8 @@ def kok_sayfa(k):
     cm = ehemmiyetli((d.get('cebel') or {}).get('mihveri_tr', ''))
     if cm: o.append('<h2>Cebel <small>(el-Mu\'cemü\'l-İştikâkî) · mihver</small></h2><div class="osm">%s</div>' % paragraf(cm))
     ea = d.get('etymarab') or {}
-    if ea.get('temiz') and not ea.get('bos'):
-        t = re.sub(r'\s+', ' ', ehemmiyetli(ea['temiz']))
+    if ea.get('kok_maddesi_tr') and not ea.get('bos') and ehemmiyetli(ea['kok_maddesi_tr']):
+        t = re.sub(r'\s+', ' ', ehemmiyetli(ea['kok_maddesi_tr']))
         o.append('<h2>EtymArab <small>(Oslo Üniversitesi)</small></h2><div class="en">%s</div>' % temiz(t))
     return ''.join(o)
 
