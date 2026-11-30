@@ -1,0 +1,5 @@
+- Cilt 1, Sayfa 11 (2:26 meali): `hattâküçüklük`, `edenleregelince:`, `dalâletedüşürür.` kelimelerinde bitişik yazım (boşluk eksikliği) hatası var.
+- Cilt 1, Sayfa 11 (2:29 sonu, sağ sütun alt): Meal cümlesi `tanzîm` kelimesinde yarıda kesilmiş, altında bir sonraki âyetin Arapça harf uçları kırpılarak sayfa dibinde kalmış.
+- Cilt 1, Sayfa 12 (sol sütun alt ve sağ sütun alt): Sayfa dibinde bir sonraki âyetin veya satırın Arapça harf uçları kırpılmış hâlde görünüyor; satır kesimi düzeltilmeli.
+- Cilt 1, Sayfa 13 (2:36 meali): `onları (n ayaklarını)` ifadesinde parantez öncesi boşluk var (`onların`); `şöyle dedik: ' (Ey Âdem` ifadesinde tırnak sonrası gereksiz boşluk var.
+- Cilt 1, Sayfa 13 (sol ve sağ sütun alt): Sayfa dibinde bir sonraki satırın Arapça harf uçları kırpılmış hâlde görünüyor.
