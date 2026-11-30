@@ -1,23 +1,21 @@
-# Padişahın suâllerinin mahiyeti (Claude'un bu zamana kadarki müşahedesi)
+# Suâllerin mahiyeti (padişah emri üzerine yeniden düşünüldü)
 
-Talebe padişahtır. Suâller onun tarzında doğar; aşağıdakiler gördüğüm hâlleridir, hudut değildir.
+Bu dosyanın ilk hâli suâlleri hata ve üslûp eksenine bağlıyordu; padişah bunu beğenmedi. **Bağlayıcı olan KAIDELER.md §3'tür** (maksat, beş sınıf, dört süzgeç, cevabı kendinde mevcut suâl sorulmaz). Aşağıdaki, o kaidenin Claude tarafından düşünülmüş gerekçe ve ayrıntısıdır.
 
-1. **"Bu neden böyle?" — her şeyin sebebi sorulur.** Bir kök karşılığı garip duruyorsa ("ateş" kelimesine "ışık" yazılmış; "yaratmak"a "ahlâk") kaynağı ve mantığı aranır. Tesadüfî benzerlik ile gerçek iştikak ayrılır.
-2. **Yanlış yer, sızıntı, kirlilik.** Bir maddenin başka köke düşmesi, boş bırakılmış karşılık, yarım kalmış cümle, yetim ayraç, bitişik yazılmış meal; hepsi öğrenmeyi baltalayan hâl sayılır ve tek tek düzeltilir.
-3. **Tamlık ve hasır.** "Başka tasnif olamayacağı ne malum?", "eksik bırakılan bir vecih var mı?". Bir listenin kapalı olduğunu iddia eden her sayı ve tasnif, "bu sayı niçin bu kadar, başka olamaz mı" diye sorgulanır; sayarak (istikrâî) yapılan tasnif zayıf, aklî hasırla (nefy–isbât) yapılan kuvvetli sayılır.
-4. **Delil sırası ve ispat usulü.** Muhatabın kabul etmediği şey delil gösterilmez (kısırdöngü); kabul etmesi gereken şeyin gerekçesi gösterilir. Her hükmün ispat yolu, hangi usulle ispatlandığı ve başka yolları aranır.
-5. **Münasebet ve ilişki.** Bir kelimenin başka bir âyette, başka bir kökte, başka bir ilimde (sarf, nahiv, belâgat, kelâm, fıkıh, tefsir) nasıl göründüğü; kural dışı hâller; görüş ayrılıkları (Basra–Kûfe, kıraat ve vakıf ihtimalleri) ve her görüşün kitaptaki yeri.
-6. **Matematik ve model gözü.** Bir şeyin formülle ifadesi, aynı malûmatın daha az yerde ve şemayla anlatılması, "insanda hangi mekanizma çalışıyor" tarzı suâller.
-7. **Üslûp şikâyeti.** Kırık, uydurma, çeviri kokan Türkçe ve sözün mahiyetini bildiren cümleler (bu benim çıkarımım) padişahı kızdırır; dil sade fakat fasih Osmanlı Türkçesidir.
-8. **Dürüstlük.** Yapılmayan iş yapıldı diye yazılmaz; sayı verilir; "veri yok, bilmiyorum" denmez, akıl ve hâfıza yürütülür ve veriye ilâve edilir.
-9. **"Bir söyledim on yap."** Verdiği misal asgarîdir; komşu hâller, itirazlar ve kapanış testi aynı turda çıkarılır.
+## Neden eski suâller maksadı ıskaladı
+1. **Dizgi suâlleri** (2:36'da neden iki defa basılmış? sayfa neden bölünmüş?): editörün hata günlüğüdür, öğrenme suâli değildir; talebeyi Kur'ân'dan baskı kusuruna çevirir.
+2. **Kuru i'râb ve ekol suâlleri**: mana açmaz, imge kurmaz, yeni kelime türettirmez.
+3. **Tek kullanımlık sözlük suâlleri**: bir noktada başlar, orada biter; zihne çarpan kazandırmaz.
+4. **Cevabı sayfada zaten basılı suâller**: kitabın söylediğini sorar; kitaba yeni bir şey katmaz.
 
-## Talebe suâli örnekleri (halktan, aç, ilk okuyan)
-- "Bu sayfada 'ateş' kelimesinin yanında neden 'ışık' yazıyor, ateş ile nûr aynı şey mi?"
-- "'Sâlih' ile 'muslih' aynı kökten mi? Aralarındaki fark nedir?"
-- "Parantezi kapanmamış bu cümle ne demek istiyor?"
+## Padişahın maksadından türeyen suâl cinsleri (Claude'un ilâvesi)
+Beş aslî sınıfa (KAIDELER §3.3) ek olarak şu **iki ara cins** de sayılır; ikisi de aynı süzgeçten geçer:
+- **Kök ağı suâli:** Yeni kök, aynı sayfa veya cilt içindeki komşu ve zıt kökle (kitabın "aynı anlam ailesi" kutusu) hangi sahnede buluşur? Böylece tek kök değil bir mana ailesi tek imgeye bağlanır.
+- **Tekrar-yerine-imge suâli:** Bu kökün daha sonra "Sonraki geçişleri"nde göründüğü yerlerde okuyucu imgeyi nasıl tanır? (Kökü tekrar öğretmek yerine geri çağırma anahtarı sorulur.)
 
-## Âlim suâli örnekleri (kurnaz, karmaşık düşünen ilim ehli)
-- "Mufâale bâbından 'yuhâdiûne' ile sülâsîden 'yahdeûne' arasındaki fark niyetten fiile geçişi nasıl kurar?"
-- "'Allah onlarla alay eder' müşâkele sanatına mı yoksa istidrâc anlayışına mı bağlanır?"
-- "Hidayet için takva, takva için hidayet şartsa bu kısırdöngü mü doğurur?"
+## İyi suâlin tarifi
+Cevap, bilgi yığmakla değil, (a) zihinde kalan bir sahne, (b) işleyen bir türetme anahtarı veya (c) âyetler arası canlı bir bağ kurmakla ölçülür. Kök hikâyesi, imge ve münasebet cevapları **veriye** (kök kaydındaki `serh`, âyet düzeyi şerh dosyaları) yazılır ki kitap bu suâle bir daha doğmayacak şekilde kendisi cevap versin.
+
+## Dikkat
+- Kök imgesi ve türeme hikâyesi **mantıkla savunulabilir** olmalı; ilk akla geleni yazmak, yanlış bir etimolojiyi kalıcılaştırmak demektir. Dayanak: Mekâyîs, Cebel, Kamus, esas_manalar.
+- Sebeb-i nüzûl rivayeti yoksa uydurulmaz; o âyette muhatabın **hâli ve illeti** akılla kurulur ve `kaynak_durumu: akıl` yazılır.
