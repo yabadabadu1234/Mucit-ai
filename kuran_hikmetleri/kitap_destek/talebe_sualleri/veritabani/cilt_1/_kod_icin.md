@@ -3,3 +3,5 @@
 - Cilt 1, Sayfa 12 (sol sütun alt ve sağ sütun alt): Sayfa dibinde bir sonraki âyetin veya satırın Arapça harf uçları kırpılmış hâlde görünüyor; satır kesimi düzeltilmeli.
 - Cilt 1, Sayfa 13 (2:36 meali): `onları (n ayaklarını)` ifadesinde parantez öncesi boşluk var (`onların`); `şöyle dedik: ' (Ey Âdem` ifadesinde tırnak sonrası gereksiz boşluk var.
 - Cilt 1, Sayfa 13 (sol ve sağ sütun alt): Sayfa dibinde bir sonraki satırın Arapça harf uçları kırpılmış hâlde görünüyor.
+- Cilt 1, Sayfa 14 (2:40 ve 2:41 mealleri): `ni'met (ler) imi` ve `inkâr eden (ler) in` ifadelerinde parantez çevresinde gereksiz boşluk var (`ni'met(ler)imi`, `inkâr eden(ler)in` olmalı).
+- Cilt 1, Sayfa 14 (sağ sütun alt): 2:41 meali `az` kelimesinde yarıda kesilmiş, altında küçük `ۚ` işareti tek başına kalmış.
