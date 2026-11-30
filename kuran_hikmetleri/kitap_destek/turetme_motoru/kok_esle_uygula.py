@@ -93,7 +93,7 @@ def calis(zipdizin, yaz):
                 if src and src[0] in ('kok', 'arsiv'):
                     m = src[2][src[3]]
                     madde = m if src[0] == 'kok' else m['madde']
-                    yok_lis.append({'onceki_kok': p['dosya'], 'eser': eser, 'sebep': 'arkadaş: dogru_kok yok', 'madde': madde})
+                    (kub if eser == 'Kubbealtı Lügati' else yok_lis).append({'onceki_kok': p['dosya'], 'eser': eser, 'sebep': 'arkadaş: dogru_kok yok', 'madde': madde})
                     src[2].pop(src[3]); say['yok→koksuz'] += 1
                 else:
                     say['yok (zaten köksüz)'] += 1
