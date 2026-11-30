@@ -142,4 +142,4 @@ def ehemmiyetli(metin):
             tampon.append(c)
     if durum == '✅':
         parcalar.append(''.join(tampon))
-    return ''.join(parcalar)
+    return re.sub(r'\s+', ' ', ' '.join(x.strip() for x in parcalar if x.strip())).strip()

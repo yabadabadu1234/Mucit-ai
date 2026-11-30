@@ -5,6 +5,7 @@ sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
 import kok_kitabi as KK
 import lugat_sayfa as LS
 import mesmu as MS
+from ehemmiyet_isaretle import ehemmiyetli
 from agac_oku import oku as agac_oku
 
 E = html.escape
@@ -170,7 +171,8 @@ def lugat_metinleri(d):
         for m in L:
             if 'manalar' in m:
                 for mn in m['manalar']:
-                    g = ((m.get('koken') + ' — ') if m.get('koken') else '') + mn.get('tanim', '')
+                    kk = ehemmiyetli(m.get('koken') or '').strip()
+                    g = ((kk + ' — ') if kk else '') + ehemmiyetli(mn.get('tanim', '')).strip()
                     bas = m.get('madde', '') + ((' · ' + m['tur']) if m.get('tur') else '')
                     if g and g not in gor:
                         gor.add(g)
@@ -182,8 +184,8 @@ def lugat_metinleri(d):
         if eser in b:
             o.append('<p><b class="et">%s:</b> %s</p>' % (E(ESER_AD.get(eser, eser)), ' '.join('<b>%s</b> — %s' % (ar(ham(bs)), ar(ham(g))) for bs, g in b[eser])))
     for m in d.get('mekayis') or []:
-        o.append('<p><b class="et">Mekâyîs (İbn Fâris) · %s:</b> %s</p>' % (ar(m.get('baslik_tr', '')), ar(ham(m.get('metin_tr', '')))))
-    cm = (d.get('cebel') or {}).get('mihveri_tr', '')
+        o.append('<p><b class="et">Mekâyîs (İbn Fâris) · %s:</b> %s</p>' % (ar(ehemmiyetli(m.get('baslik_tr', ''))), ar(ham(ehemmiyetli(m.get('metin_tr', ''))))))
+    cm = ehemmiyetli((d.get('cebel') or {}).get('mihveri_tr', ''))
     if cm:
         o.append('<p><b class="et">Cebel (Köken Sözlüğü):</b> %s</p>' % ar(ham(cm)))
     ea = d.get('etymarab') or {}

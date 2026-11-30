@@ -1,7 +1,9 @@
 """Kök başına lügat sayfaları. Tek komut: python3 lugat_sayfa.py [--dene kök ...] [--isci N]
 Evvelâ boş PDF sayfasına (A5) yazı yerleşir: başlık, kökün manası, lügat metinleri; yazı ebadı burada ayarlanır.
 Sonra her PDF sayfası görüntü olur: lugat_sayfalari/<no>_<sayfa>.webp; SAYFA.json kökün sayfa sayısını tutar."""
-import json, re, sys, os, html, pathlib, subprocess, tempfile, collections, lzma, hashlib
+import json, re, sys, os, html
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'turetme_motoru'))
+from ehemmiyet_isaretle import ehemmiyetli, pathlib, subprocess, tempfile, collections, lzma, hashlib
 from multiprocessing import Pool
 HERE = pathlib.Path(__file__).resolve().parent
 KH = HERE.parent.parent
@@ -43,7 +45,7 @@ def osm_bolum(L):
         for m in maddeler:
             if 'manalar' in m:
                 for mn in m['manalar']:
-                    ekle(eser, '%s%s' % (m.get('madde', ''), (' · ' + m['tur']) if m.get('tur') else ''), ('%s' % (m.get('koken', '') + ' — ' if m.get('koken') else '')) + mn.get('tanim', ''))
+                    ekle(eser, '%s%s' % (m.get('madde', ''), (' · ' + m['tur']) if m.get('tur') else ''), ('%s' % (ehemmiyetli(m.get('koken', '')) + ' — ' if ehemmiyetli(m.get('koken', '')) else '')) + ehemmiyetli(mn.get('tanim', '')))
             elif m.get('metin'):
                 ekle(eser, m.get('madde', ''), m['metin'])
     o = []
@@ -79,7 +81,7 @@ def kok_sayfa(k):
     if et: o.append('<h2>Etimoloji notu</h2><div class="osm">%s</div>' % paragraf(et if isinstance(et, str) else ''))
     for m in d.get('mekayis') or []:
         o.append('<h2>Mekâyîs <small>(İbn Fâris) · %s</small></h2><div class="osm">%s</div>' % (temiz(m.get('baslik_tr', '')), paragraf(m.get('metin_tr', ''))))
-    cm = (d.get('cebel') or {}).get('mihveri_tr', '')
+    cm = ehemmiyetli((d.get('cebel') or {}).get('mihveri_tr', ''))
     if cm: o.append('<h2>Cebel <small>(el-Mu\'cemü\'l-İştikâkî) · mihver</small></h2><div class="osm">%s</div>' % paragraf(cm))
     ea = d.get('etymarab') or {}
     if ea.get('kok_maddesi') and not ea.get('yer_tutucu'):
