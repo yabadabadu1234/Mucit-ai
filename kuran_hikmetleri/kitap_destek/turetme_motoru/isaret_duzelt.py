@@ -112,6 +112,18 @@ def baglac(ham, mk):
     return degisti
 
 
+SADE_BAGLAC = re.compile(r'^(?:\s*(?:ve|Ve|ile|ki|veya|ya|ise|de|da|gibi)[\s,;:]*)+$')
+
+
+def yalniz_baglac(ham, mk):
+    degisti = False
+    R = runlar(mk)
+    for n, (x, a, b) in enumerate(R):
+        if x and len(R) > 1 and SADE_BAGLAC.match(ham[a:b]):
+            kapat(mk, a, b); degisti = True
+    return degisti
+
+
 def artik(ham, mk):
     degisti = False
     for m in re.finditer(r'\(\s*\)|\[\s*\]', ham):
@@ -135,6 +147,7 @@ def duzelt(m, etymarab=False):
     for _ in range(6):
         d = ayrac(ham, mk)
         d = baglac(ham, mk) or d
+        d = yalniz_baglac(ham, mk) or d
         d = artik(ham, mk) or d
         if not d:
             break

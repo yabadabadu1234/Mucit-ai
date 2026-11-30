@@ -26,8 +26,32 @@ for _kk, _g in KAVRAM['hiyerarsi'].items():
                 KAYNAK_ASIL[_a] = _x['ad']
 
 
+SEKME_CUBUGU = re.compile(r'(?:Kaynaklar|Sources)\s*;\s*(?:meta|üst)[^\n]{0,200}?;\s*(?=$|\n)')
+KISALTMA = [(re.compile(r'\bkrş\.'), 'karşılaştırınız'), (re.compile(r'\bbkz\.'), 'bakınız'), (re.compile(r'\bvb\.'), 've benzeri'), (re.compile(r'\bvs\.'), 've saire')]
+
+
+def metin_duzelt(t):
+    t = t.replace('samp;', 'ṯ').replace('і', 'i').replace('ѕ', 'ṯ')
+    t = SEKME_CUBUGU.sub(' ', t)
+    t = re.sub(r'\s*\|\|\s*', ' ', t)
+    t = re.sub(r'\(\s*\)|\[\s*\]|\{\s*\}', ' ', t)
+    t = re.sub(r'\s*[\[(]\d{1,2}/\d{2,4}[\])]', '', t)
+    t = re.sub(r'(?<![\d:])\b\d{1,2}/\d{3,4}\b', '', t)
+    for rx, y in KISALTMA:
+        t = rx.sub(y, t)
+    t = re.sub(r'\b([Vv]e)(\s+[Vv]e\b)+', r'\1', t)
+    return t
+
+
+def meal_duzelt(t):
+    t = re.sub(r'([.!?;:])(?=[A-ZÇĞİÖŞÜ])', r'\1 ', t)
+    t = re.sub(r'(?<=[A-Za-zÇĞİÖŞÜçğıöşü’])\(', ' (', t)
+    t = re.sub(r'\)(?=[A-Za-zÇĞİÖŞÜçğıöşü])', ') ', t)
+    return re.sub(r' {2,}', ' ', t)
+
+
 def ham(s):
-    return re.sub(r'[ \t]+', ' ', html.unescape(s or '')).strip()
+    return re.sub(r'[ \t]+', ' ', metin_duzelt(html.unescape(s or ''))).strip()
 
 
 def ar(s):
@@ -66,6 +90,7 @@ def kelimeler_satiri(key):
             j += 1
             for (k, fl) in kw.get(j, []):
                 yeni = KK.ILKL.get((k, fl)) and KK.ILKL[(k, fl)][:3] == (s, a, j)
+                t = re.sub(r'\s*﴿[^﴾]*﴾', '', t).strip()
                 o.append('(%s) %s [%s]' % (t, kisa_anlam(k, fl), 'yeni kök' if yeni else 'önceki kök'))
         if o:
             return '; '.join(o)
@@ -114,7 +139,7 @@ def ayet_gruplari(s):
             gruplar[-1].append(key)
         else:
             gruplar.append([key])
-    return ''.join('<div class="g">%s<div class="ml">%s</div></div>' % (''.join(ayet_satiri(k) for k in g), E(KK.ME[g[0]])) for g in gruplar)
+    return ''.join('<div class="g">%s<div class="ml">%s</div></div>' % (''.join(ayet_satiri(k) for k in g), E(meal_duzelt(KK.ME[g[0]]))) for g in gruplar)
 
 
 def turev_satirlari(k):
@@ -294,7 +319,7 @@ table.t{border-collapse:collapse;width:100%%;font-size:8.4pt;margin:0 0 2mm}tabl
 .sk{background:#eaf0f8;border-left:1.2mm solid #1c355e;padding:1.6mm 2.4mm;margin:2mm 0;font-size:8.2pt}.sk b{color:#1c355e;font-size:9.4pt}
 .a{border-bottom:.2mm solid #d0d6e2;padding:1.2mm 0}.a .no{font-size:9pt}.ay{font-family:Amiri,serif;font-size:11.6pt;line-height:1.7;direction:rtl;text-align:right;unicode-bidi:plaintext}.ay .ar{font-size:1em;line-height:1.7}.ay .no{direction:ltr;font-family:"DejaVu Sans";font-size:9pt}
 .g{border-bottom:.2mm solid #d0d6e2;padding:1.2mm 0}.sat{display:flex;align-items:flex-start;gap:3mm;justify-content:space-between}.sat .kl{flex:0 0 38%%;text-align:left;padding-top:1mm}.sat .ay{flex:1}.ml{font-size:8.8pt;margin:.6mm 0 0}.kl{font-size:8.2pt;color:#27385e}
-.yk{background:#fdf6df;border-left:1.2mm solid #8a3a1c;padding:1.6mm 2.4mm;margin:2mm 0;font-size:8.4pt}.yb{font-weight:700;color:#9a4a22;font-size:9pt}
+.yk{background:#fdf6df;border-left:1.2mm solid #8a3a1c;padding:1.6mm 2.4mm;margin:2mm 0;font-size:8.4pt}.yk .ay{padding-top:1.6mm}.yb{margin-bottom:1.2mm;font-weight:700;color:#9a4a22;font-size:9pt}
 .kk{border-bottom:.3mm solid #1c355e;padding:1mm 0 2mm;margin:0 0 2mm}.kb{background:#eaf0f8;border:.2mm solid #c6cde0;border-left:1.2mm solid #1c355e;padding:1.6mm 2.4mm;margin:0 0 1.4mm;font-size:8.3pt}.kb b{font-size:9.6pt;color:#1c355e}
 .tb{background:#f1f4fa;border:.2mm solid #c6cde0;padding:1.2mm 2mm;margin:0 0 1.2mm;font-size:8.2pt}
 .kk p{margin:0 0 1.2mm;text-align:justify}.kk .ar,.tb .ar{font-size:1.08em;line-height:1.4}.et{color:#8a3a1c}
