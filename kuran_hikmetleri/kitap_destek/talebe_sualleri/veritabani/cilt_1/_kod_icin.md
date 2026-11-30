@@ -5,3 +5,7 @@
 - Cilt 1, Sayfa 13 (sol ve sağ sütun alt): Sayfa dibinde bir sonraki satırın Arapça harf uçları kırpılmış hâlde görünüyor.
 - Cilt 1, Sayfa 14 (2:40 ve 2:41 mealleri): `ni'met (ler) imi` ve `inkâr eden (ler) in` ifadelerinde parantez çevresinde gereksiz boşluk var (`ni'met(ler)imi`, `inkâr eden(ler)in` olmalı).
 - Cilt 1, Sayfa 14 (sağ sütun alt): 2:41 meali `az` kelimesinde yarıda kesilmiş, altında küçük `ۚ` işareti tek başına kalmış.
+- Cilt 1, Sayfa 15 (2:44 Kelimeler): Arapça âyet kelimeleri `(أَتَأْمُرُونَ)` yerine yalnız ham kök adları (`ءمر`, `نوس`, `برر`...) basılmış ve `نوس` karşılığı boş kalmış.
+- Cilt 1, Sayfa 15 (2:45 ve 2:48): `2:45 · 2 Yeni Kök` başlığı sol sütun dibinde, `2:48 · 5 Yeni Kök` başlığı sağ sütun dibinde yetim kalmış; içerikleri bir sonraki sütuna/sayfaya taşmış.
+- Cilt 1, Sayfa 15 (2:45 ve 2:47 mealleri): `o,(Allah'a)` virgül sonrası boşluk eksik; `ni'met (ler) imi` parantez çevresinde gereksiz boşluk var.
+- Cilt 1, Sayfa 16 (sağ sütun alt): Sayfa dibinde bir sonraki âyetin (`وَإِذْ قُلْتُمْ...`) Arapça harf uçları kırpılmış hâlde görünüyor.
