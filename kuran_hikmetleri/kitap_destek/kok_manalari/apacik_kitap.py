@@ -70,6 +70,9 @@ def _yukle(ad):
 
 
 KISA_DUZ = {k: v['duzeltme'] for k, v in _yukle('kisa_anlam_duzeltme.json').items() if v.get('duzeltme')}
+_AD_IDX = {a: i for i, (a, f) in enumerate(KK.CESIT)}
+import unicodedata
+SINIF_DUZ = {unicodedata.normalize('NFD', k): _AD_IDX[v['sinif']] for k, v in _yukle('turev_sinif_duzeltme.json').items()}
 EDAT_DUZ = {k: v['duzeltme'] for k, v in _yukle('edat_token_anlamlari.json').items() if v.get('duzeltme')}
 
 
@@ -183,14 +186,21 @@ def turev_satirlari(k):
                         lugat.append((ci, row[2], row[4]))
     kuran = []
     gor = set()
-    for (lem, c), (n, ilk, yuzey) in MO_H.get(k, {}).items():
+    for (lem, c), (n, ilk, yuzey, _pos) in MO_H.get(k, {}).items():
         bicim = yuzey.most_common(1)[0][0]
         gb = govde(bicim)
         tam = sorted({cj for cj, b, t in tum if b == gb})
-        if tam:
-            ci = KOKLU[c] if c and KOKLU[c] in tam else tam[0]
+        elle = SINIF_DUZ.get(unicodedata.normalize('NFD', '%s|%s' % (k, SON_HAREKE.sub('', bicim))))
+        if elle is not None:
+            ci = elle
+        elif c:
+            ci = KOKLU[c]
+        elif len(tam) == 1:
+            ci = tam[0]
+        elif 'ADJ' in _pos:
+            ci = next((x for x in (7, 5, 6) if x in tam), -1)
         else:
-            ci = KOKLU[c] if c else -1
+            ci = -1
         t = next((t for cj, b, t in tum if cj == ci and b == gb), '') if ci in GUVENLI and len(tam) == 1 else ''
         kuran.append((ci, SON_HAREKE.sub('', bicim), t, ilk))
         gor.add((ci, KK.MF.iskelet(lem)))

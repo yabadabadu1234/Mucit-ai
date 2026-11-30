@@ -73,5 +73,5 @@ def kok_isimleri_h():
             h = g['harekeli']
             if any(x['tur'] == 'PREFIX' and x['ozel'] == 'Al+' for x in segs) and re.match('^.[\u064b-\u0650]?\u0651', h):
                 h = re.sub('\u0651', '', h, count=1)
-            d = O[k].setdefault((lem, c), [0, '%d:%d' % (s_, a_), collections.Counter()]); d[0] += 1; d[2][h] += 1
+            d = O[k].setdefault((lem, c), [0, '%d:%d' % (s_, a_), collections.Counter(), collections.Counter()]); d[0] += 1; d[2][h] += 1; d[3][g['F'].get('POS')] += 1
     return O
