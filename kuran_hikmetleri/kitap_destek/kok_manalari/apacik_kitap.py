@@ -204,7 +204,11 @@ def turev_satirlari(k):
         t = next((t for cj, b, t in tum if cj == ci and b == gb), '') if ci in GUVENLI and len(tam) == 1 else ''
         kuran.append((ci, SON_HAREKE.sub('', bicim), t, ilk))
         gor.add((ci, KK.MF.iskelet(lem)))
-    ozel = [x for x in lugat if (x[0], KK.MF.iskelet(x[1])) not in gor]
+    ozel_ham = [x for x in lugat if (x[0], KK.MF.iskelet(x[1])) not in gor]
+    sinif = collections.OrderedDict()
+    for ci, f, tr in ozel_ham:
+        sinif.setdefault((govde(f), tr), [f, set()])[1].add(ci)
+    ozel = [(next(iter(c)) if len(c) == 1 else -1, f, tr) for (g, tr), (f, c) in sinif.items()]
     return sorted(kuran, key=lambda x: x[0]), sorted(ozel, key=lambda x: x[0])
 
 
@@ -268,8 +272,12 @@ def kok_bolumu(no, k, fl):
         return '<div class="kk"><div class="kb"><b>%d. %s — %s</b><div>İlk geçtiği âyet: %s · Kur’ân’da %d âyette, %d geçiş · lügat başlığı (kökü olmayan kelime)</div></div><p><b class="et">Anlamı:</b> %s</p></div>' % (
             no, ar(k), E(kisa_anlam(k, 1)), ilk, f[0], f[1], E('; '.join(KK.EM.LEX[k][2])))
     kur, ozel = turev_satirlari(k)
-    kutu1 = ''.join('<div class="tb"><b>Kur’ân’da geçen türevleri:</b> %s</div>' % '; '.join('%s: %s %s %s' % (E(KK.CESIT_AD[c]), ar(a), ar(t), E(i)) for c, a, t, i in kur)) if kur else ''
-    kutu2 = ''.join('<div class="tb"><b>Özel sözlük anlamlı türevler:</b> %s</div>' % '; '.join('%s: %s (%s)' % (E(KK.CESIT_AD[c]), ar(a), ar(t)) for c, a, t in ozel)) if ozel else ''
+    kutu1 = ('<div class="tb"><b>Kur’ân’da geçen türevleri:</b> %s</div>' % '; '.join(
+        '%s: %s' % (E(KK.CESIT_AD[c]), ', '.join((ar(a) + ((' ' + ar(tr)) if tr else '') + ' ' + E(i)) for cc, a, tr, i in kur if cc == c))
+        for c in sorted({x[0] for x in kur}))) if kur else ''
+    kutu2 = ('<div class="tb"><b>Özel sözlük anlamlı türevler:</b> %s</div>' % '; '.join(
+        ((E(KK.CESIT_AD[c]) + ': ') if c != -1 else '') + ', '.join((ar(a) + ' (' + ar(tr) + ')') for cc, a, tr in ozel if cc == c)
+        for c in sorted({x[0] for x in ozel}))) if ozel else ''
     sinif = SINIF.get((d or {}).get('sinif'), (d or {}).get('sinif', ''))
     bas = '<div class="kb"><b>%d. %s — %s</b><div>İlk geçtiği âyet: %s · Kur’ân’da %d âyette, %d geçiş%s · Sınıf: %s%s</div>%s</div>' % (
         no, ar(k), E(kisa_anlam(k, 0)), ilk, f[0], f[1], ' · yalnız bir âyette geçer' if f[0] == 1 else '', E(sinif), (' · Fiil kökü: %s' % E(d['fiil'])) if d and d.get('fiil') else '', anlam_ailesi(k))
