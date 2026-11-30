@@ -10,7 +10,7 @@ K = os.path.join(HERE, '..', '..')
 sys.path.insert(0, HERE)
 import kok_sadelestir as KS
 
-ADRES = re.compile(r'([A-Za-zâîûÂÎÛ_]+)(?:\[(\d+)\])?')
+ADRES = re.compile(r'([^.\[\]]+)(?:\[(\d+)\])?')
 
 
 def yol_coz(d, adres):

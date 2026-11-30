@@ -177,9 +177,9 @@ def lugat_metinleri(d):
                     if g and g not in gor:
                         gor.add(g)
                         b.setdefault(eser, []).append((bas, g))
-            elif m.get('metin') and m['metin'] not in gor:
-                gor.add(m['metin'])
-                b.setdefault(eser, []).append((m.get('madde', ''), m['metin']))
+            elif m.get('metin') and ehemmiyetli(m['metin']) and ehemmiyetli(m['metin']) not in gor:
+                gor.add(ehemmiyetli(m['metin']))
+                b.setdefault(eser, []).append((m.get('madde', ''), ehemmiyetli(m['metin'])))
     for eser in ESER_SIRA + sorted(set(b) - set(ESER_SIRA)):
         if eser in b:
             o.append('<p><b class="et">%s:</b> %s</p>' % (E(ESER_AD.get(eser, eser)), ' '.join('<b>%s</b> — %s' % (ar(ham(bs)), ar(ham(g))) for bs, g in b[eser])))
@@ -190,7 +190,7 @@ def lugat_metinleri(d):
         o.append('<p><b class="et">Cebel (Köken Sözlüğü):</b> %s</p>' % ar(ham(cm)))
     ea = d.get('etymarab') or {}
     if ea.get('kok_maddesi') and not ea.get('yer_tutucu'):
-        t = re.sub(r'^Back to library EtymArab\s+\S+\s+\S+\s+BP – • HDAL • © SG \| 15Feb2021\s*', '', ea['kok_maddesi'])
+        t = re.sub(r'^Back to library EtymArab\s+\S+\s+\S+\s+BP – • HDAL • © SG \| 15Feb2021\s*', '', ehemmiyetli(ea['kok_maddesi']))
         t = re.sub(r'\s+', ' ', t)
         o.append('<p><b class="et">EtymArab (Oslo Üniversitesi):</b> %s</p>' % ar(t))
     return ''.join(o)
