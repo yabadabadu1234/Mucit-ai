@@ -1,9 +1,9 @@
 """Kök başına lügat sayfaları. Tek komut: python3 lugat_sayfa.py [--dene kök ...] [--isci N]
 Evvelâ boş PDF sayfasına (A5) yazı yerleşir: başlık, kökün manası, lügat metinleri; yazı ebadı burada ayarlanır.
 Sonra her PDF sayfası görüntü olur: lugat_sayfalari/<no>_<sayfa>.webp; SAYFA.json kökün sayfa sayısını tutar."""
-import json, re, sys, os, html
+import json, re, sys, os, html, pathlib, subprocess, tempfile, collections, lzma, hashlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'turetme_motoru'))
-from ehemmiyet_isaretle import ehemmiyetli, pathlib, subprocess, tempfile, collections, lzma, hashlib
+from ehemmiyet_isaretle import ehemmiyetli
 from multiprocessing import Pool
 HERE = pathlib.Path(__file__).resolve().parent
 KH = HERE.parent.parent
