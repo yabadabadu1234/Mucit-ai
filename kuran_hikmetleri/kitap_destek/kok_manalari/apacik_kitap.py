@@ -62,8 +62,17 @@ def anlam(k, fl):
     return KK.EM.LEX[k][1] if fl else KK.KA.get(k, '')
 
 
+def _yukle(ad):
+    y = HERE / ad
+    return json.load(open(y, encoding='utf-8')) if y.exists() else {}
+
+
+KISA_DUZ = {k: v['duzeltme'] for k, v in _yukle('kisa_anlam_duzeltme.json').items() if v.get('duzeltme')}
+EDAT_DUZ = {k: v['duzeltme'] for k, v in _yukle('edat_token_anlamlari.json').items() if v.get('duzeltme')}
+
+
 def kisa_anlam(k, fl):
-    return anlam(k, fl).split(' / ')[0]
+    return KISA_DUZ.get(k) or anlam(k, fl).split(' / ')[0]
 
 
 _AYET = {}
@@ -91,7 +100,7 @@ def kelimeler_satiri(key):
             for (k, fl) in kw.get(j, []):
                 yeni = KK.ILKL.get((k, fl)) and KK.ILKL[(k, fl)][:3] == (s, a, j)
                 t = re.sub(r'\s*﴿[^﴾]*﴾', '', t).strip()
-                o.append('(%s) %s [%s]' % (t, kisa_anlam(k, fl), 'yeni kök' if yeni else 'önceki kök'))
+                o.append('(%s) %s [%s]' % (t, EDAT_DUZ.get(t) or kisa_anlam(k, fl), 'yeni kök' if yeni else 'önceki kök'))
         if o:
             return '; '.join(o)
     return '; '.join('%s %s [%s]' % (x[0], kisa_anlam(x[0], x[1]), 'yeni kök' if x[2] else 'önceki kök') for x in KK.AK[key])
@@ -142,6 +151,18 @@ def ayet_gruplari(s):
     return ''.join('<div class="g">%s<div class="ml">%s</div></div>' % (''.join(ayet_satiri(k) for k in g), E(meal_duzelt(KK.ME[g[0]]))) for g in gruplar)
 
 
+GUVENLI = {0, 3, 4}
+HAREKE_SIL = re.compile('[\u064b-\u064d\u0640\u0670\u06e1]')
+
+
+def hareke_norm(x):
+    return HAREKE_SIL.sub('', (x or '').replace('ٱ', 'ا'))
+
+
+def hareke_esit(a, b):
+    return hareke_norm(a) == hareke_norm(b)
+
+
 def turev_satirlari(k):
     d = KK.kok_json(k)
     G = MS.mustak_tam(d) if d else {}
@@ -165,9 +186,13 @@ def turev_satirlari(k):
             kuran.append((ci, lem, next((t for cj, b, t in eş if cj == ci), ''), ilk))
             gor.add((ci, KK.MF.iskelet(lem)))
         else:
-            for cj in sorted({e[0] for e in eş}):
-                kuran.append((cj, lem, next(t for ck, b, t in eş if ck == cj), ilk))
+            tam = sorted({cj for cj, b, t in eş if hareke_esit(b, lem)})
+            if tam:
+                cj = tam[0]
+                kuran.append((cj, lem, next((t for ck, b, t in eş if ck == cj and hareke_esit(b, lem)), '') if cj in GUVENLI else '', ilk))
                 gor.add((cj, KK.MF.iskelet(lem)))
+            else:
+                kuran.append((-1, lem, '', ilk))
     ozel = [x for x in lugat if (x[0], KK.MF.iskelet(x[1])) not in gor]
     return sorted(kuran, key=lambda x: x[0]), sorted(ozel, key=lambda x: x[0])
 
@@ -273,23 +298,26 @@ def gramer_rehberi():
     for ad, kok in modeller:
         gr = MS.motor_satirlari(kok)
         tablo[ad] = gr
-    anahtar = [lambda g: g == 'masdar · sülâsî mücerred', lambda g: g.startswith('ism-i merre'), lambda g: g.startswith('ism-i hey'), lambda g: g.startswith('ism-i fâil'),
-               lambda g: g.startswith('ism-i mef'), lambda g: g.startswith('sıfat-ı müşebbehe'), lambda g: g.startswith('mübalağa'), lambda g: g.startswith('tafdîl'),
+    anahtar = [lambda g: g == 'masdar · sülâsî mücerred', lambda g: g.startswith('ism-i merre'), lambda g: g.startswith('ism-i hey'), lambda g: g.startswith('ism-i fâil') and 'sülâsî' in g,
+               lambda g: g.startswith('ism-i mef') and 'sülâsî' in g, lambda g: g.startswith('sıfat-ı müşebbehe'), lambda g: g.startswith('mübalağa'), lambda g: g.startswith('tafdîl'),
                lambda g: g.startswith('mekân/zaman'), lambda g: g.startswith('masdar-ı mîmî'), lambda g: g.startswith('âlet'), lambda g: g.startswith('tasğîr'),
-               lambda g: g.startswith('mensûb'), lambda g: g.startswith('masdar-ı sınâî'), lambda g: g.startswith('ism-i masdar'), lambda g: g.startswith('ism-i cins'),
+               lambda g: g.startswith('mensûb'), lambda g: g.startswith('masdar-ı sınâî'), lambda g: g.startswith('ism-i masdar'), lambda g: g.startswith('ism-i cins') and 'aday' not in g,
                lambda g: g.startswith('cem‘-i mükesser'), lambda g: g.startswith('cem‘u’l-cem‘')]
     satir = []
     for i, f in enumerate(anahtar):
         h = []
         for ad, kok in modeller:
             bulunan = []
+            aday = False
             for g, rows in tablo[ad].items():
                 if f(g):
                     for r in rows:
                         if r[2] not in bulunan:
                             bulunan.append(r[2])
+                    if 'aday' in g:
+                        aday = True
                     break
-            h.append('<td>%s</td>' % ar(' / '.join(bulunan[:2]) if bulunan else '✗'))
+            h.append('<td>%s</td>' % (ar(' / '.join(bulunan[:2])) + (' (aday)' if aday else '') if bulunan else '✗'))
         satir.append('<tr><td>%d</td><td>%s</td>%s</tr>' % (i + 1, E(tur[i][0]), ''.join(h)))
     t3 = ''.join(satir)
     kume = collections.defaultdict(list)
