@@ -54,13 +54,5 @@ ekle('Zemahşerî bu kökü nasıl açıklar?',
  'Zemahşerî önce bu kökün hakîkî kullanımlarını sayar. «Dekektühû» (onu dövdüm) «dakaktühû» demektir; kuyuyu dekk etmek onu toprakla doldurup kapatmaktır. «Cemelün edekk» ve «nâkatün dekkâ\'» hörgücü olmayan deve ve dişi devedir; «indekke\'s-senâm» hörgücün sırtın üzerine yayılıp yatması demektir. «Dekdâk» yere yapışıp birikmiş kumdur: «Yere yapışmış bir kum yığınına konakladık» denir. Sonra mecâz bahsine geçer: «Dekkehü\'l-maraz» hastalık onu çökertti demektir; «racülün midekk» yere şiddetle basan adamdır; «emetün midekke» işe kavî câriyedir; «dekke\'d-dâbbe» hayvanı yürüyüşle yordu, «dekke\'l-mer\'e» kadını cimâda yordu demektir; «tedâkket aleyhim\'l-hayl» ise atlar üst üste üzerlerine yığıldı demektir.',
  'Zemahşerî (çeviri)')
 
-ekle('Bu kökün müştakları ve kalıpları nelerdir?',
- 'Kur\'ân\'da bu kök sülâsî mücerred bâbtan gelir. Masdar دَكّ (دَكًّا biçimiyle üç geçiş; ilki 7:143), ism-i tafdîl müennesi دَكَّاء (18:98), ism-i merre دَكَّة (69:14, «bir defalık ezme») isimlerdir; iki fiil ise mâzî meçhuldür: دُكَّتَا (69:14) ve دُكَّتِ (89:21). Lügatlerde ayrıca şunlar görülür: masdar ve isim olarak دَكّ ve دُكّ (iri yumru şey; alçak dağ), çoğul دُكُوك, düz kumluk ve sedir manasında دَكَّة, yere berk basan kimse için âlet kalıbında مِدَكّ ve dükkânlar manasında çoğul دَكَاكِين. Bunlardan yalnız مِدَكّ kıyâsî, diğerleri semâî adaydır.',
- 'mustak_kanit; kuran')
-
-ekle('Bu kök hangi sınıftandır ve nasıl söylenir?',
- 'Muzâ\'af köktür (ikinci ve üçüncü harfi aynı olan, şeddeli okunan kök). Harfleri د (dil mahrecli), ك ve ك\'dır. Kur\'ân\'da yedi geçişin ikisi fiil, beşi isimdir. Türkçe fiil karşılığı «ezmek»tir.',
- 'sinif; ses; tur_kuran')
-
 n = K.yaz(dict(kok='دكك', baslik_suali='Dekk ile dükkân aynı kökten midir? (د-ك-ك)', bloklar=B))
 print(n)
