@@ -264,6 +264,10 @@ def temel_anlam(k):
     return ' '.join('%d. %s%s' % (i + 1, n['mana'], ''.join(' · ' + t['mana'] for t in n['turev'])) for i, n in enumerate(L))
 
 
+def sayfa_metni(sayfa):
+    return ''.join('<p><b class="et">%s</b></p><p>%s</p><p style="font-size:7.4pt;color:#6b7a99">%s</p>' % (ar(b['sual']), ar(b['cevap']), E(b['kaynak'])) for b in sayfa['bloklar'])
+
+
 def kok_bolumu(no, k, fl):
     d = KK.kok_json(k) if not fl else None
     f = KK.KF.get(k if fl == 0 else k + '·', [0, 0])
@@ -281,6 +285,9 @@ def kok_bolumu(no, k, fl):
     sinif = SINIF.get((d or {}).get('sinif'), (d or {}).get('sinif', ''))
     bas = '<div class="kb"><b>%d. %s — %s</b><div>İlk geçtiği âyet: %s · Kur’ân’da %d âyette, %d geçiş%s · Sınıf: %s%s</div>%s</div>' % (
         no, ar(k), E(kisa_anlam(k, 0)), ilk, f[0], f[1], ' · yalnız bir âyette geçer' if f[0] == 1 else '', E(sinif), (' · Fiil kökü: %s' % E(d['fiil'])) if d and d.get('fiil') else '', anlam_ailesi(k))
+    sayfa = _yukle('suallesmis/%s.json' % k)
+    if sayfa.get('bloklar'):
+        return '<div class="kk">%s%s</div>' % (bas, sayfa_metni(sayfa))
     return '<div class="kk">%s%s%s<p><b class="et">Kök anlamı:</b> %s</p><p><b class="et">Temel anlamı:</b> %s</p>%s</div>' % (
         bas, kutu1, kutu2, ar(anlam(k, 0)), ar(temel_anlam(k)), lugat_metinleri(d or {}))
 
