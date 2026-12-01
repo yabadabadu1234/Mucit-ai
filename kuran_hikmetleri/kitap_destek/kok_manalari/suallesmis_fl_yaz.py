@@ -22,7 +22,7 @@ blok('Bu kök hangi manalara gelir?',
 YARMAK DALI
 • yarmak, toprağı yarmak: felh (Kamus, Vankulu)
 • toprağı sürmek: "felahtu'l-arz", yani toprağı yardım, sürdüm (Mekâyîs)
-• çiftçi: fellâh (Mekâyîs, Vankulu, Kamus, Luggat); Kamus'a göre gemici ve mükârî (yol kiralayıcı) da "fellâh"tır, çünkü biri denizi, öbürü yolu yarar
+• çiftçi: fellâh (Mekâyîs, Vankulu, Kamus, Luggat); Kamus'a göre gemici ve mükârî de "fellâh"tır, çünkü biri denizi, öbürü yolu yarar
 • çiftçilik: filâhat (Kamus, Kubbealtı, Luggat)
 • alt dudaktaki yarık ve yarık dudaklı kimse: felha ve eflah (Mekâyîs, Zemahşerî); Antere el-Absî bu yüzden "el-Felhâ" diye anılırdı
 • "demir demirle yarılır": atasözü (Mekâyîs, Kamus, Zemahşerî)
@@ -55,8 +55,8 @@ blok('Her mana yarmaktan hangi yolla çıkmıştır?',
 blok('Bu yolların doğru olduğu nasıl bilinir?',
 """Üç sınama vardır; her sınamanın sonucu yukarıdaki on bağ için ayrı ayrı çıkar.
 BİRİNCİ SINAMA: kaç ayrı eser aynı bağı söylüyor?
-• Yarmak → sürmek, sürmek → fellâh, dudak yarığı ve sahûr bağları dört ve daha çok eserde birbirini tutar; bunlar sağlamdır.
-• Kurtuluş → bekâ bağını Mekâyîs, Zemahşerî, Vankulu ve Kamus söyler; sağlamdır, fakat bakın üçüncü sınamaya.
+• Yarmak → sürmek, sürmek → fellâh, dudak yarığı ve sahûr bağları üç veya daha çok eserde birbirini tutar; bunlar sağlamdır.
+• Kurtuluş → bekâ bağını Mekâyîs, Zemahşerî, Vankulu ve Kamus söyler; sözlüklerde sağlamdır; ancak Kur'ân'da işlemez (üçüncü sınama).
 • Yarık → kurtuluş bağını yalnız Cebel açıkça kurar. Mekâyîs ikisini "iki ayrı asıl" sayar ve aralarına bağ koymaz. Bu bağ tek kaynaklıdır.
 • Hile ve bahş mananın bağını hiçbir kaynak kurmaz; bunlar bağsız kalır.
 İKİNCİ SINAMA: aynı yol başka kelimelerde de işliyor mu? Cebel'in "fâze, felece, fetih, fetâha, isteftaha" sıralaması zaferi açılmayla anlatan bir söz ailesi gösterir; yarık → kurtuluş yolu bu kökün özel bir icadı değildir. Kamus'un fellâh için gemici, ekinci ve mükârîyi aynı yere koyması da "yaran herkes" yolunun yalnız toprağa bağlı olmadığını gösterir.
@@ -89,7 +89,7 @@ KULLANILMIŞ
 • X. bâb: "isteflihî" (emir; Mekâyîs). Bu bir fiil çekimidir; masdarı ve müştakları kaynaklarda yok.
 KULLANILMAMIŞ (motor kalıbı üretiyor, kaynakta tanığı yok)
 • sülâsî ism-i fâil ve ism-i mef'ûl; mekân ve zaman; âlet; merre; hey'et; sıfat-ı müşebbehe; mensûb; masdar-ı sınâî; ism-i cins; cem' kalıpları
-• II, III, V, VI, VII, VIII, IX, XI, XII, XIII. bâblar (I ve X bu listede yok, IV kullanılmıştır)""",
+• II, III, V, VI, VII, VIII, IX, XI, XII, XIII. bâblar (IV kullanılmıştır; X yalnız emir çekimiyle tanıklıdır)""",
 'turetme', 'istikak.py; mustak_kanit')
 
 blok('Bütün yollar kullanılsa elimize ne geçer?',
@@ -111,7 +111,7 @@ BÂBLAR
 • VII infi'âl (اِنْفِلَاح): kendiliğinden yarılma
 • VIII ifti'âl (اِفْتِلَاح): kendi için yarma
 • X istif'âl (اِسْتِفْلَاح): felâh dilemek, felâh aramak (fiil çekimi "isteflihî" Mekâyîs'te vardır)
-Kitaptaki üretim tablosunda 473 biçimin tamamı vardır; burada manası ayrışanlar sayıldı.""",
+Motorun 473 biçimlik tam çıktısı bu listenin ham hâlidir; burada manaca birbirinden ayrışan on beş örnek yazıldı.""",
 'turetme', 'istikak.py; kalıp anlamları')
 
 blok('Bu kökün bu manaya geldiğini aklımda nasıl tutarım?',
