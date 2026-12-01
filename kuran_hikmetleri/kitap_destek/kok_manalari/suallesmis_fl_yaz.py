@@ -77,42 +77,69 @@ blok('"Fellâh" kelimesi Arapçanın kendi malı mıdır?',
 • EtymArab kökü Ana Sâmîce *PLX̣ ("yarmak, toprağı sürmek, işlemek") köküne bağlar; yani kök bütün Sâmî dillerin ortak malı olabilir. Vennemann İngilizce fallow ve plough ile Almanca Pflug'un da bu aileden iktibas edilmiş olabileceğini söyler, fakat ses bilgisi ayrıntılarının çetin olduğunu da ekler.""",
 'etimoloji', 'Mekâyîs; Vankulu; Vikisözlük; EtymArab')
 
-blok('Bu kökten başka hangi manalar türetilebilir ve hangi yollar kullanılmamıştır?',
-"""Kalıp yolu, elimizdeki motorun hesabına göre 66 gruba ve 473 biçime ayrılır. Bunlardan yalnız yedi grupta kaynaklarda tanıklı kelime vardır:
-KULLANILMIŞ
-• sülâsî masdar: felh (yarmak), felâh, filâhat
-• IV. bâb masdar: iflâh
-• IV. bâb ism-i fâil: müflih
-• mübalağa: fellâh (çiftçi)
-• tafdîl: eflah (en yarık, yarık dudaklı); müennesi felhâ (el-Felhâ)
-• tasğîr, özel ad: fulayh (Kamus, adlar arasında)
-• X. bâb: "isteflihî" (emir; Mekâyîs). Bu bir fiil çekimidir; masdarı ve müştakları kaynaklarda yok.
-KULLANILMAMIŞ (motor kalıbı üretiyor, kaynakta tanığı yok)
-• sülâsî ism-i fâil ve ism-i mef'ûl; mekân ve zaman; âlet; merre; hey'et; sıfat-ı müşebbehe; mensûb; masdar-ı sınâî; ism-i cins; cem' kalıpları
-• II, III, V, VI, VII, VIII, IX, XI, XII, XIII. bâblar (IV kullanılmıştır; X yalnız emir çekimiyle tanıklıdır)""",
-'turetme', 'istikak.py; mustak_kanit')
+blok('Bir kalıp bir kökte hangi şartla kullanılabilir?',
+"""Bir kalıp (vezin) bir kökte üç şartın birlikte tutmasıyla kullanılır; bu üç şart, kullanılanın neden kullanıldığını ve kullanılmayanın neden kullanılmadığını birlikte açıklar.
+1. KALIBIN VAZİFESİ KÖKE UYAR MI? Her kalıbın bir vazifesi vardır: fâil işi yapanı, mef'ûl işin yapıldığı şeyi, mekân işin yeri, âlet işin vasıtasını, mübalağa işi sürekli yapanı, ayıp sıfatı vücut kusurunu bildirir. Kök bu vazifeyi taşımıyorsa kalıp kurulmaz. Meselâ yarmak karşılıklı yapılan bir iş olmadığı için karşılıklılık bâbları (III, VI) yarmakta zayıf kalır.
+2. KIYÂSÎ MI, SEMÂÎ Mİ? Kıyâsî kalıp kuralla kurulur: kök vazifeye uyuyorsa kalıp caizdir. Semâî kalıp yalnız Arapların o kökte kullandığı biçimdir; tanık yoksa kurulamaz. Fâil, mef'ûl, mekân, âlet, tasğîr, mensûb ve mezîd bâbların masdarları kıyâsîdir. Sülâsî masdarlar, sıfat-ı müşebbehe, mübalağa, ism-i masdar, ism-i cins ve cem'-i mükesser semâîdir.
+3. BAŞKA BİR KELİME O VAZİFEYİ ZATEN GÖRÜYOR MU? Kalıp caiz olsa bile Araplar çoğu kez kullanmaz; çünkü aynı vazifeyi görecek bir kelime hazırdır. Kamus ve Vankulu bu rakipleri gösterir: çiftçi için fellâh yanında ekkâr (أَكَّار) ve harrâs (حَرَّاث) vardır; gemici için mellâh vardır.
+Bu üç soru bir kalıbı sınıflar: biri kullanılmışsa üçü de tutmuştur; kullanılmamışsa hangisinin tutmadığı yazılabilir.""",
+'turetme', 'SABLON.md; istikak.py; Kamus; Vankulu')
 
-blok('Bütün yollar kullanılsa elimize ne geçer?',
-"""Aşağıdaki liste, kalıbın kendi anlamıyla "yarmak, sürmek" mananın birleşiminden kurulmuştur. Kaynakta tanığı olmayanlar aday sayılır; Kur'ân'da bunlardan hiçbiri geçmez.
-sülâsî
-• fâlih (فَالِح): yaran, süren
-• mefluh (مَفْلُوح): yarılan, sürülen; yarık dudaklı
-• mefleh (مَفْلَح): yarma yeri, sürülen tarla
-• miflâh (مِفْلَاح): yarma aleti, saban demiri
-• felha (فَلْحَة): bir defalık yarma
-• filha (فِلْحَة): yarma biçimi
-• felîh (فَلِيح): yarık hâlde duran
-• felhî (فَلْحِيّ): yarmaya ve çiftçiliğe mensup
-• ef'âl cemi: efláh (أَفْلَاح): yarıklar
-BÂBLAR
-• II taf'îl (تَفْلِيح): iyice yarma, çokça yarma
-• III mufâ'ale (مُفَالَحَة): karşılıklı yarma, yarışma
-• V tafa''ul (تَفَلُّح): yarıla yarıla açılma
-• VII infi'âl (اِنْفِلَاح): kendiliğinden yarılma
-• VIII ifti'âl (اِفْتِلَاح): kendi için yarma
-• X istif'âl (اِسْتِفْلَاح): felâh dilemek, felâh aramak (fiil çekimi "isteflihî" Mekâyîs'te vardır)
-Motorun 473 biçimlik tam çıktısı bu listenin ham hâlidir; burada manaca birbirinden ayrışan on beş örnek yazıldı.""",
-'turetme', 'istikak.py; kalıp anlamları')
+blok('Bu kökte kullanılan kalıplar neden bilhassa kullanılmıştır?',
+"""Kullanılan yedi kalıbın her birinin vazifesi, yarma sahnesinin bir parçasına denk gelir.
+• fellâh (فَلَّاح, fa''âl): Bu kalıp sürekli iş ve meslek sahibini bildirir. Çiftçilik tek seferlik bir iş değil, meslektir; Kamus ve Vankulu'nun aynı kalıptan saydığı ekkâr, harrâs ve mellâh da meslek adıdır. Bu yüzden fâil kalıbı (fâlih) yerine bu kalıp tutmuştur.
+• filâhat (فِلَاحَة, fi'âle): Bu kalıp iş ve sanat adı bildirir. Kamus "ekincilik sanatına denir" der; Kubbealtı "toprağı sürüp ekme işi" der.
+• felh (فَلْح, fa'l): Eylemin kendisini bildiren çıplak masdardır; Kamus ve Vankulu "yarmak" diye kaydeder.
+• felâh (فَلَاح, fa'âl): Kurtuluş bir iş değil, varılan bir hâldir; Mekâyîs bunu "bekâ ve fevz" diye hâl olarak tarif eder. (Kaynaklar kalıp seçimini ayrıca gerekçelendirmez; bu okuma kalıbın hâl bildirme vazifesine dayanır.)
+• eflah ve felhâ (أَفْلَح، فَلْحَاء, af'al-fa'lâ'): Bu kalıp ayıp ve kusur sıfatı kalıbıdır (a'mâ, kör, gibi). Yarık dudak bir vücut kusuru olduğu için bu kalıba girmiştir. Bu kalıp tafdîl (daha yarık) kalıbıyla aynı yazılır, fakat burada "yarık dudaklı" demektir, kıyaslama yoktur.
+• muflih ve iflâh (مُفْلِح، إِفْلَاح, IV. bâb): IV. bâb bir hâle girmeyi veya girdirmeyi bildirir. Kubbealtı iflâhı "kötü bir durumdan kurtulup iyi duruma girme" diye tarif eder; sözlük "girme" kelimesini kullanır. Yarığı aşıp kurtuluş hâline girmek, bu bâbın vazifesidir. Kur'ân'ın bu kökü yalnız bu bâbdan kullanması bundandır.
+• fulayh (فُلَيْح, tasğîr): Küçültme ve sevgi kalıbıdır; Kamus onu Muflih, Felâh ve Eflah ile birlikte erkek adları arasında sayar.
+• Ek olarak X. bâb: Mekâyîs "isteflihî bi-emriki" diyerek talep bâbını gösterir: "kurtuluşunu ara."
+Özet: bir kalıp bu kökte ancak vazifesi yarma sahnesinin bir parçasına denk gelirse ve kaynakta işitilmişse görünür.""",
+'turetme', 'Kamus; Vankulu; Kubbealtı; Mekâyîs; Kur\'ân')
+
+blok('Kullanılmayan kalıplar neden kullanılmamıştır ve hangisini eklemek caizdir?',
+"""Kullanılmayan kalıplar dört sınıfa ayrılır; her sınıfın hükmü kendi sebebine bağlıdır.
+A. CAİZ VE ANLAMI UYAR (kıyâsî; yarma sahnesinde karşılığı vardır): bunları eklemek caizdir.
+• âlet — miflâh / mif'al (مِفْلَاح): yarmanın vasıtası. Mekâyîs ve Kamus "demir demirle yarılır" atasözünü getirir; yani yaran şey bir vasıtadır. En güçlü adaydır.
+• sülâsî fâil — fâlih (فَالِح): yaran. Kullanılmayışının sebebi, fellâhın aynı işi görmesidir (3. şart).
+• sülâsî mef'ûl — mefluh (مَفْلُوح): yarılan. Kullanılmayışının sebebi, "yarılan" için eflah ve felhâ gibi rakiplerin bulunmasıdır.
+• mekân — mefleh veya mefliḥ (مَفْلَح): yarılan yer, tarla. Kalıp kıyâsîdir; fakat iki biçimden hangisinin kurulacağı fiilin muzâri' harekesine bağlıdır ve kaynaklarımızda yalnız meçhul biçim (yufleh) vardır; muzâri' harekesi bilinmez. Hüküm: caiz, şekli belirsiz.
+• merre ve hey'et — felha (فَلْحَة), filha (فِلْحَة): bir defalık yarma ve yarma biçimi. Kıyâsîdir ve anlamı uyar; Kur'ân'da kullanılmayışı, kökün Kur'ân'da iş değil hâl bildirmesindendir.
+• mensûb — felhî (فَلْحِيّ): yarmaya mensup. Kıyâsî ve kolaydır.
+B. KARDEŞ KÖKLERDE TANIKLI BÂBLAR: yarma sahnesindeki öteki kökler (şakk, ferk, felk) bu bâbları alır. Kur'ân'daki sayıma göre şakk VII. bâbdan 5 kez (inşakkat gibi), felk VII. bâbdan 1 kez (fanfalaqa, 26:63), ferk II. bâbdan 9 ve V. bâbdan 8 kez geçer. Demek ki yarmak kökleri VII, II ve V. bâbları alır; bu bâbların manaları felh için aday olarak aşağıda kurulmuştur.
+• VII. bâb — infalaha, infilâh (اِنْفِلَاح): kendiliğinden yarılmak. Caizdir ve en güçlü bâb adayıdır.
+• II. bâb — fallaha, tefliyh (تَفْلِيح): iyice, çokça yarmak. Caizdir.
+• V. bâb — tefelluh (تَفَلُّح): yarıla yarıla açılmak. Caizdir.
+• VIII. bâb — iftilâh (اِفْتِلَاح): kendi için yarmak. Kıyâsîdir, anlamı uyar; kardeş kökte tanık bulunmadı.
+• X. bâb — istiflâh (اِسْتِفْلَاح): felâh dilemek. Mekâyîs fiil çekimini verir; masdarı kıyâsî olarak caizdir.
+C. ANLAMI TEREDDÜTLÜ: eklenmez, yahut yalnız karşılık gösterilirse eklenir.
+• III. bâb — mufâlaha (مُفَالَحَة): karşılıklı yarmak. Yarmak karşılıklı iş değildir; kardeş kök şakk bu bâbda "karşı gelmek, ayrılık" manasına kayar (şikâk), yani manası değişir. Felh için tanık yoktur.
+• VI. bâb — tefâluh (تَفَالُح): karşılıklılık bâbı; yarmakta anlamı zayıftır.
+• IX. bâb — ayıp ve renk bâbı; eflah bir ayıp sıfatı olduğu için "yarık dudaklı oldu" anlamı mümkündür, fakat bu bâb çok az kökte işler ve tanık yoktur.
+• XI, XII, XIII. bâblar: nadir ve mübalağa bâbları; tanık yoktur.
+D. CAİZ DEĞİL (semâî; tanık şart): kalıbı kuralla kuramayız.
+• sıfat-ı müşebbehe (felîh gibi başka vezinler), ism-i masdar, ism-i cins, cem'-i mükesser (ef'âl, ef'ile …) ve cem'u'l-cem'. Bu kalıplar yalnız Araplar o kökte kullandıysa vardır; kaynaklarımızda bu kökte tanıkları yoktur; eklenemez.
+Cem'-i sâlim ise kıyâsîdir: müflihûn ve müflihîn Kur'ân'da vardır; müflihât (kadın cemi) de caizdir.""",
+'turetme', 'istikak.py; Kur\'ân korpusu (şakk, ferk, felk); SABLON.md')
+
+blok('Bu kökten eklenmesi caiz olan kelimelerin kısa listesi nedir?',
+"""473 biçim, 66 vazifenin tesniye, müennes ve cem' çekimleridir; asıl karar, yukarıdaki sınıflandırmadır. Eklenmesi caiz olanların kısa listesi şudur:
+1. miflâh (مِفْلَاح) — yarma aleti, saban demiri
+2. fâlih (فَالِح) — yaran
+3. mefluh (مَفْلُوح) — yarılan
+4. mefleh (مَفْلَح) — yarılan yer, tarla (şekil belirsiz)
+5. felha (فَلْحَة) — bir defalık yarma
+6. filha (فِلْحَة) — yarma biçimi
+7. felhî (فَلْحِيّ) — yarmaya mensup
+8. infilâh (اِنْفِلَاح) — kendiliğinden yarılma
+9. tefliyh (تَفْلِيح) — iyice yarma
+10. tefelluh (تَفَلُّح) — yarıla yarıla açılma
+11. iftilâh (اِفْتِلَاح) — kendi için yarma
+12. istiflâh (اِسْتِفْلَاح) — felâh dileme
+13. müflihât (مُفْلِحَات) — felâh bulan kadınlar
+Bu on üç kelimenin hiçbiri Kur'ân'da ve kaynaklarımızda tanıklı değildir. Kıyâsî kuralla caiz görülen adaylardır; Arapların bu kökten fiilen kullandığı anlamına gelmez.""",
+'turetme', 'istikak.py')
 
 blok('Bu kökün bu manaya geldiğini aklımda nasıl tutarım?',
 """Üç basamaklı bir zincir ve bir cümle yeter.
