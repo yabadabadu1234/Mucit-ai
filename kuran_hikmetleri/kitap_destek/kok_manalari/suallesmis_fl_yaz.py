@@ -1,153 +1,129 @@
-"""فلح kökünün verisini suâl–cevap düzenine koyar (F 3-I 416). Ham kök dosyası değişmez; çıktı suallesmis/فلح.json."""
-import json, sys, pathlib, re
+"""فلح kökünü mana suâlleriyle yazar (F 3-I 416). Ham kök dosyası değişmez; çıktı suallesmis/فلح.json."""
+import json, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
-from ehemmiyet_isaretle import ehemmiyetli
-
 K = 'فلح'
-d = json.load(open(HERE.parent.parent / 'kelime_kaydi' / 'kuranda_var' / 'kokler' / (K + '.json'), encoding='utf-8'))
-
-
-def tem(x):
-    return re.sub(r'\s+', ' ', ehemmiyetli(x or '').replace('amp;','')).strip()
-
-
-def lug(eser, madde_adi=None):
-    out = []
-    for m in d['lugat'].get(eser, []):
-        if madde_adi and m.get('madde', '').lower() != madde_adi.lower():
-            continue
-        if 'manalar' in m:
-            t = ' '.join(tem(mn.get('tanim')) for mn in m['manalar'] if tem(mn.get('tanim')))
-        else:
-            t = tem(m.get('metin'))
-        if t:
-            out.append(t)
-    return out
+B = []
 
 
 def blok(sual, cevap, tur='', kaynak=''):
-    return {'sual': sual, 'cevap': cevap, 'tur': tur, 'kaynak': kaynak}
+    B.append({'sual': sual, 'cevap': cevap.strip(), 'tur': tur, 'kaynak': kaynak})
 
 
-B = []
-B.append(blok('Bu kök hangi sahneden doğmuştur?',
- 'Köke adını veren sahne, çiftçinin saban demiriyle toprağı yarışıdır. İbn Fâris, kökün iki aslı olduğunu söyler: biri yarmak, öbürü kurtuluş ve bekâ. Cebel ise bu iki aslı tek bir resimde toplar: kuruluk veya sertlik yüzünden bütün bir cisimde açılan yarık (toprakta, dudakta, başta) bir geçit açar ve açılan geçitten içeri girilip öbür tarafa geçilebilir. Araplar zaferi ve kurtuluşu "engeli aşıp karşıya geçmek" diye düşündükleri için ("fâze", "fetih" böyledir) aynı kökü kurtuluş için de kullanmışlardır. Kısacası resim şudur: toprak yarılır, yol açılır, engeli aşan karşıya geçer, kurtulur.',
- 'imge', 'Mekâyîs; Cebel'))
-B.append(blok('Bu tek sahneden hangi anlamlar dallanır?',
- 'Kök iki dala ayrılır. Birinci dal yarmaktır: toprağı sürmek (felh); toprağı süren çiftçi (fellâh), çiftçilik işi (filâhat); alt dudağı yarık olan kimse (eflah) ve ayakta, dudakta görülen çatlaklar (fulûh). Cahiliye şairi Antere bu yüzden "el-Felhâ" diye anılırdı. İkinci dal kurtuluş ve bekâdır: murâda ermek, bir sıkıntıdan kurtulmak (felâh, iflâh); hayırda kalıcı olmak; hattâ sahûr yemeği, çünkü orucun gücü onunla bâkî kalır. Kamus yarmanın iki mecâzî hâlini de kaydeder: hile ve bahş (alıcıları fiyat yükseltmeye teşvik için pazarlıkta yapay artırma).',
- 'turetme', 'esas_manalar; Mekâyîs; Kamus'))
-B.append(blok('Kur\'ân\'da felâh hangi dört kalıpla anlatılır?',
- """Bu kök Kur'ân'da kırk yerde geçer ve kırkının da faili insandır; "Allah felâh verir" diye bir cümle yoktur, felâh her yerde bir kimsenin bulduğu veya bulamadığı şeydir. Kırk geçiş dört kalıba ayrılır; her kalıp ayrı bir suâle cevap verir:
-• "Müflihûn" (felâh bulanlar), on üç yerde: kimin felâh bulduğunu söyler.
-• "Lâ yuflihu / lâ yuflihûn / len tuflihû" (felâh bulmaz), on iki yerde: kimin felâh bulamayacağını söyler.
-• "Le'allekum tuflihûn" (umulur ki felâh bulasınız), on bir yerde: felâh için ne yapılacağını söyler.
-• "Kad eflaha" (felâh bulmuştur), dört yerde: sonucu müjdeler.""",
- 'kuran', 'kuran; morfoloji'))
-B.append(blok('Kur\'ân\'a göre felâh bulanlar kimlerdir ve bu hâle hangi şartla ulaşırlar?',
- """On yedi âyet bu suâle cevap verir. Cevaplar şartlarına göre dizilince görülür ki Kur'ân felâhı soya, söze veya unvana bağlamaz; hepsi bir iş, bir tutum veya bir arınmaya bağlıdır:
-• Rablerinden gelen hidayet üzere olanlar: 2:5, 31:5; müminler: 23:1.
-• Hayra çağıran, iyiliği emredip kötülükten men eden topluluk: 3:104.
-• Âhiret tartısı ağır gelenler: 7:8, 23:102.
-• Peygamber'e inanıp ona saygı gösteren, ona yardım eden ve ona indirilen nura uyanlar: 7:157.
-• Mal ve canla cihâd edenler: 9:88.
-• Allah ve Resûlü'ne hüküm için çağrılınca "işittik, itaat ettik" diyenler: 24:51.
-• Akrabaya, yoksula, yolda kalmışa hakkını verenler: 30:38.
-• Nefsin cimriliğinden korunanlar: 59:9 (hicret edenleri kendilerine tercih edenler), 64:16 (infak edenler).
-• Allah ve Resûlü'ne düşman olanlarla, babaları ve oğulları bile olsa dostluk kurmayanlar, yani "Allah'ın tarafı": 58:22.
-• Nefsini arıtanlar: 87:14, 91:9.
-• Tevbe edip iman eden ve iyi iş yapan: 28:67; burada felâh kesin değil, "olması umulur" (asâ) denir.""",
- 'hikmet', 'kuran'))
-B.append(blok('Kur\'ân\'a göre kimler felâh bulamaz ve bunun sebebi nedir?',
- """On iki âyet felâhı nefyeder ve nefyin çevresinde dört sebep kümelenir:
-• Zulüm: 6:21 ve 10:17 "Allah'a karşı yalan uyduran yahut âyetlerini yalanlayandan daha zâlim kim vardır?" suâlini "felâh bulmaz" ile bitirir (6:21 zâlimler, 10:17 mücrimler). Aynı hüküm 6:135'te yurdun âkıbeti kimin lehine olacak diye sorulurken, 28:37'de Mûsâ'nın hidayeti kimin getirdiğini söylerken, 12:23'te Yûsuf'un efendisinin hanımının teklifini reddederken geçer.
-• Allah'a karşı yalan uydurmak: 10:69 ve 16:116; ikincisi dilin uydurduğuna "bu helâl, bu haram" demeyi bu yalanın içine sokar.
-• İnkâr: 23:117 (delilsiz başka ilâha yalvaran), 28:82 (Kârûn'un yerinde olmayı bir gün önce temenni edenler, onun yere geçirildiğini görünce "demek ki kâfirler felâh bulmazmış" derler).
-• Sihir: 10:77 ve 20:69 (sihirbaz nereye varsa felâh bulmaz).
-• Bir de 18:20'deki istisna vardır: Ashâb-ı Kehf'e "sizi dinlerine çevirirlerse ebediyyen felâh bulamazsınız" denir.
-Netice: nefiy hep Allah'a karşı yalan, haksızlık, inkâr ve sahte güç etrafındadır.""",
- 'hikmet', 'kuran'))
-B.append(blok('"Umulur ki felâh bulasınız" (le\'allekum tüflihûn) cümlesi hangi emirlerin ardından gelir?',
- """On bir âyet bu cümleyle biter; her birinin başında bir emir vardır ve felâh bu emrin umulan sonucu olarak anılır, vaat olarak değil:
-• Allah'tan korkmak (ittekû): 2:189 (evlere kapılarından girmek), 3:130 (kat kat faiz yememek), 3:200 (sabır, sebat, uyanıklık), 5:35 (O'na yaklaşmaya yol aramak, cihâd), 5:100 (pis ile temizin bir olmadığı).
-• Haramdan uzak durmak: 5:90 (şarap, kumar, putlar ve fal okları şeytan işi pisliktir, "bunlardan uzak durun").
-• Zikir ve şükür: 7:69 (Allah'ın nimetlerini hatırlayın), 8:45 (düşmanla karşılaşınca sebat edin ve Allah'ı çok anın), 62:10 (namazdan sonra yeryüzüne dağılıp Allah'ın lütfunu arayın ve çok zikredin).
-• İbâdet ve hayır: 22:77 (rükû, secde, ibâdet, hayır işlemek).
-• Tevbe: 24:31 (mümin kadınlara gözlerini ve namuslarını korumaları ve zinetlerini göstermemeleri anlatıldıktan sonra "hepiniz birden tevbe edin").
-Altı âyet "Ey iman edenler!" hitâbıyla (3:130, 3:200, 5:35, 5:90, 8:45, 22:77), biri "Ey müminler!" hitâbıyla (24:31), biri "Ey akıl sahipleri!" hitâbıyla (5:100) başlar; geri kalanlar kavme veya genel muhataba söylenir. Beş yerde "Allah'tan korkun" emri açıkça felâhın önüne konmuştur: 2:189, 3:130, 3:200, 5:35, 5:100.""",
- 'hikmet', 'kuran'))
-B.append(blok('"Kad eflaha" (felâh bulmuştur) dört yerde ne müjdeler?',
- """• 23:1: "Müminler felâh bulmuştur." Sûre bu cümleyle açılır ve aynı sûre 23:102'de tartısı ağır gelenleri, 23:117'de de "kâfirler felâh bulmaz" hükmünü getirerek felâhı hem açar hem kapatır.
-• 87:14: "Arınan felâh bulmuştur."
-• 91:9: "Nefsini arındıran felâh bulmuştur"; âyetin devamında nefsini kötülüklere gömenin ziyan ettiği söylenir. Bu cevap, güneşe, aya, geceye, gündüze, göğe, yere ve nefse edilen yeminlerin ardından gelir.
-• 20:64: Bu âyet diğerlerinden ayrılır; felâh burada galibiyet anlamındadır ve sihirbazların ağzındandır: "Bugün üstün gelen felâh bulmuştur." Aynı kıssanın 20:69 âyetinde Mûsâ'ya "sihirbaz nereye varsa felâh bulmaz" denir; yani Kur'ân aynı kelimeyi iki tarafa da söyletir ve hükmü kıssanın sonu verir.""",
- 'hikmet', 'kuran'))
-B.append(blok('Kur\'ân\'daki "felâh" bekâ mıdır, yoksa kurtuluş mu?',
- 'Cebel\'e göre kurtuluştur. Lisân\'da "cennet ehline müflihûn denmesi, ebedî bekâya kavuştukları içindir" denmiştir ve Cebel bunu iştikak bakımından yadırgamaz (sıyrılıp kurtulma gibi). Fakat Kur\'ân\'da geçen felâhı bekâ ile tefsir etmeyi uygun bulmaz: "Yeryüzünde bulunan herkes fânîdir" (55:26) buyurulduğu için, bu kökten gelen bütün Kur\'ân terkipleri fevz ve kurtuluş mânâsındaki felâhtandır. Demek ki Kur\'ân\'da yarmak dalı hiç geçmez; yalnız kurtuluş dalı geçer.',
- 'hikmet', 'Cebel'))
-B.append(blok('İbn Fâris (Mekâyîs) bu köke dair ne söyler?', tem(d['mekayis'][0]['metin_tr']), '', 'Mekâyîs'))
-B.append(blok('Cebel bu kökün çekirdek manasını nasıl açıklar?', tem(d['cebel']['mihveri_tr']), '', 'Cebel'))
+blok('Bu kök hangi sahneden doğmuştur?',
+"""Bu kök, çiftçinin saban demiriyle toprağı yarışı sahnesinden doğmuştur. Arapça kök sözlüğü Mekâyîs, kökün iki aslı olduğunu söyler: biri yarmak, öbürü kurtuluş ve bekâ. Başka bir kök sözlüğü olan Cebel ise bu iki aslı tek manzarada toplar: kuruluk veya sertlik yüzünden bütün bir cisimde (toprakta, dudakta, başta) açılan yarık, içinden geçilebilen bir yol demektir. Manzara şudur: toprak yarılır, yol açılır, engeli aşan karşı yakaya geçer ve kurtulur. Kurtuluşa "felâh", çiftçiye "fellâh" denmesi aynı manzaradandır.""",
+'imge', 'Mekâyîs; Cebel')
 
+blok('Bu köke "kurtuluş" manasını neden vermişler?',
+"""Araplar zaferi ve murâda ermeyi, bir şeyin açılması ve içinden geçilmesi olarak düşünür. Cebel bunu başka sözlerle de gösterir: "fâze" ve "felece alâ hasmihî" hasmına galip gelip zafer kazandı demektir; "fetih" zafer ve yardımdır; "fetâha" yardım etmektir; "isteftehallâhe alâ fülânin" Allah'tan filâna karşı zafer istedi demektir. Hepsinde zafer, kapalı bir şeyin açılması olarak anlatılır. Yarmak kökünden gelen "eflaha" da böyle anlaşılır: çetin bir işi aşıp zafer ve kurtuluşa erdi, önünde yol açıldı. Yani bu köke kurtuluş manası keyfî verilmemiştir; aynı düşünce Arapçanın başka kelimelerinde de görülür.""",
+'turetme', 'Cebel')
 
-def grup(ad, kelimeler):
-    return ad, kelimeler
+blok('Bu kök hangi manalara gelir?',
+"""Kök iki dala ayrılır; her mananın yanında hangi kelimede ve hangi kaynakta görüldüğü yazılıdır.
+YARMAK DALI
+• yarmak, toprağı yarmak: felh (Kamus, Vankulu)
+• toprağı sürmek: "felahtu'l-arz", yani toprağı yardım, sürdüm (Mekâyîs)
+• çiftçi: fellâh (Mekâyîs, Vankulu, Kamus, Luggat); Kamus'a göre gemici ve mükârî (yol kiralayıcı) da "fellâh"tır, çünkü biri denizi, öbürü yolu yarar
+• çiftçilik: filâhat (Kamus, Kubbealtı, Luggat)
+• alt dudaktaki yarık ve yarık dudaklı kimse: felha ve eflah (Mekâyîs, Zemahşerî); Antere el-Absî bu yüzden "el-Felhâ" diye anılırdı
+• "demir demirle yarılır": atasözü (Mekâyîs, Kamus, Zemahşerî)
+KURTULUŞ DALI
+• kurtuluş, murâda erme: felâh (Kubbealtı, Luggat, Vankulu)
+• felâh bulmak: iflâh; Kamus şöyle sayar: matlûba ermek, korktuğu şeyden veya cezadan, gam ve sıkıntıdan kurtulmak, nimet ve rahatta kalıcı olmak (Kamus, Kubbealtı)
+• kurtulan: müflih (Kubbealtı)
+• bekâ, hayırda kalıcı olmak (Mekâyîs, Zemahşerî, Vankulu)
+• sahûr yemeği: felâh (Mekâyîs, Vankulu, Zemahşerî); çünkü orucun gücü onunla bâkî kalır
+• "isteflihî bi-emriki": kendi işine bak, kurtuluşunu ara (Mekâyîs)
+• özel adlar: Muflih, Felâh, Fulayh, Eflah (Kamus)
+BAĞI YAZILMAYAN İKİ MANA
+• hile ve bahş (pazarlıkta yapay fiyat artırmak): Kamus kaydeder, yarmakla bağını söylemez.""",
+'turetme', 'Mekâyîs; Zemahşerî; Kamus; Vankulu; Kubbealtı; Luggat')
 
+blok('Her mana yarmaktan hangi yolla çıkmıştır?',
+"""Manalar üç yolla birbirinden çıkar. Adlar türeme şablonumuzdandır (SABLON.md, M ekseni): daraltma (tahsîs: genelden özele), genişletme (tevessü': özelden genele) ve benzerlik yahut bitişiklik bağı (mecâz).
+1. Yarmak → toprağı sürmek: daraltma. Yarmak her şeyi yarmaktır; sürmek yarılan şeyin toprak olduğu özel hâldir.
+2. Sürmek → fellâh: işi yapanın adı. Kalıp (fa''âl) işi sürekli yapanı bildirir; böylece iş, meslek adına dönüşür. Vankulu bunu açıkça söyler: ekinci "ekin için yeri yardığına binâen" fellâh dendi.
+3. Fellâh → gemici, mükârî: genişletme. Yarılan şey toprak olmaktan çıkar, deniz ve yol olur (Kamus).
+4. Sürmek → filâhat: işin kendisinin adı, sanat adı.
+5. Toprak yarığı → dudak yarığı: şekil benzerliği; aynı yarık bir uzuvda görülür. Cebel "toprağın gövdesindeki, dudaktaki ve baştaki yarık" diyerek bunu tek sahnede toplar.
+6. Dudak yarığı → eflah, el-Felhâ: yarığı olanın sıfatı, sonra lâkabı.
+7. Yarık → kurtuluş: benzerlik bağı; yarık geçittir, geçit engelin aşılmasıdır (Cebel).
+8. Kurtuluş → bekâ: bitişiklik bağı; kurtulan kalır (Mekâyîs, Zemahşerî, Vankulu, Kamus).
+9. Bekâ → sahûr: sebep ve netice bitişikliği; orucun bekâsı sahûrladır (Mekâyîs, Zemahşerî, Vankulu).
+10. Yarmak → hile, bahş: Kamus bu iki mananın bağını yazmaz; bağ kurulmamıştır.""",
+'turetme', 'SABLON.md; Mekâyîs; Cebel; Zemahşerî; Vankulu; Kamus')
 
-def kelime_blogu(sual, kaynaklar, misal=None):
-    s = []
-    for eser, t in kaynaklar:
-        if t:
-            s.append('%s: %s' % (eser, ' '.join(t) if isinstance(t, list) else t))
-    if misal:
-        s.append(misal)
-    return blok(sual, ' '.join(s), 'sozluk', '; '.join(e for e, _ in kaynaklar))
+blok('Bu yolların doğru olduğu nasıl bilinir?',
+"""Üç sınama vardır; her sınamanın sonucu yukarıdaki on bağ için ayrı ayrı çıkar.
+BİRİNCİ SINAMA: kaç ayrı eser aynı bağı söylüyor?
+• Yarmak → sürmek, sürmek → fellâh, dudak yarığı ve sahûr bağları dört ve daha çok eserde birbirini tutar; bunlar sağlamdır.
+• Kurtuluş → bekâ bağını Mekâyîs, Zemahşerî, Vankulu ve Kamus söyler; sağlamdır, fakat bakın üçüncü sınamaya.
+• Yarık → kurtuluş bağını yalnız Cebel açıkça kurar. Mekâyîs ikisini "iki ayrı asıl" sayar ve aralarına bağ koymaz. Bu bağ tek kaynaklıdır.
+• Hile ve bahş mananın bağını hiçbir kaynak kurmaz; bunlar bağsız kalır.
+İKİNCİ SINAMA: aynı yol başka kelimelerde de işliyor mu? Cebel'in "fâze, felece, fetih, fetâha, isteftaha" sıralaması zaferi açılmayla anlatan bir söz ailesi gösterir; yarık → kurtuluş yolu bu kökün özel bir icadı değildir. Kamus'un fellâh için gemici, ekinci ve mükârîyi aynı yere koyması da "yaran herkes" yolunun yalnız toprağa bağlı olmadığını gösterir.
+ÜÇÜNCÜ SINAMA: Kur'ân'ın kullanımıyla çelişiyor mu? Cebel, felâhın bekâ diye anlaşılmasını Kur'ân için uygun bulmaz; çünkü "Yeryüzünde bulunan herkes fânîdir" (55:26) buyrulmuştur. Demek ki kurtuluş → bekâ bağı sözlüklerde sağlam olsa da Kur'ân'daki kullanımda işlemez.""",
+'turetme', 'Mekâyîs; Cebel; Kamus; Zemahşerî; Vankulu')
 
+blok('Kur\'ân bu kökü hangi manada kullanır?',
+"""Kur'ân bu kökü kırk yerde yalnız kurtuluş ve zafer manasında kullanır. Dikkat çeken üç nokta vardır:
+• Kırk geçişin kırkı da if'âl (IV) bâbındandır: yirmi yedisi fiil ("eflaha", "tuflihûn", "yuflihu" gibi), on üçü ism-i fâildir (müflihûn, müflihîn).
+• Yarmak dalından hiçbir kelime Kur'ân'da geçmez: ne felh, ne fellâh, ne filâhat. Bekâ ve sahûr manaları da yoktur.
+• Kur'ân'da "felâh" diye bir masdar da geçmez; yalnız fiil ve ism-i fâil vardır. Fiil de hiçbir yerde mef'ûl almaz: "felâh buldu", "felâh bulur" demektir, yani lâzımdır. Sülâsî "falaha" yarmak (geçişli) iken IV. bâbın "eflaha"sı "yarığı aşıp kurtuluşa girdi" gibi bir hâle girmeyi bildirir.""",
+'kuran', 'kuran; morfoloji; Cebel')
 
-kub = {m['madde']: m for m in d['lugat']['Kubbealtı Lügati'] if 'manalar' in m}
+blok('"Fellâh" kelimesi Arapçanın kendi malı mıdır?',
+"""İki görüş vardır ve ikisinde de yarmak ile sürmek arasındaki bağ değişmez.
+• Arap kök sözlükleri (Mekâyîs, Vankulu) fellâhı yarmaktan türetir: yeri yarar, onun için fellâhtır.
+• Vikisözlük, "çiftçi" manasının Aramîcedeki פלחא / ܦܠܚܐ (pallāḥā, işçi, köylü) kelimesinden ödünç alındığını sanır; gerekçe, Arapça konuşanların göçebe, Aramîce konuşanların çiftçi olmasıdır. Bu doğruysa "sürmek" fiili isimden türemiştir. Vikisözlük yalnız çiftçi manasını ödünç sayar.
+• EtymArab kökü Ana Sâmîce *PLX̣ ("yarmak, toprağı sürmek, işlemek") köküne bağlar; yani kök bütün Sâmî dillerin ortak malı olabilir. Vennemann İngilizce fallow ve plough ile Almanca Pflug'un da bu aileden iktibas edilmiş olabileceğini söyler, fakat ses bilgisi ayrıntılarının çetin olduğunu da ekler.""",
+'etimoloji', 'Mekâyîs; Vankulu; Vikisözlük; EtymArab')
 
+blok('Bu kökten başka hangi manalar türetilebilir ve hangi yollar kullanılmamıştır?',
+"""Kalıp yolu, elimizdeki motorun hesabına göre 66 gruba ve 473 biçime ayrılır. Bunlardan yalnız yedi grupta kaynaklarda tanıklı kelime vardır:
+KULLANILMIŞ
+• sülâsî masdar: felh (yarmak), felâh, filâhat
+• IV. bâb masdar: iflâh
+• IV. bâb ism-i fâil: müflih
+• mübalağa: fellâh (çiftçi)
+• tafdîl: eflah (en yarık, yarık dudaklı); müennesi felhâ (el-Felhâ)
+• tasğîr, özel ad: fulayh (Kamus, adlar arasında)
+• X. bâb: "isteflihî" (emir; Mekâyîs). Bu bir fiil çekimidir; masdarı ve müştakları kaynaklarda yok.
+KULLANILMAMIŞ (motor kalıbı üretiyor, kaynakta tanığı yok)
+• sülâsî ism-i fâil ve ism-i mef'ûl; mekân ve zaman; âlet; merre; hey'et; sıfat-ı müşebbehe; mensûb; masdar-ı sınâî; ism-i cins; cem' kalıpları
+• II, III, V, VI, VII, VIII, IX, XI, XII, XIII. bâblar (I ve X bu listede yok, IV kullanılmıştır)""",
+'turetme', 'istikak.py; mustak_kanit')
 
-def kubm(madde):
-    m = kub[madde]
-    t = ' '.join(tem(x['tanim']) for x in m['manalar'])
-    mis = []
-    for x in m['manalar']:
-        for a, b in x.get('misaller', []):
-            mis.append('"%s" (%s)' % (a, b.replace('’den', '').replace('’dan', '')))
-    return t, mis
+blok('Bütün yollar kullanılsa elimize ne geçer?',
+"""Aşağıdaki liste, kalıbın kendi anlamıyla "yarmak, sürmek" mananın birleşiminden kurulmuştur. Kaynakta tanığı olmayanlar aday sayılır; Kur'ân'da bunlardan hiçbiri geçmez.
+sülâsî
+• fâlih (فَالِح): yaran, süren
+• mefluh (مَفْلُوح): yarılan, sürülen; yarık dudaklı
+• mefleh (مَفْلَح): yarma yeri, sürülen tarla
+• miflâh (مِفْلَاح): yarma aleti, saban demiri
+• felha (فَلْحَة): bir defalık yarma
+• filha (فِلْحَة): yarma biçimi
+• felîh (فَلِيح): yarık hâlde duran
+• felhî (فَلْحِيّ): yarmaya ve çiftçiliğe mensup
+• ef'âl cemi: efláh (أَفْلَاح): yarıklar
+BÂBLAR
+• II taf'îl (تَفْلِيح): iyice yarma, çokça yarma
+• III mufâ'ale (مُفَالَحَة): karşılıklı yarma, yarışma
+• V tafa''ul (تَفَلُّح): yarıla yarıla açılma
+• VII infi'âl (اِنْفِلَاح): kendiliğinden yarılma
+• VIII ifti'âl (اِفْتِلَاح): kendi için yarma
+• X istif'âl (اِسْتِفْلَاح): felâh dilemek, felâh aramak (fiil çekimi "isteflihî" Mekâyîs'te vardır)
+Kitaptaki üretim tablosunda 473 biçimin tamamı vardır; burada manası ayrışanlar sayıldı.""",
+'turetme', 'istikak.py; kalıp anlamları')
 
+blok('Bu kökün bu manaya geldiğini aklımda nasıl tutarım?',
+"""Üç basamaklı bir zincir ve bir cümle yeter.
+ZİNCİR: saban → yarık → yol → engel aşılır → kurtuluş. Her basamak yukarıdaki yollardan birine karşılık gelir: saban (sürmek), yarık (yarmak), yol (benzerlik bağı), engelin aşılması (zafer ve kurtuluş).
+CÜMLE: "Felâh, yarıp geçenin kurtuluşudur."
+ÜÇ ÇIPA
+• "Fellâh" kelimesini çiftçi diye zaten bilirsiniz; Kamus'un gemici ve mükârîyi de fellâh saymasını hatırlayın: yaran herkes.
+• Kur'ân'da yalnız kurtuluş dalı geçer: kırk yerde "eflaha, tuflihûn, yuflihu, müflihûn". Yarmak dalı hiç geçmez.
+• "İflâh" Türkçede çoğunlukla olumsuz geçer ve aynı manzarayı korur: "iflâh olmamak", kötü durumdan kurtulamamak, yani yarığı aşamamaktır (Kubbealtı).""",
+'hafiza', 'Cebel; Kamus; Kubbealtı')
 
-B.append(kelime_blogu('El-felh (فَلْح) ne demektir?', [('Kamus', lug('Kamus', 'felh')), ('Vankulu', lug('Vankulu', 'felh'))]))
-t, mis = kubm('FELÂH')
-B.append(kelime_blogu('Felâh (فَلَاح) ne demektir, şairler onu nasıl kullanmıştır?',
- [('Vankulu', lug('Vankulu', 'Felah')), ('Kubbealtı Lügati', [t]), ('Luggat', ['; '.join(lug('Luggat', 'felâh'))])],
- 'Şairlerden örnekler: ' + '; '.join(mis) + '.'))
-t, mis = kubm('FELÂHAT – FİLÂHAT')
-B.append(kelime_blogu('El-filâhat (فِلَاحَة) ne demektir?',
- [('Kamus', lug('Kamus', 'el-filâhat')), ('Vankulu', lug('Vankulu', 'el-filâhat')), ('Kubbealtı Lügati', [t]), ('Luggat', lug('Luggat', 'filâhat'))],
- 'Ahmed Midhat Efendi şöyle kullanır: ' + mis[0] + '.'))
-t, mis = kubm('İFLÂH')
-B.append(kelime_blogu('İflâh (إِفْلَاح) ne demektir?',
- [('Kamus', lug('Kamus', 'iflah')), ('Kubbealtı Lügati', [t]), ('Luggat', lug('Luggat', 'iflâh'))],
- '"İflâh olmamak" deyimi, durumunu bir daha düzeltememek, içinde bulunduğu kötü durumdan kurtulamamak demektir; "iflâhını kesmek" ise gücünü tüketip karşı koyamayacak hâle getirmek demektir.'))
-B.append(kelime_blogu('Fellâh (فَلَّاح) ne demektir ve neden böyle adlandırılmıştır?',
- [('Kamus', lug('Kamus', 'fellah')), ('Vankulu', lug('Vankulu', 'fellah')), ('Luggat', lug('Luggat', 'fellâh'))]))
-t, mis = kubm('MÜFLİH')
-B.append(kelime_blogu('Müflih (مُفْلِح) ve Felâh gibi adlar ne demektir?',
- [('Kubbealtı Lügati', [t]), ('Kamus', lug('Kamus', 'Muflih'))]))
-B.append(blok('Fellâh kelimesi Arapça mıdır, yoksa başka bir dilden mi gelmiştir?',
- 'Vikisözlük kökü Arapça ف-ل-ح olarak gösterir; fakat "çiftçi" anlamının Aramîceden alındığı sanılır: פלחא / ܦܠܚܐ (pallāḥā, işçi, köylü). Sebep olarak, Arapça konuşanların ekonomisinin göçebeliğe, Aramîce konuşanlarınkinin ziraate dayanması gösterilir. Bu doğruysa فَلَحَ (sürmek, yarmak) fiili isimden türemiş sayılır. EtymArab ise kökü Ana Sâmîce *PLX̣ ("yarmak, toprağı sürmek, işlemek") köküne bağlar. Vennemann, İngilizce fallow (nadasa bırakılmış toprak) ve plough (saban) ile Almanca Pflug ve pflegen kelimelerinin İbrânîce plḥ ve Arapça falaḥa ailesinden iktibas edilmiş olabileceğini söyler, fakat ses bilgisi ayrıntılarının çetin olduğunu da ekler. Kelime İngilizce, Fransızca (fellah), Almanca (Fellache), Rusça (феллах), Svahili (falahi) ve Osmanlıcaya (فلاح) geçmiştir.',
- 'etimoloji', 'Vikisözlük; EtymArab'))
-B.append(blok('Bu kökün Arapçadaki mânâ yelpazesi nedir?',
- 'EtymArab\'ın andığı Klasik Arapça mânâ yelpazesine (BAH2008) göre bu kök şunları anlatır: toprağı işleyen, nebat yetiştiren, toprağı sürmek, ekmek; muvaffak olmak, felâh ve refah bulmak; bâkî kalmak; kesmek, yarmak, kırmak; müzâkere etmek, aracılık etmek.',
- 'etimoloji', 'EtymArab'))
-B.append(blok('Zemahşerî bu kökü nasıl açıklar?',
- 'Zemahşerî önce bu kökün hakîkî kullanımlarını sayar. "Allah sana felâhı ve felhi vermiş olsun" der ve felhi "hayırda bâkî kalmak" diye açıklar. Bir hadîste "Her kavim, işinden bir zînet ve kendisinden bir müflihe (felâh vesîlesi) üzerindedir" buyurulur; bu söz, "Her topluluk, elindeki ile sevinir" (23:53) âyetinin mânâsındadır. "Seni Yemen fellâhlarından sayarım" denir; onlar çiftçidir, çünkü toprağı felh ederler, yani sularlar. Darb-ı meselde "demir demirle yarılır" geçer. Felh ayrıca alt dudaktaki yarıktır; yarık dudaklıya "eflah" denir. "Falan fulhus" ise koklayıp yalayan köpek demektir ve hırslı kimseye sıfat olur. Sonra mecâz bahsine geçer: "Felâhı kaçırmaktan korktuk" cümlesindeki felâh sahûr yemeğidir, çünkü orucun bekâsı onunladır.',
- 'turetme', 'Zemahşerî (çeviri)'))
-B.append(blok('Bu kökün müştakları ve kalıpları nelerdir?',
- 'Kur\'ân\'da bu kök if\'âl (IV) bâbından gelir: fiil أَفْلَحَ, ism-i fâil مُفْلِح, masdar إِفْلَاح. Sülâsî mücerret hâlde lügatlerde şunlar görülür: فَلْح (yarmak), فَلَاح (kurtuluş), فِلَاحَة (çiftçilik) masdar ve ism-i masdar olarak; فَلَّاح (çiftçi) mübalağa kalıbında. Bunlardan إِفْلَاح ve مُفْلِح kıyâsî, diğerleri semâî adaydır.',
- 'kalip', 'mustak_kanit; kuran'))
-B.append(blok('Bu kök hangi sınıftandır ve nasıl söylenir?',
- 'Sâlim köktür (hiçbir harfi illetli veya hemzeli değildir). Harfleri ف (dudak mahrecli), ل ve ح\'dır. Kur\'ân\'da kırk geçişin yirmi yedisi fiil, on üçü isimdir. Türkçe fiil karşılığı "başarmak"tır.',
- 'kalip', 'sinif; ses; tur_kuran'))
-json.dump({'kok': K, 'baslik_suali': 'Felâh ile fellâh aynı kökten midir? (ف-ل-ح)', 'bloklar': B}, open(HERE / 'suallesmis' / (K + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump({'kok': K, 'baslik_suali': 'Felâh ile fellâh aynı kökten midir? (ف-ل-ح)', 'bloklar': B},
+          open(HERE / 'suallesmis' / (K + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(B))
