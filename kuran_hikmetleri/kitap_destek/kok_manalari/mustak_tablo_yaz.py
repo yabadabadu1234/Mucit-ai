@@ -431,6 +431,8 @@ td.ar{font-size:18px;direction:rtl;white-space:nowrap}
 .ft td{background:var(--hd);font-weight:700}
 .leg span{margin-right:14px}
 .sah{font-size:13px;max-width:900px;margin:4px 0}
+.q{font-size:11.5px;font-weight:700;color:var(--h);margin:6px 0 1px}
+.blk{margin:8px 0}.blk .q{font-size:14px}
 """
 js = """
 document.querySelectorAll('tr.g').forEach(function(tr){tr.addEventListener('click',function(){tr.parentNode.classList.toggle('o')})});
@@ -441,19 +443,40 @@ document.querySelectorAll('td.c').forEach(function(td){td.classList.toggle('dim'
 document.querySelectorAll('.fl').forEach(function(c){c.onchange=filt});
 """
 parts = ['<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فلح müştak cetveli</title><style>%s</style><body><div class="wrap">' % css]
-parts.append('<h1>فلح — müştak cetveli: kalıp × mana</h1>')
-parts.append('<p class="s">Satırda kalıp, sütunda kökün sekiz manası yer alır; her mananın sahnesi başlıkta yazılıdır. Her satırın başında o kalıbın şartı zikredilmiştir; hücrede o şartın o manada tahakkuk edip etmediği, mananın fiil yapısına bakılarak gösterilir. Hüküm yalnız aklîdir; tanık ve işitilmişlik hüküm sebebi sayılmamıştır. Bir grubun satırına tıklanırsa içindeki biçimler (toplam %d) açılır. Aynı vazifenin muhtelif şekilleri (fa\u2019l, fi\u2019l, fu\u2019l gibi) bu kökte ayrı bir mana ayrımı doğurmadığından aynı hükmü alır; tesniye, müennes ve cem\u2019 biçimlerinde mana sayılan bir şey değil de bir hâl ise hüküm yarım daireye iner.</p>' % len(rows))
-parts.append('<div class="tools leg"><span><i class="dot d"></i> şart tahakkuk ediyor</span><span><i class="dot h"></i> şart dolaylı yahut zayıf tahakkuk ediyor</span><span><i class="dot x"></i> şart tahakkuk etmiyor</span><button id="ac">Hepsini aç</button><button id="kp">Hepsini kapat</button><label><input type="checkbox" class="fl" value="d" checked> <i class="dot d"></i></label><label><input type="checkbox" class="fl" value="h" checked> <i class="dot h"></i></label><label><input type="checkbox" class="fl" value="x" checked> <i class="dot x"></i></label></div>')
+def Q(t): return '<div class="q">%s</div>' % E(t)
+def BLK(q, a): return '<div class="blk">%s<p class="s">%s</p></div>' % (Q(q), E(a))
+parts.append('<h1>فلح kökünden türeyen kalıplar kökün sekiz manasında mümkün müdür?</h1>')
+parts.append(BLK('Bu cetvel neyi gösterir?', 'Cetvel, فلح kökünden türeyen %d biçimin (%d kalıp grubunun) kökün sekiz manasından her birinde mümkün olup olmadığını gösterir; satırda kalıp, sütunda mana yer alır.' % (len(rows), len(out))))
+parts.append(BLK('Hücredeki işaret neye göre konur?', 'İşaret, satırın başında yazılı şartın o manada tahakkuk edip etmediğine göre konur; hüküm yalnız aklîdir, tanık ve işitilmişlik hüküm sebebi sayılmamıştır.'))
+parts.append(BLK('Bir grubun satırına tıklanınca ne olur?', 'Grubun içindeki biçimler açılır; cetvelde toplam %d biçim vardır.' % len(rows)))
+parts.append(BLK('Aynı vazifenin muhtelif şekilleri neden aynı hükmü alır?', 'Fa’l, fi’l, fu’l gibi şekiller bu kökte ayrı bir mana ayrımı doğurmaz.'))
+parts.append(BLK('Tesniye, müennes ve cem’ biçimlerinde hüküm ne zaman yarım daireye iner?', 'Mana, sayılan bir şey değil de bir hâl ise iner.'))
+parts.append('<div class="tools leg">' + Q('İşaretler ne anlama gelir?') + '<span><i class="dot d"></i> şart tahakkuk ediyor</span><span><i class="dot h"></i> şart dolaylı yahut zayıf tahakkuk ediyor</span><span><i class="dot x"></i> şart tahakkuk etmiyor</span><button id="ac">Hepsini aç</button><button id="kp">Hepsini kapat</button><label><input type="checkbox" class="fl" value="d" checked> <i class="dot d"></i></label><label><input type="checkbox" class="fl" value="h" checked> <i class="dot h"></i></label><label><input type="checkbox" class="fl" value="x" checked> <i class="dot x"></i></label></div>')
 parts.append('<div class="tw"><table><thead><tr><th>Kalıp</th><th>Arapça</th><th>Okunuş</th>')
 for M in MANA:
-    parts.append('<th>%s<small>%s</small></th>' % (E(M['ad']), E(M['sahne'])))
+    parts.append('<th>%s<small>%s</small><small>%s</small></th>' % (E(M['ad']), E('Bu mana hangi sahnede görülür?'), E(M['sahne'])))
 parts.append('</tr></thead>')
 for g, gcells, members in out:
     kd, bb = kind_of(g)
-    cond = (COND_BAB[bb] + ' ' + COND_BABVAZ[kd]) if bb else COND[kd]
-    parts.append('<tbody class="gb"><tr class="g"><td class="n" colspan="3">%s <span style="color:var(--mu);font-weight:400">(%d biçim)</span><div class="cd">%s</div></td>' % (E(g), len(members), E(cond)))
-    for c in gcells:
-        parts.append('<td class="c" data-v="%s"><div class="v"><i class="dot %s"></i></div><div class="r">%s</div><div class="w">%s</div></td>' % (cls[c[0]], cls[c[0]], E(c[1]), E(c[2])))
+    if bb:
+        cond = Q('«%s» için bâbın şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND_BAB[bb]) + Q('«%s» için vazife şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND_BABVAZ[kd])
+    else:
+        cond = Q('«%s» kalıbının şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND[kd])
+    parts.append('<tbody class="gb"><tr class="g"><td class="n" colspan="3">%s <span style="color:var(--mu);font-weight:400">(%d biçim)</span>%s</td>' % (E(g), len(members), cond))
+    for mi, c in enumerate(gcells):
+        why = c[2]
+        i = why.rfind('Şart ')
+        verdict = ''
+        if i >= 0 and (i == 0 or why[i-2:i] == '. ') and why.rstrip().endswith('.') and ('tahakkuk' in why[i:] or 'zayıf' in why[i:] or 'dolaylı' in why[i:]):
+            verdict = why[i:].strip()
+            why = why[:i].strip()
+        h = '<td class="c" data-v="%s"><div class="v"><i class="dot %s"></i></div>' % (cls[c[0]], cls[c[0]])
+        h += Q('«%s» kalıbından «%s» manasında ne çıkar?' % (g, MANA[mi]['ad'])) + '<div class="r">%s</div>' % E(c[1])
+        if why:
+            h += Q('Bu hüküm niçin böyledir?') + '<div class="w">%s</div>' % E(why)
+        if verdict:
+            h += Q('Şart bu manada tahakkuk ediyor mu?') + '<div class="w">%s</div>' % E(verdict)
+        parts.append(h + '</td>')
     parts.append('</tr>')
     for r, cs in members:
         parts.append('<tr class="m"><td>%s</td><td class="ar">%s</td><td>%s</td>' % (E(r['ad']), E(r['ar']), E(r['lat'])))
@@ -461,7 +484,7 @@ for g, gcells, members in out:
             parts.append('<td class="c" data-v="%s"><span class="v"><i class="dot %s"></i></span></td>' % (cls[c[0]], cls[c[0]]))
         parts.append('</tr>')
     parts.append('</tbody>')
-parts.append('<tfoot><tr class="ft"><td colspan="3">%d biçim: tam / sınırlı / çelişkili sayısı</td>' % len(rows))
+parts.append('<tfoot><tr class="ft"><td colspan="3">%s%d biçimden kaçı hangi hükmü almıştır?</td>' % (Q('Bu mana için kaç biçim hangi hükmü almıştır?'), len(rows)))
 for mi in range(NM):
     parts.append('<td><i class="dot d"></i> %d · <i class="dot h"></i> %d · <i class="dot x"></i> %d<br><span style="font-weight:400;color:var(--mu)">çok manalı grup: %d</span></td>' % (cnt[mi][D], cnt[mi][H], cnt[mi][X], multi[mi]))
 parts.append('</tr></tfoot></table></div></div><script>%s</script></body></html>' % js)
