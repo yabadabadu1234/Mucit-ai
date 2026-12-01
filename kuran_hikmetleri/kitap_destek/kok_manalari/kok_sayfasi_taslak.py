@@ -1,0 +1,62 @@
+import sys, json, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import kok_sayfasi_yaz as K
+
+YAZ = 'YAZILACAK'
+TASLAK = K.CIKTI / 'taslak'
+
+def lemma_bloklari(d):
+    kullanildi = set()
+    bloklar = []
+    for eser in K.KELIME_SIRASI:
+        for i, m in enumerate((d.get('lugat') or {}).get(eser, [])):
+            if (eser, i) in kullanildi or not m.get('kelime'):
+                continue
+            anahtar = K.nfd(m['kelime'][0])
+            parca, kaynak = [], []
+            okunus = None
+            for e2 in K.KELIME_SIRASI:
+                for j, m2 in enumerate((d.get('lugat') or {}).get(e2, [])):
+                    if (e2, j) in kullanildi:
+                        continue
+                    if anahtar in [K.nfd(x) for x in (m2.get('kelime') or [])]:
+                        t = K.madde_metni(m2)
+                        kullanildi.add((e2, j))
+                        if t:
+                            parca.append('%s: %s' % (e2, t)); kaynak.append(e2)
+                        okunus = okunus or m2.get('okunus')
+            if parca:
+                ar = m['kelime'][0]
+                ad = (okunus or '').strip()
+                ad = ad[:1].upper() + ad[1:] if ad else ''
+                sual = '%s (%s) ne demektir?' % (ad, ar) if ad else '%s ne demektir?' % ar
+                bloklar.append(dict(sual=sual, cevap=' '.join(parca), kaynak='; '.join(dict.fromkeys(kaynak)), otomatik=True))
+    return bloklar
+
+def taslak(kok):
+    d = K.kok_json(kok)
+    B = []
+    B.append(dict(sual=YAZ, cevap=YAZ, kaynak='Mekâyîs; Cebel', rol='sahne'))
+    B.append(dict(sual='Bu tek sahneden hangi anlamlar dallanır?', cevap=YAZ, kaynak='esas_manalar; Mekâyîs; lügatler', rol='dallanma'))
+    B.append(dict(sual=YAZ, cevap=YAZ, kaynak=YAZ, rol='asil_hukum'))
+    for x in d.get('mekayis') or []:
+        t = K.temiz(x.get('metin_tr') or '')
+        B.append(dict(sual='İbn Fâris (Mekâyîs) bu köke dair ne söyler?', cevap=t or YAZ, kaynak='Mekâyîs', otomatik=bool(t)))
+    c = d.get('cebel')
+    if c:
+        t = K.temiz(c.get('mihveri_tr') or '')
+        B.append(dict(sual='Cebel bu kökün çekirdek manasını nasıl açıklar?', cevap=t or YAZ, kaynak='Cebel', otomatik=bool(t)))
+    B += lemma_bloklari(d)
+    if any((x.get('metin') or '').strip() for x in d.get('vikisozluk_etimolojiler') or []):
+        B.append(dict(sual=YAZ, cevap=YAZ, kaynak='Vikisözlük; EtymArab', rol='asillik'))
+    B.append(dict(sual='Bu kökün Arapçadaki mânâ yelpazesi nedir?', cevap=YAZ, kaynak='EtymArab', rol='yelpaze'))
+    if d.get('zemahseri'):
+        B.append(dict(sual='Zemahşerî bu kökü nasıl açıklar?', cevap=YAZ, kaynak='Zemahşerî (çeviri)', rol='zemahseri'))
+    return dict(kok=kok, baslik_suali=YAZ, bloklar=B)
+
+if __name__ == '__main__':
+    TASLAK.mkdir(exist_ok=True)
+    for k in sys.argv[1:]:
+        t = taslak(k)
+        (TASLAK / (k + '.json')).write_text(json.dumps(t, ensure_ascii=False, indent=1), encoding='utf-8')
+        print(k, len(t['bloklar']), sum(1 for b in t['bloklar'] if b['cevap'] == YAZ), 'yazılacak')
