@@ -7,35 +7,35 @@ K = 'فلح'
 D, H, X = '●', '◐', '○'
 
 MANA = [
- dict(id='m1', ad='yarmak', sahne='Kuru ve sert bir tarla düşünülür. Çiftçi saban demirini batırır, toprak iki yana ayrılır, arkada uzun bir karık kalır. Bu sahnede yaran, yarılan, demir, tarla ve karık bulunur.',
+ dict(id='m1', ad='yarmak', sahne='Güz sonunda kıraç bir tarlanın başında bir çiftçi durur; öküzlerin boynunda boyunduruk gıcırdar, saban demiri toprağa gömülür. Toprak iki yana ayrılıp kabarır ve geride upuzun bir karık kalır. Yaran çiftçi, yarılan toprak, yaran demir ve geriye kalan yarık bu sahnede bir aradadır.',
   fiil_ad='yarma', yapan='yaran', yapilan='yarılan şey', yer='yarılan yer', vasita='yarma aleti (saban demiri)', biçim='yarma biçimi | yarılmış pâre, yarık',
   tafdil='daha çok yaran, daha yarık', tasgir='küçük yarık', sifat='yarılmış, yarık', mubalaga='çok yaran', mensub='yarmaya ait', sinai='yarıklık, yarma hâli',
   cins='yarık türü, yarıklar takımı', cem='yarıklar, yarma işleri', mimi='yarma işi | yarma yeri'),
- dict(id='m2', ad='toprağı sürmek, çiftçilik', sahne='Aynı çiftçi mevsimler boyunca bu işi yapar: sürer, tohum atar, bekler, biçer. İş bir meslektir ve geçim ondandır; mahalli tarla, vasıtası sabandır.',
+ dict(id='m2', ad='toprağı sürmek, çiftçilik', sahne='Aynı çiftçi mevsimden mevsime aynı işi görür: sürer, tohumu atar, yağmuru bekler, başak sarardığında orağı vurur. İş artık bir sanat ve bir geçim vesilesidir; mahalli tarla, âleti saban, mahsulü ekindir.',
   fiil_ad='toprağı sürüp ekme', yapan='çiftçi, ekinci', yapilan='sürülen toprak, ekilen tarla', yer='tarla', vasita='saban', biçim='sürme biçimi | karık (sürülmüş çizgi)',
   tafdil='daha iyi çiftçi, en çok süren', tasgir='küçük tarla, genç çiftçi', sifat='sürülmüş, ekilmiş', mubalaga='işi meslek edinmiş çiftçi', mensub='çiftçiliğe ait', sinai='çiftçilik',
   cins='çiftçi sınıfı, tarlalar', cem='çiftçiler, tarlalar', mimi='çiftçilik işi | ekim yeri'),
- dict(id='m3', ad='yarık hâli (yarık dudak, çatlak)', sahne='Yaz sonunda tarla kurur ve çatlar; kışın dudak çatlar. Kimse yarmamıştır, yarık orada durur. Sahnede fiil yoktur, hâl vardır; bir de hâli taşıyan toprak yahut dudak bulunur.',
+ dict(id='m3', ad='yarık hâli (yarık dudak, çatlak)', sahne='Yaz sonunda susuz kalan tarla kurur ve çatlar; kış rüzgârında bir dudak yarılır. Ortada yaran bir kimse yoktur, yarık kendi hâlinde durur. Burada fiil yoktur, hâl vardır; bir de o hâli taşıyan toprak yahut dudak.',
   fiil_ad='yarık hâlinde bulunma', yapan='yarığı taşıyan (yarık dudaklı, çatlamış)', yapilan='—', yer='yarığın bulunduğu uzuv veya yüzey', vasita='yarığı doğuran sebep (kuruluk, sertlik)', biçim='çatlağın görünüşü',
   tafdil='daha yarık | yarık dudaklı (ayıp)', tasgir='küçük çatlak', sifat='yarığı olan, çatlak', mubalaga='çok çatlak', mensub='yarığa mensup', sinai='yarıklık',
   cins='çatlak türü', cem='çatlaklar', mimi='yarık hâli | yarığın yeri'),
- dict(id='m4', ad='kurtuluş, zafer, murâda erme', sahne='Önünde bir engel vardır: duvar, nehir, düşman. Biri yarığı bulup geçer ve öte yana varır. Kurtuluş fiil değil, erilen bir hâldir; özne kurtulan kimsedir.',
+ dict(id='m4', ad='kurtuluş, zafer, murâda erme', sahne='Önünde aşılmaz görünen bir engel durur: yüksek bir sur, taşkın bir nehir, bir düşman safı. Biri bir gedik bulur, geçer ve öte yakaya ulaşır. Kurtuluş burada bir iş değil, erilen bir hâldir; özne ise o hâle eren kimsedir.',
   fiil_ad='kurtuluşa erme', yapan='kurtulan, murâda eren', yapilan='kurtuluşa erdirilen', yer='kurtuluşa erilen yer (cennet)', vasita='kurtuluş vesilesi', biçim='kurtuluş hâli',
   tafdil='daha çok kurtulan', tasgir='küçük kurtuluş; özel ad (Fulayh)', sifat='kurtuluşa ermiş', mubalaga='çok kurtulan', mensub='kurtuluşa ait', sinai='kurtulmuşluk',
   cins='kurtulanlar topluluğu', cem='kurtulanlar, kurtuluşlar', mimi='kurtuluşa erme | kurtuluş yeri'),
- dict(id='m5', ad='bekâ, kalıcılık', sahne='Geçen kimse yok olmamıştır; öte yanda durur ve kalır. Bekâ bir hâldir; devam eder, bir yurdu ve bir sebebi vardır.',
+ dict(id='m5', ad='bekâ, kalıcılık', sahne='Geçip kurtulan yok olmaz; öte yakada durur ve kalır. Bekâ bir hâldir; devam eder, bir yurdu ve bir sebebi bulunur.',
   fiil_ad='kalıcılık', yapan='bâkî kalan', yapilan='bâkî kılınan', yer='bekâ yurdu', vasita='kalıcı kılan sebep', biçim='kalıcılık hâli',
   tafdil='daha kalıcı', tasgir='kısa süreli kalıcılık', sifat='bâkî', mubalaga='çok kalıcı', mensub='bekâya ait', sinai='bâkîlik',
   cins='bâkîler', cem='bekâlar', mimi='kalma işi | kalma yeri'),
- dict(id='m6', ad='sahûr (seher yemeği)', sahne='Oruçlu, şafaktan evvel kalkıp yemeğini yer; orucun kuvveti ondandır. Yemek bir fiildir, vakti seherdir, yenen şey sahurdur.',
+ dict(id='m6', ad='sahûr (seher yemeği)', sahne='Oruç tutan kimse şafaktan evvel kalkar, yemeğini yer ve gündüz tutacağı orucun kuvvetini ondan alır. Yemek bir iştir, vakti seherdir, yenen şey sahurdur.',
   fiil_ad='seher yemeği yeme', yapan='sahur yiyen', yapilan='sahur olarak yenen yemek', yer='sahur vakti', vasita='sahur yemeği', biçim='sahurun yenişi',
   tafdil='daha çok sahur yiyen', tasgir='küçük sahur', sifat='sahurlu', mubalaga='çok sahur yiyen', mensub='sahura ait', sinai='sahurluk',
   cins='seher yemekleri', cem='sahurlar', mimi='sahur yeme | sahur vakti'),
- dict(id='m7', ad='hile (mekr)', sahne='Kamus: hile ile kazanır yahut hile ile kurtulur. Kapı kapalıdır, kurnazlıkla aşılır. Hileyi kuran, aldanan ve bir vasıta bulunur.',
+ dict(id='m7', ad='hile (mekr)', sahne='Kamus’un bildirdiğine göre kapı kapalıdır ve kuvvetle açılamaz; kurnaz adam kapıdan değil hileden geçer, hileyle kazanır yahut hileyle kurtulur. Burada hileyi kuran, aldanan ve hileye vasıta olan bir şey bulunur.',
   fiil_ad='hile yapma', yapan='hileci', yapilan='hileye uğrayan', yer='hile sahnesi', vasita='hile aracı', biçim='hilenin kuruluşu',
   tafdil='daha hilekâr', tasgir='küçük hile', sifat='hileli', mubalaga='çok hileci', mensub='hileye ait', sinai='hilekârlık',
   cins='hile türü', cem='hileler', mimi='hile yapma | hile yeri'),
- dict(id='m8', ad='bahş (pazarlıkta yapay artırma)', sahne='Kamus: pazarda satıcı ile danışıklı bir kimse mala talip görünür, fiyatı yapay olarak yükseltir; hakîkî alıcı bu baskıyla yüksek fiyata razı olur. Fiil, yapan, mal ve pazar bulunur.',
+ dict(id='m8', ad='bahş (pazarlıkta yapay artırma)', sahne='Kamus’un bildirdiğine göre pazarda satıcıyla anlaşmış bir adam mala talip görünür ve fiyatı yapay olarak yükseltir; gerçek alıcı bu baskı altında yüksek fiyata razı olur. İşte yapan, mal ve pazar bulunur.',
   fiil_ad='pazarlıkta yapay fiyat artırma', yapan='fiyatı şişiren danışıklı alıcı', yapilan='fiyatı şişirilen mal', yer='pazar yeri', vasita='yapay talep (danışıklı alıcı)', biçim='şişirme biçimi',
   tafdil='daha çok şişiren', tasgir='küçük artırma', sifat='şişirilmiş', mubalaga='çok şişiren', mensub='bahşa ait', sinai='bahşçılık',
   cins='bahş türü', cem='bahşlar', mimi='artırma işi | pazar yeri'),
@@ -392,11 +392,34 @@ groups = collections.OrderedDict()
 for r in rows:
     groups.setdefault(r['grup'], []).append(r)
 
+HUCRE = {}
+_hp = HERE / 'suallesmis' / (K + '_hucre_metinleri.jsonl')
+if _hp.exists():
+    for _l in _hp.read_text(encoding='utf-8').splitlines():
+        if _l.strip():
+            _j = json.loads(_l)
+            HUCRE[(_j['g'], _j['mi'])] = _j
+RED = []
+def denetle(g, mi, j):
+    n = len(j['metin'].split())
+    if n < 160: RED.append((g, mi, 'kısa: %d kelime' % n))
+    if j['v'] == X and re.search(r'tahakkuk eder|tahakkuk ediyor|mümkündür', j['metin']): RED.append((g, mi, 'işaret boş, metin tahakkuk diyor'))
+    if j['v'] == D and re.search(r'tahakkuk etmez|mümkün değildir', j['metin']): RED.append((g, mi, 'işaret dolu, metin tahakkuk etmez diyor'))
+    for yas in ('hasta', 'yeen', 'çabalaan', 'dileen', 'şu işe uğrayan', 'bir defalık:', 'yeri veya vakti', 'devre dışı', 'sürülüverir'):
+        if yas in j['metin']: RED.append((g, mi, 'yasak ibare: ' + yas))
+
 cnt = [collections.Counter() for _ in range(NM)]
 multi = [0]*NM
 out = []
 for g, rs in groups.items():
-    gcells = [cell_for(g, mi) for mi in range(NM)]
+    gcells = []
+    for mi in range(NM):
+        c = cell_for(g, mi)
+        j = HUCRE.get((g, mi))
+        if j:
+            denetle(g, mi, j)
+            c = (j['v'], c[1], c[2])
+        gcells.append(c)
     members = []
     for r in rs:
         cs = [variant_cell(g, r['ad'], mi, gcells[mi]) for mi in range(NM)]
@@ -431,6 +454,7 @@ td.ar{font-size:18px;direction:rtl;white-space:nowrap}
 .ft td{background:var(--hd);font-weight:700}
 .leg span{margin-right:14px}
 .sah{font-size:13px;max-width:900px;margin:4px 0}
+details summary{cursor:pointer;font-size:13px}details p.t{font-size:13.5px;line-height:1.6;margin:8px 0;text-align:justify}
 .q{font-size:11.5px;font-weight:700;color:var(--h);margin:6px 0 1px}
 .blk{margin:8px 0}.blk .q{font-size:14px}
 """
@@ -458,24 +482,19 @@ for M in MANA:
 parts.append('</tr></thead>')
 for g, gcells, members in out:
     kd, bb = kind_of(g)
-    if bb:
-        cond = Q('«%s» için bâbın şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND_BAB[bb]) + Q('«%s» için vazife şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND_BABVAZ[kd])
-    else:
-        cond = Q('«%s» kalıbının şartı nedir?' % g) + '<div class="cd">%s</div>' % E(COND[kd])
+    sart = (COND_BAB[bb] + ' ' + COND_BABVAZ[kd]) if bb else COND[kd]
+    cond = Q('«%s» kalıbının şartı nedir?' % g) + '<div class="cd">%s</div>' % E(sart)
     parts.append('<tbody class="gb"><tr class="g"><td class="n" colspan="3">%s <span style="color:var(--mu);font-weight:400">(%d biçim)</span>%s</td>' % (E(g), len(members), cond))
     for mi, c in enumerate(gcells):
-        why = c[2]
-        i = why.rfind('Şart ')
-        verdict = ''
-        if i >= 0 and (i == 0 or why[i-2:i] == '. ') and why.rstrip().endswith('.') and ('tahakkuk' in why[i:] or 'zayıf' in why[i:] or 'dolaylı' in why[i:]):
-            verdict = why[i:].strip()
-            why = why[:i].strip()
+        j = HUCRE.get((g, mi))
         h = '<td class="c" data-v="%s"><div class="v"><i class="dot %s"></i></div>' % (cls[c[0]], cls[c[0]])
-        h += Q('«%s» kalıbından «%s» manasında ne çıkar?' % (g, MANA[mi]['ad'])) + '<div class="r">%s</div>' % E(c[1])
-        if why:
-            h += Q('Bu hüküm niçin böyledir?') + '<div class="w">%s</div>' % E(why)
-        if verdict:
-            h += Q('Şart bu manada tahakkuk ediyor mu?') + '<div class="w">%s</div>' % E(verdict)
+        if j:
+            ps = [x for x in j['metin'].split('\n') if x.strip()]
+            ilk = ps[0]
+            ozet = ilk if len(ilk) <= 130 else ilk[:130].rsplit(' ', 1)[0] + ' …'
+            h += '<details><summary>%s</summary>%s</details>' % (E(ozet), ''.join('<p class="t">%s</p>' % E(x) for x in ps))
+        else:
+            h += '<div class="w">yazılmadı</div>'
         parts.append(h + '</td>')
     parts.append('</tr>')
     for r, cs in members:
@@ -491,3 +510,6 @@ parts.append('</tr></tfoot></table></div></div><script>%s</script></body></html>
 outp = HERE / 'suallesmis' / (K + '_mustak_tablosu.html')
 outp.write_text(''.join(parts), encoding='utf-8')
 print(len(rows), len(out), [dict(c) for c in cnt], multi)
+print('yazılan hücre:', len(HUCRE), '/', len(out)*NM, '| reddedilen:', len(RED))
+for r in RED: print('RED', r)
+assert not RED
