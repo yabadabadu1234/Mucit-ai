@@ -77,13 +77,30 @@ blok('"Fellâh" kelimesi Arapçanın kendi malı mıdır?',
 • EtymArab kökü Ana Sâmîce *PLX̣ ("yarmak, toprağı sürmek, işlemek") köküne bağlar; yani kök bütün Sâmî dillerin ortak malı olabilir. Vennemann İngilizce fallow ve plough ile Almanca Pflug'un da bu aileden iktibas edilmiş olabileceğini söyler, fakat ses bilgisi ayrıntılarının çetin olduğunu da ekler.""",
 'etimoloji', 'Mekâyîs; Vankulu; Vikisözlük; EtymArab')
 
-blok('Bir kalıp bir kökte hangi şartla kullanılabilir?',
-"""Bir kalıp (vezin) bir kökte üç şartın birlikte tutmasıyla kullanılır; bu üç şart, kullanılanın neden kullanıldığını ve kullanılmayanın neden kullanılmadığını birlikte açıklar.
-1. KALIBIN VAZİFESİ KÖKE UYAR MI? Her kalıbın bir vazifesi vardır: fâil işi yapanı, mef'ûl işin yapıldığı şeyi, mekân işin yeri, âlet işin vasıtasını, mübalağa işi sürekli yapanı, ayıp sıfatı vücut kusurunu bildirir. Kök bu vazifeyi taşımıyorsa kalıp kurulmaz. Meselâ yarmak karşılıklı yapılan bir iş olmadığı için karşılıklılık bâbları (III, VI) yarmakta zayıf kalır.
-2. KIYÂSÎ MI, SEMÂÎ Mİ? Kıyâsî kalıp kuralla kurulur: kök vazifeye uyuyorsa kalıp caizdir. Semâî kalıp yalnız Arapların o kökte kullandığı biçimdir; tanık yoksa kurulamaz. Fâil, mef'ûl, mekân, âlet, tasğîr, mensûb ve mezîd bâbların masdarları kıyâsîdir. Sülâsî masdarlar, sıfat-ı müşebbehe, mübalağa, ism-i masdar, ism-i cins ve cem'-i mükesser semâîdir.
-3. BAŞKA BİR KELİME O VAZİFEYİ ZATEN GÖRÜYOR MU? Kalıp caiz olsa bile Araplar çoğu kez kullanmaz; çünkü aynı vazifeyi görecek bir kelime hazırdır. Kamus ve Vankulu bu rakipleri gösterir: çiftçi için fellâh yanında ekkâr (أَكَّار) ve harrâs (حَرَّاث) vardır; gemici için mellâh vardır.
-Bu üç soru bir kalıbı sınıflar: biri kullanılmışsa üçü de tutmuştur; kullanılmamışsa hangisinin tutmadığı yazılabilir.""",
-'turetme', 'SABLON.md; istikak.py; Kamus; Vankulu')
+blok('Bir kalıbın bir kökte mümkün olduğu nasıl ispatlanır?',
+""""Kıyâsî değilse caiz değildir" hükmü bir ispat değildir; lügavî yerleşmemiş olmak mantıkî imkânsızlık demek değildir. Bir kalıbın bir kökte mümkün olduğu üç adımda ispatlanır ve üç ayrı soru birbirine karıştırılmaz.
+ADIM 1 — KALIBIN VAZİFESİ BİR İLİŞKİDİR. Her kalıp işle ilgili bir ilişkiyi bildirir: fâil işi yapanı; mef'ûl işin yapıldığı şeyi; âlet vasıtayı; mekân yeri; merre bir defayı; hey'et biçimi; III. bâb (mufâ'ale) iki tarafın birbirine karşı yaptığı işi; VI. bâb (tefâ'ul) bu karşılıklılığı veya birbirinden ayrılmayı; V. bâb (tafa''ul) işin yavaş yavaş olmasını; VII. bâb (infi'âl) işin kendiliğinden olmasını; VIII. bâb (ifti'âl) işin kendi lehine yapılmasını; IX. bâb (if'ilâl) ayıp ve renk hâline girmeyi; X. bâb (istif'âl) işin istenmesini; IV. bâb (if'âl) bir hâle girişi ve girdirmeyi.
+ADIM 2 — KÖKÜN SAHNESİNDE O İLİŞKİNİN KARŞILIĞI VAR MI? Yarma sahnesinin parçaları şunlardır: iş (yarmak), yapan (çiftçi), yapılan (toprak), vasıta (demir, saban), yer (tarla), sonuç (yarık, geçit), iki taraftan yapılması (iki uçtan delip ortada buluşmak), kendiliğinden oluşu (kuruyan toprağın çatlaması), yavaş yavaş oluşu, kendi payına yarıp alma. Bu parçalardan her biri bir kalıbın vazifesine denk gelir. Karşılığı varsa kalıp mantıken mümkündür. Karşılığı olmayan kalıp mantıken çelişkili olur; yarmak kökünde hiçbir kalıp çelişkili çıkmamıştır.
+ADIM 3 — YENİ MANA KATIYOR MU? Kalıbın verdiği mana mevcut bir kelimeninkiyle aynıysa (aynı masdarın başka bir şekli gibi) ikinci bir biçim yeni bilgi vermez; bu bir yasak değil gereksizliktir.
+ÜÇ AYRI ETİKET: MANA (mümkün, çelişkili), ŞEKİL (kural belirliyor, aileden seçiliyor, belirsiz), YERLEŞME (Arap kullanımında tanıklı, aile köklerde tanıklı, tanıksız). "Araplar şöyle söyler" ancak tanıklı biçime yazılır; mümkün fakat tanıksız olana "türetilebilir" denir.
+"Semâî" etiketi bir yasak değil, şekil seçiminin kuralla belirlenemediğini söyler: vazife mümkündür, hangi şekilde kurulacağı belirsizdir. Bu belirsizlik aileden gelen tanıklarla kısmen giderilir (aşağıdaki blok).""",
+'turetme', 'SABLON.md; mustak_kanit')
+
+blok('Yarma ailesinde hangi kalıplar yaşar?',
+"""Elimizdeki sözlük kayıtlarında mânâsında yarmak, kesmek, delmek, yarık, delik veya çatlamak geçen 27 kök vardır: صدع ذبح كدي حسم قلم ثقب جذذ فتق مخر قطع بتل عقر شقق قدد بتك جبب خضد قصف نقب صرم قنط خرق بتر فري نحر قرض شكك. Bu köklerin kaç tanesinde hangi vazife tanıklıdır, aşağıdadır. Aynı kelime birden çok gruba yazıldığı için yalnız vazifesi kayıtta açık olan gruplar sayıldı.
+• II. bâb masdarı: 10 kök (meselâ tezbîh: boğazlama; teskîb: ziyâde delmek)
+• VII. bâb masdarı: 8 kök (inhisâm: kesilmek; insikâb: delik delinmek; inşikâk: yarılma, bölünme)
+• sülâsî mef'ûl: 7 kök (meskûb: delinmiş; maktû': kesilmiş; meczûz: kesilmiş)
+• âlet: 5 kök (miskab: matkap, delme aleti; mikdâd)
+• III. bâb masdarı: 5 kök (mukâta'a; şikâk: uyuşmazlık, ayrılık)
+• VIII. bâb masdarı: 5 kök (iktitâ': bir nesneden bir pâre bölüp almak)
+• sülâsî fâil: 4 kök (sâkıb: delen; hâriķa: yırtan)
+• hey'et (fi'le): 4 kök (kıt'a: bir bölük, bir pâre)
+• mekân: 1 kök (maktaʿ: kesim yeri)
+• IV. bâb masdarı: 1 kök (ikrâd: borç verme); X. bâb masdarı: 1 kök (istikrâd: borçlanma)
+• merre (sülâsî), V., VI., IX., XI., XII., XIII. bâblar: bu 27 kökte tanık yok. Ancak şakk kökü Kur'ân'da V. bâbdan üç yerde geçer ("yeşşakkak": yarıla yarıla açılır).
+Mekâyîs ve Cebel'in verdiği yarma ailesi bu sayede aynı kalıplarda buluşur: yarmak köklerinde alet, mef'ûl, fâil, kendiliğinden oluş ve karşılıklı iş yaşar.""",
+'turetme', 'mustak_kanit; kuran')
 
 blok('Bu kökte kullanılan kalıplar neden bilhassa kullanılmıştır?',
 """Kullanılan yedi kalıbın her birinin vazifesi, yarma sahnesinin bir parçasına denk gelir.
@@ -98,48 +115,67 @@ blok('Bu kökte kullanılan kalıplar neden bilhassa kullanılmıştır?',
 Özet: bir kalıp bu kökte ancak vazifesi yarma sahnesinin bir parçasına denk gelirse ve kaynakta işitilmişse görünür.""",
 'turetme', 'Kamus; Vankulu; Kubbealtı; Mekâyîs; Kur\'ân')
 
-blok('Kullanılmayan kalıplar neden kullanılmamıştır ve hangisini eklemek caizdir?',
-"""Kullanılmayan kalıplar dört sınıfa ayrılır; her sınıfın hükmü kendi sebebine bağlıdır.
-A. CAİZ VE ANLAMI UYAR (kıyâsî; yarma sahnesinde karşılığı vardır): bunları eklemek caizdir.
-• âlet — miflâh / mif'al (مِفْلَاح): yarmanın vasıtası. Mekâyîs ve Kamus "demir demirle yarılır" atasözünü getirir; yani yaran şey bir vasıtadır. En güçlü adaydır.
-• sülâsî fâil — fâlih (فَالِح): yaran. Kullanılmayışının sebebi, fellâhın aynı işi görmesidir (3. şart).
-• sülâsî mef'ûl — mefluh (مَفْلُوح): yarılan. Kullanılmayışının sebebi, "yarılan" için eflah ve felhâ gibi rakiplerin bulunmasıdır.
-• mekân — mefleh veya mefliḥ (مَفْلَح): yarılan yer, tarla. Kalıp kıyâsîdir; fakat iki biçimden hangisinin kurulacağı fiilin muzâri' harekesine bağlıdır ve kaynaklarımızda yalnız meçhul biçim (yufleh) vardır; muzâri' harekesi bilinmez. Hüküm: caiz, şekli belirsiz.
-• merre ve hey'et — felha (فَلْحَة), filha (فِلْحَة): bir defalık yarma ve yarma biçimi. Kıyâsîdir ve anlamı uyar; Kur'ân'da kullanılmayışı, kökün Kur'ân'da iş değil hâl bildirmesindendir.
-• mensûb — felhî (فَلْحِيّ): yarmaya mensup. Kıyâsî ve kolaydır.
-B. KARDEŞ KÖKLERDE TANIKLI BÂBLAR: yarma sahnesindeki öteki kökler (şakk, ferk, felk) bu bâbları alır. Kur'ân'daki sayıma göre şakk VII. bâbdan 5 kez (inşakkat gibi), felk VII. bâbdan 1 kez (fanfalaqa, 26:63), ferk II. bâbdan 9 ve V. bâbdan 8 kez geçer. Demek ki yarmak kökleri VII, II ve V. bâbları alır; bu bâbların manaları felh için aday olarak aşağıda kurulmuştur.
-• VII. bâb — infalaha, infilâh (اِنْفِلَاح): kendiliğinden yarılmak. Caizdir ve en güçlü bâb adayıdır.
-• II. bâb — fallaha, tefliyh (تَفْلِيح): iyice, çokça yarmak. Caizdir.
-• V. bâb — tefelluh (تَفَلُّح): yarıla yarıla açılmak. Caizdir.
-• VIII. bâb — iftilâh (اِفْتِلَاح): kendi için yarmak. Kıyâsîdir, anlamı uyar; kardeş kökte tanık bulunmadı.
-• X. bâb — istiflâh (اِسْتِفْلَاح): felâh dilemek. Mekâyîs fiil çekimini verir; masdarı kıyâsî olarak caizdir.
-C. ANLAMI TEREDDÜTLÜ: eklenmez, yahut yalnız karşılık gösterilirse eklenir.
-• III. bâb — mufâlaha (مُفَالَحَة): karşılıklı yarmak. Yarmak karşılıklı iş değildir; kardeş kök şakk bu bâbda "karşı gelmek, ayrılık" manasına kayar (şikâk), yani manası değişir. Felh için tanık yoktur.
-• VI. bâb — tefâluh (تَفَالُح): karşılıklılık bâbı; yarmakta anlamı zayıftır.
-• IX. bâb — ayıp ve renk bâbı; eflah bir ayıp sıfatı olduğu için "yarık dudaklı oldu" anlamı mümkündür, fakat bu bâb çok az kökte işler ve tanık yoktur.
-• XI, XII, XIII. bâblar: nadir ve mübalağa bâbları; tanık yoktur.
-D. CAİZ DEĞİL (semâî; tanık şart): kalıbı kuralla kuramayız.
-• sıfat-ı müşebbehe (felîh gibi başka vezinler), ism-i masdar, ism-i cins, cem'-i mükesser (ef'âl, ef'ile …) ve cem'u'l-cem'. Bu kalıplar yalnız Araplar o kökte kullandıysa vardır; kaynaklarımızda bu kökte tanıkları yoktur; eklenemez.
-Cem'-i sâlim ise kıyâsîdir: müflihûn ve müflihîn Kur'ân'da vardır; müflihât (kadın cemi) de caizdir.""",
-'turetme', 'istikak.py; Kur\'ân korpusu (şakk, ferk, felk); SABLON.md')
+blok('Kullanılmayan her kalıp bu köke uygulanınca ne mana verir ve hükmü nedir?',
+"""Her kalıp felh (yarmak) köküne vazifesiyle uygulanır; sonra aile tanığına bakılır. Üç hüküm vardır: TANIKLI (aile köklerinde dört ve daha çok tanık veya Kur'ân'da kardeş kök tanığı), AZ TANIKLI (bir ila üç tanık), TANIKSIZ AMA MÜMKÜN (aile köklerde tanık yok, fakat sahnede karşılığı var). Hiçbir kalıp çelişkili çıkmamıştır.
+TANIKLI
+• âlet — miflâh / miflah (مِفْلَاح): yarmanın vasıtası, saban demiri. Mekâyîs, Kamus ve Zemahşerî "demir demirle yarılır" atasözünü getirir; yani yaran şey bir vasıtadır. Ailede miskab (matkap) ve mikdâd aynı vazifede.
+• sülâsî fâil — fâlih (فَالِح): yaran. Fellâh işi sürekli yapanı, fâlih işi yaptığı andaki yapanı bildirir; fark vardır. Ailede sâkıb ve hâriķa.
+• sülâsî mef'ûl — mefluh (مَفْلُوح): yarılan şey. Ailede meskûb (delinmiş).
+• II. bâb — teflîh (تَفْلِيح): iyice ve çokça yarmak. Ailede teskîb "ziyâde delmek"; felk kökünde teflîk aynı kalıpla "bir nesneyi yarmak".
+• III. bâb — mufâlaha (مُفَالَحَة): iki tarafın birbirine karşı yarması: iki uçtan delip ortada buluşmak, tünel açmak. Yarma karşılıklı yapılabilen bir iştir. Ailede mukâta'a ve şikâk (mufâ'ale ve fi'âl) bulunur; bu bâb yarma kökünde çoğunlukla ilişkiyi yarıp koparma (ayrılık, uyuşmazlık) veya karşılıklı kesişip bölüşme (mukâta'a) manasında yaşamıştır. Felh için bu iki mana da mümkündür.
+• VII. bâb — infilâh (اِنْفِلَاح): kendiliğinden yarılma. Ailede inşikâk, insikâb, inhisâm; kardeş kök felk'te infalaqa (26:63). En güçlü adaydır.
+• VIII. bâb — iftilâh (اِفْتِلَاح): kendi payına yarıp almak. Ailede iktitâ' "bir nesneden bir pâre bölüp almak" tam aynı vazifedir.
+AZ TANIKLI
+• mekân — mefleh veya mefliḥ (مَفْلَح): yarılan yer, tarla. Ailede maktaʿ (kesim yeri). Şekil fiilin muzâri' harekesine bağlıdır; kaynaklarımızda yalnız meçhul biçim (yufleh) vardır, hareke bilinmez.
+• hey'et — filha (فِلْحَة): ailede dört kök bu kalıbı taşır, fakat dördü de biçim değil yarılmış pâre bildirir (kıt'a); bu yüzden "yarma biçimi" manası az tanıklıdır, "yarılmış pâre, yarık" manası ise tanıklıdır.
+• V. bâb — tefelluh (تَفَلُّح): yavaş yavaş yarılmak, çatlayıp açılmak. Kur'ân'da şakk kökü bu bâbdan üç yerde geçer; aile köklerinde başka tanık yok.
+• X. bâb — istiflâh (اِسْتِفْلَاح): felâh dilemek, yarma (kurtuluş) talebi. Mekâyîs "isteflihî bi-emriki" fiil çekimini verir; ailede istikrâd (borçlanma).
+• IV. bâbın geçişli vazifesi — iflâh (kurtuluşa erdirmek, yarmak yoluyla bir hâle girdirmek): ailede ikrâd (borç verme, başkasına bir pâre verme).
+TANIKSIZ AMA MÜMKÜN
+• merre — felha (فَلْحَة): bir defalık yarma. Kural her fiile uygulanır; ailede tanık yok; ihtiyaç zayıf.
+• mensûb — felhî (فَلْحِيّ): yarmaya mensup. Nisbet her ismin üzerine gelir.
+• VI. bâb — tefâluh (تَفَالُح): birbirinden ayrılarak yarılmak veya birbirini yarmak; III. bâbla aynı gerekçe, kardeş kökte tanık yok.
+• IX. bâb — iflahha (اِفْلَحَّ): yarık dudaklı hâline girmek. Vazife ayıp ve renk hâline girmektir; eflah ayıp sıfatı olduğu için sahnede karşılığı vardır; tek bir mana verir.
+• XI, XII, XIII. bâblar: IX. bâbın şiddet hâlleridir ("iyiden iyiye yarık dudaklı oldu"); yeni mana vermez.
+• sıfat-ı müşebbehe — felîh (فَلِيح): yarılmış (kalıcı vasıf). Ailede şakîk "yarılmış nesnenin öbür parçası" aynı kalıbı taşır.
+• mübalağa — felûh veya miflâh (فَلُوح، مِفْلَاح): çok yaran. Ailede fa'ûl ve mif'âl.
+• ism-i masdar, ism-i cins, cem'-i mükesser: vazife mümkündür; şekil belirsizdir (sonraki blok).""",
+'turetme', 'mustak_kanit; kuran; Mekâyîs; Zemahşerî; Kamus')
 
-blok('Bu kökten eklenmesi caiz olan kelimelerin kısa listesi nedir?',
-"""473 biçim, 66 vazifenin tesniye, müennes ve cem' çekimleridir; asıl karar, yukarıdaki sınıflandırmadır. Eklenmesi caiz olanların kısa listesi şudur:
-1. miflâh (مِفْلَاح) — yarma aleti, saban demiri
-2. fâlih (فَالِح) — yaran
-3. mefluh (مَفْلُوح) — yarılan
-4. mefleh (مَفْلَح) — yarılan yer, tarla (şekil belirsiz)
-5. felha (فَلْحَة) — bir defalık yarma
-6. filha (فِلْحَة) — yarma biçimi
-7. felhî (فَلْحِيّ) — yarmaya mensup
-8. infilâh (اِنْفِلَاح) — kendiliğinden yarılma
-9. tefliyh (تَفْلِيح) — iyice yarma
-10. tefelluh (تَفَلُّح) — yarıla yarıla açılma
-11. iftilâh (اِفْتِلَاح) — kendi için yarma
-12. istiflâh (اِسْتِفْلَاح) — felâh dileme
-13. müflihât (مُفْلِحَات) — felâh bulan kadınlar
-Bu on üç kelimenin hiçbiri Kur'ân'da ve kaynaklarımızda tanıklı değildir. Kıyâsî kuralla caiz görülen adaylardır; Arapların bu kökten fiilen kullandığı anlamına gelmez.""",
-'turetme', 'istikak.py')
+blok('Vazifesi mümkün fakat şekli belirsiz kalıpların şekli nasıl seçilir?',
+"""Şekil seçimi yarma ailesindeki dağılıma bakılarak yapılır; ailenin kendi eğilimi, tek bir kökün sessizliğinden daha çok bilgi verir. Yarma ailesinde (27 kök) şekil sayıları şöyledir:
+• sıfat-ı müşebbehe: fa'l 18, fa'al 7, fa'îl 5, fu'âl 4, fu'ul 4, fa'il 4, fa'ul 4, fa'âl 3, fa'ûl 2
+• mübalağa: fa'îl 5, mif'âl 3, fa'ûl 2 (fellâh fa''âl ayrı bir şekil olarak tanıklıdır)
+• cem'-i mükesser: fu'ûl 8, fa'al 7, fi'âl 5, fu'al 5, mefâ'il 3, fi'al 3, fu'ul 3
+• sülâsî masdar: fa'l 18, fu'ûl 8, fa'al 7, fu'l 7, fi'âl 5, fa'îl 5
+Bu sayılar şu hükmü verir: yarma ailesinde en çok görülen şekil çıplak fa'l'dir (yarmak: felh); sıfat için ikinci tercih fa'îl'dir (felîh), mübalağa için fa'îl ve mif'âl'dir, cem' için fu'ûl'dür (fulûh). Bunlar aile eğilimidir, hüküm değildir; felh kökünde Arapların hangisini söylediği tanıkla belirlenir.
+Bir sarf kaidesi şekli belirler: ayıp sıfatı (af'al-fa'lâ') cem'i fu'l şeklini alır (a'ma: umy). Eflah için cem' bu kuralla fulh (فُلْح) çıkar.
+Önemli bir sınır: bu sayımlarda aynı kelime birden çok gruba yazılmıştır; bu yüzden semâî gruplarda (sıfat, ism-i cins, ism-i masdar, cem') ailedeki kök sayısı vazife değil şekil düzeyinde okunmalıdır.""",
+'turetme', 'mustak_kanit')
+
+blok('Bu kökten türetilebilen kelimelerin kısa listesi nedir?',
+"""Aşağıdaki listede her kelimenin hükmü etiketlidir; hiçbiri Kur'ân'da veya kaynaklarımızda tanıklı değildir, hepsi "türetilebilir"dir.
+TANIKLI AİLE
+1. infilâh (اِنْفِلَاح) — kendiliğinden yarılma
+2. miflâh (مِفْلَاح) — yarma aleti, saban demiri
+3. teflîh (تَفْلِيح) — iyice yarma
+4. mefluh (مَفْلُوح) — yarılan
+5. fâlih (فَالِح) — yaran
+6. iftilâh (اِفْتِلَاح) — kendi payına yarıp alma
+7. mufâlaha (مُفَالَحَة) — iki taraftan yarıp buluşma, karşılıklı yarma
+AZ TANIKLI
+8. mefleh (مَفْلَح) — yarılan yer, tarla (şekil belirsiz)
+9. filha (فِلْحَة) — yarılmış pâre; yarma hâli
+10. tefelluh (تَفَلُّح) — yavaş yavaş yarılmak
+11. istiflâh (اِسْتِفْلَاح) — felâh dilemek
+TANIKSIZ AMA MÜMKÜN
+12. felha (فَلْحَة) — bir defalık yarma
+13. felhî (فَلْحِيّ) — yarmaya mensup
+14. tefâluh (تَفَالُح) — karşılıklı yarılma
+15. felîh (فَلِيح) — yarılmış
+16. fulh (فُلْح) — yarık dudaklılar (eflah'ın cemi, kuralla)
+Motorun 473 biçimlik çıktısı bu vazifelerin tesniye, müennes ve şekil varyantlarını sayar; asıl karar bu listedir.""",
+'turetme', 'istikak.py; mustak_kanit')
 
 blok('Bu kökün bu manaya geldiğini aklımda nasıl tutarım?',
 """Üç basamaklı bir zincir ve bir cümle yeter.
