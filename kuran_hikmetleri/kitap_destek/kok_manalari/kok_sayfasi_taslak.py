@@ -48,11 +48,13 @@ def taslak(kok):
     B.append(dict(sual=YAZ, cevap=YAZ, kaynak=YAZ, rol='asil_hukum'))
     for x in d.get('mekayis') or []:
         t = K.temiz(x.get('metin_tr') or '')
-        B.append(dict(sual='İbn Fâris (Mekâyîs) bu köke dair ne söyler?', cevap=t or YAZ, kaynak='Mekâyîs', otomatik=bool(t)))
+        if t:
+            B.append(dict(sual='İbn Fâris (Mekâyîs) bu köke dair ne söyler?', cevap=t, kaynak='Mekâyîs', otomatik=True))
     c = d.get('cebel')
     if c:
         t = K.temiz(c.get('mihveri_tr') or '')
-        B.append(dict(sual='Cebel bu kökün çekirdek manasını nasıl açıklar?', cevap=t or YAZ, kaynak='Cebel', otomatik=bool(t)))
+        if t:
+            B.append(dict(sual='Cebel bu kökün çekirdek manasını nasıl açıklar?', cevap=t, kaynak='Cebel', otomatik=True))
     B += lemma_bloklari(d)
     if any((x.get('metin') or '').strip() for x in d.get('vikisozluk_etimolojiler') or []):
         B.append(dict(sual=YAZ, cevap=YAZ, kaynak='Vikisözlük; EtymArab', rol='asillik'))
