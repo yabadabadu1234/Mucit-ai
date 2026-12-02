@@ -4,8 +4,13 @@ KOKLER = HERE.parent.parent / 'kelime_kaydi' / 'kuranda_var' / 'kokler'
 CIKTI = HERE / 'suallesmis'
 KELIME_SIRASI = ['Kamus', 'Vankulu', 'Kubbealtı Lügati', 'Luggat']
 
+def kiril_temizle(s):
+    s = s.replace('караlık','karalık').replace('пир-i','pîr-i').replace('ана ','ana ')
+    return s.replace('ѻ','•').replace('і','i')
+
 def temiz(s):
-    s = re.sub(r'❌.*?❌', ' ', s or '', flags=re.S).replace('✅', '')
+    s = kiril_temizle(s or '')
+    s = re.sub(r'❌.*?❌', ' ', s, flags=re.S).replace('✅', '')
     s = re.sub(r'([A-Za-zâîûÂÎÛçğıöşüÇĞİÖŞÜ])([\u0600-\u06FF])', r'\1 \2', s)
     s = re.sub(r'([;,])(?=\S)', r'\1 ', s)
     return re.sub(r'[ \t]+', ' ', s).strip()
