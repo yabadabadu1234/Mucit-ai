@@ -49,8 +49,10 @@ def taslak(kok):
     B += lemma_bloklari(d)
     if any((x.get('metin') or '').strip() for x in d.get('vikisozluk_etimolojiler') or []):
         B.append(dict(sual=YAZ, cevap=YAZ, kaynak='Vikisözlük; EtymArab', rol='asillik'))
-    B.append(dict(sual='Bu kökün Arapçadaki mânâ yelpazesi nedir?', cevap=YAZ, kaynak='EtymArab', rol='yelpaze'))
-    if d.get('zemahseri'):
+    if K.temiz((d.get('etymarab') or {}).get('kok_maddesi_tr', '')) or (d.get('etymarab') or {}).get('anlam_tayfi_en'):
+        B.append(dict(sual='Bu kökün Arapçadaki mânâ yelpazesi nedir?', cevap=YAZ, kaynak='EtymArab', rol='yelpaze'))
+    z = d.get('zemahseri')
+    if z and any(k != 'durum' for k in z):
         B.append(dict(sual='Zemahşerî bu kökü nasıl açıklar?', cevap=YAZ, kaynak='Zemahşerî (çeviri)', rol='zemahseri'))
     return dict(kok=kok, baslik_suali=YAZ, bloklar=B)
 

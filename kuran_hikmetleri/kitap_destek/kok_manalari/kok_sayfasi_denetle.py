@@ -4,6 +4,7 @@ import kok_sayfasi_yaz as K
 import kok_sayfasi_taslak as T
 
 YASAK_SUAL = ('müştak', 'kalıp', 'sınıf', 'söylen', 'kaç kere', 'kaç defa', 'hangi kelimeler')
+DOLGU = ('bulunmadığından','bulunmamaktadır','eksik kaydı','uydurmaz','kaynak kaydının sınırlı','köken bilgisi çok sınırlı','hüküm yazılmaz','Resim şudur')
 ARSIV = ('Kur\'ân\'da bu kökten',)
 
 import difflib
@@ -61,6 +62,11 @@ def denetle(kok):
             hata.append('bu bölümün suâli değişmez: %s' % o['sual'])
         if len(b['cevap'].split()) < asgari:
             hata.append('%s bölümü %d kelime, en az %d' % (o['rol'], len(b['cevap'].split()), asgari))
+    for i, b in enumerate(t['bloklar']):
+        if not any(o.get('otomatik') and benzer(b['cevap'], o['cevap']) >= 0.9 for o in ilk['bloklar']):
+            for d in DOLGU:
+                if d in b['cevap']:
+                    hata.append('blok %d: dolgu/süreç cümlesi: %s' % (i, d)); break
     return hata
 
 if __name__ == '__main__':
