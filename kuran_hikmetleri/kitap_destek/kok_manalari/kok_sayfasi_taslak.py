@@ -4,6 +4,13 @@ import kok_sayfasi_yaz as K
 
 YAZ = 'YAZILACAK'
 TASLAK = K.CIKTI / 'taslak'
+ATLA = TASLAK / '_atla.json'
+
+def atlanan(kok):
+    try:
+        return set(json.load(open(ATLA, encoding='utf-8')).get(kok, []))
+    except Exception:
+        return set()
 
 def lemma_bloklari(d):
     kullanildi = set()
@@ -54,6 +61,7 @@ def taslak(kok):
     z = d.get('zemahseri')
     if z and any(k != 'durum' for k in z):
         B.append(dict(sual='Zemahşerî bu kökü nasıl açıklar?', cevap=YAZ, kaynak='Zemahşerî (çeviri)', rol='zemahseri'))
+    B = [b for b in B if b.get('rol') not in atlanan(kok)]
     return dict(kok=kok, baslik_suali=YAZ, bloklar=B)
 
 if __name__ == '__main__':

@@ -4,7 +4,7 @@ import kok_sayfasi_yaz as K
 import kok_sayfasi_taslak as T
 
 YASAK_SUAL = ('müştak', 'kalıp', 'sınıf', 'söylen', 'kaç kere', 'kaç defa', 'hangi kelimeler')
-DOLGU = ('bulunmadığından','bulunmamaktadır','eksik kaydı','uydurmaz','kaynak kaydının sınırlı','köken bilgisi çok sınırlı','hüküm yazılmaz','Resim şudur')
+DOLGU = ('bulunmadığından','bulunmamaktadır','eksik kaydı','uydurmaz','kaynak kaydının sınırlı','köken bilgisi çok sınırlı','hüküm yazılmaz')
 ARSIV = ('Kur\'ân\'da bu kökten',)
 
 import difflib
