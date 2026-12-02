@@ -11,3 +11,27 @@
 - Cilt 1, Sayfa 16 (sağ sütun alt): Sayfa dibinde bir sonraki âyetin (`وَإِذْ قُلْتُمْ...`) Arapça harf uçları kırpılmış hâlde görünüyor.
 - Cilt 1, Sayfa 17 (2:53): Kutu düzeni yerine yalnız ham `Kökler: موسى, ءتي, اذ, هدي, لعل, فرق, كتب` satırı anlamları olmadan basılmış.
 - Cilt 1, Sayfa 17 (2:55 ve 2:57): 2:55 kutusu sol sütun dibinde yalnız başlık ve âyetle bölünmüş, kelimeleri sağ sütuna taşmış; 2:57 sağ sütun dibinde kesilmiş ve en altta kırpık Arapça harf uçları görünüyor.
+- Cilt 1, Sayfa 18 (2:58 meali): `iyilik edenle re (mükâfâtla rı nı daha da)` kelimelerinde harf arası boşluk hatası var.
+- Cilt 1, Sayfa 18 (2:60 Kelimeler): Arapça âyet kelimeleri yerine ham kök adları (`اذ`, `سقي`, `موسى`, `قوم`...) basılmış; ayrıca 2:60 meali sağ sütun dibinde `'Allah'ın (size` ifadesinde kesilmiş.
+- Cilt 1, Sayfa 19 (2:60 ve 2:61 mealleri): `bozgun culuk`, `ye rin`, `buğ da yından`, `mer ci me ğinden`, `soğa nından`, `aşa ğı`, `iste diğiniz`, `dam gası`, `âyetl e ri ni`, `sebe biyledir`, `bu (nlar)` kelimelerinde hece/harf arası boşluk hataları var.
+- Cilt 1, Sayfa 19 (2:61 Kelimeler): `(مِمَّا)` kelimesi arka arkaya iki kez basılmış; sağ sütun dibinde `خَوْفٌ عَلَيْهِمْ` kırpılmış hâlde kalmış.
+
+- **Sayfa 20 (2:67)**: Alt sağ sütunda `يَأْمُرُكُمْ` kelimesi ve alt satırındaki kök/açıklama kutusu sayfa alt kenarından taşarak kesilmiş (yarım görünüyor).
+- **Sayfa 21 (2:68-2:71)**: Sol alt köşede `2:69 · 4 Yeni Kök` başlığı alt kenardan kesilmiş; sağ alt köşede `2:71` (`شِيَةَ`) kelimesinin açıklaması yarıda kesilmiş. Meallerde: 2:68'de `dediler.(Mûsâ)` nokta sonrası boşluk yok, `(ikisi) nin` ek ayrılmış; 2:69 sonunda fazladan `' '` var; 2:70 sonunda `(olur) uz.` satır sonu bölünmesi olmuş.
+- **Sayfa 22 (2:71-2:75)**:
+  - `2:71` Sonraki geçişleri listesinde `ن 2:187, 4:18, 8:66` şeklinde tek harfli hatalı kök görünüyor (`ٱلْـَٔانَ` kelimesi yanlış köklenmiş).
+  - `2:73` mealinde `vurun!'demiştik.` tırnak/ünlem sonrası boşluk eksik.
+  - `2:74` `Kelimeler:` listesinde `(عَمَّا)` maddesi arka arkaya iki defa basılmış.
+  - Sağ alt köşede `2:75` `عقل` kökünün açıklaması sayfa altından kesilmiş ve `2:76` başlangıcı taşmış.
+- **Sayfa 25 (2:84-2:86)**:
+  - `2:85` `Kelimeler:` listesinde `(عَمَّا)` maddesi arka arkaya iki defa basılmış; mealinde `veri (p onları kurtarı) yorsunuz;` şeklinde kelime ortasından parantezle bölünmüş.
+  - Sağ alt köşede `2:88` âyet başlığı alt kenardan kesilmiş.
+- **Sayfa 26 (2:86-2:89)**:
+  - Sağ alt köşede `2:90 · 3 Yeni Kök` başlığı sayfa alt kenarından kesilmiş.
+- **Sayfa 27 (2:90-2:94)**:
+  - `2:90` `Kelimeler:` listesinde `(بِئْسَمَا)` maddesi arka arkaya iki defa basılmış.
+  - Alt kenarda `2:94` ve karşı sütun alt harfleri hafifçe taşmış.
+- **Sayfa 28 (2:94-2:98)**:
+  - `2:94` `Kelimeler:` listesinde `(ٱلنَّاسِ) [önceki kök]` maddesinin kısa anlamı boş çıkmış.
+  - `2:97` mealinde `Kur’ân,kendinden` virgül sonrası boşluk eksik.
+  - Sağ alt köşede `2:98` son kelimeleri alt kenardan taşmış.
