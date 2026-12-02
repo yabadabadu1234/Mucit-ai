@@ -4,7 +4,7 @@ import kok_sayfasi_yaz as K
 import kok_sayfasi_taslak as T
 
 YASAK_SUAL = ('müştak', 'kalıp', 'sınıf', 'söylen', 'kaç kere', 'kaç defa', 'hangi kelimeler')
-DOLGU = ('bulunmadığından','bulunmamaktadır','eksik kaydı','uydurmaz','kaynak kaydının sınırlı','köken bilgisi çok sınırlı','hüküm yazılmaz')
+DOLGU = ('bulunmadığından','bulunmamaktadır','eksik kaydı','uydurmaz','kaynak kaydının sınırlı','köken bilgisi çok sınırlı','hüküm yazılmaz','kayıt yoktur','kayıt vermez','anlam yoktur','ikinci kaynak','ikinci bir kaynak','bulunmaz;')
 ARSIV = ('Kur\'ân\'da bu kökten',)
 
 import difflib
@@ -67,6 +67,12 @@ def denetle(kok):
             for d in DOLGU:
                 if d in b['cevap']:
                     hata.append('blok %d: dolgu/süreç cümlesi: %s' % (i, d)); break
+    import ek_bloklar as E
+    for i, b in enumerate(t['bloklar']):
+        if b.get('rol') == 'girmeyen' and b['kaynak'] != E.etiket_girmeyen(b['cevap'], kok):
+            hata.append('blok %d: kaynak etiketi veriyle uyuşmuyor' % i)
+        if b.get('rol') == 'uzlasma' and b['kaynak'] != E.etiket_uzlasma(t['bloklar']):
+            hata.append('blok %d: kaynak etiketi veriyle uyuşmuyor' % i)
     return hata
 
 if __name__ == '__main__':
