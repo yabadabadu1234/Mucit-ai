@@ -64,6 +64,13 @@ def taslak(kok):
     if z and any(k != 'durum' for k in z):
         B.append(dict(sual='Zemahşerî bu kökü nasıl açıklar?', cevap=YAZ, kaynak='Zemahşerî (çeviri)', rol='zemahseri'))
     B = [b for b in B if b.get('rol') not in atlanan(kok)]
+    try:
+        kayitli = json.load(open(TASLAK / (kok + '.json'), encoding='utf-8'))['bloklar']
+    except Exception:
+        kayitli = []
+    for r in ('girmeyen', 'uzlasma'):
+        if any(b.get('rol') == r for b in kayitli):
+            B.append(dict(sual=YAZ, cevap=YAZ, kaynak=YAZ, rol=r))
     return dict(kok=kok, baslik_suali=YAZ, bloklar=B)
 
 if __name__ == '__main__':

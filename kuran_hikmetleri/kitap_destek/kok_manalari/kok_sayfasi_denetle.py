@@ -10,7 +10,7 @@ ARSIV = ('Kur\'ân\'da bu kökten',)
 import difflib
 
 ROL_SIRASI = ['sahne', 'dallanma', 'asil_hukum']
-SON_ROL = ['asillik', 'yelpaze', 'zemahseri']
+SON_ROL = ['asillik', 'yelpaze', 'zemahseri', 'girmeyen', 'uzlasma']
 
 def benzer(a, b):
     x, y = a.split(), b.split()
@@ -57,7 +57,7 @@ def denetle(kok):
             hata.append('blok %d: %d kelime, en az 60' % (i, len(b['cevap'].split())))
     sonlar = [o for o in ilk['bloklar'] if o.get('rol') in SON_ROL]
     for o, b in zip(sonlar, t['bloklar'][len(t['bloklar']) - len(sonlar):]):
-        asgari = 25 if o['rol'] == 'yelpaze' else 60
+        asgari = 25 if o['rol'] == 'yelpaze' else 20 if o['rol'] in ('girmeyen', 'uzlasma') else 60
         if o['rol'] in ('yelpaze', 'zemahseri') and b['sual'] != o['sual']:
             hata.append('bu bölümün suâli değişmez: %s' % o['sual'])
         if len(b['cevap'].split()) < asgari:
