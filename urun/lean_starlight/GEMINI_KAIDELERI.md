@@ -1,0 +1,12 @@
+# Gemini ile usul arama kaideleri (F 3-I 430)
+
+Padişahın sözleri (özet değil, hüküm sayısıyla):
+
+1. Hangi başlangıç ve hangi hedefler olursa olsun en az adımlı çözümü yüzde yüz bulan bir usul bulunana kadar Gemini ile konuşmaya devam edilir.
+2. Padişah birkaç saat yoktur ve talimat veremez; Claude uyumaz, Gemini bitince kalkar, testlerini yapar, neticeye göre Gemini'yi yeniden yönlendirir.
+3. Claude kendi hayal gücünü de kullanır.
+4. Aramaya dayalı bütün usuller yasaktır. Usul bir denklem çeşidinin çözümüdür: diferansiyel, sistem, cebirsel veya başka; yaratıcılığa bırakılmıştır.
+5. "Bu engel aşılamaz" demek yasaktır. Odak: problemin yeniden nasıl kurulacağı.
+
+Döngü: mesaj gönder → cevabı oku → Lean veya sayımla sına → sonucu ve sorunları Gemini'ye bildir → tekrar.
+Her turun kaydı `urun/lean_starlight/GEMINI_TUR_NN.txt` (Gemini cevabı) ve `GEMINI_DEFTER.md` (sınama sonucu).

@@ -827,6 +827,7 @@
 | 427 | **[Hususî hâl; tam metin `kuran_hikmetleri/kitap_destek/kok_manalari/KOK_KAIDELERI.md`de; YENİ 50 KÖK BU SATIRLARA RİAYETLE YAZILIR; YENİ 50 BİTMEDEN KONUŞULMAZ; AJANLAR KENDİ İŞİNİ COMMİT EDER; AJAN MÜMKÜN OLAN HER ŞEYİ YAPAR, DAHA ZOR VE ]** | Padişah emri |
 | 428 | **[Hususî hâl; tam metin `kuran_hikmetleri/kitap_destek/kok_manalari/KOK_KAIDELERI.md`de; KÖK SEÇİMİ KISA CİLTLERİ HIZLA TAMAMLAYACAK ŞEKİLDE YAPILIR; AJANA TEŞEKKÜR İLETİLİR]** | Padişah emri |
 | 429 | **EMİR TAKSİT TAKSİT YAPILMAZ; BİR EMRİN BÜTÜN KANATLARI AYNI TURDA İCRA EDİLİR, "SIRADAKİ İŞ" DİYE BIRAKILMAZ (padişah: "emirlerimi taksit taksit dinlemekten ne vakit bıkacaksın?"; NAKZ 3-I 179: 3-I 426 (3)'ün kanatlarını "sıradaki iş" diye bırakmak):** (1) Verilen emrin her kanadı (3-I 426 (3)'teki on kalem dâhil) icra edilmeden iş bitmiş sayılmaz ve rapor yazılmaz (3-A 7, 3-A 16). (2) Yapılamayan kanat "sıradaki iş" diye değil, **imkânsızlığın delili ve sayısıyla** yazılır. (3) Emri aldığında araç eksikse araç aynı turda genişletilir ve kanat o araçla icra edilir | Padişah emri |
+| 430 | **[Hususî hâl; tam metin `urun/lean_starlight/GEMINI_KAIDELERI.md`de; EN AZ ADIMLI ÇÖZÜMÜ %100 BULAN USUL: ARAMAYA DAYALI USUL YASAK, USUL BİR DENKLEM ÇEŞİDİNİN ÇÖZÜMÜDÜR; "ENGEL AŞILAMAZ" DEMEK YASAK; GEMİNİ İLE KENDİ BAŞINA DÖNGÜ: GÖNDER, OKU, SINA, YÖNLENDİR]** | Padişah emri |
 
 ---
 
