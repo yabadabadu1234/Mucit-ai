@@ -3464,4 +3464,490 @@ theorem cebirsel_adim_afindir (vazife : Vazife) (sure : Nat) (d : DenklemDegiske
   exact adim_afin_donusumdur (d.yaz zaman) (d.deger (zaman - 1)) (d.sonuc zaman) ikili yazToplam oda
 
 
+
+def EnKucukSure (vazife : Vazife) (sure : Nat) : Prop :=
+  (∃ degiskenler, CebirselSistem vazife sure degiskenler) ∧
+    ∀ kisa, kisa < sure → ¬ ∃ degiskenler, CebirselSistem vazife kisa degiskenler
+
+theorem en_kucuk_sure_en_iyidir (vazife : Vazife) (sure : Nat) (vazifeTamam : vazifeGecerli vazife = true)
+    (sinirli : sure ≤ 4096) (en : EnKucukSure vazife sure) :
+    (∃ komutlar, komutlar.length = sure ∧ gecerliCozum vazife komutlar = true) ∧
+      ∀ komutlar, gecerliCozum vazife komutlar = true → sure ≤ komutlar.length := by
+  obtain ⟨⟨degiskenler, sistem⟩, kisaYok⟩ := en
+  refine ⟨program_denklem_cozumunden vazife sure degiskenler vazifeTamam sinirli
+    ((cebirsel_sistem_denklik vazife sure degiskenler).mp sistem), ?_⟩
+  intro komutlar gecerli
+  refine Classical.byContradiction (fun kisa => ?_)
+  obtain ⟨degisken, sistemKisa⟩ := denklem_cozumu_programdan vazife komutlar gecerli
+  exact kisaYok komutlar.length (by omega)
+    ⟨degisken, (cebirsel_sistem_denklik vazife komutlar.length degisken).mpr sistemKisa⟩
+
+theorem program_en_iyi_ise_sure_en_kucuktur (vazife : Vazife) (sure : Nat)
+    (vazifeTamam : vazifeGecerli vazife = true) (sinirli : sure ≤ 4096)
+    (var : ∃ komutlar, komutlar.length = sure ∧ gecerliCozum vazife komutlar = true)
+    (alt : ∀ komutlar, gecerliCozum vazife komutlar = true → sure ≤ komutlar.length) :
+    EnKucukSure vazife sure := by
+  obtain ⟨komutlar, uzunluk, gecerli⟩ := var
+  refine ⟨?_, ?_⟩
+  · obtain ⟨degisken, sistem⟩ := denklem_cozumu_programdan vazife komutlar gecerli
+    rw [uzunluk] at sistem
+    exact ⟨degisken, (cebirsel_sistem_denklik vazife sure degisken).mpr sistem⟩
+  · intro kisa kisaMi ⟨degisken, sistem⟩
+    obtain ⟨kisaKomutlar, kisaUzunluk, kisaGecerli⟩ := program_denklem_cozumunden vazife kisa degisken vazifeTamam
+      (by omega) ((cebirsel_sistem_denklik vazife kisa degisken).mp sistem)
+    have := alt kisaKomutlar kisaGecerli
+    omega
+
+def odaIndisFormu (yaz : Oda → Int) : Int := OdaToplami (fun oda => (oda.val : Int) * yaz oda)
+
+theorem oda_indis_formu_seciliyi_verir (yaz : Oda → Int) (ikili : ∀ oda, yaz oda = 0 ∨ yaz oda = 1)
+    (toplam : OdaToplami yaz = 1) : odaIndisFormu yaz = ((seciliOda yaz).val : Int) := by
+  have ayrim : (fun oda : Oda => (oda.val : Int) * yaz oda) =
+      (fun oda => if oda = seciliOda yaz then (oda.val : Int) else 0) := by
+    funext oda
+    rw [anahtar_gosterge yaz ikili toplam oda]
+    by_cases e : oda = seciliOda yaz <;> simp [e]
+  unfold odaIndisFormu
+  rw [ayrim]
+  exact oda_toplami_gosterge (seciliOda yaz) (fun oda => (oda.val : Int))
+
+def odaCozumu (indis : Int) : Oda := ⟨indis.toNat % 48, Nat.mod_lt _ (by decide)⟩
+
+theorem oda_cozumu_seciliyi_verir (yaz : Oda → Int) (ikili : ∀ oda, yaz oda = 0 ∨ yaz oda = 1)
+    (toplam : OdaToplami yaz = 1) : odaCozumu (odaIndisFormu yaz) = seciliOda yaz := by
+  rw [oda_indis_formu_seciliyi_verir yaz ikili toplam]
+  apply Fin.ext
+  show (((seciliOda yaz).val : Int)).toNat % 48 = (seciliOda yaz).val
+  have := (seciliOda yaz).isLt
+  simp only [Int.toNat_natCast]
+  exact Nat.mod_eq_of_lt this
+
+def islemIndisFormu (d : DenklemDegiskenleri) (zaman : Nat) : Int :=
+  d.cikar zaman + 2 * d.carp zaman + 3 * d.bol zaman
+
+def islemCozumu (indis : Int) : Islem :=
+  match indis with
+  | 0 => Islem.topla
+  | 1 => Islem.cikar
+  | 2 => Islem.carp
+  | _ => Islem.bol
+
+def cebirselKomut (d : DenklemDegiskenleri) (zaman : Nat) : Komut :=
+  ⟨islemCozumu (islemIndisFormu d zaman), odaCozumu (odaIndisFormu (d.oku1 zaman)),
+    odaCozumu (odaIndisFormu (d.oku2 zaman)), odaCozumu (odaIndisFormu (d.yaz zaman))⟩
+
+theorem cebirsel_komut_esittir (d : DenklemDegiskenleri) (zaman : Nat)
+    (t : IkiliAnahtar (d.topla zaman)) (c : IkiliAnahtar (d.cikar zaman)) (p : IkiliAnahtar (d.carp zaman))
+    (b : IkiliAnahtar (d.bol zaman))
+    (toplamBir : d.topla zaman + d.cikar zaman + d.carp zaman + d.bol zaman = 1)
+    (ikili1 : ∀ oda, d.oku1 zaman oda = 0 ∨ d.oku1 zaman oda = 1) (s1 : OdaToplami (d.oku1 zaman) = 1)
+    (ikili2 : ∀ oda, d.oku2 zaman oda = 0 ∨ d.oku2 zaman oda = 1) (s2 : OdaToplami (d.oku2 zaman) = 1)
+    (ikili3 : ∀ oda, d.yaz zaman oda = 0 ∨ d.yaz zaman oda = 1) (s3 : OdaToplami (d.yaz zaman) = 1) :
+    cebirselKomut d zaman = denklemKomutu d zaman := by
+  have ht := (ikili_anahtar_iff _).mp t
+  have hc := (ikili_anahtar_iff _).mp c
+  have hp := (ikili_anahtar_iff _).mp p
+  have hb := (ikili_anahtar_iff _).mp b
+  unfold cebirselKomut denklemKomutu
+  rw [oda_cozumu_seciliyi_verir _ ikili1 s1, oda_cozumu_seciliyi_verir _ ikili2 s2,
+    oda_cozumu_seciliyi_verir _ ikili3 s3]
+  have operasyon : (d.topla zaman = 1 ∧ d.cikar zaman = 0 ∧ d.carp zaman = 0 ∧ d.bol zaman = 0) ∨
+      (d.topla zaman = 0 ∧ d.cikar zaman = 1 ∧ d.carp zaman = 0 ∧ d.bol zaman = 0) ∨
+      (d.topla zaman = 0 ∧ d.cikar zaman = 0 ∧ d.carp zaman = 1 ∧ d.bol zaman = 0) ∨
+      (d.topla zaman = 0 ∧ d.cikar zaman = 0 ∧ d.carp zaman = 0 ∧ d.bol zaman = 1) := by omega
+  rcases operasyon with ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩ <;>
+    simp [islemIndisFormu, islemCozumu, e1, e2, e3, e4]
+
+
+def cebirselProgram (d : DenklemDegiskenleri) (sure : Nat) : List Komut :=
+  (List.range sure).map (fun sira => cebirselKomut d (sira + 1))
+
+theorem cebirsel_program_esittir (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (sistem : CebirselSistem vazife sure d) : cebirselProgram d sure = denklemProgrami d sure := by
+  unfold cebirselProgram denklemProgrami
+  apply List.map_congr_left
+  intro sira uye
+  have kisa := List.mem_range.mp uye
+  obtain ⟨anahtarlar, tI, cI, pI, bI, s1, s2, s3, _, _, _, _, toplamBir, _⟩ :=
+    sistem.2.2.1 (sira + 1) (by omega) (by omega)
+  exact cebirsel_komut_esittir d (sira + 1) tI cI pI bI toplamBir
+    (fun o => (ikili_anahtar_iff _).mp (anahtarlar o).1) s1
+    (fun o => (ikili_anahtar_iff _).mp (anahtarlar o).2.1) s2
+    (fun o => (ikili_anahtar_iff _).mp (anahtarlar o).2.2) s3
+
+theorem cebirsel_program_gecerlidir (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (vazifeTamam : vazifeGecerli vazife = true) (sinirli : sure ≤ 4096)
+    (sistem : CebirselSistem vazife sure d) :
+    (cebirselProgram d sure).length = sure ∧ gecerliCozum vazife (cebirselProgram d sure) = true := by
+  have denklem := (cebirsel_sistem_denklik vazife sure d).mp sistem
+  have esit := cebirsel_program_esittir vazife sure d sistem
+  have uzunluk : (cebirselProgram d sure).length = sure := by simp [cebirselProgram]
+  refine ⟨uzunluk, ?_⟩
+  rw [esit]
+  obtain ⟨durum, kosu, _⟩ := denklem_programi_kosusu vazife sure d vazifeTamam denklem sure (Nat.le_refl _)
+  rw [List.take_of_length_le (by simp [denklemProgrami])] at kosu
+  refine kosudan_gecerli vazife _ durum _ vazifeTamam (by simp [denklemProgrami]; omega) kosu ?_
+  intro istenen uye
+  by_cases ilkte : istenen ∈ vazife.baslangic
+  · exact Or.inl ilkte
+  · right
+    have sifir := denklem.2.2.2 istenen uye ilkte
+    have uyeSifir := carpim_listesi_sifir_ters _ sifir
+    obtain ⟨sira, siraUye, esitlik⟩ := List.mem_map.mp uyeSifir
+    apply List.mem_map.mpr
+    exact ⟨sira, siraUye, by omega⟩
+
+
+abbrev Vektor := Oda → Int
+
+def durumVektoru (durum : Durum) : Vektor := fun oda => (((durum oda).getD 0 : Nat) : Int)
+
+def DurumGecerli (sinir : Nat) (durum : Durum) : Prop :=
+  ∀ oda sayi, durum oda = some sayi → 1 ≤ sayi ∧ sayi ≤ sinir
+
+def gosterge (yer : Oda) : Oda → Int := fun oda => if oda = yer then 1 else 0
+
+theorem gosterge_ikili (yer : Oda) : ∀ oda, gosterge yer oda = 0 ∨ gosterge yer oda = 1 := by
+  intro oda
+  unfold gosterge
+  by_cases e : oda = yer <;> simp [e]
+
+theorem yer_gosterge_toplami (yer : Oda) : OdaToplami (gosterge yer) = 1 :=
+  oda_toplami_gosterge yer (fun _ => 1)
+
+theorem secili_gosterge (yer : Oda) : seciliOda (gosterge yer) = yer := by
+  have bir := (secili_oda_ozelligi (gosterge yer) (gosterge_ikili yer) (yer_gosterge_toplami yer)).1
+  have h : gosterge yer (seciliOda (gosterge yer)) = if seciliOda (gosterge yer) = yer then 1 else 0 := rfl
+  rw [h] at bir
+  by_cases e : seciliOda (gosterge yer) = yer
+  · exact e
+  · rw [if_neg e] at bir
+    omega
+
+theorem afin_gosterge (yer : Oda) (x : Vektor) (r : Int) (oda : Oda) :
+    OdaToplami (fun sutun => izdusumMatrisi (gosterge yer) oda sutun * x sutun) + gosterge yer oda * r =
+      if oda = yer then r else x oda := by
+  rw [← adim_afin_donusumdur (gosterge yer) x r (gosterge_ikili yer) (yer_gosterge_toplami yer) oda]
+  unfold gosterge
+  by_cases e : oda = yer <;> simp [e]
+
+def islemKaidesiDenklemi : Islem → Int → Int → Int → Prop
+  | Islem.topla, birinci, ikinci, sonuc => sonuc = birinci + ikinci
+  | Islem.cikar, birinci, ikinci, sonuc => sonuc + ikinci = birinci
+  | Islem.carp, birinci, ikinci, sonuc => sonuc = birinci * ikinci
+  | Islem.bol, birinci, ikinci, sonuc => sonuc * ikinci = birinci
+
+theorem islem_sonucu_cebirsel (sinir : Nat) (islem : Islem) (birinci ikinci sonuc : Nat)
+    (bir : 1 ≤ birinci ∧ birinci ≤ sinir) (iki : 1 ≤ ikinci ∧ ikinci ≤ sinir) :
+    islemSonucu sinir islem birinci ikinci = some sonuc ↔
+      islemKaidesiDenklemi islem (birinci : Int) (ikinci : Int) (sonuc : Int) ∧ 1 ≤ (sonuc : Int) ∧ (sonuc : Int) ≤ sinir := by
+  rw [islemSonucu_kaide_uc]
+  cases islem
+  · simp only [KaideUc, islemKaidesiDenklemi]
+    omega
+  · simp only [KaideUc, islemKaidesiDenklemi]
+    omega
+  · simp only [KaideUc, islemKaidesiDenklemi]
+    constructor
+    · rintro ⟨a, b, c, d⟩
+      refine ⟨by exact_mod_cast c, by omega, by omega⟩
+    · rintro ⟨c, a, b⟩
+      have : sonuc = birinci * ikinci := by exact_mod_cast c
+      refine ⟨by omega, by omega, this, by omega⟩
+  · simp only [KaideUc, islemKaidesiDenklemi]
+    constructor
+    · rintro ⟨a, b, c, d⟩
+      refine ⟨by exact_mod_cast c, by omega, by omega⟩
+    · rintro ⟨c, a, b⟩
+      have : sonuc * ikinci = birinci := by exact_mod_cast c
+      refine ⟨by omega, by omega, this, by omega⟩
+
+def AdimIliskisi (sinir : Nat) (komut : Komut) (x yeni : Vektor) (sonuc : Int) : Prop :=
+  aralikPolinomu sinir (x komut.kaynak1) = 0 ∧ aralikPolinomu sinir (x komut.kaynak2) = 0 ∧
+  islemKaidesiDenklemi komut.islem (x komut.kaynak1) (x komut.kaynak2) sonuc ∧
+  aralikPolinomu sinir sonuc = 0 ∧
+  ∀ oda, yeni oda = OdaToplami (fun sutun => izdusumMatrisi (gosterge komut.yazilan) oda sutun * x sutun) +
+    gosterge komut.yazilan oda * sonuc
+
+
+theorem vektor_yazimi (durum : Durum) (yer : Oda) (sonuc : Nat) (oda : Oda) :
+    durumVektoru (durumYaz durum yer sonuc) oda = if oda = yer then (sonuc : Int) else durumVektoru durum oda := by
+  unfold durumVektoru durumYaz
+  by_cases e : oda = yer <;> simp [e]
+
+theorem komut_cebirsel_ileri (sinir : Nat) (durum yeniDurum : Durum) (komut : Komut) (sonuc : Nat)
+    (gecerli : DurumGecerli sinir durum)
+    (uygula : komutUygula sinir durum komut = some (yeniDurum, sonuc)) :
+    AdimIliskisi sinir komut (durumVektoru durum) (durumVektoru yeniDurum) (sonuc : Int) := by
+  unfold komutUygula at uygula
+  cases h1 : durum komut.kaynak1 with
+  | none => rw [h1] at uygula; simp at uygula
+  | some birinci =>
+      cases h2 : durum komut.kaynak2 with
+      | none => rw [h1, h2] at uygula; simp at uygula
+      | some ikinci =>
+          rw [h1, h2] at uygula
+          simp only [] at uygula
+          cases hs : islemSonucu sinir komut.islem birinci ikinci with
+          | none => rw [hs] at uygula; simp at uygula
+          | some yeniSayi =>
+              rw [hs] at uygula
+              simp only [Option.some.injEq, Prod.mk.injEq] at uygula
+              obtain ⟨yeniEsit, sonucEsit⟩ := uygula
+              subst yeniEsit
+              subst sonucEsit
+              have bir := gecerli _ _ h1
+              have iki := gecerli _ _ h2
+              have cebir := (islem_sonucu_cebirsel sinir komut.islem birinci ikinci yeniSayi bir iki).mp hs
+              refine ⟨?_, ?_, ?_, ?_, ?_⟩
+              · apply (aralik_polinomu_sifir_iff _ _).mpr
+                simp only [durumVektoru, h1, Option.getD_some]
+                omega
+              · apply (aralik_polinomu_sifir_iff _ _).mpr
+                simp only [durumVektoru, h2, Option.getD_some]
+                omega
+              · simp only [durumVektoru, h1, h2, Option.getD_some]
+                exact cebir.1
+              · exact (aralik_polinomu_sifir_iff _ _).mpr ⟨cebir.2.1, cebir.2.2⟩
+              · intro oda
+                rw [afin_gosterge, vektor_yazimi]
+
+theorem komut_cebirsel_geri (sinir : Nat) (durum : Durum) (komut : Komut) (yeni : Vektor) (sonuc : Int)
+    (gecerli : DurumGecerli sinir durum)
+    (iliski : AdimIliskisi sinir komut (durumVektoru durum) yeni sonuc) :
+    komutUygula sinir durum komut = some (durumYaz durum komut.yazilan sonuc.toNat, sonuc.toNat) ∧
+      durumVektoru (durumYaz durum komut.yazilan sonuc.toNat) = yeni := by
+  obtain ⟨a1, a2, denklem, aS, guncelle⟩ := iliski
+  have r1 := (aralik_polinomu_sifir_iff _ _).mp a1
+  have r2 := (aralik_polinomu_sifir_iff _ _).mp a2
+  have rs := (aralik_polinomu_sifir_iff _ _).mp aS
+  cases h1 : durum komut.kaynak1 with
+  | none => simp [durumVektoru, h1] at r1
+  | some birinci =>
+      cases h2 : durum komut.kaynak2 with
+      | none => simp [durumVektoru, h2] at r2
+      | some ikinci =>
+          simp only [durumVektoru, h1, h2, Option.getD_some] at r1 r2 denklem
+          have sonucDogal : ((sonuc.toNat : Nat) : Int) = sonuc := Int.toNat_of_nonneg (by omega)
+          have hesap : islemSonucu sinir komut.islem birinci ikinci = some sonuc.toNat := by
+            apply (islem_sonucu_cebirsel sinir komut.islem birinci ikinci sonuc.toNat
+              ⟨by omega, by omega⟩ ⟨by omega, by omega⟩).mpr
+            rw [sonucDogal]
+            exact ⟨denklem, rs.1, rs.2⟩
+          refine ⟨?_, ?_⟩
+          · unfold komutUygula
+            rw [h1, h2]
+            simp only []
+            rw [hesap]
+          · funext oda
+            rw [guncelle oda, afin_gosterge, vektor_yazimi, sonucDogal]
+
+
+def IzIliskisi (sinir : Nat) : List Komut → Vektor → List Nat → Vektor → Prop
+  | [], baslangic, sonuclar, son => son = baslangic ∧ sonuclar = []
+  | komut :: kalan, baslangic, sonuclar, son =>
+      ∃ (ara : Vektor) (sonuc : Nat) (sonucKalan : List Nat), AdimIliskisi sinir komut baslangic ara (sonuc : Int) ∧
+        sonuclar = sonuc :: sonucKalan ∧ IzIliskisi sinir kalan ara sonucKalan son
+
+theorem durum_gecerli_adim (sinir : Nat) (durum yeniDurum : Durum) (komut : Komut) (sonuc : Nat)
+    (gecerli : DurumGecerli sinir durum)
+    (uygula : komutUygula sinir durum komut = some (yeniDurum, sonuc)) : DurumGecerli sinir yeniDurum := by
+  unfold komutUygula at uygula
+  cases h1 : durum komut.kaynak1 with
+  | none => rw [h1] at uygula; simp at uygula
+  | some birinci =>
+      cases h2 : durum komut.kaynak2 with
+      | none => rw [h1, h2] at uygula; simp at uygula
+      | some ikinci =>
+          rw [h1, h2] at uygula
+          simp only [] at uygula
+          cases hs : islemSonucu sinir komut.islem birinci ikinci with
+          | none => rw [hs] at uygula; simp at uygula
+          | some yeniSayi =>
+              rw [hs] at uygula
+              simp only [Option.some.injEq, Prod.mk.injEq] at uygula
+              obtain ⟨yeniEsit, sonucEsit⟩ := uygula
+              subst yeniEsit
+              subst sonucEsit
+              have kaide := (islemSonucu_kaide_uc _ _ _ _ _).mp hs
+              intro oda sayi var
+              unfold durumYaz at var
+              by_cases e : oda = komut.yazilan
+              · rw [if_pos e] at var
+                cases var
+                exact ⟨kaide.1, kaide.2.1⟩
+              · rw [if_neg e] at var
+                exact gecerli oda sayi var
+
+theorem program_cebirsel_ileri (sinir : Nat) :
+    ∀ (komutlar : List Komut) (durum : Durum) (birikmis : List Nat) (sonDurum : Durum) (tum : List Nat),
+      DurumGecerli sinir durum →
+      programCalistir sinir komutlar durum birikmis = some (sonDurum, tum) →
+      ∃ sonuclar, tum = birikmis ++ sonuclar ∧
+        IzIliskisi sinir komutlar (durumVektoru durum) sonuclar (durumVektoru sonDurum) ∧
+        DurumGecerli sinir sonDurum := by
+  intro komutlar
+  induction komutlar with
+  | nil =>
+      intro durum birikmis sonDurum tum gecerli kosu
+      simp only [programCalistir, Option.some.injEq, Prod.mk.injEq] at kosu
+      obtain ⟨d, t⟩ := kosu
+      subst d; subst t
+      exact ⟨[], by simp, ⟨rfl, rfl⟩, gecerli⟩
+  | cons komut kalan ilerle =>
+      intro durum birikmis sonDurum tum gecerli kosu
+      simp only [programCalistir] at kosu
+      cases uygula : komutUygula sinir durum komut with
+      | none => rw [uygula] at kosu; simp at kosu
+      | some cift =>
+          obtain ⟨yeni, sonuc⟩ := cift
+          rw [uygula] at kosu
+          simp only [] at kosu
+          have yeniGecerli := durum_gecerli_adim sinir durum yeni komut sonuc gecerli uygula
+          obtain ⟨sonuclar, tumEsit, iz, sonGecerli⟩ := ilerle yeni (birikmis ++ [sonuc]) sonDurum tum yeniGecerli kosu
+          refine ⟨sonuc :: sonuclar, by rw [tumEsit]; simp, ?_, sonGecerli⟩
+          exact ⟨durumVektoru yeni, sonuc, sonuclar, komut_cebirsel_ileri sinir durum yeni komut sonuc gecerli uygula,
+            rfl, iz⟩
+
+theorem program_cebirsel_geri (sinir : Nat) :
+    ∀ (komutlar : List Komut) (durum : Durum) (birikmis sonuclar : List Nat) (son : Vektor),
+      DurumGecerli sinir durum →
+      IzIliskisi sinir komutlar (durumVektoru durum) sonuclar son →
+      ∃ sonDurum, programCalistir sinir komutlar durum birikmis = some (sonDurum, birikmis ++ sonuclar) ∧
+        durumVektoru sonDurum = son := by
+  intro komutlar
+  induction komutlar with
+  | nil =>
+      intro durum birikmis sonuclar son gecerli iz
+      obtain ⟨sonEsit, sonuclarBos⟩ := iz
+      subst sonuclarBos
+      exact ⟨durum, by simp [programCalistir], sonEsit.symm⟩
+  | cons komut kalan ilerle =>
+      intro durum birikmis sonuclar son gecerli iz
+      obtain ⟨ara, sonuc, sonucKalan, adim, sonuclarEsit, kalanIz⟩ := iz
+      subst sonuclarEsit
+      obtain ⟨uygula, vektorEsit⟩ := komut_cebirsel_geri sinir durum komut ara (sonuc : Int) gecerli adim
+      simp only [Int.toNat_natCast] at uygula vektorEsit
+      have yeniGecerli := durum_gecerli_adim sinir durum _ komut sonuc gecerli uygula
+      rw [← vektorEsit] at kalanIz
+      obtain ⟨sonDurum, kosu, vektor⟩ := ilerle _ (birikmis ++ [sonuc]) sonucKalan son yeniGecerli kalanIz
+      refine ⟨sonDurum, ?_, vektor⟩
+      simp only [programCalistir, uygula]
+      rw [kosu]
+      simp
+
+
+abbrev Indis := Option Oda
+
+def indisler : List Indis := none :: (List.finRange 48).map some
+
+def genisletVektor (x : Vektor) : Indis → Int
+  | none => 1
+  | some oda => x oda
+
+def adimMatrisi (yer : Oda) (sonuc : Int) : Indis → Indis → Int
+  | some satir, some sutun => izdusumMatrisi (gosterge yer) satir sutun
+  | some satir, none => gosterge yer satir * sonuc
+  | none, some _ => 0
+  | none, none => 1
+
+def matrisUygula (matris : Indis → Indis → Int) (vektor : Indis → Int) : Indis → Int :=
+  fun satir => (indisler.map (fun sutun => matris satir sutun * vektor sutun)).sum
+
+theorem adim_matrisi_uygulamasi (yer : Oda) (sonuc : Int) (x : Vektor) :
+    matrisUygula (adimMatrisi yer sonuc) (genisletVektor x) =
+      genisletVektor (fun oda =>
+        OdaToplami (fun sutun => izdusumMatrisi (gosterge yer) oda sutun * x sutun) + gosterge yer oda * sonuc) := by
+  funext satir
+  unfold matrisUygula indisler
+  rw [List.map_cons, List.sum_cons, List.map_map]
+  cases satir with
+  | none =>
+      have sifir : ((List.finRange 48).map ((fun sutun => adimMatrisi yer sonuc none sutun * genisletVektor x sutun) ∘ some)).sum = 0 := by
+        have : ((List.finRange 48).map ((fun sutun => adimMatrisi yer sonuc none sutun * genisletVektor x sutun) ∘ some))
+            = (List.finRange 48).map (fun oda => (0 : Int)) := by
+          apply List.map_congr_left
+          intro oda _
+          simp [adimMatrisi, genisletVektor]
+        rw [this]
+        exact sifir_toplami_tam _ (fun _ => 0) (fun _ _ => rfl)
+      rw [sifir]
+      simp [adimMatrisi, genisletVektor]
+  | some oda =>
+      have toplam : ((List.finRange 48).map ((fun sutun => adimMatrisi yer sonuc (some oda) sutun * genisletVektor x sutun) ∘ some)).sum
+          = OdaToplami (fun sutun => izdusumMatrisi (gosterge yer) oda sutun * x sutun) := by
+        unfold OdaToplami
+        rfl
+      rw [toplam]
+      simp only [adimMatrisi, genisletVektor, Int.mul_one]
+      omega
+
+def matrisDizisi (komutlar : List Komut) (sonuclar : List Nat) : List (Indis → Indis → Int) :=
+  List.zipWith (fun (komut : Komut) (sonuc : Nat) => adimMatrisi komut.yazilan (sonuc : Int)) komutlar sonuclar
+
+def matrisleriUygula : List (Indis → Indis → Int) → (Indis → Int) → (Indis → Int)
+  | [], vektor => vektor
+  | matris :: kalan, vektor => matrisleriUygula kalan (matrisUygula matris vektor)
+
+theorem program_matris_carpimidir (sinir : Nat) :
+    ∀ (komutlar : List Komut) (baslangic : Vektor) (sonuclar : List Nat) (son : Vektor),
+      IzIliskisi sinir komutlar baslangic sonuclar son →
+      genisletVektor son = matrisleriUygula (matrisDizisi komutlar sonuclar) (genisletVektor baslangic) := by
+  intro komutlar
+  induction komutlar with
+  | nil =>
+      intro baslangic sonuclar son iz
+      obtain ⟨sonEsit, sonuclarBos⟩ := iz
+      subst sonuclarBos
+      subst sonEsit
+      rfl
+  | cons komut kalan ilerle =>
+      intro baslangic sonuclar son iz
+      obtain ⟨ara, sonuc, sonucKalan, adim, sonuclarEsit, kalanIz⟩ := iz
+      subst sonuclarEsit
+      have uygulama := adim_matrisi_uygulamasi komut.yazilan (sonuc : Int) baslangic
+      have araEsit : ara = (fun oda =>
+          OdaToplami (fun sutun => izdusumMatrisi (gosterge komut.yazilan) oda sutun * baslangic sutun) +
+            gosterge komut.yazilan oda * (sonuc : Int)) := funext adim.2.2.2.2
+      rw [← araEsit] at uygulama
+      simp only [matrisDizisi, List.zipWith_cons_cons, matrisleriUygula]
+      rw [uygulama]
+      exact ilerle ara sonucKalan son kalanIz
+
+theorem baslangic_durum_gecerlidir (vazife : Vazife) (vazifeTamam : vazifeGecerli vazife = true) :
+    DurumGecerli vazife.sinir (durumBaslangic vazife) := by
+  intro oda sayi var
+  unfold durumBaslangic at var
+  obtain ⟨kisa, esit⟩ := List.getElem?_eq_some_iff.mp var
+  have pozitif := baslangic_pozitif vazife vazifeTamam oda.val kisa
+  unfold vazifeGecerli at vazifeTamam
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at vazifeTamam
+  have evrende := List.all_eq_true.mp vazifeTamam.1.1.2 _ (List.getElem_mem kisa)
+  unfold evrendeMi at evrende
+  simp only [decide_eq_true_eq] at evrende
+  rw [esit] at pozitif evrende
+  exact ⟨pozitif, evrende.2⟩
+
+theorem gecerli_cozum_cebirseldir (vazife : Vazife) (komutlar : List Komut)
+    (vazifeTamam : vazifeGecerli vazife = true) :
+    gecerliCozum vazife komutlar = true ↔
+      komutlar.length ≤ 4096 ∧ ∃ sonuclar son,
+        IzIliskisi vazife.sinir komutlar (durumVektoru (durumBaslangic vazife)) sonuclar son ∧
+        ∀ istenen, istenen ∈ vazife.hedef → istenen ∈ vazife.baslangic ∨ istenen ∈ sonuclar := by
+  constructor
+  · intro gecerli
+    obtain ⟨sonDurum, ek, _, uzun, kosu, kapsama⟩ := gecerli_kosusu vazife komutlar gecerli
+    obtain ⟨sonuclar, tumEsit, iz, _⟩ := program_cebirsel_ileri vazife.sinir komutlar (durumBaslangic vazife) []
+      sonDurum ek (baslangic_durum_gecerlidir vazife vazifeTamam) kosu
+    refine ⟨uzun, sonuclar, durumVektoru sonDurum, iz, ?_⟩
+    intro istenen uye
+    rw [tumEsit] at kapsama
+    simpa using kapsama istenen uye
+  · rintro ⟨uzun, sonuclar, son, iz, kapsama⟩
+    obtain ⟨sonDurum, kosu, _⟩ := program_cebirsel_geri vazife.sinir komutlar (durumBaslangic vazife) []
+      sonuclar son (baslangic_durum_gecerlidir vazife vazifeTamam) iz
+    exact kosudan_gecerli vazife komutlar sonDurum ([] ++ sonuclar) vazifeTamam uzun kosu
+      (by simpa using kapsama)
+
+
 end HesapUzayi
