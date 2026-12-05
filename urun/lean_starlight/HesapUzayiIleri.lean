@@ -2574,4 +2574,166 @@ theorem denklem_ve_program_denkligi (vazife : Vazife) (sure : Nat)
   · rintro ⟨degiskenler, sistem⟩
     exact program_denklem_cozumunden vazife sure degiskenler vazifeTamam sinirli sistem
 
+theorem kare_negatif_degil (sayi : Int) : 0 ≤ sayi * sayi := by
+  rw [← Int.natAbs_mul_self' sayi]
+  exact Int.mul_nonneg (Int.natCast_nonneg _) (Int.natCast_nonneg _)
+
+theorem kare_sifir_ise_sifir (sayi : Int) (sifir : sayi * sayi = 0) : sayi = 0 := by
+  rcases Int.mul_eq_zero.mp sifir with e | e <;> exact e
+
+def HataToplami (hatalar : List Int) : Int := (hatalar.map (fun hata => hata * hata)).sum
+
+theorem hata_toplami_negatif_degil (hatalar : List Int) : 0 ≤ HataToplami hatalar := by
+  induction hatalar with
+  | nil => simp [HataToplami]
+  | cons bas kalan ilerle =>
+      unfold HataToplami at ilerle ⊢
+      simp only [List.map_cons, List.sum_cons]
+      have := kare_negatif_degil bas
+      omega
+
+theorem hata_toplami_sifir_iff (hatalar : List Int) :
+    HataToplami hatalar = 0 ↔ ∀ hata, hata ∈ hatalar → hata = 0 := by
+  induction hatalar with
+  | nil => simp [HataToplami]
+  | cons bas kalan ilerle =>
+      have kalanNegatif := hata_toplami_negatif_degil kalan
+      have basNegatif := kare_negatif_degil bas
+      unfold HataToplami at ilerle kalanNegatif ⊢
+      simp only [List.map_cons, List.sum_cons]
+      constructor
+      · intro h
+        have basSifir : bas * bas = 0 := by omega
+        have kalanSifir : (kalan.map (fun hata => hata * hata)).sum = 0 := by omega
+        intro hata uye
+        rcases List.mem_cons.mp uye with e | u
+        · rw [e]; exact kare_sifir_ise_sifir bas basSifir
+        · exact ilerle.mp kalanSifir hata u
+      · intro h
+        have basSifir : bas = 0 := h bas (List.mem_cons_self ..)
+        have kalanSifir := ilerle.mpr (fun hata uye => h hata (List.mem_cons_of_mem _ uye))
+        rw [basSifir, kalanSifir]; simp
+
+theorem anahtar_hatasi_sifir_iff (anahtarlar : List Int) :
+    HataToplami (anahtarlar.map (fun anahtar => anahtar * (1 - anahtar))) = 0 ↔
+      ∀ anahtar, anahtar ∈ anahtarlar → anahtar = 0 ∨ anahtar = 1 := by
+  rw [hata_toplami_sifir_iff]
+  constructor
+  · intro h anahtar uye
+    have sifir := h _ (List.mem_map.mpr ⟨anahtar, uye, rfl⟩)
+    rcases Int.mul_eq_zero.mp sifir with e | e
+    · exact Or.inl e
+    · exact Or.inr (by omega)
+  · intro h hata uye
+    obtain ⟨anahtar, anahtarUye, esit⟩ := List.mem_map.mp uye
+    rw [← esit]
+    rcases h anahtar anahtarUye with e | e <;> rw [e] <;> decide
+
+def ikiliAtamalar : Nat → List (List Int)
+  | 0 => [[]]
+  | n + 1 => (ikiliAtamalar n).map (fun atama => 0 :: atama) ++ (ikiliAtamalar n).map (fun atama => 1 :: atama)
+
+theorem ikili_atamalar_sayisi (n : Nat) : (ikiliAtamalar n).length = 2 ^ n := by
+  induction n with
+  | zero => rfl
+  | succ n ilerle =>
+      unfold ikiliAtamalar
+      rw [List.length_append, List.length_map, List.length_map, ilerle, Nat.pow_succ]
+      omega
+
+theorem ikili_atamalar_tekrarsiz (n : Nat) : (ikiliAtamalar n).Nodup := by
+  induction n with
+  | zero => simp [ikiliAtamalar]
+  | succ n ilerle =>
+      unfold ikiliAtamalar
+      rw [List.nodup_append]
+      refine ⟨?_, ?_, ?_⟩
+      · exact List.Pairwise.map _ (fun a b h hh => h (by simpa using hh)) ilerle
+      · exact List.Pairwise.map _ (fun a b h hh => h (by simpa using hh)) ilerle
+      · intro a ua b ub esit
+        obtain ⟨x, _, ex⟩ := List.mem_map.mp ua
+        obtain ⟨y, _, ey⟩ := List.mem_map.mp ub
+        rw [← ex, ← ey] at esit
+        simp at esit
+
+theorem ikili_atamalar_sahte_cukur (n : Nat) :
+    ∀ atama, atama ∈ ikiliAtamalar n →
+      HataToplami (atama.map (fun anahtar => anahtar * (1 - anahtar))) = 0 := by
+  intro atama uye
+  rw [anahtar_hatasi_sifir_iff]
+  induction n generalizing atama with
+  | zero =>
+      simp [ikiliAtamalar] at uye
+      subst uye
+      intro a ua; cases ua
+  | succ n ilerle =>
+      unfold ikiliAtamalar at uye
+      rcases List.mem_append.mp uye with sol | sag
+      · obtain ⟨kalan, kalanUye, esit⟩ := List.mem_map.mp sol
+        rw [← esit]
+        have := ilerle kalan kalanUye
+        intro a ua
+        rcases List.mem_cons.mp ua with e | u
+        · exact Or.inl e
+        · exact this a u
+      · obtain ⟨kalan, kalanUye, esit⟩ := List.mem_map.mp sag
+        rw [← esit]
+        have := ilerle kalan kalanUye
+        intro a ua
+        rcases List.mem_cons.mp ua with e | u
+        · exact Or.inr e
+        · exact this a u
+
+theorem toplam_ust_sinir (liste : List Nat) (f : Nat → Nat) (tavan : Nat) (sinirli : ∀ x, x ∈ liste → f x ≤ tavan) :
+    (liste.map f).sum ≤ liste.length * tavan := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons, List.length_cons]
+      have a := sinirli bas (List.mem_cons_self ..)
+      have b := ilerle (fun x uye => sinirli x (List.mem_cons_of_mem _ uye))
+      rw [Nat.succ_mul]
+      omega
+
+theorem adim_adaylari_sayisi_siniri (sinir : Nat) (liste : List Nat) :
+    (adimAdaylari sinir liste).length ≤ 4 * liste.length * liste.length := by
+  unfold adimAdaylari
+  rw [List.length_flatMap]
+  have ic : ∀ birinci, birinci ∈ liste →
+      (liste.flatMap (fun ikinci => [Islem.topla, Islem.cikar, Islem.carp, Islem.bol].filterMap
+        (fun islem => (islemSonucu sinir islem birinci ikinci).map
+          (fun sonuc => (islem, birinci, ikinci, sonuc))))).length ≤ liste.length * 4 := by
+    intro birinci _
+    rw [List.length_flatMap]
+    have := toplam_ust_sinir liste (fun ikinci => ([Islem.topla, Islem.cikar, Islem.carp, Islem.bol].filterMap
+        (fun islem => (islemSonucu sinir islem birinci ikinci).map
+          (fun sonuc => (islem, birinci, ikinci, sonuc)))).length) 4
+      (fun ikinci _ => List.length_filterMap_le _ _)
+    exact this
+  have := toplam_ust_sinir liste (fun birinci => (liste.flatMap (fun ikinci =>
+      [Islem.topla, Islem.cikar, Islem.carp, Islem.bol].filterMap
+        (fun islem => (islemSonucu sinir islem birinci ikinci).map
+          (fun sonuc => (islem, birinci, ikinci, sonuc))))).length) (liste.length * 4) ic
+  calc _ ≤ liste.length * (liste.length * 4) := this
+    _ = 4 * liste.length * liste.length := by ac_rfl
+
+def kabaKuvvetSayisi : Nat → Nat → Nat
+  | _, 0 => 1
+  | eleman, adim + 1 => 4 * eleman * eleman * kabaKuvvetSayisi (eleman + 1) adim
+
+theorem kaba_kuvvet_alt_siniri (adim : Nat) : ∀ eleman, 1 ≤ eleman → 4 ^ adim ≤ kabaKuvvetSayisi eleman adim := by
+  induction adim with
+  | zero => intro eleman _; simp [kabaKuvvetSayisi]
+  | succ adim ilerle =>
+      intro eleman bir
+      unfold kabaKuvvetSayisi
+      have ic := ilerle (eleman + 1) (by omega)
+      have carpan : 4 ≤ 4 * eleman * eleman := by
+        have : 1 ≤ eleman * eleman := Nat.mul_le_mul bir bir
+        rw [Nat.mul_assoc]; omega
+      rw [Nat.pow_succ]
+      calc 4 ^ adim * 4 ≤ kabaKuvvetSayisi (eleman + 1) adim * (4 * eleman * eleman) :=
+            Nat.mul_le_mul ic carpan
+        _ = 4 * eleman * eleman * kabaKuvvetSayisi (eleman + 1) adim := Nat.mul_comm _ _
+
 end HesapUzayi
