@@ -138,6 +138,8 @@ def kelime_yoklama(kaynak, c):
     for b in (c.get('zemahseri'), c.get('asillik') and c['asillik'].get('cevap'), c.get('uzlasma'), c.get('sahne', {}).get('cevap'), c.get('asil', {}).get('cevap')):
         for cum in re.split(r'(?<=[.!?])\s+', b or ''):
             if re.match(r'(Yani|Burada|Bu da)\b', cum): out.append('Cümle "%s" ile başlıyor, yasak bağ: %s' % (cum.split()[0], cum[:50]))
+    for m in re.finditer(r'«[^»]*/[^»]*»\s*\(([^)]*)\)', c.get('zemahseri') or ''):
+        out.append('Beyit ÇEVRİLMEMELİ: «...» beyitten sonra gelen parantezli Türkçe çeviriyi kaldır, yalnız beyti aynen ver: (%s...' % m.group(1)[:50])
     if 'kesin bir etimolojik' in metin or 'kesin bağ' in metin: out.append('Vikisözlük\'e kaynakta olmayan "kesin bağ belirsiz" hükmü yüklenmiş')
     return out
 
