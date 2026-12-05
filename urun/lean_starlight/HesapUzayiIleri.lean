@@ -1315,4 +1315,222 @@ theorem tavan_siniri (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinl
   simp only [Int.natAbs_natCast] at mutlak
   exact Nat.le_trans mutlak (Nat.mul_le_mul_right _ agirlik)
 
+def SonradanKullanilir (ag : UretimAginiTarifi) (son dugum : Nat) : Bool :=
+  (List.range ag.uretimSayisi).any (fun komut =>
+    decide (son ≤ komut) &&
+      (decide (ag.birinciAta (ag.baslangicSayisi + komut) = dugum) ||
+        decide (ag.ikinciAta (ag.baslangicSayisi + komut) = dugum)))
+
+def YukluDugumler (ag : UretimAginiTarifi) (dogum son : Nat) : List Nat :=
+  (List.range dogum).filter (fun dugum => SonradanKullanilir ag son dugum)
+
+def GenislikSarti (ag : UretimAginiTarifi) : Prop :=
+  ag.baslangicSayisi ≤ 48 ∧
+    ∀ komut, komut < ag.uretimSayisi → (YukluDugumler ag (ag.baslangicSayisi + komut) (komut + 1)).length < 48
+
+theorem sonradan_kullanilir_iff (ag : UretimAginiTarifi) (son dugum : Nat) :
+    SonradanKullanilir ag son dugum = true ↔
+      ∃ komut, komut < ag.uretimSayisi ∧ son ≤ komut ∧
+        (ag.birinciAta (ag.baslangicSayisi + komut) = dugum ∨ ag.ikinciAta (ag.baslangicSayisi + komut) = dugum) := by
+  unfold SonradanKullanilir
+  rw [List.any_eq_true]
+  constructor
+  · rintro ⟨komut, uye, sart⟩
+    simp only [Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq] at sart
+    exact ⟨komut, List.mem_range.mp uye, sart.1, sart.2⟩
+  · rintro ⟨komut, kisa, sonSart, ata⟩
+    refine ⟨komut, List.mem_range.mpr kisa, ?_⟩
+    simp only [Bool.and_eq_true, Bool.or_eq_true, decide_eq_true_eq]
+    exact ⟨sonSart, ata⟩
+
+theorem yuklu_dugum_iff (ag : UretimAginiTarifi) (dogum son dugum : Nat) :
+    dugum ∈ YukluDugumler ag dogum son ↔ dugum < dogum ∧ SonradanKullanilir ag son dugum = true := by
+  unfold YukluDugumler
+  rw [List.mem_filter, List.mem_range]
+
+theorem sonradan_kullanilir_erken (ag : UretimAginiTarifi) (erken geç dugum : Nat) (sira : erken ≤ geç)
+    (kullanilir : SonradanKullanilir ag geç dugum = true) : SonradanKullanilir ag erken dugum = true := by
+  obtain ⟨komut, kisa, sonSart, ata⟩ := (sonradan_kullanilir_iff ag geç dugum).mp kullanilir
+  exact (sonradan_kullanilir_iff ag erken dugum).mpr ⟨komut, kisa, Nat.le_trans sira sonSart, ata⟩
+
+theorem program_calistir_ekle (sinir : Nat) (komut : Komut) :
+    ∀ (komutlar : List Komut) (durum : Durum) (sonuclar : List Nat),
+      programCalistir sinir (komutlar ++ [komut]) durum sonuclar =
+        match programCalistir sinir komutlar durum sonuclar with
+        | some (yeni, birikmis) => programCalistir sinir [komut] yeni birikmis
+        | none => none := by
+  intro komutlar
+  induction komutlar with
+  | nil => intro d s; simp [programCalistir]
+  | cons bas kalan ilerle =>
+      intro d s
+      simp only [List.cons_append, programCalistir]
+      cases h : komutUygula sinir d bas with
+      | none => simp
+      | some par =>
+          obtain ⟨yeni, sonuc⟩ := par
+          simp only []
+          exact ilerle yeni (s ++ [sonuc])
+
+theorem bos_oda_bulunur (yuklu : List Oda) (sigar : yuklu.length < 48) : ∃ oda : Oda, oda ∉ yuklu := by
+  refine Classical.byContradiction (fun yok => ?_)
+  have hepsi : List.finRange 48 ⊆ yuklu := by
+    intro oda _
+    exact Classical.byContradiction (fun degil => yok ⟨oda, degil⟩)
+  have := List.Nodup.length_le_of_subset (List.nodup_finRange 48) hepsi
+  rw [List.length_finRange] at this
+  omega
+
+def OdaYerlesimi (ag : UretimAginiTarifi) (deger : Nat → Nat) (durum : Durum) (yer : Nat → Oda)
+    (dogum son : Nat) : Prop :=
+  (∀ dugum, dugum ∈ YukluDugumler ag dogum son → durum (yer dugum) = some (deger dugum)) ∧
+  (∀ dugum diger, dugum ∈ YukluDugumler ag dogum son → diger ∈ YukluDugumler ag dogum son →
+    yer dugum = yer diger → dugum = diger)
+
+theorem genel_oda_tertibi (vazife : Vazife) (ag : UretimAginiTarifi) (deger : Nat → Nat)
+    (gecerli : AgGecerli vazife.sinir ag deger) (ilk : BaslangicDegerleri ag deger vazife.baslangic)
+    (genislik : GenislikSarti ag) :
+    ∀ adim, adim ≤ ag.uretimSayisi → ∃ (komutlar : List Komut) (durum : Durum) (yer : Nat → Oda),
+      komutlar.length = adim ∧
+      programCalistir vazife.sinir komutlar (durumBaslangic vazife) [] =
+        some (durum, (List.range adim).map (fun komut => deger (ag.baslangicSayisi + komut))) ∧
+      OdaYerlesimi ag deger durum yer (ag.baslangicSayisi + adim) adim := by
+  intro adim
+  induction adim with
+  | zero =>
+      intro _
+      refine ⟨[], durumBaslangic vazife, fun dugum => if oda : dugum < 48 then ⟨dugum, oda⟩ else ⟨0, by decide⟩,
+        rfl, by simp [programCalistir], ?_, ?_⟩
+      · intro dugum uye
+        obtain ⟨kucuk, _⟩ := (yuklu_dugum_iff _ _ _ _).mp uye
+        have kucukBaslangic : dugum < vazife.baslangic.length := by
+          have := ilk.1; omega
+        have kucuk48 : dugum < 48 := by
+          have := genislik.1; have := ilk.1; omega
+        simp only [kucuk48, dif_pos]
+        unfold durumBaslangic
+        rw [ilk.2 dugum kucukBaslangic, List.getElem?_eq_getElem kucukBaslangic]
+        simp [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem kucukBaslangic]
+      · intro dugum diger uyeBir uyeIki esit
+        obtain ⟨kucukBir, _⟩ := (yuklu_dugum_iff _ _ _ _).mp uyeBir
+        obtain ⟨kucukIki, _⟩ := (yuklu_dugum_iff _ _ _ _).mp uyeIki
+        have s48 := genislik.1
+        have bir48 : dugum < 48 := by omega
+        have iki48 : diger < 48 := by omega
+        simp only [bir48, iki48, dif_pos] at esit
+        exact congrArg Fin.val esit
+  | succ adim ilerle =>
+      intro kisa
+      obtain ⟨komutlar, durum, yer, uzunluk, kosu, yerlesim⟩ := ilerle (by omega)
+      have yeni := adim
+      -- yeni düğüm numarası
+      have dugumKisa : ag.baslangicSayisi + adim < ag.dugumSayisi := by
+        unfold UretimAginiTarifi.dugumSayisi; omega
+      have uretimde : ag.baslangicSayisi ≤ ag.baslangicSayisi + adim := Nat.le_add_right _ _
+      obtain ⟨birinciKucuk, ikinciKucuk, kaideUc⟩ := gecerli _ uretimde dugumKisa
+      have islemEsit := (islemSonucu_kaide_uc vazife.sinir (ag.islem (ag.baslangicSayisi + adim))
+        (deger (ag.birinciAta (ag.baslangicSayisi + adim))) (deger (ag.ikinciAta (ag.baslangicSayisi + adim)))
+        (deger (ag.baslangicSayisi + adim))).mpr kaideUc
+      have birinciYuklu : ag.birinciAta (ag.baslangicSayisi + adim) ∈ YukluDugumler ag (ag.baslangicSayisi + adim) adim :=
+        (yuklu_dugum_iff _ _ _ _).mpr ⟨birinciKucuk, (sonradan_kullanilir_iff _ _ _).mpr
+          ⟨adim, by omega, Nat.le_refl _, Or.inl rfl⟩⟩
+      have ikinciYuklu : ag.ikinciAta (ag.baslangicSayisi + adim) ∈ YukluDugumler ag (ag.baslangicSayisi + adim) adim :=
+        (yuklu_dugum_iff _ _ _ _).mpr ⟨ikinciKucuk, (sonradan_kullanilir_iff _ _ _).mpr
+          ⟨adim, by omega, Nat.le_refl _, Or.inr rfl⟩⟩
+      obtain ⟨bos, bosDegil⟩ := bos_oda_bulunur
+        ((YukluDugumler ag (ag.baslangicSayisi + adim) (adim + 1)).map yer)
+        (by rw [List.length_map]; exact genislik.2 adim (by omega))
+      let komut : Komut := ⟨ag.islem (ag.baslangicSayisi + adim), yer (ag.birinciAta (ag.baslangicSayisi + adim)), yer (ag.ikinciAta (ag.baslangicSayisi + adim)), bos⟩
+      have uygula : komutUygula vazife.sinir durum komut =
+          some (durumYaz durum bos (deger (ag.baslangicSayisi + adim)), deger (ag.baslangicSayisi + adim)) := by
+        unfold komutUygula
+        simp only [komut]
+        rw [yerlesim.1 _ birinciYuklu, yerlesim.1 _ ikinciYuklu]
+        simp only []
+        rw [islemEsit]
+      refine ⟨komutlar ++ [komut], durumYaz durum bos (deger (ag.baslangicSayisi + adim)),
+        fun dugum => if dugum = ag.baslangicSayisi + adim then bos else yer dugum, ?_, ?_, ?_, ?_⟩
+      · simp [uzunluk]
+      · rw [program_calistir_ekle, kosu]
+        simp only [programCalistir, uygula, List.range_succ, List.map_append]
+        simp
+      · intro dugum uye
+        obtain ⟨kucuk, kullanilir⟩ := (yuklu_dugum_iff _ _ _ _).mp uye
+        by_cases yeniMi : dugum = ag.baslangicSayisi + adim
+        · subst yeniMi
+          simp [durumYaz]
+        · have eskiKucuk : dugum < ag.baslangicSayisi + adim := by omega
+          have eskiYuklu : dugum ∈ YukluDugumler ag (ag.baslangicSayisi + adim) (adim + 1) :=
+            (yuklu_dugum_iff _ _ _ _).mpr ⟨eskiKucuk, kullanilir⟩
+          have eskiYukluEvvel : dugum ∈ YukluDugumler ag (ag.baslangicSayisi + adim) adim :=
+            (yuklu_dugum_iff _ _ _ _).mpr ⟨eskiKucuk, sonradan_kullanilir_erken _ _ _ _ (Nat.le_succ _) kullanilir⟩
+          have farkli : yer dugum ≠ bos := fun esit =>
+            bosDegil (List.mem_map.mpr ⟨dugum, eskiYuklu, esit⟩)
+          simp only [yeniMi, if_false]
+          unfold durumYaz
+          rw [if_neg farkli]
+          exact yerlesim.1 dugum eskiYukluEvvel
+      · intro dugum diger uyeBir uyeIki esit
+        obtain ⟨kucukBir, kullanilirBir⟩ := (yuklu_dugum_iff _ _ _ _).mp uyeBir
+        obtain ⟨kucukIki, kullanilirIki⟩ := (yuklu_dugum_iff _ _ _ _).mp uyeIki
+        have farkliOda : ∀ k, k < ag.baslangicSayisi + adim → SonradanKullanilir ag (adim + 1) k = true →
+            yer k ≠ bos := by
+          intro k kKucuk kKullanilir esitOda
+          exact bosDegil (List.mem_map.mpr ⟨k, (yuklu_dugum_iff _ _ _ _).mpr ⟨kKucuk, kKullanilir⟩, esitOda⟩)
+        have evvel : ∀ k, k < ag.baslangicSayisi + adim → SonradanKullanilir ag (adim + 1) k = true →
+            k ∈ YukluDugumler ag (ag.baslangicSayisi + adim) adim := fun k kKucuk kKullanilir =>
+          (yuklu_dugum_iff _ _ _ _).mpr ⟨kKucuk, sonradan_kullanilir_erken _ _ _ _ (Nat.le_succ _) kKullanilir⟩
+        by_cases birYeni : dugum = ag.baslangicSayisi + adim
+        · by_cases ikiYeni : diger = ag.baslangicSayisi + adim
+          · rw [birYeni, ikiYeni]
+          · exfalso
+            have ikiEski : diger < ag.baslangicSayisi + adim := by omega
+            simp only [birYeni, ikiYeni, if_true, if_false] at esit
+            exact farkliOda diger ikiEski kullanilirIki esit.symm
+        · by_cases ikiYeni : diger = ag.baslangicSayisi + adim
+          · exfalso
+            have birEski : dugum < ag.baslangicSayisi + adim := by omega
+            simp only [birYeni, ikiYeni, if_true, if_false] at esit
+            exact farkliOda dugum birEski kullanilirBir esit
+          · have birEski : dugum < ag.baslangicSayisi + adim := by omega
+            have ikiEski : diger < ag.baslangicSayisi + adim := by omega
+            simp only [birYeni, ikiYeni, if_false] at esit
+            exact yerlesim.2 dugum diger (evvel dugum birEski kullanilirBir) (evvel diger ikiEski kullanilirIki) esit
+
+theorem oda_eleme_genel_yeter (vazife : Vazife) (ag : UretimAginiTarifi) (deger : Nat → Nat)
+    (vazifeTamam : vazifeGecerli vazife = true)
+    (gecerli : AgGecerli vazife.sinir ag deger) (ilk : BaslangicDegerleri ag deger vazife.baslangic)
+    (kapsam : HedefKapsar ag deger vazife.hedef) (genislik : GenislikSarti ag)
+    (sinirli : ag.uretimSayisi ≤ 4096) :
+    ∃ komutlar, komutlar.length = ag.uretimSayisi ∧ gecerliCozum vazife komutlar = true := by
+  obtain ⟨komutlar, durum, yer, uzunluk, kosu, _⟩ := genel_oda_tertibi vazife ag deger gecerli ilk genislik
+    ag.uretimSayisi (Nat.le_refl _)
+  refine ⟨komutlar, uzunluk, kosudan_gecerli vazife komutlar durum _ vazifeTamam (by omega) kosu ?_⟩
+  intro istenen uye
+  obtain ⟨dugum, kisa, esit⟩ := kapsam istenen uye
+  by_cases temel : dugum < ag.baslangicSayisi
+  · left
+    have kucuk : dugum < vazife.baslangic.length := by have := ilk.1; omega
+    have := ilk.2 dugum kucuk
+    rw [esit] at this
+    rw [this]
+    simp [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem kucuk]
+  · right
+    apply List.mem_map.mpr
+    refine ⟨dugum - ag.baslangicSayisi, List.mem_range.mpr ?_, ?_⟩
+    · unfold UretimAginiTarifi.dugumSayisi at kisa; omega
+    · have : ag.baslangicSayisi + (dugum - ag.baslangicSayisi) = dugum := by omega
+      rw [this]; exact esit
+
+theorem genislik_ilk_adet_ve_sure (ag : UretimAginiTarifi) (sigar : ag.baslangicSayisi + ag.uretimSayisi ≤ 48) :
+    GenislikSarti ag := by
+  refine ⟨by omega, ?_⟩
+  intro komut kisa
+  have tavan : (YukluDugumler ag (ag.baslangicSayisi + komut) (komut + 1)).length ≤ ag.baslangicSayisi + komut := by
+    unfold YukluDugumler
+    have := List.length_filter_le (fun dugum => SonradanKullanilir ag (komut + 1) dugum) (List.range (ag.baslangicSayisi + komut))
+    rw [List.length_range] at this
+    exact this
+  omega
+
 end HesapUzayi
