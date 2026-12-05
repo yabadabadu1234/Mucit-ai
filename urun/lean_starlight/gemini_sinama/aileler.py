@@ -66,6 +66,42 @@ def kur(sinir, bas, hed, T, aileler, tamsayi=False):
                     for t in range(1,z+1): k[ai(r,t)]=1
                 k[mi(g,z-1)]=-1
                 ekle(k,-np.inf,0)
+    if 5 in aileler:
+        for g in set(hed)-set(bas):
+            for t in range(1,T+1):
+                k={ai(r,t):1 for r in range(nR)}
+                k[mi(g,t-1)]=1
+                ekle(k,1,np.inf)
+    if 6 in aileler:
+        cift={}
+        for i,(op,a,b,sn) in enumerate(R):
+            if a!=b and a not in bas and b not in bas:
+                cift.setdefault((min(a,b),max(a,b)),[]).append(i)
+        for (p,q),liste in cift.items():
+            for r in liste: ekle({ai(r,2):1},0,0) if T>=2 else None
+            for t in range(3,T+1):
+                for z in range(1,t):
+                    k={}
+                    for r in liste: k[ai(r,t)]=k.get(ai(r,t),0)+1
+                    for m in (p,q):
+                        k[mi(m,t-1)]=k.get(mi(m,t-1),0)-1
+                        k[mi(m,z)]=k.get(mi(m,z),0)+1
+                        k[mi(m,z-1)]=k.get(mi(m,z-1),0)-1
+                    ekle(k,-np.inf,0)
+    if 7 in aileler:
+        from math import gcd
+        from functools import reduce
+        ob=reduce(gcd,bas)
+        asallar=[p for p in range(2,ob+1) if ob%p==0 and all(p%d for d in range(2,p))]
+        for p in asallar:
+            for m in range(1,sinir+1):
+                if m%p==0: continue
+                for z in range(1,T+1):
+                    k={mi(m,z):1}
+                    for i,(op,a,b,sn) in enumerate(R):
+                        if op=='/' and a%p==0 and b%p==0 and sn%p!=0:
+                            for t in range(1,z+1): k[ai(i,t)]=k.get(ai(i,t),0)-1
+                    ekle(k,-np.inf,0)
     A=lil_matrix((len(S),n))
     for i,k in enumerate(S):
         for j,v in k.items(): A[i,j]=v

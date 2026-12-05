@@ -13,3 +13,6 @@ Sınama: kümülatif eşitsizlik eklenmiş doğrusal gevşetme değerleri Gemini
 
 ## Tur 5
 Gemini dört aile verdi (değer tavanı, sola sıkıştırma ve zorunlu doygunluk, eşik aşım kesimleri, her adımda kümülatif katalitik sınır). Tezgâhta ölçüm: {1}->{29,15} T=6 ve T=8, {1}->{37} T=7, {1}->{37,31} T=8 boşluğu sıfır; {2,3}->{56} T=4 ve T=6 değer 3,5 (gerçek 4). Rastgele 120 örnekte (sinir 30-40) 58 tanesinde boşluk kaldı. Kayıt: GEMINI_TUR_05.txt, gemini_sinama/aileler.py.
+
+## Tur 6
+Gemini Aile 5 (eksik hedef zorunlu aktivite), Aile 6 (çift-doğum çatışma kesimi), Aile 7 (ortak bölen kırılım kesimi) verdi. Tezgâhta: {2,3}->{56}, {4}->{33}, {3}->{26}, {1,3}->{11,14}, {2,4}->{15} boşluk sıfır; rastgele 120 örnekte boşluklu örnek 58'den 43'e indi. Kalan: {4}->{11} (3,6667/4), {2,1}->{13} (3,0/4). Kayıt: GEMINI_TUR_06.txt.
