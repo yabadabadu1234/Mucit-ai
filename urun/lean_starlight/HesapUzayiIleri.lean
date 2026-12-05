@@ -3328,4 +3328,140 @@ theorem olcek_bolmesi_kalansizdir (sinir olcekli olcek hedef : Nat) (olcekSart :
   exact ⟨alt, ust, by rw [esit, Nat.mul_comm], pozitif⟩
 
 
+
+def aralikPolinomu (sinir : Nat) (sayi : Int) : Int :=
+  carpimListesi ((List.range sinir).map (fun (sira : Nat) => sayi - ((sira : Int) + 1)))
+
+theorem aralik_polinomu_sifir_iff (sinir : Nat) (sayi : Int) :
+    aralikPolinomu sinir sayi = 0 ↔ 1 ≤ sayi ∧ sayi ≤ sinir := by
+  unfold aralikPolinomu
+  constructor
+  · intro sifir
+    have uye := carpim_listesi_sifir_ters _ sifir
+    obtain ⟨sira, kucuk, esit⟩ := List.mem_map.mp uye
+    have kisa := List.mem_range.mp kucuk
+    omega
+  · rintro ⟨alt, ust⟩
+    apply carpim_listesi_sifir
+    apply List.mem_map.mpr
+    refine ⟨(sayi - 1).toNat, List.mem_range.mpr (by omega), by omega⟩
+
+def CebirselSistem (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri) : Prop :=
+  (∀ oda : Oda,
+    (oda.val < vazife.baslangic.length →
+      d.deger 0 oda = ((vazife.baslangic.getD oda.val 0 : Nat) : Int) ∧ d.dolu 0 oda = 1) ∧
+    (vazife.baslangic.length ≤ oda.val → d.deger 0 oda = 0 ∧ d.dolu 0 oda = 0)) ∧
+  (∀ zaman, zaman ≤ sure → ∀ oda, IkiliAnahtar (d.dolu zaman oda)) ∧
+  (∀ zaman, 1 ≤ zaman → zaman ≤ sure →
+    (∀ oda, IkiliAnahtar (d.oku1 zaman oda) ∧ IkiliAnahtar (d.oku2 zaman oda) ∧ IkiliAnahtar (d.yaz zaman oda)) ∧
+    IkiliAnahtar (d.topla zaman) ∧ IkiliAnahtar (d.cikar zaman) ∧ IkiliAnahtar (d.carp zaman) ∧
+    IkiliAnahtar (d.bol zaman) ∧
+    OdaToplami (d.oku1 zaman) = 1 ∧ OdaToplami (d.oku2 zaman) = 1 ∧ OdaToplami (d.yaz zaman) = 1 ∧
+    (∀ oda, d.oku1 zaman oda * (1 - d.dolu (zaman - 1) oda) = 0) ∧
+    (∀ oda, d.oku2 zaman oda * (1 - d.dolu (zaman - 1) oda) = 0) ∧
+    d.birinci zaman = OdaToplami (fun oda => d.oku1 zaman oda * d.deger (zaman - 1) oda) ∧
+    d.ikinci zaman = OdaToplami (fun oda => d.oku2 zaman oda * d.deger (zaman - 1) oda) ∧
+    d.topla zaman + d.cikar zaman + d.carp zaman + d.bol zaman = 1 ∧
+    d.topla zaman * (d.sonuc zaman - d.birinci zaman - d.ikinci zaman) +
+      d.cikar zaman * (d.sonuc zaman + d.ikinci zaman - d.birinci zaman) +
+      d.carp zaman * (d.sonuc zaman - d.birinci zaman * d.ikinci zaman) +
+      d.bol zaman * (d.sonuc zaman * d.ikinci zaman - d.birinci zaman) = 0 ∧
+    aralikPolinomu vazife.sinir (d.sonuc zaman) = 0 ∧
+    (∀ oda, d.deger zaman oda = (1 - d.yaz zaman oda) * d.deger (zaman - 1) oda + d.yaz zaman oda * d.sonuc zaman ∧
+      d.dolu zaman oda = d.dolu (zaman - 1) oda + d.yaz zaman oda * (1 - d.dolu (zaman - 1) oda))) ∧
+  (∀ istenen, istenen ∈ vazife.hedef → istenen ∉ vazife.baslangic →
+    carpimListesi ((List.range sure).map (fun sira => d.sonuc (sira + 1) - (istenen : Int))) = 0)
+
+theorem cebirsel_sistem_denklik (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri) :
+    CebirselSistem vazife sure d ↔ DenklemSistemi vazife sure d := by
+  unfold CebirselSistem DenklemSistemi
+  simp only [aralik_polinomu_sifir_iff, and_assoc]
+
+
+theorem liste_toplami_fark (liste : List Oda) (birinci ikinci : Oda → Int) :
+    (liste.map (fun oda => birinci oda - ikinci oda)).sum = (liste.map birinci).sum - (liste.map ikinci).sum := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [ilerle]
+      omega
+
+theorem liste_toplami_kat (liste : List Oda) (kat : Int) (fonksiyon : Oda → Int) :
+    (liste.map (fun oda => kat * fonksiyon oda)).sum = kat * (liste.map fonksiyon).sum := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [ilerle, Int.mul_add]
+
+theorem oda_toplami_fark (birinci ikinci : Oda → Int) :
+    OdaToplami (fun oda => birinci oda - ikinci oda) = OdaToplami birinci - OdaToplami ikinci :=
+  liste_toplami_fark _ _ _
+
+theorem oda_toplami_kat (kat : Int) (fonksiyon : Oda → Int) :
+    OdaToplami (fun oda => kat * fonksiyon oda) = kat * OdaToplami fonksiyon :=
+  liste_toplami_kat _ _ _
+
+def izdusumMatrisi (yaz : Oda → Int) (satir sutun : Oda) : Int :=
+  (if sutun = satir then 1 else 0) - yaz satir * yaz sutun
+
+theorem izdusum_etkisi (yaz : Oda → Int) (ikili : ∀ oda, yaz oda = 0 ∨ yaz oda = 1)
+    (toplam : OdaToplami yaz = 1) (kisi : Oda → Int) (satir : Oda) :
+    OdaToplami (fun sutun => izdusumMatrisi yaz satir sutun * kisi sutun) =
+      kisi satir - yaz satir * kisi (seciliOda yaz) := by
+  have gosterge := anahtar_gosterge yaz ikili toplam
+  have ayrim : (fun sutun => izdusumMatrisi yaz satir sutun * kisi sutun) =
+      (fun sutun => (if sutun = satir then kisi sutun else 0) -
+        yaz satir * (if sutun = seciliOda yaz then kisi sutun else 0)) := by
+    funext sutun
+    unfold izdusumMatrisi
+    rw [gosterge sutun, gosterge satir]
+    by_cases a : sutun = satir <;> by_cases b : sutun = seciliOda yaz <;> by_cases c : satir = seciliOda yaz <;>
+      simp_all [Int.sub_mul]
+  rw [ayrim, oda_toplami_fark, oda_toplami_kat, oda_toplami_gosterge, oda_toplami_gosterge]
+
+theorem adim_afin_donusumdur (yaz deger : Oda → Int) (sonuc : Int)
+    (ikili : ∀ oda, yaz oda = 0 ∨ yaz oda = 1) (toplam : OdaToplami yaz = 1) (oda : Oda) :
+    (1 - yaz oda) * deger oda + yaz oda * sonuc =
+      OdaToplami (fun sutun => izdusumMatrisi yaz oda sutun * deger sutun) + yaz oda * sonuc := by
+  rw [izdusum_etkisi yaz ikili toplam deger oda]
+  have gosterge := anahtar_gosterge yaz ikili toplam oda
+  by_cases e : oda = seciliOda yaz
+  · rw [if_pos e] at gosterge
+    rw [gosterge, ← e]
+    omega
+  · rw [if_neg e] at gosterge
+    rw [gosterge]
+    omega
+
+theorem izdusum_idempotandir (yaz : Oda → Int) (ikili : ∀ oda, yaz oda = 0 ∨ yaz oda = 1)
+    (toplam : OdaToplami yaz = 1) (satir sutun : Oda) :
+    OdaToplami (fun ara => izdusumMatrisi yaz satir ara * izdusumMatrisi yaz ara sutun) =
+      izdusumMatrisi yaz satir sutun := by
+  rw [izdusum_etkisi yaz ikili toplam (fun ara => izdusumMatrisi yaz ara sutun) satir]
+  have gosterge := anahtar_gosterge yaz ikili toplam
+  unfold izdusumMatrisi
+  have secili := (secili_oda_ozelligi yaz ikili toplam).1
+  by_cases e : sutun = seciliOda yaz
+  · rw [gosterge sutun, if_pos e]
+    rw [e] at *
+    simp [secili]
+  · rw [gosterge sutun, if_neg e]
+    simp
+
+
+theorem cebirsel_adim_afindir (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (sistem : CebirselSistem vazife sure d) (zaman : Nat) (alt : 1 ≤ zaman) (ust : zaman ≤ sure) (oda : Oda) :
+    d.deger zaman oda =
+      OdaToplami (fun sutun => izdusumMatrisi (d.yaz zaman) oda sutun * d.deger (zaman - 1) sutun) +
+        d.yaz zaman oda * d.sonuc zaman := by
+  obtain ⟨_, _, adim, _⟩ := sistem
+  obtain ⟨anahtarlar, _, _, _, _, _, _, yazToplam, _, _, _, _, _, _, _, guncelleme⟩ := adim zaman alt ust
+  have ikili : ∀ o, d.yaz zaman o = 0 ∨ d.yaz zaman o = 1 :=
+    fun o => (ikili_anahtar_iff _).mp (anahtarlar o).2.2
+  rw [(guncelleme oda).1]
+  exact adim_afin_donusumdur (d.yaz zaman) (d.deger (zaman - 1)) (d.sonuc zaman) ikili yazToplam oda
+
+
 end HesapUzayi
