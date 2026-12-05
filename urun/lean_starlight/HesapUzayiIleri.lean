@@ -2485,4 +2485,93 @@ theorem denklem_adimi (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
     rw [if_neg e, dgs, dls]
     exact uyum oda
 
+theorem baslangic_pozitif (vazife : Vazife) (vazifeTamam : vazifeGecerli vazife = true)
+    (sira : Nat) (kisa : sira < vazife.baslangic.length) : 1 ≤ vazife.baslangic[sira] := by
+  unfold vazifeGecerli at vazifeTamam
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at vazifeTamam
+  have hepsi := vazifeTamam.1.1.2
+  have uye : vazife.baslangic[sira] ∈ vazife.baslangic := List.getElem_mem kisa
+  have evrende := List.all_eq_true.mp hepsi _ uye
+  unfold evrendeMi at evrende
+  simp only [decide_eq_true_eq] at evrende
+  exact evrende.1
+
+theorem denklem_programi_kosusu (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (vazifeTamam : vazifeGecerli vazife = true) (sistem : DenklemSistemi vazife sure d) :
+    ∀ adim, adim ≤ sure → ∃ durum,
+      programCalistir vazife.sinir ((denklemProgrami d sure).take adim) (durumBaslangic vazife) [] =
+        some (durum, (List.range adim).map (fun sira => (d.sonuc (sira + 1)).toNat)) ∧
+      DenklemUyumu d adim durum := by
+  intro adim
+  induction adim with
+  | zero =>
+      intro _
+      refine ⟨durumBaslangic vazife, by simp [programCalistir], ?_⟩
+      intro oda
+      obtain ⟨baslangicSart, _⟩ := sistem
+      obtain ⟨kucukSart, buyukSart⟩ := baslangicSart oda
+      by_cases kucuk : oda.val < vazife.baslangic.length
+      · obtain ⟨degerEsit, doluEsit⟩ := kucukSart kucuk
+        left
+        have pozitif := baslangic_pozitif vazife vazifeTamam oda.val kucuk
+        have getD : vazife.baslangic.getD oda.val 0 = vazife.baslangic[oda.val] := by
+          simp [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem kucuk]
+        rw [getD] at degerEsit
+        refine ⟨doluEsit, by omega, ?_⟩
+        rw [degerEsit]
+        unfold durumBaslangic
+        rw [List.getElem?_eq_getElem kucuk]
+        simp
+      · obtain ⟨degerEsit, doluEsit⟩ := buyukSart (by omega)
+        right
+        refine ⟨doluEsit, degerEsit, ?_⟩
+        unfold durumBaslangic
+        exact List.getElem?_eq_none (by omega)
+  | succ adim ilerle =>
+      intro kisa
+      obtain ⟨durum, kosu, uyum⟩ := ilerle (by omega)
+      obtain ⟨uygula, yeniUyum⟩ := denklem_adimi vazife sure d sistem adim (by omega) durum uyum
+      have takeEsit : (denklemProgrami d sure).take (adim + 1) =
+          (denklemProgrami d sure).take adim ++ [denklemKomutu d (adim + 1)] := by
+        rw [List.take_add_one]
+        have : (denklemProgrami d sure)[adim]? = some (denklemKomutu d (adim + 1)) := by
+          unfold denklemProgrami
+          simp [List.getElem?_map, List.getElem?_range, show adim < sure by omega]
+        rw [this]; rfl
+      refine ⟨_, ?_, yeniUyum⟩
+      rw [takeEsit, program_calistir_birles, kosu]
+      simp only [programCalistir, uygula]
+      rw [List.range_succ, List.map_append]
+      simp
+
+theorem program_denklem_cozumunden (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (vazifeTamam : vazifeGecerli vazife = true) (sinirli : sure ≤ 4096)
+    (sistem : DenklemSistemi vazife sure d) :
+    ∃ komutlar, komutlar.length = sure ∧ gecerliCozum vazife komutlar = true := by
+  have uzunluk : (denklemProgrami d sure).length = sure := by simp [denklemProgrami]
+  obtain ⟨durum, kosu, _⟩ := denklem_programi_kosusu vazife sure d vazifeTamam sistem sure (Nat.le_refl _)
+  rw [List.take_of_length_le (by omega)] at kosu
+  refine ⟨denklemProgrami d sure, uzunluk, kosudan_gecerli vazife _ durum _ vazifeTamam (by omega) kosu ?_⟩
+  intro istenen uye
+  by_cases ilkte : istenen ∈ vazife.baslangic
+  · exact Or.inl ilkte
+  · right
+    have sifir := sistem.2.2.2 istenen uye ilkte
+    have uyeSifir := carpim_listesi_sifir_ters _ sifir
+    obtain ⟨sira, siraUye, esit⟩ := List.mem_map.mp uyeSifir
+    apply List.mem_map.mpr
+    exact ⟨sira, siraUye, by omega⟩
+
+theorem denklem_ve_program_denkligi (vazife : Vazife) (sure : Nat)
+    (vazifeTamam : vazifeGecerli vazife = true) (sinirli : sure ≤ 4096) :
+    (∃ komutlar, komutlar.length = sure ∧ gecerliCozum vazife komutlar = true) ↔
+      ∃ degiskenler, DenklemSistemi vazife sure degiskenler := by
+  constructor
+  · rintro ⟨komutlar, uzunluk, gecerli⟩
+    obtain ⟨degiskenler, sistem⟩ := denklem_cozumu_programdan vazife komutlar gecerli
+    rw [uzunluk] at sistem
+    exact ⟨degiskenler, sistem⟩
+  · rintro ⟨degiskenler, sistem⟩
+    exact program_denklem_cozumunden vazife sure degiskenler vazifeTamam sinirli sistem
+
 end HesapUzayi
