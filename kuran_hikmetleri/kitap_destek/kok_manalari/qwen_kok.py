@@ -163,6 +163,9 @@ def yaz(kok, c, roller):
     t['bloklar'] = [b for b in t['bloklar'] if b.get('rol') not in ('girmeyen', 'uzlasma')]
     if c.get('girmeyen'): t['bloklar'].append(dict(sual='Bu sahneye girmeyen manalar hangileridir?', cevap=c['girmeyen'], kaynak='', rol='girmeyen'))
     if c.get('uzlasma'): t['bloklar'].append(dict(sual='İbn Fâris, Cebel ve Zemahşerî bu kökte nerede birleşir, nerede ayrılır?', cevap=c['uzlasma'], kaynak='', rol='uzlasma'))
+    VARSAYILAN = {'zemahseri': 'Zemahşerî (çeviri)', 'yelpaze': 'EtymArab', 'asillik': 'Vikisözlük; EtymArab', 'sahne': 'Mekâyîs; Cebel', 'dallanma': 'Mekâyîs; Cebel', 'asil_hukum': 'Cebel; Mekâyîs'}
+    for b in t['bloklar']:
+        if b.get('rol') in VARSAYILAN and not (b.get('kaynak') or '').strip(): b['kaynak'] = VARSAYILAN[b['rol']]
     E.etiketle(t)
     json.dump(t, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return D.denetle(kok)
