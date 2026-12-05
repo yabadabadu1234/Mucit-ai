@@ -1104,4 +1104,215 @@ theorem katman_ici_dogrusallik (sinir : Nat) (ag : UretimAginiTarifi) (deger kat
             · rw [satir_agirligi_ekle, satir_agirligi_eksi, derinlikEsit, ikiKati]
               omega
 
+theorem carpma_bolme_cebirsel (sinir : Nat) (ag : UretimAginiTarifi) (deger : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (dugum : Nat) (uretimde : ag.baslangicSayisi ≤ dugum)
+    (kisa : dugum < ag.dugumSayisi) :
+    (ag.islem dugum = Islem.carp → deger dugum = deger (ag.birinciAta dugum) * deger (ag.ikinciAta dugum)) ∧
+    (ag.islem dugum = Islem.bol → deger dugum * deger (ag.ikinciAta dugum) = deger (ag.birinciAta dugum)) := by
+  obtain ⟨_, _, kaideUc⟩ := gecerli dugum uretimde kisa
+  constructor
+  · intro carp
+    rw [carp] at kaideUc
+    exact kaideUc.2.2.1
+  · intro bol
+    rw [bol] at kaideUc
+    exact kaideUc.2.2.1
+
+def KokSayisi (ag : UretimAginiTarifi) (katman : Nat → Nat) (kat : Nat) : Nat :=
+  ((List.range ag.uretimSayisi).filter (fun sira =>
+    decide (katman (ag.baslangicSayisi + sira) = kat) && sicramaMi (ag.islem (ag.baslangicSayisi + sira)))).length
+
+def DogrusalSayisi (ag : UretimAginiTarifi) (katman : Nat → Nat) (kat : Nat) : Nat :=
+  ((List.range ag.uretimSayisi).filter (fun sira =>
+    decide (katman (ag.baslangicSayisi + sira) = kat) && !sicramaMi (ag.islem (ag.baslangicSayisi + sira)))).length
+
+theorem filtre_uzunlugu_toplami (liste : List Nat) (ilk son : Nat → Bool) :
+    (liste.filter (fun x => ilk x && son x)).length + (liste.filter (fun x => ilk x && !son x)).length
+      = (liste.filter ilk).length := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.filter_cons]
+      cases h1 : ilk bas <;> cases h2 : son bas <;> simp [h1, h2] <;> omega
+
+theorem kok_ve_dogrusal_katman_toplami (ag : UretimAginiTarifi) (katman : Nat → Nat) (kat : Nat) :
+    KokSayisi ag katman kat + DogrusalSayisi ag katman kat
+      = ((List.range ag.uretimSayisi).filter (fun sira => decide (katman (ag.baslangicSayisi + sira) = kat))).length :=
+  filtre_uzunlugu_toplami _ _ _
+
+theorem sifir_toplami (liste : List Nat) (f : Nat → Nat) (hepsi : ∀ x, x ∈ liste → f x = 0) :
+    (liste.map f).sum = 0 := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [hepsi bas (List.mem_cons_self ..), ilerle (fun x uye => hepsi x (List.mem_cons_of_mem _ uye))]
+
+theorem toplam_ekle (liste : List Nat) (f g : Nat → Nat) :
+    (liste.map (fun x => f x + g x)).sum = (liste.map f).sum + (liste.map g).sum := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [ilerle]
+      omega
+
+theorem filtre_katman_toplami (liste : List Nat) (katman : Nat → Nat) (tavan : Nat)
+    (sinirli : ∀ x, x ∈ liste → katman x ≤ tavan) :
+    ((List.range (tavan + 1)).map (fun kat => (liste.filter (fun x => decide (katman x = kat))).length)).sum
+      = liste.length := by
+  induction liste with
+  | nil =>
+      apply sifir_toplami
+      intro kat _
+      simp
+  | cons bas kalan ilerle =>
+      have kalanSinirli : ∀ x, x ∈ kalan → katman x ≤ tavan := fun x uye => sinirli x (List.mem_cons_of_mem _ uye)
+      have ilerleSonuc := ilerle kalanSinirli
+      have basSinirli := sinirli bas (List.mem_cons_self ..)
+      have bolme : ∀ kat, (List.filter (fun x => decide (katman x = kat)) (bas :: kalan)).length
+          = (if katman bas = kat then 1 else 0) + (kalan.filter (fun x => decide (katman x = kat))).length := by
+        intro kat
+        simp only [List.filter_cons]
+        by_cases e : katman bas = kat
+        · simp [e]; omega
+        · simp [e]
+      simp only [bolme]
+      rw [toplam_ekle]
+      rw [ilerleSonuc]
+      have bir : ((List.range (tavan + 1)).map (fun kat => if katman bas = kat then 1 else 0)).sum = 1 := by
+        clear ilerle ilerleSonuc bolme sinirli kalanSinirli
+        generalize katman bas = a at basSinirli ⊢
+        induction tavan with
+        | zero => simp at basSinirli; subst basSinirli; simp
+        | succ n tumevarim =>
+            rw [List.range_succ, List.map_append, List.sum_append]
+            rcases Nat.lt_or_ge a (n + 1) with kucuk | buyuk
+            · have := tumevarim (by omega)
+              simp [this]
+              omega
+            · have esit : a = n + 1 := by omega
+              subst esit
+              have sifir : ((List.range (n + 1)).map (fun kat => if n + 1 = kat then 1 else 0)).sum = 0 := by
+                apply sifir_toplami
+                intro kat katUye
+                have : kat < n + 1 := List.mem_range.mp katUye
+                simp; omega
+              rw [sifir]; simp
+      rw [bir]
+      simp
+      omega
+
+theorem uretim_sayisi_katman_toplami (ag : UretimAginiTarifi) (katman : Nat → Nat) (tavan : Nat)
+    (sinirli : ∀ sira, sira < ag.uretimSayisi → katman (ag.baslangicSayisi + sira) ≤ tavan) :
+    ((List.range (tavan + 1)).map (fun kat => KokSayisi ag katman kat + DogrusalSayisi ag katman kat)).sum
+      = ag.uretimSayisi := by
+  have esit : (List.range (tavan + 1)).map (fun kat => KokSayisi ag katman kat + DogrusalSayisi ag katman kat)
+      = (List.range (tavan + 1)).map (fun kat => (((List.range ag.uretimSayisi).filter
+          (fun sira => decide (katman (ag.baslangicSayisi + sira) = kat))).length)) :=
+    List.map_congr_left (fun kat _ => kok_ve_dogrusal_katman_toplami ag katman kat)
+  rw [esit]
+  have := filtre_katman_toplami (List.range ag.uretimSayisi) (fun sira => katman (ag.baslangicSayisi + sira)) tavan
+    (fun x uye => sinirli x (List.mem_range.mp uye))
+  rw [this]
+  simp
+
+theorem satir_degeri_bolunur (deger : Nat → Int) (bolen : Int) (satir : List Terim)
+    (hepsi : ∀ terim, terim ∈ satir → bolen ∣ deger terim.1) : bolen ∣ satirDegeri deger satir := by
+  induction satir with
+  | nil => exact ⟨0, by simp [satirDegeri]⟩
+  | cons bas kalan ilerle =>
+      unfold satirDegeri at ilerle ⊢
+      simp only [List.map_cons, List.sum_cons]
+      have birinci : bolen ∣ bas.2 * deger bas.1 := by
+        obtain ⟨k, hk⟩ := hepsi bas (List.mem_cons_self ..)
+        exact ⟨bas.2 * k, by rw [hk, Int.mul_left_comm]⟩
+      have ikinci := ilerle (fun terim uye => hepsi terim (List.mem_cons_of_mem _ uye))
+      exact Int.dvd_add birinci ikinci
+
+theorem uretec_katman_buyur (ag : UretimAginiTarifi) (katman : Nat → Nat) (kucuk buyuk dugum : Nat)
+    (kisa : kucuk ≤ buyuk) (uretec : UretecMi ag katman kucuk dugum) : UretecMi ag katman buyuk dugum :=
+  ⟨uretec.1, Nat.le_trans uretec.2.1 kisa, uretec.2.2⟩
+
+theorem ortak_bolen_katmani_boler (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinlik : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (katmanKaidesi : KatmanKaidesi ag katman)
+    (derinlikKaidesi : DogrusalDerinlikKaidesi ag derinlik) (bolen kat : Nat)
+    (ureteclerBolunur : ∀ uretec, UretecMi ag katman kat uretec → bolen ∣ deger uretec)
+    (dugum : Nat) (kisa : dugum < ag.dugumSayisi) (katmanda : katman dugum ≤ kat) :
+    bolen ∣ deger dugum := by
+  obtain ⟨satir, uretec, esit, _⟩ := katman_ici_dogrusallik sinir ag deger katman derinlik gecerli katmanKaidesi derinlikKaidesi dugum kisa
+  have tamsayi : (bolen : Int) ∣ (deger dugum : Int) := by
+    rw [esit]
+    apply satir_degeri_bolunur
+    intro terim uye
+    exact Int.natCast_dvd_natCast.mpr (ureteclerBolunur terim.1 (uretec_katman_buyur ag katman _ kat _ katmanda (uretec terim uye)))
+  exact Int.natCast_dvd_natCast.mp tamsayi
+
+theorem carpim_koku_ortak_bolen_korur (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinlik : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (katmanKaidesi : KatmanKaidesi ag katman)
+    (derinlikKaidesi : DogrusalDerinlikKaidesi ag derinlik) (bolen kat : Nat)
+    (ureteclerBolunur : ∀ uretec, UretecMi ag katman kat uretec → bolen ∣ deger uretec)
+    (dugum : Nat) (uretimde : ag.baslangicSayisi ≤ dugum) (kisa : dugum < ag.dugumSayisi)
+    (carpimdir : ag.islem dugum = Islem.carp) (katmani : katman dugum = kat + 1) :
+    bolen ∣ deger dugum := by
+  obtain ⟨birinciKucuk, ikinciKucuk, _⟩ := gecerli dugum uretimde kisa
+  have katmanEsit := katmanKaidesi.2 dugum uretimde kisa
+  have sicrama : sicramaMi (ag.islem dugum) = true := by rw [carpimdir]; rfl
+  rw [if_pos sicrama] at katmanEsit
+  have birinciKat : katman (ag.birinciAta dugum) ≤ kat := by
+    have maksimum : Nat.max (katman (ag.birinciAta dugum)) (katman (ag.ikinciAta dugum)) = kat :=
+      Nat.add_right_cancel (katmanEsit.symm.trans katmani)
+    rw [← maksimum]
+    exact Nat.le_max_left _ _
+  have birinciBolunur := ortak_bolen_katmani_boler sinir ag deger katman derinlik gecerli katmanKaidesi derinlikKaidesi
+    bolen kat ureteclerBolunur (ag.birinciAta dugum) (by omega) birinciKat
+  obtain ⟨_, _, kaideUc⟩ := gecerli dugum uretimde kisa
+  rw [carpimdir] at kaideUc
+  have esit := kaideUc.2.2.1
+  rw [esit]
+  exact Nat.dvd_mul_right_of_dvd birinciBolunur _
+
+theorem yeni_bolen_zorunlulugu (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinlik : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (katmanKaidesi : KatmanKaidesi ag katman)
+    (derinlikKaidesi : DogrusalDerinlikKaidesi ag derinlik) (bolen : Nat)
+    (dugum : Nat) (kisa : dugum < ag.dugumSayisi) (bolunmez : ¬ bolen ∣ deger dugum) :
+    ∃ uretec, UretecMi ag katman (katman dugum) uretec ∧ ¬ bolen ∣ deger uretec := by
+  refine Classical.byContradiction (fun hepsiBolunur => ?_)
+  apply bolunmez
+  apply ortak_bolen_katmani_boler sinir ag deger katman derinlik gecerli katmanKaidesi derinlikKaidesi bolen (katman dugum) _ dugum kisa (Nat.le_refl _)
+  intro uretec uye
+  exact Classical.byContradiction (fun bolunmeyen => hepsiBolunur ⟨uretec, uye, bolunmeyen⟩)
+
+theorem satir_degeri_mutlak_sinir (deger : Nat → Int) (tavan : Nat) (satir : List Terim)
+    (sinirli : ∀ terim, terim ∈ satir → (deger terim.1).natAbs ≤ tavan) :
+    (satirDegeri deger satir).natAbs ≤ satirAgirligi satir * tavan := by
+  induction satir with
+  | nil => simp [satirDegeri, satirAgirligi]
+  | cons bas kalan ilerle =>
+      have kalanSonuc := ilerle (fun terim uye => sinirli terim (List.mem_cons_of_mem _ uye))
+      have basSonuc := sinirli bas (List.mem_cons_self ..)
+      unfold satirDegeri at kalanSonuc ⊢
+      unfold satirAgirligi at kalanSonuc ⊢
+      simp only [List.map_cons, List.sum_cons] at kalanSonuc ⊢
+      have ucgen := Int.natAbs_add_le (bas.2 * deger bas.1) (List.map (fun terim => terim.2 * deger terim.1) kalan).sum
+      rw [Int.natAbs_mul] at ucgen
+      have carp : bas.2.natAbs * (deger bas.1).natAbs ≤ bas.2.natAbs * tavan := Nat.mul_le_mul_left _ basSonuc
+      rw [Nat.add_mul]
+      omega
+
+theorem tavan_siniri (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinlik : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (katmanKaidesi : KatmanKaidesi ag katman)
+    (derinlikKaidesi : DogrusalDerinlikKaidesi ag derinlik) (tavan : Nat)
+    (ureteclerSinirli : ∀ uretec, uretec < ag.dugumSayisi → deger uretec ≤ tavan)
+    (dugum : Nat) (kisa : dugum < ag.dugumSayisi) :
+    deger dugum ≤ 2 ^ derinlik dugum * tavan := by
+  obtain ⟨satir, uretec, esit, agirlik⟩ := katman_ici_dogrusallik sinir ag deger katman derinlik gecerli katmanKaidesi derinlikKaidesi dugum kisa
+  have mutlak := satir_degeri_mutlak_sinir (fun sira => (deger sira : Int)) tavan satir
+    (fun terim uye => by
+      have := ureteclerSinirli terim.1 (uretec terim uye).1
+      simpa using this)
+  rw [← esit] at mutlak
+  simp only [Int.natAbs_natCast] at mutlak
+  exact Nat.le_trans mutlak (Nat.mul_le_mul_right _ agirlik)
+
 end HesapUzayi
