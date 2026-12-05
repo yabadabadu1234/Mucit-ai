@@ -17,6 +17,10 @@ KAİDELER (hepsi bağlayıcıdır):
 4. DOLGU YASAK: "kayıt yoktur", "kaynak yoktur", "bulunmaz", "ikinci kaynak yok", "kayıt vermez", "kaynak sınırlıdır", "uydurmaz" gibi süreç ve boşluk cümleleri YASAKTIR. Söyleyecek gerçek içeriğin yoksa o alan için null yaz; alanı dolgu ile doldurma.
 5. KESİNLİK DERECESİ ve "bu kaynaktan alınmıştır" notları yazma.
 6. SUÂL-CEVAP: Her bloğun bir suâli vardır; suâl doğal Türkçe, tek cümle, tek mesele, "?" ile biter. "müştak", "kalıp", "sınıf", "söylen", "kaç kere", "kaç defa", "hangi kelimeler" kelimelerini suâlde kullanma.
+7. OKUNUŞ: Arapça kelimeyi Latin harfle yazarken harfi harfine doğru oku (أنف = enf, بِأَنْفِهِ = bi-enfihî). Okunuşundan emin değilsen Latin yazma, yalnız Arapçasını ve Türkçesini ver.
+8. BEYİT VE ÂYET ÇEVİRİSİ: Kaynaktaki beyti kelimesi kelimesine çevir; kelimenin kaynakta açıklanmayan manasını kendin icat etme (meselâ kökün kendi manasından ayrı bir mana yükleme), beyte kaynakta olmayan kabile, şöhret, koku gibi hikâye ekleme. Kaynak beyti açıklamıyorsa yalnız çeviriyi ver, yorum ekleme.
+9. NİSBET SINIRI: Bir kaynağın dediğinden fazlasını o kaynağa söyletme. Vikisözlük'ün "uncertain" kaydı kökenin yerlisi mi olduğuna dairdir; kök ile başka bir kök arasında "kesin bağ belirsiz" diye bir hüküm kaynakta yoksa yazma. EtymArab ve Vikisözlük cümlelerini yalnız kendi kayıtlarındaki kadar aktar.
+10. ÜSLÛP SIKILIĞI: "Yani", "Burada", "Bu da", "Zira bu" gibi konuşma bağlarıyla cümle başlatma; ilk cümle doğrudan hükümdür; her cümle bir önceki cümleyle "binâenaleyh, lâkin, zîrâ, hâlbuki" gibi ilim dili bağlaçlarıyla örülür.
 
 SAYFANIN BLOKLARI (JSON anahtarları):
 - "baslik": "X (mana) ile Y (mana) aynı kökten nasıl gelir? (ك-د-ح)" kalıbında başlık suâli; kökün harfleri sonda parantez içinde tire ile.
@@ -54,22 +58,32 @@ def emsal():
     EMSAL = c
     return c
 
-def cagri(mesajlar, bekle_azami=900):
-    govde = json.dumps({'model': MODEL, 'messages': mesajlar, 'max_tokens': 20000, 'temperature': 0.3}).encode()
-    for deneme in range(8):
+def cagri(mesajlar, bekle_azami=300):
+    govde = json.dumps({'model': MODEL, 'messages': mesajlar, 'max_tokens': 20000, 'temperature': 0.3, 'stream': True, 'thinking': False}).encode()
+    for deneme in range(12):
         r = urllib.request.Request(ADRES, data=govde, headers={'X-API-Key': ANAHTAR, 'Content-Type': 'application/json'})
         try:
+            parca = []; fr = None; ev = {}
             with urllib.request.urlopen(r, timeout=bekle_azami) as f:
-                j = json.load(f)
-            ch = j['choices'][0]
-            return ch['message'].get('content') or '', ch.get('finish_reason'), j.get('usage', {}).get('evren', {})
+                for satir in f:
+                    satir = satir.decode('utf-8', 'replace').strip()
+                    if not satir.startswith('data:'): continue
+                    v = satir[5:].strip()
+                    if v == '[DONE]': break
+                    j = json.loads(v)
+                    if j.get('usage'): ev = j['usage'].get('evren', {})
+                    if j.get('choices'):
+                        ch = j['choices'][0]
+                        parca.append((ch.get('delta') or {}).get('content') or '')
+                        fr = ch.get('finish_reason') or fr
+            return ''.join(parca), fr, ev
         except urllib.error.HTTPError as e:
             s = e.code; g = e.read().decode('utf-8', 'replace')[:300]
             if s in (429, 503):
-                time.sleep(min(60, int(e.headers.get('Retry-After', '10')))); continue
+                time.sleep(30); continue
             raise RuntimeError('API %s %s' % (s, g))
-        except (urllib.error.URLError, TimeoutError):
-            time.sleep(10)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, __import__('http.client').client.HTTPException):
+            time.sleep(15)
     raise RuntimeError('API denemeleri tükendi')
 
 def kaynak_metni(kok):
@@ -110,6 +124,8 @@ def json_cikar(m):
 
 def yaz(kok, c, roller):
     import doldur as DL
+    pp = T.TASLAK / (kok + '.json')
+    if not pp.exists(): json.dump(T.taslak(kok), open(pp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     pozitif = lambda r: roller and r in roller
     asillik = (c['asillik']['sual'], c['asillik']['cevap']) if c.get('asillik') and 'asillik' in roller else None
     yel = c.get('yelpaze') if 'yelpaze' in roller else None
@@ -130,7 +146,9 @@ def kok_yaz(kok):
                 {'role': 'user', 'content': 'ROLLER (bu köke yazılacak isteğe bağlı bloklar): %s\n\n%s' % (roller, kaynak)}]
     son = None
     for tur in range(4):
-        m, fr, ev = cagri(mesajlar)
+        onbellek = KAYIT / ('%s_%d.txt' % (kok, tur))
+        if onbellek.exists() and os.environ.get('QWEN_ONBELLEK'): m, fr, ev = onbellek.read_text(encoding='utf-8'), None, {}
+        else: m, fr, ev = cagri(mesajlar)
         (KAYIT / ('%s_%d.txt' % (kok, tur))).write_text(m, encoding='utf-8')
         try: c = json_cikar(m)
         except Exception as ex:
