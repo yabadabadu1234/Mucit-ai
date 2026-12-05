@@ -132,7 +132,9 @@ def kelime_yoklama(kaynak, c):
         if len(t) > 4 and t[:2] in ('ال','لل','وال','بال') and t[2:] in kay: continue
         h.append(t)
     out = []
-    if h: out.append('Şu Arapça kelimeler verilen kaynaklarda AYNEN geçmiyor, kaldır veya kaynaktaki yazılışıyla ver: ' + ', '.join(h[:12]))
+    for t in h[:8]:
+        for cum in re.split(r'(?<=[.;:])\s+|(?<=\))\s*,', metin):
+            if t in _sade(cum): out.append('"%s" kelimesi kaynaklarda geçmiyor; şu yerde, kaldır veya Arapçasız yaz: ...%s...' % (t, cum[-140:])); break
     for b in (c.get('zemahseri'), c.get('asillik') and c['asillik'].get('cevap'), c.get('uzlasma'), c.get('sahne', {}).get('cevap'), c.get('asil', {}).get('cevap')):
         for cum in re.split(r'(?<=[.!?])\s+', b or ''):
             if re.match(r'(Yani|Burada|Bu da)\b', cum): out.append('Cümle "%s" ile başlıyor, yasak bağ: %s' % (cum.split()[0], cum[:50]))
