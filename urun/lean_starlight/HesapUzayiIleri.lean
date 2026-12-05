@@ -1934,4 +1934,116 @@ theorem oda_eleme_genel_gerek (vazife : Vazife) (komutlar : List Komut)
         subst esit
         exact ⟨_, kalici _ _ h2 (by omega)⟩
 
+def OdaToplami (fonksiyon : Oda → Int) : Int := ((List.finRange 48).map fonksiyon).sum
+
+def carpimListesi : List Int → Int
+  | [] => 1
+  | bas :: kalan => bas * carpimListesi kalan
+
+theorem carpim_listesi_sifir (liste : List Int) (sifirVar : 0 ∈ liste) : carpimListesi liste = 0 := by
+  induction liste with
+  | nil => cases sifirVar
+  | cons bas kalan ilerle =>
+      unfold carpimListesi
+      rcases List.mem_cons.mp sifirVar with esit | uye
+      · rw [← esit]; simp
+      · rw [ilerle uye]; simp
+
+theorem carpim_listesi_sifir_ters (liste : List Int) (sifir : carpimListesi liste = 0) : 0 ∈ liste := by
+  induction liste with
+  | nil => simp [carpimListesi] at sifir
+  | cons bas kalan ilerle =>
+      unfold carpimListesi at sifir
+      rcases Int.mul_eq_zero.mp sifir with esit | esit
+      · rw [esit]; exact List.mem_cons_self ..
+      · exact List.mem_cons_of_mem _ (ilerle esit)
+
+theorem sifir_toplami_tam (liste : List Oda) (f : Oda → Int) (hepsi : ∀ x, x ∈ liste → f x = 0) :
+    (liste.map f).sum = 0 := by
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [hepsi bas (List.mem_cons_self ..), ilerle (fun x uye => hepsi x (List.mem_cons_of_mem _ uye))]
+      simp
+
+theorem toplam_negatif_degil (anahtar : Oda → Int) (ikili : ∀ oda, anahtar oda = 0 ∨ anahtar oda = 1) :
+    ∀ liste : List Oda, 0 ≤ (liste.map anahtar).sum := by
+  intro liste
+  induction liste with
+  | nil => simp
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      rcases ikili bas with e | e <;> rw [e] <;> omega
+theorem hepsi_sifir_cikar (anahtar : Oda → Int) (ikili : ∀ oda, anahtar oda = 0 ∨ anahtar oda = 1) :
+    ∀ liste : List Oda, (liste.map anahtar).sum = 0 → ∀ oda, oda ∈ liste → anahtar oda = 0 := by
+  intro liste
+  induction liste with
+  | nil => intro _ oda uye; cases uye
+  | cons bas kalan ilerle =>
+      intro h oda uye
+      simp only [List.map_cons, List.sum_cons] at h
+      rcases ikili bas with sifir | bir
+      · rw [sifir] at h
+        rcases List.mem_cons.mp uye with e | u
+        · rw [e]; exact sifir
+        · exact ilerle (by omega) oda u
+      · rw [bir] at h
+        have negatif : 0 ≤ (kalan.map anahtar).sum := toplam_negatif_degil anahtar ikili kalan
+        omega
+
+
+theorem gosterge_toplami (liste : List Oda) (tekrarsiz : liste.Nodup) (yer : Oda) (var : yer ∈ liste)
+    (deger : Oda → Int) :
+    (liste.map (fun oda => if oda = yer then deger oda else 0)).sum = deger yer := by
+  induction liste with
+  | nil => cases var
+  | cons bas kalan ilerle =>
+      simp only [List.map_cons, List.sum_cons]
+      have kalanTekrarsiz := (List.nodup_cons.mp tekrarsiz).2
+      have basKalanda := (List.nodup_cons.mp tekrarsiz).1
+      by_cases esit : bas = yer
+      · subst esit
+        have sifir : (kalan.map (fun oda => if oda = bas then deger oda else 0)).sum = 0 := by
+          apply sifir_toplami_tam
+          intro x uye
+          have farkli : x ≠ bas := fun e => basKalanda (e ▸ uye)
+          simp [farkli]
+        rw [sifir]; simp
+      · have yerKalanda : yer ∈ kalan := by
+          rcases List.mem_cons.mp var with e | u
+          · exact absurd e.symm esit
+          · exact u
+        rw [ilerle kalanTekrarsiz yerKalanda]
+        simp [esit]
+
+theorem oda_toplami_gosterge (yer : Oda) (deger : Oda → Int) :
+    OdaToplami (fun oda => if oda = yer then deger oda else 0) = deger yer :=
+  gosterge_toplami _ (List.nodup_finRange 48) yer (List.mem_finRange yer) deger
+
+theorem tek_bir_liste (anahtar : Oda → Int) (ikili : ∀ oda, anahtar oda = 0 ∨ anahtar oda = 1) :
+    ∀ liste : List Oda, (liste.map anahtar).sum = 1 →
+      ∃ secili, secili ∈ liste ∧ anahtar secili = 1 ∧ ∀ oda, oda ∈ liste → oda ≠ secili → anahtar oda = 0 := by
+  intro liste
+  induction liste with
+  | nil => intro h; simp at h
+  | cons bas kalan ilerle =>
+      intro h
+      simp only [List.map_cons, List.sum_cons] at h
+      rcases ikili bas with sifir | bir
+      · rw [sifir] at h
+        obtain ⟨secili, uye, deger, digerleri⟩ := ilerle (by omega)
+        refine ⟨secili, List.mem_cons_of_mem _ uye, deger, ?_⟩
+        intro oda odaUye farkli
+        rcases List.mem_cons.mp odaUye with e | u
+        · rw [e]; exact sifir
+        · exact digerleri oda u farkli
+      · rw [bir] at h
+        have kalanSifir : (kalan.map anahtar).sum = 0 := by omega
+        refine ⟨bas, List.mem_cons_self .., bir, ?_⟩
+        intro oda odaUye farkli
+        rcases List.mem_cons.mp odaUye with e | u
+        · exact absurd e farkli
+        · exact hepsi_sifir_cikar anahtar ikili kalan kalanSifir oda u
+
 end HesapUzayi
