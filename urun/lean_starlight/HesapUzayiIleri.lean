@@ -2299,4 +2299,190 @@ theorem denklem_cozumu_programdan (vazife : Vazife) (komutlar : List Komut)
       simp only [programDenklemleri, Nat.add_sub_cancel]
       simp [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem kucuk, esit]
 
+def seciliOda (anahtar : Oda → Int) : Oda := ((List.finRange 48).find? (fun oda => anahtar oda == 1)).getD 0
+
+theorem secili_oda_ozelligi (anahtar : Oda → Int) (ikili : ∀ oda, anahtar oda = 0 ∨ anahtar oda = 1)
+    (toplam : OdaToplami anahtar = 1) :
+    anahtar (seciliOda anahtar) = 1 ∧ ∀ oda, oda ≠ seciliOda anahtar → anahtar oda = 0 := by
+  obtain ⟨secili, seciliUye, seciliBir, digerleri⟩ := tek_bir_liste anahtar ikili (List.finRange 48) toplam
+  have bulunan : seciliOda anahtar = secili := by
+    unfold seciliOda
+    cases h : (List.finRange 48).find? (fun oda => anahtar oda == 1) with
+    | none =>
+        have := List.find?_eq_none.mp h secili seciliUye
+        simp [seciliBir] at this
+    | some x =>
+        have sart := List.find?_some h
+        simp only [beq_iff_eq] at sart
+        by_cases e : x = secili
+        · simp [e]
+        · have := digerleri x (List.mem_finRange x) e
+          omega
+  rw [bulunan]
+  exact ⟨seciliBir, fun oda farkli => digerleri oda (List.mem_finRange oda) farkli⟩
+
+theorem anahtar_gosterge (anahtar : Oda → Int) (ikili : ∀ oda, anahtar oda = 0 ∨ anahtar oda = 1)
+    (toplam : OdaToplami anahtar = 1) (oda : Oda) :
+    anahtar oda = if oda = seciliOda anahtar then 1 else 0 := by
+  obtain ⟨bir, sifir⟩ := secili_oda_ozelligi anahtar ikili toplam
+  by_cases e : oda = seciliOda anahtar
+  · rw [if_pos e, e]; exact bir
+  · rw [if_neg e]; exact sifir oda e
+
+def DenklemUyumu (d : DenklemDegiskenleri) (zaman : Nat) (durum : Durum) : Prop :=
+  ∀ oda, (d.dolu zaman oda = 1 ∧ 1 ≤ d.deger zaman oda ∧ durum oda = some (d.deger zaman oda).toNat) ∨
+    (d.dolu zaman oda = 0 ∧ d.deger zaman oda = 0 ∧ durum oda = none)
+
+def denklemKomutu (d : DenklemDegiskenleri) (zaman : Nat) : Komut :=
+  ⟨if d.topla zaman = 1 then Islem.topla else if d.cikar zaman = 1 then Islem.cikar
+    else if d.carp zaman = 1 then Islem.carp else Islem.bol,
+   seciliOda (d.oku1 zaman), seciliOda (d.oku2 zaman), seciliOda (d.yaz zaman)⟩
+
+def denklemProgrami (d : DenklemDegiskenleri) (sure : Nat) : List Komut :=
+  (List.range sure).map (fun sira => denklemKomutu d (sira + 1))
+
+theorem denklem_adimi (vazife : Vazife) (sure : Nat) (d : DenklemDegiskenleri)
+    (sistem : DenklemSistemi vazife sure d) (adim : Nat) (kisa : adim < sure) (durum : Durum)
+    (uyum : DenklemUyumu d adim durum) :
+    komutUygula vazife.sinir durum (denklemKomutu d (adim + 1)) =
+      some (durumYaz durum (seciliOda (d.yaz (adim + 1))) (d.sonuc (adim + 1)).toNat,
+        (d.sonuc (adim + 1)).toNat) ∧
+    DenklemUyumu d (adim + 1) (durumYaz durum (seciliOda (d.yaz (adim + 1))) (d.sonuc (adim + 1)).toNat) := by
+  obtain ⟨_, _, birlesik, _⟩ := sistem
+  obtain ⟨ikili, tI, cI, pI, bI, s1, s2, s3, d1k, d2k, birinciEsit, ikinciEsit, toplamBir, denklem, alt, ust, dEs⟩ :=
+    birlesik (adim + 1) (by omega) (by omega)
+  simp only [Nat.add_sub_cancel] at d1k d2k birinciEsit ikinciEsit dEs
+  have ikili1 : ∀ oda, d.oku1 (adim + 1) oda = 0 ∨ d.oku1 (adim + 1) oda = 1 :=
+    fun oda => (ikili_anahtar_iff _).mp (ikili oda).1
+  have ikili2 : ∀ oda, d.oku2 (adim + 1) oda = 0 ∨ d.oku2 (adim + 1) oda = 1 :=
+    fun oda => (ikili_anahtar_iff _).mp (ikili oda).2.1
+  have ikili3 : ∀ oda, d.yaz (adim + 1) oda = 0 ∨ d.yaz (adim + 1) oda = 1 :=
+    fun oda => (ikili_anahtar_iff _).mp (ikili oda).2.2
+  have sel1 := secili_oda_ozelligi _ ikili1 s1
+  have sel2 := secili_oda_ozelligi _ ikili2 s2
+  have dolu1 : d.dolu adim (seciliOda (d.oku1 (adim + 1))) = 1 ∧
+      1 ≤ d.deger adim (seciliOda (d.oku1 (adim + 1))) ∧
+      durum (seciliOda (d.oku1 (adim + 1))) = some (d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat := by
+    rcases uyum (seciliOda (d.oku1 (adim + 1))) with h | h
+    · exact h
+    · exfalso
+      have := d1k (seciliOda (d.oku1 (adim + 1)))
+      rw [sel1.1, h.1] at this
+      omega
+  have dolu2 : d.dolu adim (seciliOda (d.oku2 (adim + 1))) = 1 ∧
+      1 ≤ d.deger adim (seciliOda (d.oku2 (adim + 1))) ∧
+      durum (seciliOda (d.oku2 (adim + 1))) = some (d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat := by
+    rcases uyum (seciliOda (d.oku2 (adim + 1))) with h | h
+    · exact h
+    · exfalso
+      have := d2k (seciliOda (d.oku2 (adim + 1)))
+      rw [sel2.1, h.1] at this
+      omega
+  have birinciDeger : d.birinci (adim + 1) = d.deger adim (seciliOda (d.oku1 (adim + 1))) := by
+    rw [birinciEsit]
+    have esit : (fun oda => d.oku1 (adim + 1) oda * d.deger adim oda) =
+        fun oda => if oda = seciliOda (d.oku1 (adim + 1)) then d.deger adim oda else 0 := by
+      funext oda
+      rw [anahtar_gosterge _ ikili1 s1 oda]
+      by_cases e : oda = seciliOda (d.oku1 (adim + 1)) <;> simp [e]
+    rw [esit, oda_toplami_gosterge]
+  have ikinciDeger : d.ikinci (adim + 1) = d.deger adim (seciliOda (d.oku2 (adim + 1))) := by
+    rw [ikinciEsit]
+    have esit : (fun oda => d.oku2 (adim + 1) oda * d.deger adim oda) =
+        fun oda => if oda = seciliOda (d.oku2 (adim + 1)) then d.deger adim oda else 0 := by
+      funext oda
+      rw [anahtar_gosterge _ ikili2 s2 oda]
+      by_cases e : oda = seciliOda (d.oku2 (adim + 1)) <;> simp [e]
+    rw [esit, oda_toplami_gosterge]
+  have hb1 : ((d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat : Int) =
+      d.deger adim (seciliOda (d.oku1 (adim + 1))) := Int.toNat_of_nonneg (by omega)
+  have hb2 : ((d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat : Int) =
+      d.deger adim (seciliOda (d.oku2 (adim + 1))) := Int.toNat_of_nonneg (by omega)
+  have hs : (((d.sonuc (adim + 1)).toNat : Nat) : Int) = d.sonuc (adim + 1) := Int.toNat_of_nonneg (by omega)
+  have ht := (ikili_anahtar_iff _).mp tI
+  have hc := (ikili_anahtar_iff _).mp cI
+  have hp := (ikili_anahtar_iff _).mp pI
+  have hb := (ikili_anahtar_iff _).mp bI
+  have islemEsit : islemSonucu vazife.sinir (denklemKomutu d (adim + 1)).islem
+      (d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat (d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat
+      = some (d.sonuc (adim + 1)).toNat := by
+    have operasyon : (d.topla (adim + 1) = 1 ∧ d.cikar (adim + 1) = 0 ∧ d.carp (adim + 1) = 0 ∧ d.bol (adim + 1) = 0) ∨
+        (d.topla (adim + 1) = 0 ∧ d.cikar (adim + 1) = 1 ∧ d.carp (adim + 1) = 0 ∧ d.bol (adim + 1) = 0) ∨
+        (d.topla (adim + 1) = 0 ∧ d.cikar (adim + 1) = 0 ∧ d.carp (adim + 1) = 1 ∧ d.bol (adim + 1) = 0) ∨
+        (d.topla (adim + 1) = 0 ∧ d.cikar (adim + 1) = 0 ∧ d.carp (adim + 1) = 0 ∧ d.bol (adim + 1) = 1) := by
+      omega
+    rcases operasyon with ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩ | ⟨e1, e2, e3, e4⟩
+    · have hi : (denklemKomutu d (adim + 1)).islem = Islem.topla := by simp [denklemKomutu, e1]
+      rw [hi]
+      apply (islemSonucu_kaide_uc _ _ _ _ _).mpr
+      rw [e1, e2, e3, e4] at denklem
+      simp only [KaideUc]
+      refine ⟨?_, ?_, ?_, ?_⟩ <;> omega
+    · have hi : (denklemKomutu d (adim + 1)).islem = Islem.cikar := by simp [denklemKomutu, e1, e2]
+      rw [hi]
+      apply (islemSonucu_kaide_uc _ _ _ _ _).mpr
+      rw [e1, e2, e3, e4] at denklem
+      simp only [KaideUc]
+      refine ⟨?_, ?_, ?_, ?_⟩ <;> omega
+    · have hi : (denklemKomutu d (adim + 1)).islem = Islem.carp := by simp [denklemKomutu, e1, e2, e3]
+      rw [hi]
+      apply (islemSonucu_kaide_uc _ _ _ _ _).mpr
+      rw [e1, e2, e3, e4] at denklem
+      have eq1 : (((d.sonuc (adim + 1)).toNat : Nat) : Int) =
+          ((d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat : Int) *
+            ((d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat : Int) := by
+        rw [hs, hb1, hb2, ← birinciDeger, ← ikinciDeger]
+        omega
+      have eqN : (d.sonuc (adim + 1)).toNat =
+          (d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat * (d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat := by
+        exact_mod_cast eq1
+      simp only [KaideUc]
+      refine ⟨?_, ?_, eqN, ?_⟩ <;> omega
+    · have hi : (denklemKomutu d (adim + 1)).islem = Islem.bol := by simp [denklemKomutu, e1, e2, e3]
+      rw [hi]
+      apply (islemSonucu_kaide_uc _ _ _ _ _).mpr
+      rw [e1, e2, e3, e4] at denklem
+      have eq1 : (((d.sonuc (adim + 1)).toNat : Nat) : Int) *
+          ((d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat : Int) =
+          ((d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat : Int) := by
+        rw [hs, hb1, hb2, ← birinciDeger, ← ikinciDeger]
+        omega
+      have eqN : (d.sonuc (adim + 1)).toNat * (d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat =
+          (d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat := by
+        exact_mod_cast eq1
+      simp only [KaideUc]
+      refine ⟨?_, ?_, eqN, ?_⟩ <;> omega
+  have uygula : komutUygula vazife.sinir durum (denklemKomutu d (adim + 1)) =
+      some (durumYaz durum (seciliOda (d.yaz (adim + 1))) (d.sonuc (adim + 1)).toNat,
+        (d.sonuc (adim + 1)).toNat) := by
+    have k1 : durum (denklemKomutu d (adim + 1)).kaynak1 =
+        some (d.deger adim (seciliOda (d.oku1 (adim + 1)))).toNat := dolu1.2.2
+    have k2 : durum (denklemKomutu d (adim + 1)).kaynak2 =
+        some (d.deger adim (seciliOda (d.oku2 (adim + 1)))).toNat := dolu2.2.2
+    unfold komutUygula
+    rw [k1, k2]
+    simp only []
+    rw [islemEsit]
+    rfl
+  refine ⟨uygula, ?_⟩
+  intro oda
+  have yaz := anahtar_gosterge _ ikili3 s3 oda
+  obtain ⟨dg, dl⟩ := dEs oda
+  by_cases e : oda = seciliOda (d.yaz (adim + 1))
+  · rw [if_pos e] at yaz
+    rw [yaz] at dg dl
+    left
+    refine ⟨by omega, by omega, ?_⟩
+    unfold durumYaz
+    rw [if_pos e]
+    have : d.deger (adim + 1) oda = d.sonuc (adim + 1) := by omega
+    rw [this]
+  · rw [if_neg e] at yaz
+    rw [yaz] at dg dl
+    have dgs : d.deger (adim + 1) oda = d.deger adim oda := by omega
+    have dls : d.dolu (adim + 1) oda = d.dolu adim oda := by omega
+    unfold durumYaz
+    rw [if_neg e, dgs, dls]
+    exact uyum oda
+
 end HesapUzayi
