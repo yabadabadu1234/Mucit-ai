@@ -1533,4 +1533,405 @@ theorem genislik_ilk_adet_ve_sure (ag : UretimAginiTarifi) (sigar : ag.baslangic
     exact this
   omega
 
+def sahipIzle (ilkSayi : Nat) : List Komut → Nat → (Oda → Option Nat) → (Oda → Option Nat)
+  | [], _, sahip => sahip
+  | komut :: kalan, sira, sahip =>
+      sahipIzle ilkSayi kalan (sira + 1) (fun oda => if oda = komut.yazilan then some (ilkSayi + sira) else sahip oda)
+
+def ilkSahip (ilkSayi : Nat) : Oda → Option Nat := fun oda => if oda.val < ilkSayi then some oda.val else none
+
+def sahipZamani (ilkSayi : Nat) (komutlar : List Komut) (sira : Nat) : Oda → Option Nat :=
+  sahipIzle ilkSayi (komutlar.take sira) 0 (ilkSahip ilkSayi)
+
+theorem sahip_izle_ekle (ilkSayi : Nat) (komut : Komut) :
+    ∀ (liste : List Komut) (sira : Nat) (sahip : Oda → Option Nat),
+      sahipIzle ilkSayi (liste ++ [komut]) sira sahip =
+        fun oda => if oda = komut.yazilan then some (ilkSayi + sira + liste.length)
+          else sahipIzle ilkSayi liste sira sahip oda := by
+  intro liste
+  induction liste with
+  | nil => intro sira sahip; funext oda; simp [sahipIzle]
+  | cons bas kalan ilerle =>
+      intro sira sahip
+      simp only [List.cons_append, sahipIzle]
+      rw [ilerle]
+      funext oda
+      simp only [List.length_cons]
+      have : ilkSayi + (sira + 1) + kalan.length = ilkSayi + sira + (kalan.length + 1) := by omega
+      rw [this]
+
+theorem sahip_zamani_adim (ilkSayi : Nat) (komutlar : List Komut) (adim : Nat) (kisa : adim < komutlar.length) :
+    sahipZamani ilkSayi komutlar (adim + 1) =
+      fun oda => if oda = (komutlar[adim]'kisa).yazilan then some (ilkSayi + adim)
+        else sahipZamani ilkSayi komutlar adim oda := by
+  unfold sahipZamani
+  rw [List.take_add_one, List.getElem?_eq_getElem kisa]
+  simp only [Option.toList_some]
+  rw [sahip_izle_ekle]
+  funext oda
+  have uzun : (List.take adim komutlar).length = adim := by
+    rw [List.length_take]; omega
+  rw [uzun]
+  simp
+
+theorem program_calistir_birles (sinir : Nat) :
+    ∀ (ilk son : List Komut) (durum : Durum) (sonuclar : List Nat),
+      programCalistir sinir (ilk ++ son) durum sonuclar =
+        match programCalistir sinir ilk durum sonuclar with
+        | some (yeni, birikmis) => programCalistir sinir son yeni birikmis
+        | none => none := by
+  intro ilk
+  induction ilk with
+  | nil => intro son d s; simp [programCalistir]
+  | cons bas kalan ilerle =>
+      intro son d s
+      simp only [List.cons_append, programCalistir]
+      cases h : komutUygula sinir d bas with
+      | none => simp
+      | some par =>
+          obtain ⟨yeni, sonuc⟩ := par
+          simp only []
+          exact ilerle son yeni (s ++ [sonuc])
+
+theorem program_calistir_oneki (sinir : Nat) :
+    ∀ (komutlar : List Komut) (durum sonDurum : Durum) (sonuclar tum : List Nat),
+      programCalistir sinir komutlar durum sonuclar = some (sonDurum, tum) →
+        ∃ ek, tum = sonuclar ++ ek ∧ ek.length = komutlar.length := by
+  intro komutlar
+  induction komutlar with
+  | nil =>
+      intro d sd s t kosu
+      simp only [programCalistir, Option.some.injEq, Prod.mk.injEq] at kosu
+      exact ⟨[], by rw [← kosu.2]; simp, rfl⟩
+  | cons bas kalan ilerle =>
+      intro d sd s t kosu
+      simp only [programCalistir] at kosu
+      cases h : komutUygula sinir d bas with
+      | none => rw [h] at kosu; simp at kosu
+      | some par =>
+          obtain ⟨yeni, sonuc⟩ := par
+          rw [h] at kosu
+          simp only [] at kosu
+          obtain ⟨ek, esit, uzun⟩ := ilerle yeni sd (s ++ [sonuc]) t kosu
+          exact ⟨sonuc :: ek, by rw [esit]; simp, by simp [uzun]⟩
+
+theorem komut_adimi (vazife : Vazife) (komutlar : List Komut) (sonDurum : Durum) (ek : List Nat)
+    (kosu : programCalistir vazife.sinir komutlar (durumBaslangic vazife) [] = some (sonDurum, ek))
+    (adim : Nat) (kisa : adim < komutlar.length) (durum : Durum) (onek : List Nat)
+    (oncekiKosu : programCalistir vazife.sinir (komutlar.take adim) (durumBaslangic vazife) [] = some (durum, onek)) :
+    ∃ yeni z ek2, komutUygula vazife.sinir durum (komutlar[adim]'kisa) = some (yeni, z) ∧
+      programCalistir vazife.sinir (komutlar.take (adim + 1)) (durumBaslangic vazife) [] = some (yeni, onek ++ [z]) ∧
+      ek = onek ++ z :: ek2 := by
+  have takeEsit : komutlar.take (adim + 1) = komutlar.take adim ++ [komutlar[adim]'kisa] := by
+    rw [List.take_add_one, List.getElem?_eq_getElem kisa]; rfl
+  have ayrik := program_calistir_birles vazife.sinir (komutlar.take (adim + 1)) (komutlar.drop (adim + 1))
+    (durumBaslangic vazife) []
+  rw [List.take_append_drop, kosu] at ayrik
+  have birlesik := program_calistir_birles vazife.sinir (komutlar.take adim) [komutlar[adim]'kisa]
+    (durumBaslangic vazife) []
+  rw [← takeEsit, oncekiKosu] at birlesik
+  cases uygula : komutUygula vazife.sinir durum (komutlar[adim]'kisa) with
+  | none =>
+      simp only [programCalistir, uygula] at birlesik
+      rw [birlesik] at ayrik
+      simp at ayrik
+  | some par =>
+      obtain ⟨yeni, z⟩ := par
+      simp only [programCalistir, uygula] at birlesik
+      rw [birlesik] at ayrik
+      simp only [] at ayrik
+      obtain ⟨ek2, esit, _⟩ := program_calistir_oneki vazife.sinir _ _ _ _ _ ayrik.symm
+      exact ⟨yeni, z, ek2, rfl, birlesik, by rw [esit]; simp⟩
+
+theorem komut_uygula_ayrisimi (sinir : Nat) (durum : Durum) (komut : Komut) (yeni : Durum) (sonuc : Nat)
+    (uygula : komutUygula sinir durum komut = some (yeni, sonuc)) :
+    ∃ birinci ikinci, durum komut.kaynak1 = some birinci ∧ durum komut.kaynak2 = some ikinci ∧
+      islemSonucu sinir komut.islem birinci ikinci = some sonuc ∧ yeni = durumYaz durum komut.yazilan sonuc := by
+  unfold komutUygula at uygula
+  cases h1 : durum komut.kaynak1 with
+  | none => rw [h1] at uygula; simp at uygula
+  | some birinci =>
+      cases h2 : durum komut.kaynak2 with
+      | none => rw [h1, h2] at uygula; simp at uygula
+      | some ikinci =>
+          rw [h1, h2] at uygula
+          simp only [] at uygula
+          cases h3 : islemSonucu sinir komut.islem birinci ikinci with
+          | none => rw [h3] at uygula; simp at uygula
+          | some bulunan =>
+              rw [h3] at uygula
+              simp only [Option.some.injEq, Prod.mk.injEq] at uygula
+              obtain ⟨yeniEsit, sonucEsit⟩ := uygula
+              subst sonucEsit
+              exact ⟨birinci, ikinci, rfl, rfl, h3, yeniEsit.symm⟩
+
+theorem ek_degeri_yeni (baslangic onek ek2 : List Nat) (z : Nat) :
+    (baslangic ++ (onek ++ z :: ek2)).getD (baslangic.length + onek.length) 0 = z := by
+  rw [List.getD_eq_getElem?_getD, List.getElem?_append_right (Nat.le_add_right _ _)]
+  have : baslangic.length + onek.length - baslangic.length = onek.length := by omega
+  rw [this, List.getElem?_append_right (Nat.le_refl _)]
+  simp
+
+theorem oda_izleme_degismezi (vazife : Vazife) (komutlar : List Komut) (sonDurum : Durum) (ek : List Nat)
+    (kosu : programCalistir vazife.sinir komutlar (durumBaslangic vazife) [] = some (sonDurum, ek)) :
+    ∀ adim, adim ≤ komutlar.length → ∃ durum onek,
+      programCalistir vazife.sinir (komutlar.take adim) (durumBaslangic vazife) [] = some (durum, onek) ∧
+      onek.length = adim ∧
+      (∀ oda j, sahipZamani vazife.baslangic.length komutlar adim oda = some j →
+          j < vazife.baslangic.length + adim ∧ durum oda = some ((vazife.baslangic ++ ek).getD j 0)) ∧
+      (∀ oda, sahipZamani vazife.baslangic.length komutlar adim oda = none → durum oda = none) := by
+  intro adim
+  induction adim with
+  | zero =>
+      intro _
+      have s0 : sahipZamani vazife.baslangic.length komutlar 0 = ilkSahip vazife.baslangic.length := by
+        simp [sahipZamani, sahipIzle]
+      refine ⟨durumBaslangic vazife, [], by simp [programCalistir], rfl, ?_, ?_⟩
+      · intro oda j sahipli
+        rw [s0] at sahipli
+        unfold ilkSahip at sahipli
+        by_cases kucuk : oda.val < vazife.baslangic.length
+        · rw [if_pos kucuk] at sahipli
+          have jEsit : oda.val = j := Option.some.inj sahipli
+          subst jEsit
+          refine ⟨by omega, ?_⟩
+          unfold durumBaslangic
+          rw [List.getElem?_eq_getElem kucuk]
+          simp [List.getD_eq_getElem?_getD, List.getElem?_append_left kucuk, List.getElem?_eq_getElem kucuk]
+        · rw [if_neg kucuk] at sahipli
+          simp at sahipli
+      · intro oda sahipsiz
+        rw [s0] at sahipsiz
+        unfold ilkSahip at sahipsiz
+        by_cases kucuk : oda.val < vazife.baslangic.length
+        · rw [if_pos kucuk] at sahipsiz
+          simp at sahipsiz
+        · unfold durumBaslangic
+          exact List.getElem?_eq_none (by omega)
+  | succ adim ilerle =>
+      intro kisa
+      obtain ⟨durum, onek, kosuOnce, uzun, sahipli, sahipsiz⟩ := ilerle (by omega)
+      obtain ⟨yeni, z, ek2, uygula, kosuYeni, ekEsit⟩ :=
+        komut_adimi vazife komutlar sonDurum ek kosu adim kisa durum onek kosuOnce
+      obtain ⟨_, _, _, _, _, yeniEsit⟩ := komut_uygula_ayrisimi _ _ _ _ _ uygula
+      have adimEsit := sahip_zamani_adim vazife.baslangic.length komutlar adim kisa
+      refine ⟨yeni, onek ++ [z], kosuYeni, by simp [uzun], ?_, ?_⟩
+      · intro oda j h
+        rw [adimEsit] at h
+        simp only [] at h
+        by_cases yaz : oda = (komutlar[adim]'kisa).yazilan
+        · rw [if_pos yaz] at h
+          have jEsit : vazife.baslangic.length + adim = j := Option.some.inj h
+          subst jEsit
+          refine ⟨by omega, ?_⟩
+          rw [yeniEsit]
+          unfold durumYaz
+          rw [if_pos yaz, ekEsit, ← uzun, ek_degeri_yeni]
+        · rw [if_neg yaz] at h
+          obtain ⟨kucuk, deger⟩ := sahipli oda j h
+          refine ⟨by omega, ?_⟩
+          rw [yeniEsit]
+          unfold durumYaz
+          rw [if_neg yaz]
+          exact deger
+      · intro oda h
+        rw [adimEsit] at h
+        simp only [] at h
+        by_cases yaz : oda = (komutlar[adim]'kisa).yazilan
+        · rw [if_pos yaz] at h
+          simp at h
+        · rw [if_neg yaz] at h
+          rw [yeniEsit]
+          unfold durumYaz
+          rw [if_neg yaz]
+          exact sahipsiz oda h
+
+theorem sahip_kalicidir (ilkSayi : Nat) (komutlar : List Komut) (adim : Nat) :
+    ∀ ileri, adim + 1 + ileri ≤ komutlar.length → ∀ oda j,
+      sahipZamani ilkSayi komutlar (adim + 1 + ileri) oda = some j → j < ilkSayi + adim + 1 →
+        sahipZamani ilkSayi komutlar (adim + 1) oda = some j := by
+  intro ileri
+  induction ileri with
+  | zero => intro _ oda j h _; simpa using h
+  | succ ileri ilerle =>
+      intro kisa oda j h kucuk
+      have adimKisa : adim + 1 + ileri < komutlar.length := by omega
+      have e : adim + 1 + (ileri + 1) = (adim + 1 + ileri) + 1 := by omega
+      rw [e, sahip_zamani_adim ilkSayi komutlar (adim + 1 + ileri) adimKisa] at h
+      simp only [] at h
+      by_cases yaz : oda = (komutlar[adim + 1 + ileri]'adimKisa).yazilan
+      · rw [if_pos yaz] at h
+        have := Option.some.inj h
+        omega
+      · rw [if_neg yaz] at h
+        exact ilerle (by omega) oda j h kucuk
+
+theorem komut_atalari (vazife : Vazife) (komutlar : List Komut) (sonDurum : Durum) (ek : List Nat)
+    (kosu : programCalistir vazife.sinir komutlar (durumBaslangic vazife) [] = some (sonDurum, ek))
+    (adim : Nat) (kisa : adim < komutlar.length) :
+    ∃ birinciAta ikinciAta,
+      sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak1 = some birinciAta ∧
+      sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak2 = some ikinciAta ∧
+      birinciAta < vazife.baslangic.length + adim ∧ ikinciAta < vazife.baslangic.length + adim ∧
+      KaideUc vazife.sinir (komutlar[adim]'kisa).islem
+        ((vazife.baslangic ++ ek).getD birinciAta 0) ((vazife.baslangic ++ ek).getD ikinciAta 0)
+        ((vazife.baslangic ++ ek).getD (vazife.baslangic.length + adim) 0) := by
+  obtain ⟨durum, onek, kosuOnce, uzun, sahipli, sahipsiz⟩ :=
+    oda_izleme_degismezi vazife komutlar sonDurum ek kosu adim (by omega)
+  obtain ⟨yeni, z, ek2, uygula, _, ekEsit⟩ :=
+    komut_adimi vazife komutlar sonDurum ek kosu adim kisa durum onek kosuOnce
+  obtain ⟨birinci, ikinci, d1, d2, islem, _⟩ := komut_uygula_ayrisimi _ _ _ _ _ uygula
+  have birinciVar : ∃ j, sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak1 = some j := by
+    cases h : sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak1 with
+    | none => have := sahipsiz _ h; rw [d1] at this; simp at this
+    | some j => exact ⟨j, rfl⟩
+  have ikinciVar : ∃ j, sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak2 = some j := by
+    cases h : sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak2 with
+    | none => have := sahipsiz _ h; rw [d2] at this; simp at this
+    | some j => exact ⟨j, rfl⟩
+  obtain ⟨j1, h1⟩ := birinciVar
+  obtain ⟨j2, h2⟩ := ikinciVar
+  obtain ⟨k1, v1⟩ := sahipli _ _ h1
+  obtain ⟨k2, v2⟩ := sahipli _ _ h2
+  rw [d1] at v1
+  rw [d2] at v2
+  have e1 : birinci = (vazife.baslangic ++ ek).getD j1 0 := Option.some.inj v1
+  have e2 : ikinci = (vazife.baslangic ++ ek).getD j2 0 := Option.some.inj v2
+  have hz : (vazife.baslangic ++ ek).getD (vazife.baslangic.length + adim) 0 = z := by
+    rw [ekEsit, ← uzun]
+    exact ek_degeri_yeni _ _ _ _
+  refine ⟨j1, j2, h1, h2, k1, k2, ?_⟩
+  rw [hz, ← e1, ← e2]
+  exact (islemSonucu_kaide_uc _ _ _ _ _).mp islem
+
+def komutAgi (vazife : Vazife) (komutlar : List Komut) : UretimAginiTarifi where
+  baslangicSayisi := vazife.baslangic.length
+  uretimSayisi := komutlar.length
+  islem := fun dugum => match komutlar[dugum - vazife.baslangic.length]? with
+    | some komut => komut.islem
+    | none => Islem.topla
+  birinciAta := fun dugum => match komutlar[dugum - vazife.baslangic.length]? with
+    | some komut => (sahipZamani vazife.baslangic.length komutlar (dugum - vazife.baslangic.length) komut.kaynak1).getD 0
+    | none => 0
+  ikinciAta := fun dugum => match komutlar[dugum - vazife.baslangic.length]? with
+    | some komut => (sahipZamani vazife.baslangic.length komutlar (dugum - vazife.baslangic.length) komut.kaynak2).getD 0
+    | none => 0
+
+theorem komut_agi_islem (vazife : Vazife) (komutlar : List Komut) (adim : Nat) (kisa : adim < komutlar.length) :
+    (komutAgi vazife komutlar).islem (vazife.baslangic.length + adim) = (komutlar[adim]'kisa).islem := by
+  simp [komutAgi, List.getElem?_eq_getElem kisa]
+
+theorem komut_agi_birinci (vazife : Vazife) (komutlar : List Komut) (adim : Nat) (kisa : adim < komutlar.length) :
+    (komutAgi vazife komutlar).birinciAta (vazife.baslangic.length + adim) =
+      (sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak1).getD 0 := by
+  simp [komutAgi, List.getElem?_eq_getElem kisa]
+
+theorem komut_agi_ikinci (vazife : Vazife) (komutlar : List Komut) (adim : Nat) (kisa : adim < komutlar.length) :
+    (komutAgi vazife komutlar).ikinciAta (vazife.baslangic.length + adim) =
+      (sahipZamani vazife.baslangic.length komutlar adim (komutlar[adim]'kisa).kaynak2).getD 0 := by
+  simp [komutAgi, List.getElem?_eq_getElem kisa]
+
+theorem yuklu_sayisi_dar (yuklu : List Nat) (tekrarsiz : yuklu.Nodup) (sahip : Oda → Option Nat)
+    (yazilan : Oda) (yazilanDeger : Nat) (yazilanSahip : sahip yazilan = some yazilanDeger)
+    (yazilanDisarida : yazilanDeger ∉ yuklu)
+    (kapsar : ∀ dugum, dugum ∈ yuklu → ∃ oda, sahip oda = some dugum) : yuklu.length < 48 := by
+  have altKume : yuklu ⊆ ((List.finRange 48).filter (fun oda => match sahip oda with
+      | some dugum => decide (dugum ∈ yuklu)
+      | none => false)).map (fun oda => (sahip oda).getD 0) := by
+    intro dugum uye
+    obtain ⟨oda, sahipli⟩ := kapsar dugum uye
+    apply List.mem_map.mpr
+    refine ⟨oda, List.mem_filter.mpr ⟨List.mem_finRange oda, ?_⟩, ?_⟩
+    · rw [sahipli]; simp [uye]
+    · rw [sahipli]; rfl
+  have kucuk := List.Nodup.length_le_of_subset tekrarsiz altKume
+  rw [List.length_map] at kucuk
+  have eksik : ((List.finRange 48).filter (fun oda => match sahip oda with
+      | some dugum => decide (dugum ∈ yuklu)
+      | none => false)).length < (List.finRange 48).length := by
+    apply List.length_filter_lt_length_iff_exists.mpr
+    refine ⟨yazilan, List.mem_finRange yazilan, ?_⟩
+    intro sart
+    rw [yazilanSahip] at sart
+    simp only [decide_eq_true_eq] at sart
+    exact yazilanDisarida sart
+  rw [List.length_finRange] at eksik
+  omega
+
+theorem oda_eleme_genel_gerek (vazife : Vazife) (komutlar : List Komut)
+    (gecerli : gecerliCozum vazife komutlar = true) :
+    ∃ deger : Nat → Nat, AgGecerli vazife.sinir (komutAgi vazife komutlar) deger ∧
+      BaslangicDegerleri (komutAgi vazife komutlar) deger vazife.baslangic ∧
+      HedefKapsar (komutAgi vazife komutlar) deger vazife.hedef ∧
+      GenislikSarti (komutAgi vazife komutlar) := by
+  obtain ⟨sonDurum, ek, vazifeTamam, _, kosu, kapsama⟩ := gecerli_kosusu vazife komutlar gecerli
+  obtain ⟨ekSon, ekEsit, ekUzun⟩ := program_calistir_oneki vazife.sinir komutlar _ _ [] ek kosu
+  have ekUzunluk : ek.length = komutlar.length := by rw [ekEsit]; simpa using ekUzun
+  have ilkSigar : vazife.baslangic.length ≤ 48 := by
+    unfold vazifeGecerli at vazifeTamam
+    simp only [Bool.and_eq_true, decide_eq_true_eq] at vazifeTamam
+    exact vazifeTamam.1.1.1.2.2
+  refine ⟨fun dugum => (vazife.baslangic ++ ek).getD dugum 0, ?_, ?_, ?_, ?_⟩
+  · intro dugum alt ust
+    have alt' : vazife.baslangic.length ≤ dugum := alt
+    have ust' : dugum < vazife.baslangic.length + komutlar.length := ust
+    obtain ⟨adim, rfl⟩ : ∃ adim, dugum = vazife.baslangic.length + adim := ⟨dugum - vazife.baslangic.length, by omega⟩
+    have kisa : adim < komutlar.length := by omega
+    obtain ⟨j1, j2, h1, h2, k1, k2, kaide⟩ := komut_atalari vazife komutlar sonDurum ek kosu adim kisa
+    refine ⟨?_, ?_, ?_⟩
+    · rw [komut_agi_birinci vazife komutlar adim kisa, h1]; exact k1
+    · rw [komut_agi_ikinci vazife komutlar adim kisa, h2]; exact k2
+    · rw [komut_agi_islem vazife komutlar adim kisa, komut_agi_birinci vazife komutlar adim kisa,
+        komut_agi_ikinci vazife komutlar adim kisa, h1, h2]
+      exact kaide
+  · refine ⟨rfl, ?_⟩
+    intro sira kucuk
+    simp [List.getD_eq_getElem?_getD, List.getElem?_append_left kucuk]
+  · intro istenen uye
+    rcases kapsama istenen uye with ilkte | ekte
+    · obtain ⟨sira, kucuk, esit⟩ := List.getElem_of_mem ilkte
+      refine ⟨sira, ?_, ?_⟩
+      · show sira < vazife.baslangic.length + komutlar.length
+        omega
+      · simp [List.getD_eq_getElem?_getD, List.getElem?_append_left kucuk, List.getElem?_eq_getElem kucuk, esit]
+    · obtain ⟨sira, kucuk, esit⟩ := List.getElem_of_mem ekte
+      refine ⟨vazife.baslangic.length + sira, ?_, ?_⟩
+      · show vazife.baslangic.length + sira < vazife.baslangic.length + komutlar.length
+        omega
+      · show (vazife.baslangic ++ ek).getD (vazife.baslangic.length + sira) 0 = istenen
+        rw [List.getD_eq_getElem?_getD, List.getElem?_append_right (Nat.le_add_right _ _)]
+        simp [List.getElem?_eq_getElem kucuk, esit]
+  · refine ⟨ilkSigar, ?_⟩
+    intro adim kisa'
+    have kisa : adim < komutlar.length := kisa'
+    have tekrarsiz : (YukluDugumler (komutAgi vazife komutlar) (vazife.baslangic.length + adim) (adim + 1)).Nodup := by
+      unfold YukluDugumler
+      exact List.Pairwise.filter _ List.nodup_range
+    have adimEsit := sahip_zamani_adim vazife.baslangic.length komutlar adim kisa
+    apply yuklu_sayisi_dar _ tekrarsiz (sahipZamani vazife.baslangic.length komutlar (adim + 1))
+      (komutlar[adim]'kisa).yazilan (vazife.baslangic.length + adim)
+    · rw [adimEsit]; simp
+    · intro uye
+      have := ((yuklu_dugum_iff _ _ _ _).mp uye).1
+      exact Nat.lt_irrefl _ this
+    · intro dugum uye
+      obtain ⟨dugumKucuk, kullanilir⟩ := (yuklu_dugum_iff _ _ _ _).mp uye
+      obtain ⟨komut, komutKisa, komutSon, ata⟩ := (sonradan_kullanilir_iff _ _ _).mp kullanilir
+      have komutKisa' : komut < komutlar.length := komutKisa
+      have ata' : (komutAgi vazife komutlar).birinciAta (vazife.baslangic.length + komut) = dugum ∨
+          (komutAgi vazife komutlar).ikinciAta (vazife.baslangic.length + komut) = dugum := ata
+      obtain ⟨j1, j2, h1, h2, _, _, _⟩ := komut_atalari vazife komutlar sonDurum ek kosu komut komutKisa'
+      have ileriEsit : adim + 1 + (komut - (adim + 1)) = komut := by omega
+      have kalici := sahip_kalicidir vazife.baslangic.length komutlar adim (komut - (adim + 1)) (by omega)
+      rw [ileriEsit] at kalici
+      rcases ata' with birinci | ikinci
+      · rw [komut_agi_birinci vazife komutlar komut komutKisa', h1] at birinci
+        have esit : j1 = dugum := birinci
+        subst esit
+        exact ⟨_, kalici _ _ h1 (by omega)⟩
+      · rw [komut_agi_ikinci vazife komutlar komut komutKisa', h2] at ikinci
+        have esit : j2 = dugum := ikinci
+        subst esit
+        exact ⟨_, kalici _ _ h2 (by omega)⟩
+
 end HesapUzayi
