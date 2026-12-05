@@ -2736,4 +2736,130 @@ theorem kaba_kuvvet_alt_siniri (adim : Nat) : ∀ eleman, 1 ≤ eleman → 4 ^ a
             Nat.mul_le_mul ic carpan
         _ = 4 * eleman * eleman * kabaKuvvetSayisi (eleman + 1) adim := Nat.mul_comm _ _
 
+def birlestirmeAdimlari : Nat → Nat → List Nat → List Nat → Option (List (Islem × Nat × Nat))
+  | 0, _, pozitifler, eksiler => if pozitifler = [] ∧ eksiler = [] then some [] else none
+  | yakit + 1, ara, pozitifler, [] =>
+      match pozitifler with
+      | [] => some []
+      | artı :: pozitifKalan =>
+          (birlestirmeAdimlari yakit (ara + artı) pozitifKalan []).map (fun alt => (Islem.topla, ara, artı) :: alt)
+  | yakit + 1, ara, pozitifler, eksi :: eksiKalan =>
+      if eksi < ara then
+        (birlestirmeAdimlari yakit (ara - eksi) pozitifler eksiKalan).map (fun alt => (Islem.cikar, ara, eksi) :: alt)
+      else
+        match pozitifler with
+        | [] => none
+        | artı :: pozitifKalan =>
+            (birlestirmeAdimlari yakit (ara + artı) pozitifKalan (eksi :: eksiKalan)).map
+              (fun alt => (Islem.topla, ara, artı) :: alt)
+
+theorem birlestirme_adimlari_saglam (sinir : Nat) (yakit : Nat) :
+    ∀ (ara : Nat) (pozitifler eksiler liste : List Nat),
+      0 < ara → ara ∈ liste →
+      (∀ eleman, eleman ∈ pozitifler → 0 < eleman ∧ eleman ∈ liste) →
+      (∀ eleman, eleman ∈ eksiler → 0 < eleman ∧ eleman ∈ liste) →
+      eksiler.sum < ara + pozitifler.sum → ara + pozitifler.sum ≤ sinir →
+      pozitifler.length + eksiler.length ≤ yakit →
+      ∃ adimlar son, birlestirmeAdimlari yakit ara pozitifler eksiler = some adimlar ∧
+        adimlar.length = pozitifler.length + eksiler.length ∧
+        degerProgramiKos sinir adimlar liste = some son ∧ (ara + pozitifler.sum - eksiler.sum) ∈ son := by
+  induction yakit with
+  | zero =>
+      intro ara pozitifler eksiler liste _ araUye _ _ _ _ uzunluk
+      have p : pozitifler = [] := List.eq_nil_of_length_eq_zero (by omega)
+      have e : eksiler = [] := List.eq_nil_of_length_eq_zero (by omega)
+      subst p; subst e
+      exact ⟨[], liste, by simp [birlestirmeAdimlari], rfl, by simp [degerProgramiKos], by simpa using araUye⟩
+  | succ onceki ilerle =>
+      intro ara pozitifler eksiler liste araPozitif araUye pozitifTum eksiTum toplamSart ustSart uzunluk
+      cases eksiler with
+      | nil =>
+          cases pozitifler with
+          | nil =>
+              exact ⟨[], liste, by simp [birlestirmeAdimlari], rfl, by simp [degerProgramiKos], by simpa using araUye⟩
+          | cons artı pozitifKalan =>
+              obtain ⟨artıPozitif, artıUye⟩ := pozitifTum artı (List.mem_cons_self ..)
+              simp only [List.sum_cons, List.sum_nil, List.length_cons, List.length_nil] at toplamSart ustSart uzunluk
+              have sonucVar : islemSonucu sinir Islem.topla ara artı = some (ara + artı) := by
+                exact (islemSonucu_kaide_uc sinir Islem.topla ara artı (ara + artı)).mpr
+                  ⟨by omega, by omega, rfl, by omega⟩
+              have yeniUye : ∀ eleman, eleman ∈ liste → eleman ∈ liste ++ [ara + artı] :=
+                fun eleman uye => List.mem_append.mpr (Or.inl uye)
+              obtain ⟨adimlar, son, bulundu, uzun, kosu, deger⟩ := ilerle (ara + artı) pozitifKalan [] (liste ++ [ara + artı])
+                (by omega) (List.mem_append.mpr (Or.inr (by simp)))
+                (fun eleman uye => by
+                  obtain ⟨a, b⟩ := pozitifTum eleman (List.mem_cons_of_mem _ uye)
+                  exact ⟨a, yeniUye _ b⟩)
+                (fun eleman uye => by cases uye)
+                (by simp only [List.sum_nil]; omega) (by omega) (by simp; omega)
+              refine ⟨(Islem.topla, ara, artı) :: adimlar, son, ?_, ?_, ?_, ?_⟩
+              · simp only [birlestirmeAdimlari, bulundu, Option.map_some]
+              · simp [uzun]
+              · unfold degerProgramiKos
+                rw [if_pos ⟨araUye, artıUye⟩, sonucVar]
+                exact kosu
+              · simp only [List.sum_cons, List.sum_nil]
+                have : ara + (artı + pozitifKalan.sum) - 0 = ara + artı + pozitifKalan.sum - 0 := by omega
+                rw [this]; exact deger
+      | cons eksi eksiKalan =>
+          obtain ⟨eksiPozitif, eksiUye⟩ := eksiTum eksi (List.mem_cons_self ..)
+          by_cases kucuk : eksi < ara
+          · simp only [List.sum_cons, List.length_cons] at toplamSart uzunluk
+            have sonucVar : islemSonucu sinir Islem.cikar ara eksi = some (ara - eksi) := by
+              have : ara ≤ ara + pozitifler.sum := Nat.le_add_right _ _
+              exact (islemSonucu_kaide_uc sinir Islem.cikar ara eksi (ara - eksi)).mpr
+                ⟨by omega, by omega, rfl, kucuk⟩
+            have yeniUye : ∀ eleman, eleman ∈ liste → eleman ∈ liste ++ [ara - eksi] :=
+              fun eleman uye => List.mem_append.mpr (Or.inl uye)
+            obtain ⟨adimlar, son, bulundu, uzun, kosu, deger⟩ := ilerle (ara - eksi) pozitifler eksiKalan
+              (liste ++ [ara - eksi]) (by omega) (List.mem_append.mpr (Or.inr (by simp)))
+              (fun eleman uye => by
+                obtain ⟨a, b⟩ := pozitifTum eleman uye
+                exact ⟨a, yeniUye _ b⟩)
+              (fun eleman uye => by
+                obtain ⟨a, b⟩ := eksiTum eleman (List.mem_cons_of_mem _ uye)
+                exact ⟨a, yeniUye _ b⟩)
+              (by omega) (by omega) (by omega)
+            refine ⟨(Islem.cikar, ara, eksi) :: adimlar, son, ?_, ?_, ?_, ?_⟩
+            · simp only [birlestirmeAdimlari, if_pos kucuk, bulundu, Option.map_some]
+            · simp [uzun]; omega
+            · unfold degerProgramiKos
+              rw [if_pos ⟨araUye, eksiUye⟩, sonucVar]
+              exact kosu
+            · simp only [List.sum_cons]
+              have : ara + pozitifler.sum - (eksi + eksiKalan.sum) = ara - eksi + pozitifler.sum - eksiKalan.sum := by omega
+              rw [this]; exact deger
+          · cases pozitifler with
+            | nil =>
+                exfalso
+                simp only [List.sum_cons, List.sum_nil] at toplamSart
+                omega
+            | cons artı pozitifKalan =>
+                obtain ⟨artıPozitif, artıUye⟩ := pozitifTum artı (List.mem_cons_self ..)
+                simp only [List.sum_cons, List.length_cons] at toplamSart ustSart uzunluk
+                have sonucVar : islemSonucu sinir Islem.topla ara artı = some (ara + artı) := by
+                  exact (islemSonucu_kaide_uc sinir Islem.topla ara artı (ara + artı)).mpr
+                    ⟨by omega, by omega, rfl, by omega⟩
+                have yeniUye : ∀ eleman, eleman ∈ liste → eleman ∈ liste ++ [ara + artı] :=
+                  fun eleman uye => List.mem_append.mpr (Or.inl uye)
+                obtain ⟨adimlar, son, bulundu, uzun, kosu, deger⟩ := ilerle (ara + artı) pozitifKalan (eksi :: eksiKalan)
+                  (liste ++ [ara + artı]) (by omega) (List.mem_append.mpr (Or.inr (by simp)))
+                  (fun eleman uye => by
+                    obtain ⟨a, b⟩ := pozitifTum eleman (List.mem_cons_of_mem _ uye)
+                    exact ⟨a, yeniUye _ b⟩)
+                  (fun eleman uye => by
+                    obtain ⟨a, b⟩ := eksiTum eleman uye
+                    exact ⟨a, yeniUye _ b⟩)
+                  (by simp only [List.sum_cons]; omega) (by omega) (by simp only [List.length_cons]; omega)
+                refine ⟨(Islem.topla, ara, artı) :: adimlar, son, ?_, ?_, ?_, ?_⟩
+                · simp only [birlestirmeAdimlari, if_neg kucuk, bulundu, Option.map_some]
+                · simp [uzun]; omega
+                · unfold degerProgramiKos
+                  rw [if_pos ⟨araUye, artıUye⟩, sonucVar]
+                  exact kosu
+                · simp only [List.sum_cons] at deger ⊢
+                  have : ara + (artı + pozitifKalan.sum) - (eksi + eksiKalan.sum) =
+                      ara + artı + pozitifKalan.sum - (eksi + eksiKalan.sum) := by omega
+                  rw [this]; exact deger
+
 end HesapUzayi
