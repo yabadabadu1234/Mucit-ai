@@ -16,3 +16,6 @@ Gemini dört aile verdi (değer tavanı, sola sıkıştırma ve zorunlu doygunlu
 
 ## Tur 6
 Gemini Aile 5 (eksik hedef zorunlu aktivite), Aile 6 (çift-doğum çatışma kesimi), Aile 7 (ortak bölen kırılım kesimi) verdi. Tezgâhta: {2,3}->{56}, {4}->{33}, {3}->{26}, {1,3}->{11,14}, {2,4}->{15} boşluk sıfır; rastgele 120 örnekte boşluklu örnek 58'den 43'e indi. Kalan: {4}->{11} (3,6667/4), {2,1}->{13} (3,0/4). Kayıt: GEMINI_TUR_06.txt.
+
+## Tur 7
+Gemini Aile 8 (adım 3 uyumlu üretici kesimi), Aile 9 (ilk adım dallanması, Balas), Aile 10 (talep akışı) verdi. Tezgâhta yalnız Aile 8 kuruldu: rastgele 120 örnekte boşluklu 43'ten 31'e indi; Aile 9 dallanma üstelidir, Aile 10 kesirli ayrışıma izin verdiği için kabul edilmedi. Kalan: {1,2}->{5,17,26} T=6 (5,333/6), {3}->{19,24} T=5 (4,857/5). Her tur bir derinlik yamıyor; Tur 8'de derinlikten bağımsız kodlama istendi. Kayıt: GEMINI_TUR_07.txt.

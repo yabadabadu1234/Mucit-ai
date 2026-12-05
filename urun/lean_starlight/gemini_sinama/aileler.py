@@ -102,6 +102,23 @@ def kur(sinir, bas, hed, T, aileler, tamsayi=False):
                         if op=='/' and a%p==0 and b%p==0 and sn%p!=0:
                             for t in range(1,z+1): k[ai(i,t)]=k.get(ai(i,t),0)-1
                     ekle(k,-np.inf,0)
+    if 8 in aileler and T>=3:
+        ilk=set(sn for (op,a,b,sn) in R if a in bas and b in bas)
+        for m in range(1,sinir+1):
+            if m not in bas and m not in ilk: ekle({mi(m,1):1},0,0)
+        cift8={}
+        for i,(op,a,b,sn) in enumerate(R):
+            if a!=b and a not in bas and b not in bas:
+                cift8.setdefault((min(a,b),max(a,b)),[]).append(i)
+        def uyumlu(hedefm,izin):
+            ok=set(bas)|{izin}
+            return [i for i in uret.get(hedefm,[]) if R[i][1] in ok and R[i][2] in ok]
+        for (p,q),liste in cift8.items():
+            for (x1,x2) in ((p,q),(q,p)):
+                k={ai(r,3):1 for r in liste}
+                for u in uyumlu(x2,x1): k[ai(u,2)]=k.get(ai(u,2),0)-1
+                k[mi(x2,1)]=k.get(mi(x2,1),0)-1
+                ekle(k,-np.inf,0)
     A=lil_matrix((len(S),n))
     for i,k in enumerate(S):
         for j,v in k.items(): A[i,j]=v
