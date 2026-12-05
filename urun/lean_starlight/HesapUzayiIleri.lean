@@ -1,0 +1,1107 @@
+import HesapUzayi
+
+set_option linter.deprecated false
+
+namespace HesapUzayi
+
+theorem program_birlesimi (sinir : Nat) (ilkAdimlar sonAdimlar : List (Islem × Nat × Nat)) (liste : List Nat) :
+    degerProgramiKos sinir (ilkAdimlar ++ sonAdimlar) liste =
+      match degerProgramiKos sinir ilkAdimlar liste with
+      | some ara => degerProgramiKos sinir sonAdimlar ara
+      | none => none := by
+  induction ilkAdimlar generalizing liste with
+  | nil => simp [degerProgramiKos]
+  | cons adim kalan ilerle =>
+      obtain ⟨islem, birinci, ikinci⟩ := adim
+      simp only [List.cons_append, degerProgramiKos]
+      by_cases uyeler : birinci ∈ liste ∧ ikinci ∈ liste
+      · rw [if_pos uyeler, if_pos uyeler]
+        cases hesap : islemSonucu sinir islem birinci ikinci with
+        | none => simp
+        | some sonuc => simp only; exact ilerle _
+      · rw [if_neg uyeler, if_neg uyeler]
+
+theorem program_liste_genisletme (sinir : Nat) :
+    ∀ (adimlar : List (Islem × Nat × Nat)) (liste genis son : List Nat),
+      (∀ x, x ∈ liste → x ∈ genis) → degerProgramiKos sinir adimlar liste = some son →
+      ∃ genisSon, degerProgramiKos sinir adimlar genis = some genisSon ∧ ∀ x, x ∈ son → x ∈ genisSon := by
+  intro adimlar
+  induction adimlar with
+  | nil =>
+      intro liste genis son altKume kosu
+      simp [degerProgramiKos] at kosu
+      subst kosu
+      exact ⟨genis, by simp [degerProgramiKos], altKume⟩
+  | cons adim kalan ilerle =>
+      intro liste genis son altKume kosu
+      obtain ⟨islem, birinci, ikinci⟩ := adim
+      unfold degerProgramiKos at kosu
+      by_cases uyeler : birinci ∈ liste ∧ ikinci ∈ liste
+      · rw [if_pos uyeler] at kosu
+        cases hesap : islemSonucu sinir islem birinci ikinci with
+        | none => simp [hesap] at kosu
+        | some sonuc =>
+            simp only [hesap] at kosu
+            have genisUyeler : birinci ∈ genis ∧ ikinci ∈ genis :=
+              ⟨altKume _ uyeler.1, altKume _ uyeler.2⟩
+            obtain ⟨genisSon, genisKosu, kapsam⟩ := ilerle (liste ++ [sonuc]) (genis ++ [sonuc]) son
+              (by
+                intro x uye
+                rcases List.mem_append.mp uye with eski | yeni
+                · exact List.mem_append_left _ (altKume x eski)
+                · exact List.mem_append_right _ yeni) kosu
+            refine ⟨genisSon, ?_, kapsam⟩
+            unfold degerProgramiKos
+            rw [if_pos genisUyeler]
+            simp only [hesap]
+            exact genisKosu
+      · rw [if_neg uyeler] at kosu
+        cases kosu
+
+theorem ulasilir_buyut (sinir : Nat) (hedef : List Nat) (liste : List Nat) (kucuk : Nat) :
+    ∀ (fark : Nat), Ulasilir sinir hedef kucuk liste → Ulasilir sinir hedef (kucuk + fark) liste := by
+  intro fark
+  induction fark with
+  | zero => intro ulasim; exact ulasim
+  | succ onceki ilerle =>
+      intro ulasim
+      exact ulasilir_artar _ _ _ _ (ilerle ulasim)
+
+theorem ulasilir_program_esdegeri (sinir : Nat) (hedef : List Nat) (sayi : Nat) (liste : List Nat) :
+    Ulasilir sinir hedef sayi liste ↔
+      ∃ adimlar son, adimlar.length ≤ sayi ∧ degerProgramiKos sinir adimlar liste = some son ∧
+        hedefTamam hedef son = true := by
+  constructor
+  · intro ulasim
+    induction ulasim with
+    | tamam kalan liste tamamlik =>
+        exact ⟨[], liste, by simp, by simp [degerProgramiKos], (hedefTamam_iff _ _).mpr tamamlik⟩
+    | adim kalan liste islem birinci ikinci sonuc bir iki hesap _ ilerle =>
+        obtain ⟨adimlar, son, uzunluk, kosu, tamam⟩ := ilerle
+        refine ⟨(islem, birinci, ikinci) :: adimlar, son, by simp; omega, ?_, tamam⟩
+        unfold degerProgramiKos
+        rw [if_pos ⟨bir, iki⟩]
+        simp only [hesap]
+        exact kosu
+  · rintro ⟨adimlar, son, uzunluk, kosu, tamam⟩
+    have temel := deger_programi_ulasilir sinir hedef adimlar liste son kosu tamam
+    have esit : sayi = adimlar.length + (sayi - adimlar.length) := by omega
+    rw [esit]
+    exact ulasilir_buyut _ _ _ _ _ temel
+
+theorem program_listeyi_korur (sinir : Nat) :
+    ∀ (adimlar : List (Islem × Nat × Nat)) (liste son : List Nat),
+      degerProgramiKos sinir adimlar liste = some son → ∀ x, x ∈ liste → x ∈ son := by
+  intro adimlar
+  induction adimlar with
+  | nil =>
+      intro liste son kosu x uye
+      simp [degerProgramiKos] at kosu
+      subst kosu
+      exact uye
+  | cons adim kalan ilerle =>
+      intro liste son kosu x uye
+      obtain ⟨islem, birinci, ikinci⟩ := adim
+      unfold degerProgramiKos at kosu
+      by_cases uyeler : birinci ∈ liste ∧ ikinci ∈ liste
+      · rw [if_pos uyeler] at kosu
+        cases hesap : islemSonucu sinir islem birinci ikinci with
+        | none => simp [hesap] at kosu
+        | some sonuc =>
+            simp only [hesap] at kosu
+            exact ilerle _ _ kosu x (List.mem_append_left _ uye)
+      · rw [if_neg uyeler] at kosu
+        cases kosu
+
+theorem hedef_tamam_buyuk_listede (hedef liste buyuk : List Nat) (tamam : hedefTamam hedef liste = true)
+    (altKume : ∀ x, x ∈ liste → x ∈ buyuk) : hedefTamam hedef buyuk = true := by
+  rw [hedefTamam_iff] at tamam ⊢
+  intro istenen uye
+  exact altKume _ (tamam istenen uye)
+
+theorem program_ulasilirlik_birlesimi (sinir : Nat) (birinciHedef ikinciHedef : List Nat)
+    (liste : List Nat) (birinciSayi ikinciSayi : Nat)
+    (birinciUlasim : Ulasilir sinir birinciHedef birinciSayi liste)
+    (ikinciUlasim : Ulasilir sinir ikinciHedef ikinciSayi liste) :
+    Ulasilir sinir (birinciHedef ++ ikinciHedef) (birinciSayi + ikinciSayi) liste := by
+  obtain ⟨birinciAdimlar, birinciSon, birinciUzunluk, birinciKosu, birinciTamam⟩ :=
+    (ulasilir_program_esdegeri _ _ _ _).mp birinciUlasim
+  obtain ⟨ikinciAdimlar, ikinciSon, ikinciUzunluk, ikinciKosu, ikinciTamam⟩ :=
+    (ulasilir_program_esdegeri _ _ _ _).mp ikinciUlasim
+  have listeKucuk : ∀ x, x ∈ liste → x ∈ birinciSon :=
+    program_listeyi_korur sinir birinciAdimlar liste birinciSon birinciKosu
+  obtain ⟨sonSon, sonKosu, kapsam⟩ :=
+    program_liste_genisletme sinir ikinciAdimlar liste birinciSon ikinciSon listeKucuk ikinciKosu
+  refine (ulasilir_program_esdegeri _ _ _ _).mpr
+    ⟨birinciAdimlar ++ ikinciAdimlar, sonSon, by simp; omega, ?_, ?_⟩
+  · rw [program_birlesimi, birinciKosu]
+    exact sonKosu
+  · have ilkKapsam : ∀ x, x ∈ birinciSon → x ∈ sonSon :=
+      program_listeyi_korur sinir ikinciAdimlar birinciSon sonSon sonKosu
+    rw [hedefTamam_iff]
+    intro istenen uye
+    rcases List.mem_append.mp uye with ilk | son
+    · exact ilkKapsam _ (((hedefTamam_iff _ _).mp birinciTamam) istenen ilk)
+    · exact kapsam _ (((hedefTamam_iff _ _).mp ikinciTamam) istenen son)
+
+def adimAdaylari (sinir : Nat) (liste : List Nat) : List (Islem × Nat × Nat × Nat) :=
+  liste.flatMap (fun birinci => liste.flatMap (fun ikinci =>
+    [Islem.topla, Islem.cikar, Islem.carp, Islem.bol].filterMap
+      (fun islem => (islemSonucu sinir islem birinci ikinci).map
+        (fun sonuc => (islem, birinci, ikinci, sonuc)))))
+
+def programAra (sinir : Nat) (hedef : List Nat) : Nat → List Nat → Option (List (Islem × Nat × Nat))
+  | 0, liste => if hedefTamam hedef liste = true then some [] else none
+  | yakit + 1, liste =>
+      if hedefTamam hedef liste = true then some [] else
+        (adimAdaylari sinir liste).findSome? (fun aday =>
+          (programAra sinir hedef yakit (liste ++ [aday.2.2.2])).map
+            (fun alt => (aday.1, aday.2.1, aday.2.2.1) :: alt))
+
+theorem adim_adaylari_uyesi (sinir : Nat) (liste : List Nat) (aday : Islem × Nat × Nat × Nat) :
+    aday ∈ adimAdaylari sinir liste ↔
+      aday.2.1 ∈ liste ∧ aday.2.2.1 ∈ liste ∧ islemSonucu sinir aday.1 aday.2.1 aday.2.2.1 = some aday.2.2.2 := by
+  obtain ⟨islem, birinci, ikinci, sonuc⟩ := aday
+  unfold adimAdaylari
+  simp only [List.mem_flatMap, List.mem_filterMap]
+  constructor
+  · rintro ⟨bir, birUye, iki, ikiUye, islem2, _, hesap⟩
+    simp only [Option.map_eq_some_iff, Prod.mk.injEq] at hesap
+    obtain ⟨deger, hesapDeger, esit1, esit2, esit3, esit4⟩ := hesap
+    subst esit1 esit2 esit3 esit4
+    exact ⟨birUye, ikiUye, hesapDeger⟩
+  · rintro ⟨birUye, ikiUye, hesap⟩
+    refine ⟨birinci, birUye, ikinci, ikiUye, islem, ?_, ?_⟩
+    · cases islem <;> simp
+    · simp [hesap]
+
+theorem program_ara_saglam (sinir : Nat) (hedef : List Nat) :
+    ∀ (yakit : Nat) (liste : List Nat) (program : List (Islem × Nat × Nat)),
+      programAra sinir hedef yakit liste = some program →
+      ∃ son, program.length ≤ yakit ∧ degerProgramiKos sinir program liste = some son ∧
+        hedefTamam hedef son = true := by
+  intro yakit
+  induction yakit with
+  | zero =>
+      intro liste program bulundu
+      unfold programAra at bulundu
+      by_cases tamam : hedefTamam hedef liste = true
+      · rw [if_pos tamam] at bulundu
+        cases bulundu
+        exact ⟨liste, by simp, by simp [degerProgramiKos], tamam⟩
+      · rw [if_neg tamam] at bulundu
+        cases bulundu
+  | succ onceki ilerle =>
+      intro liste program bulundu
+      unfold programAra at bulundu
+      by_cases tamam : hedefTamam hedef liste = true
+      · rw [if_pos tamam] at bulundu
+        cases bulundu
+        exact ⟨liste, by simp, by simp [degerProgramiKos], tamam⟩
+      · rw [if_neg tamam] at bulundu
+        obtain ⟨aday, adayUye, adayDeger⟩ := List.exists_of_findSome?_eq_some bulundu
+        simp only [Option.map_eq_some_iff] at adayDeger
+        obtain ⟨alt, altBulundu, altEsit⟩ := adayDeger
+        subst altEsit
+        obtain ⟨son, uzunluk, kosu, tamamSon⟩ := ilerle _ _ altBulundu
+        obtain ⟨birUye, ikiUye, hesap⟩ := (adim_adaylari_uyesi _ _ _).mp adayUye
+        refine ⟨son, by simp; omega, ?_, tamamSon⟩
+        unfold degerProgramiKos
+        rw [if_pos ⟨birUye, ikiUye⟩]
+        simp only [hesap]
+        exact kosu
+
+theorem program_ara_tam (sinir : Nat) (hedef : List Nat) (sayi : Nat) (liste : List Nat)
+    (ulasim : Ulasilir sinir hedef sayi liste) : (programAra sinir hedef sayi liste).isSome = true := by
+  induction ulasim with
+  | tamam kalan liste tamamlik =>
+      have tamam : hedefTamam hedef liste = true := (hedefTamam_iff _ _).mpr tamamlik
+      cases kalan <;> simp [programAra, tamam]
+  | adim kalan liste islem birinci ikinci sonuc bir iki hesap _ ilerle =>
+      unfold programAra
+      by_cases tamam : hedefTamam hedef liste = true
+      · rw [if_pos tamam]; rfl
+      · rw [if_neg tamam]
+        rw [List.findSome?_isSome_iff]
+        refine ⟨(islem, birinci, ikinci, sonuc), ?_, ?_⟩
+        · exact (adim_adaylari_uyesi _ _ _).mpr ⟨bir, iki, hesap⟩
+        · simpa using ilerle
+
+def enKisaProgramBul (sinir : Nat) (hedef : List Nat) (liste : List Nat) (enFazla : Nat) :
+    Option (List (Islem × Nat × Nat)) :=
+  (List.range (enFazla + 1)).findSome? (fun derinlik => programAra sinir hedef derinlik liste)
+
+theorem en_kisa_program_en_azdir (sinir : Nat) (hedef : List Nat) (liste : List Nat) (enFazla : Nat)
+    (program : List (Islem × Nat × Nat))
+    (bulundu : enKisaProgramBul sinir hedef liste enFazla = some program) :
+    (∃ son, degerProgramiKos sinir program liste = some son ∧ hedefTamam hedef son = true) ∧
+    ∀ baska : List (Islem × Nat × Nat), ∀ baskaSon,
+      baska.length ≤ enFazla → degerProgramiKos sinir baska liste = some baskaSon →
+      hedefTamam hedef baskaSon = true → program.length ≤ baska.length := by
+  unfold enKisaProgramBul at bulundu
+  rw [List.findSome?_eq_some_iff] at bulundu
+  obtain ⟨once, derinlik, sonra, liste_esit, bulunan, onceBos⟩ := bulundu
+  have derinlikUye : derinlik ∈ List.range (enFazla + 1) := by
+    have uye : derinlik ∈ once ++ derinlik :: sonra := by simp
+    rw [← liste_esit] at uye
+    exact uye
+  obtain ⟨son, uzunluk, kosu, tamam⟩ := program_ara_saglam sinir hedef derinlik liste program bulunan
+  refine ⟨⟨son, kosu, tamam⟩, ?_⟩
+  intro baska baskaSon enFazlaSart baskaKosu baskaTamam
+  by_cases uzunMu : program.length ≤ baska.length
+  · exact uzunMu
+  · exfalso
+    have kisa : baska.length < program.length := by omega
+    have ulasim : Ulasilir sinir hedef baska.length liste :=
+      deger_programi_ulasilir sinir hedef baska liste baskaSon baskaKosu baskaTamam
+    have bulunurMu := program_ara_tam sinir hedef baska.length liste ulasim
+    have baskaUye : baska.length ∈ List.range (enFazla + 1) := by
+      simp only [List.mem_range]; omega
+    have ayriBolum : baska.length < derinlik := by omega
+    have onceUye : baska.length ∈ once := by
+      have rangeEsit : List.range (enFazla + 1) = once ++ derinlik :: sonra := liste_esit
+      rw [rangeEsit] at baskaUye
+      rcases List.mem_append.mp baskaUye with onceTarafi | sonTarafi
+      · exact onceTarafi
+      · exfalso
+        rcases List.mem_cons.mp sonTarafi with esit | sonda
+        · omega
+        · have siraliListe : (List.range (enFazla + 1)).Pairwise (· < ·) :=
+            List.pairwise_lt_range
+          rw [rangeEsit] at siraliListe
+          have ikili := List.pairwise_cons.mp (List.pairwise_append.mp siraliListe).2.1
+          have kucuk := ikili.1 baska.length sonda
+          omega
+    have sonuc := onceBos baska.length onceUye
+    rw [Option.isSome_iff_exists] at bulunurMu
+    obtain ⟨baskaProgram, baskaBulundu⟩ := bulunurMu
+    rw [baskaBulundu] at sonuc
+    cases sonuc
+
+def UstRakamPozitif : List Int → Prop
+  | [] => False
+  | [son] => 1 ≤ son
+  | _ :: (ikinci :: kalan) => UstRakamPozitif (ikinci :: kalan)
+
+def RakamlarSinirli (taban : Nat) (rakamlar : List Int) : Prop :=
+  ∀ rakam, rakam ∈ rakamlar → -((taban / 2 : Nat) : Int) ≤ rakam ∧ rakam ≤ ((taban / 2 : Nat) : Int)
+
+theorem carpim_alt_sinir (carpan deger : Int) (pozitifCarpan : 0 ≤ carpan) (birdenBuyuk : 1 ≤ deger) :
+    carpan ≤ carpan * deger := by
+  have fark : 0 ≤ carpan * (deger - 1) := Int.mul_nonneg pozitifCarpan (by omega)
+  rw [Int.mul_sub, Int.mul_one] at fark
+  omega
+
+theorem deger_pozitif (taban : Nat) (uygun : 2 ≤ taban) :
+    ∀ rakamlar : List Int, RakamlarSinirli taban rakamlar → UstRakamPozitif rakamlar →
+      1 ≤ rakamlarDegeri taban rakamlar := by
+  intro rakamlar
+  induction rakamlar with
+  | nil => intro _ ust; cases ust
+  | cons ilk kalan ilerle =>
+      intro sinirli ust
+      cases kalan with
+      | nil =>
+          simp only [rakamlarDegeri, Int.mul_zero, Int.add_zero]
+          exact ust
+      | cons ikinci son =>
+          have altSinirli : RakamlarSinirli taban (ikinci :: son) :=
+            fun rakam uye => sinirli rakam (List.mem_cons_of_mem _ uye)
+          have alt := ilerle altSinirli ust
+          have ilkSinir := (sinirli ilk (List.mem_cons_self ..)).1
+          have carpim := carpim_alt_sinir (taban : Int) (rakamlarDegeri taban (ikinci :: son))
+            (by omega) alt
+          simp only [rakamlarDegeri] at carpim ⊢
+          omega
+
+theorem deger_artar (taban : Nat) (uygun : 2 ≤ taban) (ilk : Int) (kalan : List Int)
+    (sinirli : RakamlarSinirli taban (ilk :: kalan)) (ust : UstRakamPozitif (ilk :: kalan))
+    (bosDegil : kalan ≠ []) :
+    rakamlarDegeri taban kalan ≤ rakamlarDegeri taban (ilk :: kalan) := by
+  cases kalan with
+  | nil => exact absurd rfl bosDegil
+  | cons ikinci son =>
+      have altSinirli : RakamlarSinirli taban (ikinci :: son) :=
+        fun rakam uye => sinirli rakam (List.mem_cons_of_mem _ uye)
+      have alt := deger_pozitif taban uygun _ altSinirli ust
+      have ilkSinir := (sinirli ilk (List.mem_cons_self ..)).1
+      have carpim := carpim_alt_sinir ((taban : Int) - 1) (rakamlarDegeri taban (ikinci :: son))
+        (by omega) alt
+      have acilim : ((taban : Int) - 1) * rakamlarDegeri taban (ikinci :: son) + rakamlarDegeri taban (ikinci :: son)
+          = (taban : Int) * rakamlarDegeri taban (ikinci :: son) := by
+        rw [Int.sub_mul, Int.one_mul]; omega
+      show rakamlarDegeri taban (ikinci :: son) ≤ ilk + (taban : Int) * rakamlarDegeri taban (ikinci :: son)
+      omega
+
+def hamleAdimlari (taban anlik : Nat) (rakam : Int) : List (Islem × Nat × Nat) :=
+  (Islem.carp, anlik, taban) ::
+    (if rakam = 0 then []
+     else if 0 < rakam then [(Islem.topla, anlik * taban, rakam.natAbs)]
+     else [(Islem.cikar, anlik * taban, rakam.natAbs)])
+
+def acilimProgrami (taban : Nat) : List Int → List (Islem × Nat × Nat)
+  | [] => []
+  | [_] => []
+  | ilk :: (ikinci :: kalan) =>
+      acilimProgrami taban (ikinci :: kalan) ++
+        hamleAdimlari taban (rakamlarDegeri taban (ikinci :: kalan)).toNat ilk
+
+def sifirsizAdet (rakamlar : List Int) : Nat :=
+  (rakamlar.filter (fun rakam => decide (rakam ≠ 0))).length
+
+def acilimMaliyeti (rakamlar : List Int) : Nat :=
+  (rakamlar.length - 1) + (sifirsizAdet rakamlar - 1)
+
+theorem hamle_adimlari_uzunlugu (taban anlik : Nat) (rakam : Int) :
+    (hamleAdimlari taban anlik rakam).length = 1 + (if rakam = 0 then 0 else 1) := by
+  unfold hamleAdimlari
+  by_cases sifir : rakam = 0
+  · simp [sifir]
+  · by_cases pozitif : 0 < rakam
+    · simp [sifir, pozitif]
+    · simp [sifir, pozitif]
+
+theorem sifirsiz_adet_ekle (ilk : Int) (kalan : List Int) :
+    sifirsizAdet (ilk :: kalan) = sifirsizAdet kalan + (if ilk = 0 then 0 else 1) := by
+  unfold sifirsizAdet
+  by_cases sifir : ilk = 0
+  · simp [List.filter_cons, sifir]
+  · simp [List.filter_cons, sifir]
+
+theorem ust_pozitif_sifirsiz_var : ∀ rakamlar : List Int, UstRakamPozitif rakamlar → 1 ≤ sifirsizAdet rakamlar := by
+  intro rakamlar
+  induction rakamlar with
+  | nil => intro ust; cases ust
+  | cons ilk kalan ilerle =>
+      intro ust
+      cases kalan with
+      | nil =>
+          have sifirDegil : ilk ≠ 0 := by
+            have bir : (1 : Int) ≤ ilk := ust
+            omega
+          rw [sifirsiz_adet_ekle]
+          simp [sifirDegil, sifirsizAdet]
+      | cons ikinci son =>
+          have alt := ilerle ust
+          rw [sifirsiz_adet_ekle]
+          omega
+
+theorem acilim_programi_uzunlugu (taban : Nat) :
+    ∀ rakamlar : List Int, UstRakamPozitif rakamlar →
+      (acilimProgrami taban rakamlar).length = acilimMaliyeti rakamlar := by
+  intro rakamlar
+  induction rakamlar with
+  | nil => intro ust; cases ust
+  | cons ilk kalan ilerle =>
+      intro ust
+      cases kalan with
+      | nil =>
+          have sifirDegil : ilk ≠ 0 := by
+            have bir : (1 : Int) ≤ ilk := ust
+            omega
+          simp [acilimProgrami, acilimMaliyeti, sifirsiz_adet_ekle, sifirDegil, sifirsizAdet]
+      | cons ikinci son =>
+          have alt := ilerle ust
+          have bir := ust_pozitif_sifirsiz_var _ ust
+          have altBir := ust_pozitif_sifirsiz_var (ikinci :: son) ust
+          unfold acilimProgrami
+          rw [List.length_append, alt, hamle_adimlari_uzunlugu]
+          unfold acilimMaliyeti
+          rw [sifirsiz_adet_ekle ilk (ikinci :: son)]
+          simp only [List.length_cons] at *
+          by_cases sifir : ilk = 0
+          · simp [sifir]; omega
+          · simp [sifir]; omega
+
+theorem evrende_dogru (sinir sayi : Nat) (alt : 1 ≤ sayi) (ust : sayi ≤ sinir) : evrendeMi sinir sayi = true := by
+  unfold evrendeMi
+  exact decide_eq_true ⟨alt, ust⟩
+
+theorem hamle_dogru (sinir taban anlik : Nat) (rakam : Int) (liste : List Nat)
+    (anlikUye : anlik ∈ liste) (tabanUye : taban ∈ liste)
+    (rakamUye : rakam ≠ 0 → rakam.natAbs ∈ liste)
+    (carpimAlt : 1 ≤ anlik * taban) (carpimUst : anlik * taban ≤ sinir)
+    (sonucAlt : 1 ≤ ((anlik * taban : Nat) : Int) + rakam)
+    (sonucUst : ((anlik * taban : Nat) : Int) + rakam ≤ (sinir : Int)) :
+    ∃ son, degerProgramiKos sinir (hamleAdimlari taban anlik rakam) liste = some son ∧
+      (((anlik * taban : Nat) : Int) + rakam).toNat ∈ son ∧ ∀ x, x ∈ liste → x ∈ son := by
+  have carpimEvren : evrendeMi sinir (anlik * taban) = true := evrende_dogru _ _ carpimAlt carpimUst
+  have carpimDeger : islemSonucu sinir Islem.carp anlik taban = some (anlik * taban) := by
+    simp [islemSonucu, carpimEvren]
+  unfold hamleAdimlari
+  generalize anlik * taban = carpim at *
+  by_cases sifir : rakam = 0
+  · subst sifir
+    refine ⟨liste ++ [carpim], ?_, ?_, fun x uye => List.mem_append_left _ uye⟩
+    · simp [hamleAdimlari, degerProgramiKos, anlikUye, tabanUye, carpimDeger]
+    · have esit : ((carpim : Int) + 0).toNat = carpim := by omega
+      rw [esit]
+      simp
+  · by_cases pozitif : 0 < rakam
+    · have mutlak : ((rakam.natAbs : Nat) : Int) = rakam := Int.natAbs_of_nonneg (by omega)
+      have toplamEvren : evrendeMi sinir (carpim + rakam.natAbs) = true := by
+        apply evrende_dogru
+        · omega
+        · omega
+      have toplamDeger : islemSonucu sinir Islem.topla carpim rakam.natAbs
+          = some (carpim + rakam.natAbs) := by
+        simp [islemSonucu, toplamEvren]
+      have mutlakUye := rakamUye sifir
+      refine ⟨liste ++ [carpim] ++ [carpim + rakam.natAbs], ?_, ?_, ?_⟩
+      · simp [hamleAdimlari, sifir, pozitif, degerProgramiKos, anlikUye, tabanUye, carpimDeger,
+          mutlakUye, toplamDeger]
+      · have esit : ((carpim : Int) + rakam).toNat = carpim + rakam.natAbs := by omega
+        rw [esit]
+        simp
+      · intro x uye
+        exact List.mem_append_left _ (List.mem_append_left _ uye)
+    · have negatif : rakam < 0 := by omega
+      have mutlak : ((rakam.natAbs : Nat) : Int) = -rakam := by omega
+      have kucuk : rakam.natAbs < carpim := by omega
+      have fark : carpim - rakam.natAbs = ((carpim : Int) + rakam).toNat := by omega
+      have farkEvren : evrendeMi sinir (carpim - rakam.natAbs) = true := by
+        apply evrende_dogru
+        · omega
+        · omega
+      have farkDeger : islemSonucu sinir Islem.cikar carpim rakam.natAbs
+          = some (carpim - rakam.natAbs) := by
+        simp [islemSonucu, kucuk, farkEvren]
+      have mutlakUye := rakamUye sifir
+      refine ⟨liste ++ [carpim] ++ [carpim - rakam.natAbs], ?_, ?_, ?_⟩
+      · simp [hamleAdimlari, sifir, pozitif, degerProgramiKos, anlikUye, tabanUye, carpimDeger,
+          mutlakUye, farkDeger]
+      · rw [← fark]
+        simp
+      · intro x uye
+        exact List.mem_append_left _ (List.mem_append_left _ uye)
+
+theorem acilim_dogru (sinir taban : Nat) (uygun : 2 ≤ taban) :
+    ∀ rakamlar : List Int, RakamlarSinirli taban rakamlar → UstRakamPozitif rakamlar →
+      rakamlarDegeri taban rakamlar + ((taban / 2 : Nat) : Int) ≤ (sinir : Int) →
+      ∀ liste : List Nat, taban ∈ liste →
+        (∀ rakam, rakam ∈ rakamlar → rakam ≠ 0 → rakam.natAbs ∈ liste) →
+        ∃ son, degerProgramiKos sinir (acilimProgrami taban rakamlar) liste = some son ∧
+          (rakamlarDegeri taban rakamlar).toNat ∈ son ∧ ∀ x, x ∈ liste → x ∈ son := by
+  intro rakamlar
+  induction rakamlar with
+  | nil => intro _ ust; cases ust
+  | cons ilk kalan ilerle =>
+      intro sinirli ust duvar liste tabanUye rakamUye
+      cases kalan with
+      | nil =>
+          have bir : (1 : Int) ≤ ilk := ust
+          have sifirDegil : ilk ≠ 0 := by omega
+          refine ⟨liste, by simp [acilimProgrami, degerProgramiKos], ?_, fun x uye => uye⟩
+          have esit : (rakamlarDegeri taban [ilk]).toNat = ilk.natAbs := by
+            simp only [rakamlarDegeri, Int.mul_zero, Int.add_zero]
+            omega
+          rw [esit]
+          exact rakamUye ilk (List.mem_cons_self ..) sifirDegil
+      | cons ikinci son =>
+          have altSinirli : RakamlarSinirli taban (ikinci :: son) :=
+            fun rakam uye => sinirli rakam (List.mem_cons_of_mem _ uye)
+          have altUst : UstRakamPozitif (ikinci :: son) := ust
+          have altPozitif := deger_pozitif taban uygun _ altSinirli altUst
+          have artis := deger_artar taban uygun ilk (ikinci :: son) sinirli ust (by simp)
+          obtain ⟨birinciSon, birinciKosu, birinciUye, birinciKapsam⟩ :=
+            ilerle altSinirli altUst (by omega) liste tabanUye
+              (fun rakam uye sifirDegil => rakamUye rakam (List.mem_cons_of_mem _ uye) sifirDegil)
+          have anlikEsit : ((rakamlarDegeri taban (ikinci :: son)).toNat : Int)
+              = rakamlarDegeri taban (ikinci :: son) := by omega
+          have carpimEsit : (((rakamlarDegeri taban (ikinci :: son)).toNat * taban : Nat) : Int)
+              = (taban : Int) * rakamlarDegeri taban (ikinci :: son) := by
+            rw [Int.natCast_mul, anlikEsit, Int.mul_comm]
+          have degerEsit : rakamlarDegeri taban (ilk :: ikinci :: son)
+              = ilk + (taban : Int) * rakamlarDegeri taban (ikinci :: son) := rfl
+          have ilkSinir := sinirli ilk (List.mem_cons_self ..)
+          have buyuk := carpim_alt_sinir (taban : Int) (rakamlarDegeri taban (ikinci :: son))
+            (by omega) altPozitif
+          have tabanKucuk : ((taban / 2 : Nat) : Int) ≤ (taban : Int) := by omega
+          have ustDeger := deger_pozitif taban uygun _ sinirli ust
+          obtain ⟨ikinciSon, ikinciKosu, ikinciUye, ikinciKapsam⟩ :=
+            hamle_dogru sinir taban (rakamlarDegeri taban (ikinci :: son)).toNat ilk birinciSon
+              (by
+                have uye := birinciUye
+                exact uye)
+              (birinciKapsam taban tabanUye)
+              (fun sifirDegil => birinciKapsam _ (rakamUye ilk (List.mem_cons_self ..) sifirDegil))
+              (by
+                have bir : (1 : Int) ≤ (((rakamlarDegeri taban (ikinci :: son)).toNat * taban : Nat) : Int) := by
+                  rw [carpimEsit]; omega
+                omega)
+              (by
+                have ust2 : (((rakamlarDegeri taban (ikinci :: son)).toNat * taban : Nat) : Int) ≤ (sinir : Int) := by
+                  rw [carpimEsit]; omega
+                omega)
+              (by rw [carpimEsit]; rw [degerEsit] at ustDeger; omega)
+              (by rw [carpimEsit]; rw [degerEsit] at duvar; omega)
+          refine ⟨ikinciSon, ?_, ?_, fun x uye => ikinciKapsam x (birinciKapsam x uye)⟩
+          · unfold acilimProgrami
+            rw [program_birlesimi, birinciKosu]
+            exact ikinciKosu
+          · rw [carpimEsit] at ikinciUye
+            rw [degerEsit]
+            have esitDeger : (taban : Int) * rakamlarDegeri taban (ikinci :: son) + ilk
+                = ilk + (taban : Int) * rakamlarDegeri taban (ikinci :: son) := Int.add_comm _ _
+            rw [esitDeger] at ikinciUye
+            exact ikinciUye
+
+theorem dengeli_bos_degil (taban : Nat) (uygun : 2 ≤ taban) (sayi : Nat) (pozitif : 1 ≤ sayi) :
+    ∃ ilk kalan, dengeliRakamlar taban uygun sayi = ilk :: kalan := by
+  cases sayi with
+  | zero => omega
+  | succ onceki =>
+      rw [dengeliRakamlar]
+      by_cases kosul : (onceki + 1) % taban ≤ enBuyukRakam taban
+      · rw [if_pos kosul]; exact ⟨_, _, rfl⟩
+      · rw [if_neg kosul]; exact ⟨_, _, rfl⟩
+
+theorem dengeli_ust_pozitif (taban : Nat) (uygun : 2 ≤ taban) :
+    ∀ sayi, 1 ≤ sayi → UstRakamPozitif (dengeliRakamlar taban uygun sayi) := by
+  intro sayi
+  induction sayi using Nat.strongRecOn with
+  | _ sayi ilerle =>
+      cases sayi with
+      | zero => intro h; omega
+      | succ onceki =>
+          intro _
+          have bolme := Nat.div_add_mod (onceki + 1) taban
+          have kalanSinir := Nat.mod_lt (onceki + 1) (by omega : taban > 0)
+          rw [dengeliRakamlar]
+          by_cases kosul : (onceki + 1) % taban ≤ enBuyukRakam taban
+          · rw [if_pos kosul]
+            have kucuk : (onceki + 1) / taban < onceki + 1 := Nat.div_lt_self (by omega) (by omega)
+            cases bolum : (onceki + 1) / taban with
+            | zero =>
+                rw [bolum] at bolme
+                have kalanEsit : (onceki + 1) % taban = onceki + 1 := by omega
+                simp only [dengeliRakamlar, kalanEsit]
+                show (1 : Int) ≤ ((onceki + 1 : Nat) : Int)
+                omega
+            | succ yeniBolum =>
+                rw [bolum] at kucuk
+                have ih := ilerle (yeniBolum + 1) kucuk (by omega)
+                obtain ⟨ilk, kalan, esit⟩ := dengeli_bos_degil taban uygun (yeniBolum + 1) (by omega)
+                rw [esit] at ih ⊢
+                exact ih
+          · rw [if_neg kosul]
+            unfold enBuyukRakam at kosul
+            have ucTaban : 3 ≤ taban := by omega
+            have carpim : 3 * ((onceki + 1) / taban) ≤ taban * ((onceki + 1) / taban) :=
+              Nat.mul_le_mul_right _ ucTaban
+            have kucuk : (onceki + 1) / taban + 1 < onceki + 1 := by omega
+            have ih := ilerle _ kucuk (by omega)
+            obtain ⟨ilk, kalan, esit⟩ := dengeli_bos_degil taban uygun ((onceki + 1) / taban + 1) (by omega)
+            rw [esit] at ih ⊢
+            exact ih
+
+theorem dengeli_rakamlar_sinirli (taban : Nat) (uygun : 2 ≤ taban) (sayi : Nat) :
+    RakamlarSinirli taban (dengeliRakamlar taban uygun sayi) := by
+  intro rakam uye
+  obtain ⟨_, sinirlar⟩ := dengeli_acilim_varligi taban uygun sayi
+  have sinir := sinirlar rakam uye
+  constructor <;> omega
+
+theorem oz_eksen_yuvali_uretim (sinir taban : Nat) (uygun : 2 ≤ taban) (sayi : Nat) (pozitif : 1 ≤ sayi)
+    (duvar : sayi + taban / 2 ≤ sinir) (liste : List Nat) (tabanUye : taban ∈ liste)
+    (rakamUye : ∀ rakam, rakam ∈ dengeliRakamlar taban uygun sayi → rakam ≠ 0 → rakam.natAbs ∈ liste) :
+    ∃ son, degerProgramiKos sinir (acilimProgrami taban (dengeliRakamlar taban uygun sayi)) liste = some son ∧
+      sayi ∈ son ∧ (∀ x, x ∈ liste → x ∈ son) ∧
+      (acilimProgrami taban (dengeliRakamlar taban uygun sayi)).length
+        = (dengeliRakamlar taban uygun sayi).length - 1 + (sifirsizAdet (dengeliRakamlar taban uygun sayi) - 1) := by
+  have ust := dengeli_ust_pozitif taban uygun sayi pozitif
+  have deger := (dengeli_acilim_varligi taban uygun sayi).1
+  obtain ⟨son, kosu, uye, kapsam⟩ := acilim_dogru sinir taban uygun _ (dengeli_rakamlar_sinirli taban uygun sayi) ust
+    (by rw [deger]; omega) liste tabanUye rakamUye
+  refine ⟨son, kosu, ?_, kapsam, acilim_programi_uzunlugu taban _ ust⟩
+  rw [deger] at uye
+  simpa using uye
+
+theorem coklu_hedef_acilimi (sinir taban : Nat) (uygun : 2 ≤ taban) :
+    ∀ (hedefler : List Nat) (liste : List Nat),
+      (∀ h, h ∈ hedefler → 1 ≤ h ∧ h + taban / 2 ≤ sinir) → taban ∈ liste →
+      (∀ h, h ∈ hedefler → ∀ rakam, rakam ∈ dengeliRakamlar taban uygun h → rakam ≠ 0 → rakam.natAbs ∈ liste) →
+      ∃ program son, degerProgramiKos sinir program liste = some son ∧ (∀ h, h ∈ hedefler → h ∈ son) ∧
+        (∀ x, x ∈ liste → x ∈ son) ∧
+        program.length = (hedefler.map (fun h => acilimMaliyeti (dengeliRakamlar taban uygun h))).sum := by
+  intro hedefler
+  induction hedefler with
+  | nil =>
+      intro liste _ _ _
+      exact ⟨[], liste, by simp [degerProgramiKos], by simp, fun x uye => uye, by simp⟩
+  | cons ilkHedef kalanHedefler ilerle =>
+      intro liste sinirlar tabanUye rakamUye
+      obtain ⟨birinciSon, birinciKosu, birinciUye, birinciKapsam, birinciUzunluk⟩ :=
+        oz_eksen_yuvali_uretim sinir taban uygun ilkHedef (sinirlar ilkHedef (List.mem_cons_self ..)).1
+          (sinirlar ilkHedef (List.mem_cons_self ..)).2 liste tabanUye
+          (rakamUye ilkHedef (List.mem_cons_self ..))
+      obtain ⟨kalanProgram, ikinciSon, ikinciKosu, ikinciUye, ikinciKapsam, ikinciUzunluk⟩ :=
+        ilerle birinciSon
+          (fun h uye => sinirlar h (List.mem_cons_of_mem _ uye))
+          (birinciKapsam taban tabanUye)
+          (fun h uye rakam rakamUyesi sifirDegil =>
+            birinciKapsam _ (rakamUye h (List.mem_cons_of_mem _ uye) rakam rakamUyesi sifirDegil))
+      refine ⟨acilimProgrami taban (dengeliRakamlar taban uygun ilkHedef) ++ kalanProgram, ikinciSon, ?_, ?_,
+        fun x uye => ikinciKapsam x (birinciKapsam x uye), ?_⟩
+      · rw [program_birlesimi, birinciKosu]
+        exact ikinciKosu
+      · intro h uye
+        rcases List.mem_cons.mp uye with ayni | geri
+        · rw [ayni]
+          exact ikinciKapsam _ birinciUye
+        · exact ikinciUye h geri
+      · simp only [List.length_append, List.map_cons, List.sum_cons]
+        rw [birinciUzunluk, ikinciUzunluk]
+        unfold acilimMaliyeti
+        rfl
+
+theorem ortak_taban_maliyeti (sinir taban : Nat) (uygun : 2 ≤ taban) (hedefler : List Nat)
+    (hedeflerSinirda : ∀ h, h ∈ hedefler → 1 ≤ h ∧ h + taban / 2 ≤ sinir)
+    (baslangic : List Nat) (hazirlik : List (Islem × Nat × Nat)) (hazirSon : List Nat)
+    (hazirlikKosu : degerProgramiKos sinir hazirlik baslangic = some hazirSon)
+    (tabanHazir : taban ∈ hazirSon)
+    (rakamlarHazir : ∀ h, h ∈ hedefler → ∀ rakam, rakam ∈ dengeliRakamlar taban uygun h →
+      rakam ≠ 0 → rakam.natAbs ∈ hazirSon) :
+    ∃ program son, degerProgramiKos sinir program baslangic = some son ∧ hedefTamam hedefler son = true ∧
+      program.length = hazirlik.length +
+        (hedefler.map (fun h => acilimMaliyeti (dengeliRakamlar taban uygun h))).sum := by
+  obtain ⟨program, son, kosu, uyeler, _, uzunluk⟩ :=
+    coklu_hedef_acilimi sinir taban uygun hedefler hazirSon hedeflerSinirda tabanHazir rakamlarHazir
+  refine ⟨hazirlik ++ program, son, ?_, ?_, ?_⟩
+  · rw [program_birlesimi, hazirlikKosu]
+    exact kosu
+  · rw [hedefTamam_iff]
+    exact uyeler
+  · simp [uzunluk]
+
+def kestirmeAdimlari (us : Nat) (fark : Int) (carpan : Nat) : List (Islem × Nat × Nat) :=
+  (if fark = 0 then []
+   else if 0 < fark then [(Islem.topla, us, fark.natAbs)]
+   else [(Islem.cikar, us, fark.natAbs)]) ++ [(Islem.bol, (us + fark).toNat, carpan)]
+
+theorem bolme_kestirmesi (sinir us carpan istenen : Nat) (fark : Int) (liste : List Nat)
+    (usUye : us ∈ liste) (carpanUye : carpan ∈ liste) (farkUye : fark ≠ 0 → fark.natAbs ∈ liste)
+    (istenenPozitif : 1 ≤ istenen) (carpanPozitif : 1 ≤ carpan)
+    (esitlik : ((carpan * istenen : Nat) : Int) = (us : Int) + fark)
+    (ustSinir : (us : Int) + fark ≤ (sinir : Int)) :
+    ∃ son, degerProgramiKos sinir (kestirmeAdimlari us fark carpan) liste = some son ∧
+      istenen ∈ son ∧ (∀ x, x ∈ liste → x ∈ son) ∧ (kestirmeAdimlari us fark carpan).length ≤ 2 := by
+  have bolunur : (carpan * istenen) % carpan = 0 := Nat.mul_mod_right carpan istenen
+  have bolum : (carpan * istenen) / carpan = istenen := Nat.mul_div_cancel_left istenen (by omega)
+  have buyukluk : istenen ≤ carpan * istenen := Nat.le_mul_of_pos_left istenen (show 0 < carpan by omega)
+  have pozitifCarpim : 1 ≤ carpan * istenen := Nat.mul_pos (show 0 < carpan by omega) (show 0 < istenen by omega)
+  have toNatEsit : (us + fark).toNat = carpan * istenen := by omega
+  unfold kestirmeAdimlari
+  rw [toNatEsit]
+  generalize carpan * istenen = hedefDeger at *
+  have bolmeDeger : islemSonucu sinir Islem.bol hedefDeger carpan = some istenen := by
+    have evren : evrendeMi sinir istenen = true := evrende_dogru _ _ istenenPozitif (by omega)
+    simp [islemSonucu, bolunur, bolum, evren]
+    omega
+  by_cases sifir : fark = 0
+  · subst sifir
+    have usEsit : us = hedefDeger := by omega
+    subst usEsit
+    refine ⟨liste ++ [istenen], ?_, by simp, fun x uye => List.mem_append_left _ uye, by simp⟩
+    simp [degerProgramiKos, usUye, carpanUye, bolmeDeger]
+  · by_cases pozitif : 0 < fark
+    · have mutlak : ((fark.natAbs : Nat) : Int) = fark := Int.natAbs_of_nonneg (by omega)
+      have toplamEvren : evrendeMi sinir (us + fark.natAbs) = true := evrende_dogru _ _ (by omega) (by omega)
+      have toplamDeger : islemSonucu sinir Islem.topla us fark.natAbs = some (us + fark.natAbs) := by
+        simp [islemSonucu, toplamEvren]
+      have hedefEsit : hedefDeger = us + fark.natAbs := by omega
+      subst hedefEsit
+      refine ⟨liste ++ [us + fark.natAbs] ++ [istenen], ?_, by simp, fun x uye =>
+        List.mem_append_left _ (List.mem_append_left _ uye), by simp [sifir, pozitif]⟩
+      simp [sifir, pozitif, degerProgramiKos, usUye, farkUye sifir, toplamDeger, carpanUye, bolmeDeger]
+    · have negatif : fark < 0 := by omega
+      have kucuk : fark.natAbs < us := by omega
+      have farkEvren : evrendeMi sinir (us - fark.natAbs) = true := evrende_dogru _ _ (by omega) (by omega)
+      have farkDeger : islemSonucu sinir Islem.cikar us fark.natAbs = some (us - fark.natAbs) := by
+        simp [islemSonucu, kucuk, farkEvren]
+      have hedefEsit : hedefDeger = us - fark.natAbs := by omega
+      subst hedefEsit
+      refine ⟨liste ++ [us - fark.natAbs] ++ [istenen], ?_, by simp, fun x uye =>
+        List.mem_append_left _ (List.mem_append_left _ uye), by simp [sifir, pozitif]⟩
+      simp [sifir, pozitif, degerProgramiKos, usUye, farkUye sifir, farkDeger, carpanUye, bolmeDeger]
+
+theorem tekrarli_basamak_ozdesligi (taban sabit derece : Nat) (uygun : 1 ≤ taban) :
+    (taban - 1) * (sabit * geometrikToplam taban derece) + sabit = sabit * taban ^ (derece + 1) := by
+  have ozdeslik := geometrik_ozdeslik (taban - 1) derece
+  have tabanEsit : taban - 1 + 1 = taban := by omega
+  rw [tabanEsit] at ozdeslik
+  calc (taban - 1) * (sabit * geometrikToplam taban derece) + sabit
+      = sabit * ((taban - 1) * geometrikToplam taban derece + 1) := by
+        rw [Nat.mul_add, Nat.mul_one, Nat.mul_left_comm]
+    _ = sabit * taban ^ (derece + 1) := by rw [ozdeslik]
+
+theorem ornek_289_acilimi :
+    degerProgramiKos 300 (acilimProgrami 10 [-1, -1, 3]) [10, 3, 1]
+      = some [10, 3, 1, 30, 29, 290, 289] := by
+  decide
+
+theorem ornek_289_maliyeti : (acilimProgrami 10 [-1, -1, 3]).length = 4 ∧ acilimMaliyeti [-1, -1, 3] = 4 := by
+  decide
+
+theorem ornek_312_acilimi :
+    degerProgramiKos 400 (acilimProgrami 10 [2, 1, 3]) [10, 3, 2, 1]
+      = some [10, 3, 2, 1, 30, 31, 310, 312] := by
+  decide
+
+theorem ornek_ortak_taban_toplami :
+    degerProgramiKos 400
+      ([(Islem.cikar, 3, 2), (Islem.topla, 3, 2), (Islem.topla, 5, 5)] ++
+        acilimProgrami 10 [-1, -1, 3] ++ acilimProgrami 10 [2, 1, 3]) [2, 3]
+      = some [2, 3, 1, 5, 10, 30, 29, 290, 289, 30, 31, 310, 312] ∧
+    ([(Islem.cikar, 3, 2), (Islem.topla, 3, 2), (Islem.topla, 5, 5)] ++
+        acilimProgrami 10 [-1, -1, 3] ++ acilimProgrami 10 [2, 1, 3]).length = 11 := by
+  decide
+
+theorem ornek_3333_normal_alti_adim : acilimMaliyeti [3, 3, 3, 3] = 6 := by decide
+
+theorem ornek_3333_kestirmesi :
+    degerProgramiKos 100000 [(Islem.carp, 10, 10), (Islem.carp, 100, 100), (Islem.cikar, 10000, 1),
+      (Islem.bol, 9999, 3)] [10, 3, 1] = some [10, 3, 1, 100, 10000, 9999, 3333] := by
+  decide
+
+theorem ornek_21845_sekiz_adim :
+    degerProgramiKos 100000 [(Islem.topla, 1, 1), (Islem.topla, 2, 2), (Islem.cikar, 4, 1), (Islem.carp, 4, 4),
+      (Islem.carp, 16, 16), (Islem.carp, 256, 256), (Islem.cikar, 65536, 1), (Islem.bol, 65535, 3)] [1]
+      = some [1, 2, 4, 3, 16, 256, 65536, 65535, 21845] := by
+  decide
+
+theorem ulasilir_liste_genisletme (sinir : Nat) (hedef : List Nat) (sayi : Nat) (liste genis : List Nat)
+    (altKume : ∀ x, x ∈ liste → x ∈ genis) (ulasim : Ulasilir sinir hedef sayi liste) :
+    Ulasilir sinir hedef sayi genis := by
+  obtain ⟨adimlar, son, uzunluk, kosu, tamam⟩ := (ulasilir_program_esdegeri _ _ _ _).mp ulasim
+  obtain ⟨genisSon, genisKosu, kapsam⟩ := program_liste_genisletme sinir adimlar liste genis son altKume kosu
+  exact (ulasilir_program_esdegeri _ _ _ _).mpr
+    ⟨adimlar, genisSon, uzunluk, genisKosu, hedef_tamam_buyuk_listede _ _ _ tamam kapsam⟩
+
+theorem uzaklik_ucgen_esitsizligi (sinir : Nat) (baslangic : List Nat) (birinci ikinci sonuc a b : Nat)
+    (islem : Islem)
+    (birinciUlasim : Ulasilir sinir [birinci] a baslangic)
+    (ikinciUlasim : Ulasilir sinir [ikinci] b baslangic)
+    (hesap : islemSonucu sinir islem birinci ikinci = some sonuc) :
+    Ulasilir sinir [sonuc] (a + b + 1) baslangic := by
+  have birlesik := program_ulasilirlik_birlesimi sinir [birinci] [ikinci] baslangic a b birinciUlasim ikinciUlasim
+  obtain ⟨adimlar, son, uzunluk, kosu, tamam⟩ := (ulasilir_program_esdegeri _ _ _ _).mp birlesik
+  have tamamUyeler := (hedefTamam_iff _ _).mp tamam
+  have birinciUye : birinci ∈ son := tamamUyeler birinci (by simp)
+  have ikinciUye : ikinci ∈ son := tamamUyeler ikinci (by simp)
+  refine (ulasilir_program_esdegeri _ _ _ _).mpr
+    ⟨adimlar ++ [(islem, birinci, ikinci)], son ++ [sonuc], by simp; omega, ?_, ?_⟩
+  · rw [program_birlesimi, kosu]
+    simp [degerProgramiKos, birinciUye, ikinciUye, hesap]
+  · rw [hedefTamam_iff]
+    intro istenen uye
+    simp at uye
+    subst uye
+    simp
+
+theorem goreli_uzaklik_toplami (sinir : Nat) (baslangic : List Nat) (araHedef son a n : Nat)
+    (araUlasim : Ulasilir sinir [araHedef] a baslangic)
+    (goreliUlasim : Ulasilir sinir [son] n (baslangic ++ [araHedef])) :
+    Ulasilir sinir [son] (a + n) baslangic := by
+  obtain ⟨birinciAdimlar, birinciSon, birinciUzunluk, birinciKosu, birinciTamam⟩ :=
+    (ulasilir_program_esdegeri _ _ _ _).mp araUlasim
+  obtain ⟨ikinciAdimlar, ikinciSon, ikinciUzunluk, ikinciKosu, ikinciTamam⟩ :=
+    (ulasilir_program_esdegeri _ _ _ _).mp goreliUlasim
+  have araUye : araHedef ∈ birinciSon := ((hedefTamam_iff _ _).mp birinciTamam) araHedef (by simp)
+  have altKume : ∀ x, x ∈ baslangic ++ [araHedef] → x ∈ birinciSon := by
+    intro x uye
+    rcases List.mem_append.mp uye with eski | yeni
+    · exact program_listeyi_korur sinir birinciAdimlar baslangic birinciSon birinciKosu x eski
+    · simp at yeni
+      subst yeni
+      exact araUye
+  obtain ⟨sonSon, sonKosu, kapsam⟩ :=
+    program_liste_genisletme sinir ikinciAdimlar _ birinciSon ikinciSon altKume ikinciKosu
+  refine (ulasilir_program_esdegeri _ _ _ _).mpr
+    ⟨birinciAdimlar ++ ikinciAdimlar, sonSon, by simp; omega, ?_, ?_⟩
+  · rw [program_birlesimi, birinciKosu]
+    exact sonKosu
+  · exact hedef_tamam_buyuk_listede _ _ _ ikinciTamam kapsam
+
+theorem goreli_uzaklik_mutlaktan_kucuk (sinir : Nat) (baslangic : List Nat) (araHedef son n : Nat)
+    (mutlak : Ulasilir sinir [son] n baslangic) :
+    Ulasilir sinir [son] n (baslangic ++ [araHedef]) :=
+  ulasilir_liste_genisletme sinir [son] n baslangic (baslangic ++ [araHedef])
+    (fun x uye => List.mem_append_left _ uye) mutlak
+
+def OrtakCekirdekKopru (sinir : Nat) (baslangic hedef cekirdek : List Nat) : Prop :=
+  (∃ kurulum son, degerProgramiKos sinir kurulum baslangic = some son ∧ hedefTamam cekirdek son = true) ∧
+  ∀ istenen, istenen ∈ hedef → istenen ∈ baslangic ∨
+    ∃ islem birinci ikinci, birinci ∈ cekirdek ∧ ikinci ∈ cekirdek ∧
+      islemSonucu sinir islem birinci ikinci = some istenen
+
+theorem tek_adimda_hedefler (sinir : Nat) (cekirdek : List Nat) :
+    ∀ (hedefler : List Nat) (liste : List Nat),
+      (∀ x, x ∈ cekirdek → x ∈ liste) →
+      (∀ istenen, istenen ∈ hedefler → istenen ∈ liste ∨
+        ∃ islem birinci ikinci, birinci ∈ cekirdek ∧ ikinci ∈ cekirdek ∧
+          islemSonucu sinir islem birinci ikinci = some istenen) →
+      ∃ program son, program.length ≤ hedefler.length ∧
+        degerProgramiKos sinir program liste = some son ∧ (∀ h, h ∈ hedefler → h ∈ son) ∧
+        ∀ x, x ∈ liste → x ∈ son := by
+  intro hedefler
+  induction hedefler with
+  | nil =>
+      intro liste _ _
+      exact ⟨[], liste, by simp, by simp [degerProgramiKos], by simp, fun x uye => uye⟩
+  | cons ilk kalan ilerle =>
+      intro liste cekirdekUye sart
+      rcases sart ilk (List.mem_cons_self ..) with listede | ⟨islem, birinci, ikinci, birUye, ikiUye, hesap⟩
+      · obtain ⟨program, son, uzunluk, kosu, uyeler, kapsam⟩ := ilerle liste cekirdekUye
+          (fun h uye => sart h (List.mem_cons_of_mem _ uye))
+        refine ⟨program, son, by simp; omega, kosu, ?_, kapsam⟩
+        intro h uye
+        rcases List.mem_cons.mp uye with ayni | geri
+        · rw [ayni]
+          exact kapsam _ listede
+        · exact uyeler h geri
+      · obtain ⟨program, son, uzunluk, kosu, uyeler, kapsam⟩ := ilerle (liste ++ [ilk])
+          (fun x uye => List.mem_append_left _ (cekirdekUye x uye))
+          (by
+            intro h uye
+            rcases sart h (List.mem_cons_of_mem _ uye) with listede | adim
+            · exact Or.inl (List.mem_append_left _ listede)
+            · exact Or.inr adim)
+        refine ⟨(islem, birinci, ikinci) :: program, son, by simp; omega, ?_, ?_,
+          fun x uye => kapsam x (List.mem_append_left _ uye)⟩
+        · unfold degerProgramiKos
+          rw [if_pos ⟨cekirdekUye _ birUye, cekirdekUye _ ikiUye⟩]
+          simp only [hesap]
+          exact kosu
+        · intro h uye
+          rcases List.mem_cons.mp uye with ayni | geri
+          · rw [ayni]
+            exact kapsam _ (by simp)
+          · exact uyeler h geri
+
+theorem ortak_cekirdek_kopru_ulasilir (sinir : Nat) (baslangic hedef cekirdek : List Nat)
+    (kopru : OrtakCekirdekKopru sinir baslangic hedef cekirdek) (kurulumAdimi : Nat)
+    (kurulum : List (Islem × Nat × Nat)) (kurulumSon : List Nat)
+    (kurulumUzunlugu : kurulum.length ≤ kurulumAdimi)
+    (kurulumKosusu : degerProgramiKos sinir kurulum baslangic = some kurulumSon)
+    (cekirdekTamam : hedefTamam cekirdek kurulumSon = true) :
+    Ulasilir sinir hedef (kurulumAdimi + hedef.length) baslangic := by
+  have cekirdekUye : ∀ x, x ∈ cekirdek → x ∈ kurulumSon := (hedefTamam_iff _ _).mp cekirdekTamam
+  obtain ⟨program, son, uzunluk, kosu, uyeler, _⟩ := tek_adimda_hedefler sinir cekirdek hedef kurulumSon cekirdekUye
+    (by
+      intro istenen uye
+      rcases kopru.2 istenen uye with baslangicta | adim
+      · exact Or.inl (program_listeyi_korur sinir kurulum baslangic kurulumSon kurulumKosusu istenen baslangicta)
+      · exact Or.inr adim)
+  refine (ulasilir_program_esdegeri _ _ _ _).mpr ⟨kurulum ++ program, son, by simp; omega, ?_, ?_⟩
+  · rw [program_birlesimi, kurulumKosusu]
+    exact kosu
+  · rw [hedefTamam_iff]
+    exact uyeler
+
+structure UretimAginiTarifi where
+  baslangicSayisi : Nat
+  uretimSayisi : Nat
+  islem : Nat → Islem
+  birinciAta : Nat → Nat
+  ikinciAta : Nat → Nat
+
+def UretimAginiTarifi.dugumSayisi (ag : UretimAginiTarifi) : Nat := ag.baslangicSayisi + ag.uretimSayisi
+
+def AgGecerli (sinir : Nat) (ag : UretimAginiTarifi) (deger : Nat → Nat) : Prop :=
+  ∀ dugum, ag.baslangicSayisi ≤ dugum → dugum < ag.dugumSayisi →
+    ag.birinciAta dugum < dugum ∧ ag.ikinciAta dugum < dugum ∧
+    KaideUc sinir (ag.islem dugum) (deger (ag.birinciAta dugum)) (deger (ag.ikinciAta dugum)) (deger dugum)
+
+def HedefKapsar (ag : UretimAginiTarifi) (deger : Nat → Nat) (hedef : List Nat) : Prop :=
+  ∀ istenen, istenen ∈ hedef → ∃ dugum, dugum < ag.dugumSayisi ∧ deger dugum = istenen
+
+def BaslangicDegerleri (ag : UretimAginiTarifi) (deger : Nat → Nat) (baslangic : List Nat) : Prop :=
+  ag.baslangicSayisi = baslangic.length ∧ ∀ sira, sira < baslangic.length → deger sira = baslangic.getD sira 0
+
+theorem ag_ulasilirligi (sinir : Nat) (ag : UretimAginiTarifi) (deger : Nat → Nat) (hedef baslangic : List Nat)
+    (gecerli : AgGecerli sinir ag deger) (kapsam : HedefKapsar ag deger hedef)
+    (ilk : BaslangicDegerleri ag deger baslangic) :
+    Ulasilir sinir hedef ag.uretimSayisi baslangic := by
+  have genel : ∀ kalan oncekiSayisi, oncekiSayisi + kalan = ag.uretimSayisi →
+      Ulasilir sinir hedef kalan ((List.range (ag.baslangicSayisi + oncekiSayisi)).map deger) := by
+    intro kalan
+    induction kalan with
+    | zero =>
+        intro oncekiSayisi esit
+        refine Ulasilir.tamam _ _ ?_
+        intro istenen uye
+        obtain ⟨dugum, kisa, deg⟩ := kapsam istenen uye
+        rw [List.mem_map]
+        exact ⟨dugum, by simp only [List.mem_range]; unfold UretimAginiTarifi.dugumSayisi at kisa; omega, deg⟩
+    | succ onceki ilerle =>
+        intro oncekiSayisi esit
+        have dugumKisa : ag.baslangicSayisi + oncekiSayisi < ag.dugumSayisi := by
+          unfold UretimAginiTarifi.dugumSayisi; omega
+        obtain ⟨birinciKucuk, ikinciKucuk, kaide⟩ := gecerli (ag.baslangicSayisi + oncekiSayisi) (by omega) dugumKisa
+        have hesap := (islemSonucu_kaide_uc sinir _ _ _ _).mpr kaide
+        refine Ulasilir.adim _ _ (ag.islem (ag.baslangicSayisi + oncekiSayisi))
+          (deger (ag.birinciAta (ag.baslangicSayisi + oncekiSayisi)))
+          (deger (ag.ikinciAta (ag.baslangicSayisi + oncekiSayisi)))
+          (deger (ag.baslangicSayisi + oncekiSayisi)) ?_ ?_ hesap ?_
+        · exact List.mem_map.mpr ⟨_, by simp only [List.mem_range]; exact birinciKucuk, rfl⟩
+        · exact List.mem_map.mpr ⟨_, by simp only [List.mem_range]; exact ikinciKucuk, rfl⟩
+        · have yeni := ilerle (oncekiSayisi + 1) (by omega)
+          have esitListe : (List.range (ag.baslangicSayisi + oncekiSayisi)).map deger ++ [deger (ag.baslangicSayisi + oncekiSayisi)]
+              = (List.range (ag.baslangicSayisi + (oncekiSayisi + 1))).map deger := by
+            rw [← Nat.add_assoc, List.range_succ, List.map_append]
+            rfl
+          rw [esitListe]
+          exact yeni
+  have bas := genel ag.uretimSayisi 0 (by omega)
+  have listeEsit : (List.range (ag.baslangicSayisi + 0)).map deger = baslangic := by
+    apply List.ext_getElem
+    · simp [ilk.1]
+    · intro sira kisa1 kisa2
+      simp only [List.getElem_map, List.getElem_range]
+      have deg := ilk.2 sira (by simpa [ilk.1] using kisa1)
+      rw [deg]
+      simp [List.getD_eq_getElem?_getD, List.getElem?_eq_getElem (by simpa [ilk.1] using kisa1)]
+  rw [listeEsit] at bas
+  exact bas
+
+def KatmanKaidesi (ag : UretimAginiTarifi) (katman : Nat → Nat) : Prop :=
+  (∀ dugum, dugum < ag.baslangicSayisi → katman dugum = 0) ∧
+  ∀ dugum, ag.baslangicSayisi ≤ dugum → dugum < ag.dugumSayisi →
+    katman dugum = Nat.max (katman (ag.birinciAta dugum)) (katman (ag.ikinciAta dugum))
+      + (if sicramaMi (ag.islem dugum) then 1 else 0)
+
+def DogrusalDerinlikKaidesi (ag : UretimAginiTarifi) (derinlik : Nat → Nat) : Prop :=
+  (∀ dugum, dugum < ag.baslangicSayisi → derinlik dugum = 0) ∧
+  ∀ dugum, ag.baslangicSayisi ≤ dugum → dugum < ag.dugumSayisi →
+    derinlik dugum = if sicramaMi (ag.islem dugum) then 0
+      else Nat.max (derinlik (ag.birinciAta dugum)) (derinlik (ag.ikinciAta dugum)) + 1
+
+def UretecMi (ag : UretimAginiTarifi) (katman : Nat → Nat) (kat dugum : Nat) : Prop :=
+  dugum < ag.dugumSayisi ∧ katman dugum ≤ kat ∧ (dugum < ag.baslangicSayisi ∨ sicramaMi (ag.islem dugum) = true)
+
+def satirAgirligi (satir : List Terim) : Nat := (satir.map (fun terim => terim.2.natAbs)).sum
+
+def satirEksisi (satir : List Terim) : List Terim := satir.map (fun terim => (terim.1, -terim.2))
+
+theorem satir_degeri_ekle (deger : Nat → Int) (ilk son : List Terim) :
+    satirDegeri deger (ilk ++ son) = satirDegeri deger ilk + satirDegeri deger son := by
+  unfold satirDegeri
+  rw [List.map_append, List.sum_append]
+
+theorem satir_degeri_eksi (deger : Nat → Int) (satir : List Terim) :
+    satirDegeri deger (satirEksisi satir) = -satirDegeri deger satir := by
+  induction satir with
+  | nil => simp [satirEksisi, satirDegeri]
+  | cons bas kalan ilerle =>
+      unfold satirEksisi at ilerle ⊢
+      unfold satirDegeri at ilerle ⊢
+      simp only [List.map_cons, List.sum_cons] at ilerle ⊢
+      rw [ilerle]
+      rw [Int.neg_mul, Int.neg_add]
+
+theorem satir_agirligi_ekle (ilk son : List Terim) :
+    satirAgirligi (ilk ++ son) = satirAgirligi ilk + satirAgirligi son := by
+  unfold satirAgirligi
+  rw [List.map_append, List.sum_append]
+
+theorem satir_agirligi_eksi (satir : List Terim) : satirAgirligi (satirEksisi satir) = satirAgirligi satir := by
+  induction satir with
+  | nil => simp [satirEksisi, satirAgirligi]
+  | cons bas kalan ilerle =>
+      unfold satirEksisi at ilerle ⊢
+      unfold satirAgirligi at ilerle ⊢
+      simp only [List.map_cons, List.sum_cons, Int.natAbs_neg] at ilerle ⊢
+      rw [ilerle]
+
+theorem dogrusal_islem_ikisinden_biri (islem : Islem) (dogrusal : ¬ sicramaMi islem = true) :
+    islem = Islem.topla ∨ islem = Islem.cikar := by
+  cases islem <;> simp [sicramaMi] at dogrusal ⊢
+
+theorem katman_ici_dogrusallik (sinir : Nat) (ag : UretimAginiTarifi) (deger katman derinlik : Nat → Nat)
+    (gecerli : AgGecerli sinir ag deger) (katmanKaidesi : KatmanKaidesi ag katman)
+    (derinlikKaidesi : DogrusalDerinlikKaidesi ag derinlik) :
+    ∀ dugum, dugum < ag.dugumSayisi → ∃ satir : List Terim,
+      (∀ terim, terim ∈ satir → UretecMi ag katman (katman dugum) terim.1) ∧
+      (deger dugum : Int) = satirDegeri (fun sira => (deger sira : Int)) satir ∧
+      satirAgirligi satir ≤ 2 ^ derinlik dugum := by
+  intro dugum
+  induction dugum using Nat.strongRecOn with
+  | _ dugum ilerle =>
+      intro kisa
+      by_cases temel : dugum < ag.baslangicSayisi
+      · refine ⟨[(dugum, 1)], ?_, ?_, ?_⟩
+        · intro terim uye
+          simp only [List.mem_singleton] at uye
+          subst uye
+          exact ⟨kisa, Nat.le_refl _, Or.inl temel⟩
+        · simp [satirDegeri]
+        · simp [satirAgirligi, derinlikKaidesi.1 dugum temel]
+      · have uretimde : ag.baslangicSayisi ≤ dugum := by omega
+        by_cases sicrama : sicramaMi (ag.islem dugum) = true
+        · refine ⟨[(dugum, 1)], ?_, ?_, ?_⟩
+          · intro terim uye
+            simp only [List.mem_singleton] at uye
+            subst uye
+            exact ⟨kisa, Nat.le_refl _, Or.inr sicrama⟩
+          · simp [satirDegeri]
+          · have sifir := derinlikKaidesi.2 dugum uretimde kisa
+            rw [if_pos sicrama] at sifir
+            simp [satirAgirligi, sifir]
+        · obtain ⟨birinciKucuk, ikinciKucuk, kaideUc⟩ := gecerli dugum uretimde kisa
+          have katmanEsit := katmanKaidesi.2 dugum uretimde kisa
+          rw [if_neg sicrama] at katmanEsit
+          have derinlikEsit := derinlikKaidesi.2 dugum uretimde kisa
+          rw [if_neg sicrama] at derinlikEsit
+          obtain ⟨birinciSatir, birinciUretec, birinciDeger, birinciAgirlik⟩ :=
+            ilerle _ birinciKucuk (by omega)
+          obtain ⟨ikinciSatir, ikinciUretec, ikinciDeger, ikinciAgirlik⟩ :=
+            ilerle _ ikinciKucuk (by omega)
+          have birinciKatman : katman (ag.birinciAta dugum) ≤ katman dugum := by
+            rw [katmanEsit]; exact Nat.le_trans (Nat.le_max_left _ _) (Nat.le_add_right _ _)
+          have ikinciKatman : katman (ag.ikinciAta dugum) ≤ katman dugum := by
+            rw [katmanEsit]; exact Nat.le_trans (Nat.le_max_right _ _) (Nat.le_add_right _ _)
+          have birinciYukselt : ∀ terim, terim ∈ birinciSatir → UretecMi ag katman (katman dugum) terim.1 :=
+            fun terim uye => by
+              obtain ⟨a, b, c⟩ := birinciUretec terim uye
+              exact ⟨a, Nat.le_trans b birinciKatman, c⟩
+          have ikinciYukselt : ∀ terim, terim ∈ ikinciSatir → UretecMi ag katman (katman dugum) terim.1 :=
+            fun terim uye => by
+              obtain ⟨a, b, c⟩ := ikinciUretec terim uye
+              exact ⟨a, Nat.le_trans b ikinciKatman, c⟩
+          have birinciUs : 2 ^ derinlik (ag.birinciAta dugum) ≤ 2 ^ Nat.max (derinlik (ag.birinciAta dugum)) (derinlik (ag.ikinciAta dugum)) :=
+            Nat.pow_le_pow_right (by omega) (Nat.le_max_left _ _)
+          have ikinciUs : 2 ^ derinlik (ag.ikinciAta dugum) ≤ 2 ^ Nat.max (derinlik (ag.birinciAta dugum)) (derinlik (ag.ikinciAta dugum)) :=
+            Nat.pow_le_pow_right (by omega) (Nat.le_max_right _ _)
+          have ikiKati : 2 ^ (Nat.max (derinlik (ag.birinciAta dugum)) (derinlik (ag.ikinciAta dugum)) + 1)
+              = 2 ^ Nat.max (derinlik (ag.birinciAta dugum)) (derinlik (ag.ikinciAta dugum)) * 2 := Nat.pow_succ ..
+          rcases dogrusal_islem_ikisinden_biri _ sicrama with topla | cikar
+          · rw [topla] at kaideUc
+            unfold KaideUc at kaideUc
+            obtain ⟨_, _, esit, _⟩ := kaideUc
+            refine ⟨birinciSatir ++ ikinciSatir, ?_, ?_, ?_⟩
+            · intro terim uye
+              rcases List.mem_append.mp uye with sol | sag
+              · exact birinciYukselt terim sol
+              · exact ikinciYukselt terim sag
+            · rw [satir_degeri_ekle, ← birinciDeger, ← ikinciDeger, esit]
+              omega
+            · rw [satir_agirligi_ekle, derinlikEsit, ikiKati]
+              omega
+          · rw [cikar] at kaideUc
+            unfold KaideUc at kaideUc
+            obtain ⟨_, _, esit, kucuk⟩ := kaideUc
+            refine ⟨birinciSatir ++ satirEksisi ikinciSatir, ?_, ?_, ?_⟩
+            · intro terim uye
+              rcases List.mem_append.mp uye with sol | sag
+              · exact birinciYukselt terim sol
+              · unfold satirEksisi at sag
+                obtain ⟨eski, eskiUye, esitTerim⟩ := List.mem_map.mp sag
+                rw [← esitTerim]
+                exact ikinciYukselt eski eskiUye
+            · rw [satir_degeri_ekle, satir_degeri_eksi, ← birinciDeger, ← ikinciDeger, esit]
+              omega
+            · rw [satir_agirligi_ekle, satir_agirligi_eksi, derinlikEsit, ikiKati]
+              omega
+
+end HesapUzayi
