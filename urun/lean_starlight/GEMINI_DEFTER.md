@@ -10,3 +10,6 @@ Sınama (gemini_sinama/milp_dene.py, scipy HiGHS, kapsamlı ölçü gemini_sinam
 ## Tur 4 (GEMINI_TUR_04.txt)
 Usul: (a) kümülatif katalitik eşitsizlik; (b) durum kümesi çizgesi üzerinde tam birimsel akış programı (düğümler durum kümeleri; Gemini kendisi bedelin üstel durum sayısı olduğunu yazdı).
 Sınama: kümülatif eşitsizlik eklenmiş doğrusal gevşetme değerleri Gemini'nin yazdığı sayılarla BİREBİR yeniden üretildi: [1]→[29,15] tavan 6: 6,0 (gerçek 6); tavan 8: 3,4384 (6); [2,3]→[56] tavan 6: 2,2724 (4); [1]→[37] tavan 7: 2,5686 (5); [1]→[37,31] tavan 9: 3,3277 (6). Sonuç: çok terimli boyutta gevşetme boşluğu kalıyor; durum kümesi çizgesi ise kapsamlı aramanın doğrusal program kılığıdır.
+
+## Tur 5
+Gemini dört aile verdi (değer tavanı, sola sıkıştırma ve zorunlu doygunluk, eşik aşım kesimleri, her adımda kümülatif katalitik sınır). Tezgâhta ölçüm: {1}->{29,15} T=6 ve T=8, {1}->{37} T=7, {1}->{37,31} T=8 boşluğu sıfır; {2,3}->{56} T=4 ve T=6 değer 3,5 (gerçek 4). Rastgele 120 örnekte (sinir 30-40) 58 tanesinde boşluk kaldı. Kayıt: GEMINI_TUR_05.txt, gemini_sinama/aileler.py.
