@@ -19,3 +19,6 @@ Gemini Aile 5 (eksik hedef zorunlu aktivite), Aile 6 (çift-doğum çatışma ke
 
 ## Tur 7
 Gemini Aile 8 (adım 3 uyumlu üretici kesimi), Aile 9 (ilk adım dallanması, Balas), Aile 10 (talep akışı) verdi. Tezgâhta yalnız Aile 8 kuruldu: rastgele 120 örnekte boşluklu 43'ten 31'e indi; Aile 9 dallanma üstelidir, Aile 10 kesirli ayrışıma izin verdiği için kabul edilmedi. Kalan: {1,2}->{5,17,26} T=6 (5,333/6), {3}->{19,24} T=5 (4,857/5). Her tur bir derinlik yamıyor; Tur 8'de derinlikten bağımsız kodlama istendi. Kayıt: GEMINI_TUR_07.txt.
+
+## Tur 8
+Gemini zamansız sistem (varlik/uretim) ve yönlü hiper-çizge kesimleri verdi; bütünlüğü Edmonds teoremine dayandırdı (şartı sağlanmıyor). Tezgâh (zamansiz.py, tam ayırmalı kesim döngüsü): {1,2}->{5,17,26} 5,356/6; {3}->{19,24} 4,012/5; {2,1}->{13} 2,655/4; {4}->{11} 2,965/4; {2,3}->{56} 2,837/4: zaman-indisli sistemden zayıf. Kayıt: GEMINI_TUR_08.txt.
