@@ -379,4 +379,51 @@ theorem ikinci_misal_on_dort_ve_on_dokuz :
     ((ileriDurumlar 1000 4 [[2, 3]]).filter (fun durum => durum.contains 14 && durum.contains 19)).length = 3 := by
   native_decide
 
+def agacSonsuz : Nat := 1000000
+
+partial def agacGevset (sinir : Nat) (fiyat : Array Nat) : Array Nat := Id.run do
+  let mut yeni := fiyat
+  let mut degisti := false
+  for birinci in [1:sinir + 1] do
+    for ikinci in [1:sinir + 1] do
+      let toplam := yeni[birinci]! + yeni[ikinci]!
+      if toplam < agacSonsuz then
+        for islem in [Islem.topla, Islem.cikar, Islem.carp, Islem.bol] do
+          match islemSonucu sinir islem birinci ikinci with
+          | some sonuc =>
+              if 1 + toplam < yeni[sonuc]! then
+                yeni := yeni.set! sonuc (1 + toplam)
+                degisti := true
+          | none => pure ()
+  if degisti then agacGevset sinir yeni else yeni
+
+def agacTablosu (sinir : Nat) (baslangic : List Nat) : Array Nat :=
+  agacGevset sinir
+    (baslangic.foldl (fun tablo sayi => tablo.set! sayi 0) (Array.replicate (sinir + 1) agacSonsuz))
+
+def tekPaylasim (sinir : Nat) (baslangic : List Nat) (hedef : Nat) : Nat × Nat :=
+  let ilk := agacTablosu sinir baslangic
+  (List.range (sinir + 1)).foldl (fun (enIyi : Nat × Nat) ortak =>
+    if ortak ≥ 1 && ilk[ortak]! < agacSonsuz then
+      let ikinci := agacTablosu sinir (baslangic ++ [ortak])
+      let toplam := ilk[ortak]! + ikinci[hedef]!
+      if toplam < enIyi.1 then (toplam, ortak) else enIyi
+    else enIyi) (agacSonsuz, 0)
+
+theorem birinci_misal_agac_fiyatlari :
+    ((agacTablosu 60 [1])[15]!, (agacTablosu 60 [1])[29]!) = (7, 10) := by
+  native_decide
+
+theorem ikinci_misal_agac_fiyati :
+    (agacTablosu 300 [2, 3])[266]! = 6 := by
+  native_decide
+
+theorem ikinci_misal_tek_paylasim_alti_verir_bes_vermez :
+    tekPaylasim 300 [2, 3] 266 = (6, 2) := by
+  native_decide
+
+theorem ikinci_misal_sinir_milyar_katman_sayisi :
+    (ileriDurumlar 1000000000 3 [[2, 3]]).length - (ileriDurumlar 1000000000 2 [[2, 3]]).length = 269 := by
+  native_decide
+
 end HesapUzayi
