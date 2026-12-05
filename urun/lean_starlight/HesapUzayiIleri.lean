@@ -2862,4 +2862,114 @@ theorem birlestirme_adimlari_saglam (sinir : Nat) (yakit : Nat) :
                       ara + artı + pozitifKalan.sum - (eksi + eksiKalan.sum) := by omega
                   rw [this]; exact deger
 
+
+def pozitifDegerler (deger : Nat → Nat) (satir : List Terim) : List Nat :=
+  (satir.filter (fun terim => decide (terim.2 = 1))).map (fun terim => deger terim.1)
+
+def eksiDegerler (deger : Nat → Nat) (satir : List Terim) : List Nat :=
+  (satir.filter (fun terim => decide (terim.2 = -1))).map (fun terim => deger terim.1)
+
+theorem satir_degeri_iki_kume (deger : Nat → Nat) (satir : List Terim)
+    (isaretli : ∀ terim, terim ∈ satir → terim.2 = 1 ∨ terim.2 = -1) :
+    satirDegeri (fun sutun => (deger sutun : Int)) satir =
+      ((pozitifDegerler deger satir).sum : Int) - ((eksiDegerler deger satir).sum : Int) := by
+  induction satir with
+  | nil => simp [satirDegeri, pozitifDegerler, eksiDegerler]
+  | cons bas kalan ilerle =>
+      have ilkIsaret := isaretli bas (List.mem_cons_self ..)
+      have kalanEsit := ilerle (fun terim uye => isaretli terim (List.mem_cons_of_mem _ uye))
+      have ayrik : satirDegeri (fun sutun => (deger sutun : Int)) (bas :: kalan) =
+          bas.2 * (deger bas.1 : Int) + satirDegeri (fun sutun => (deger sutun : Int)) kalan := by
+        simp [satirDegeri]
+      rw [ayrik, kalanEsit]
+      rcases ilkIsaret with bir | eksiBir
+      · simp only [pozitifDegerler, eksiDegerler, List.filter_cons, bir, decide_true, ite_true,
+          List.map_cons, List.sum_cons] at *
+        simp
+        omega
+      · simp only [pozitifDegerler, eksiDegerler, List.filter_cons, eksiBir] at *
+        simp
+        omega
+
+theorem satir_hedefi_ulasilir (sinir : Nat) (deger : Nat → Nat) (satir : List Terim)
+    (isaretli : ∀ terim, terim ∈ satir → terim.2 = 1 ∨ terim.2 = -1)
+    (liste : List Nat) (ara : Nat) (pozitifKalan : List Nat)
+    (kume : pozitifDegerler deger satir = ara :: pozitifKalan)
+    (araUye : ara ∈ liste) (araPozitif : 0 < ara)
+    (pozitifTum : ∀ eleman, eleman ∈ pozitifKalan → 0 < eleman ∧ eleman ∈ liste)
+    (eksiTum : ∀ eleman, eleman ∈ eksiDegerler deger satir → 0 < eleman ∧ eleman ∈ liste)
+    (hedef : Nat) (hedefDegeri : (hedef : Int) = satirDegeri (fun sutun => (deger sutun : Int)) satir)
+    (hedefPozitif : 0 < hedef) (ustSinir : ara + pozitifKalan.sum ≤ sinir) :
+    ∃ adimlar son, adimlar.length = pozitifKalan.length + (eksiDegerler deger satir).length ∧
+      degerProgramiKos sinir adimlar liste = some son ∧ hedef ∈ son := by
+  have iki := satir_degeri_iki_kume deger satir isaretli
+  rw [kume] at iki
+  simp only [List.sum_cons] at iki
+  have toplamSart : (eksiDegerler deger satir).sum < ara + pozitifKalan.sum := by omega
+  obtain ⟨adimlar, son, _, uzun, kosu, uye⟩ := birlestirme_adimlari_saglam sinir
+    (pozitifKalan.length + (eksiDegerler deger satir).length) ara pozitifKalan (eksiDegerler deger satir) liste
+    araPozitif araUye pozitifTum eksiTum toplamSart ustSinir (Nat.le_refl _)
+  have esit : hedef = ara + pozitifKalan.sum - (eksiDegerler deger satir).sum := by omega
+  exact ⟨adimlar, son, uzun, kosu, by rw [esit]; exact uye⟩
+
+
+
+theorem iki_kumenin_uzunlugu (deger : Nat → Nat) (satir : List Terim)
+    (isaretli : ∀ terim, terim ∈ satir → terim.2 = 1 ∨ terim.2 = -1) :
+    (pozitifDegerler deger satir).length + (eksiDegerler deger satir).length = satir.length := by
+  induction satir with
+  | nil => simp [pozitifDegerler, eksiDegerler]
+  | cons bas kalan ilerle =>
+      have ilkIsaret := isaretli bas (List.mem_cons_self ..)
+      have kalanEsit := ilerle (fun terim uye => isaretli terim (List.mem_cons_of_mem _ uye))
+      rcases ilkIsaret with bir | eksiBir
+      · simp only [pozitifDegerler, eksiDegerler, List.filter_cons, bir, List.length_map] at *
+        simp
+        omega
+      · simp only [pozitifDegerler, eksiDegerler, List.filter_cons, eksiBir, List.length_map] at *
+        simp
+        omega
+
+def SatirKosulu (sinir : Nat) (deger : Nat → Nat) (liste : List Nat) (satir : List Terim) (hedef : Nat) : Prop :=
+  (∀ terim, terim ∈ satir → terim.2 = 1 ∨ terim.2 = -1) ∧
+  (∃ ara pozitifKalan, pozitifDegerler deger satir = ara :: pozitifKalan ∧ ara ∈ liste ∧ 0 < ara ∧
+    (∀ eleman, eleman ∈ pozitifKalan → 0 < eleman ∧ eleman ∈ liste) ∧
+    ara + pozitifKalan.sum ≤ sinir) ∧
+  (∀ eleman, eleman ∈ eksiDegerler deger satir → 0 < eleman ∧ eleman ∈ liste) ∧
+  (hedef : Int) = satirDegeri (fun sutun => (deger sutun : Int)) satir ∧ 0 < hedef
+
+theorem satir_ulasilir (sinir : Nat) (deger : Nat → Nat) (liste : List Nat) (satir : List Terim) (hedef : Nat)
+    (kosul : SatirKosulu sinir deger liste satir hedef) :
+    Ulasilir sinir [hedef] (satirMaliyeti satir) liste := by
+  obtain ⟨isaretli, ⟨ara, pozitifKalan, kume, araUye, araPozitif, pozitifTum, ust⟩, eksiTum, hedefDegeri, hedefPozitif⟩ := kosul
+  obtain ⟨adimlar, son, uzun, kosu, uye⟩ := satir_hedefi_ulasilir sinir deger satir isaretli liste ara pozitifKalan
+    kume araUye araPozitif pozitifTum eksiTum hedef hedefDegeri hedefPozitif ust
+  have uzunluk := iki_kumenin_uzunlugu deger satir isaretli
+  rw [kume] at uzunluk
+  simp only [List.length_cons] at uzunluk
+  have esit : adimlar.length = satirMaliyeti satir := by
+    unfold satirMaliyeti
+    omega
+  rw [← esit]
+  exact deger_programi_ulasilir sinir [hedef] adimlar liste son kosu
+    ((hedefTamam_iff _ _).mpr (fun istenen u => by
+      have : istenen = hedef := by simpa using u
+      rw [this]; exact uye))
+
+theorem rbod_cozucusu_saglam (sinir : Nat) (deger : Nat → Nat) (liste : List Nat) :
+    ∀ (satirlar : List (List Terim × Nat)),
+      (∀ cift, cift ∈ satirlar → SatirKosulu sinir deger liste cift.1 cift.2) →
+      Ulasilir sinir (satirlar.map (fun cift => cift.2)) (satirlar.map (fun cift => satirMaliyeti cift.1)).sum liste := by
+  intro satirlar
+  induction satirlar with
+  | nil =>
+      intro _
+      exact Ulasilir.tamam _ _ ((hedefTamam_iff _ _).mp (by simp [hedefTamam]))
+  | cons bas kalan ilerle =>
+      intro hepsi
+      have ilk := satir_ulasilir sinir deger liste bas.1 bas.2 (hepsi bas (List.mem_cons_self ..))
+      have geri := ilerle (fun cift uye => hepsi cift (List.mem_cons_of_mem _ uye))
+      have birlesim := program_ulasilirlik_birlesimi sinir [bas.2] _ liste _ _ ilk geri
+      simpa using birlesim
+
 end HesapUzayi
