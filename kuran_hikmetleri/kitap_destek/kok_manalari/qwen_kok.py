@@ -3,7 +3,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import kok_sayfasi_taslak as T, kok_sayfasi_yaz as K, kok_sayfasi_denetle as D, ek_bloklar as E
 
 ADRES = 'https://evren-llmapi.ssyz.org.tr/v1/chat/completions'
-MODEL = 'qwen3.8-flash-next'
+MODEL = os.environ.get('EVREN_MODEL', 'qwen3.8-flash-next')
 ANAHTAR = os.environ['EVREN_KEY']
 KAYIT = pathlib.Path(os.environ.get('QWEN_KAYIT', '/tmp/qwen_kayit'))
 KAYIT.mkdir(parents=True, exist_ok=True)
