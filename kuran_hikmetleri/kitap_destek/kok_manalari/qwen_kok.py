@@ -21,6 +21,9 @@ KAİDELER (hepsi bağlayıcıdır):
 8. BEYİT VE ÂYET ÇEVİRİSİ: Kaynaktaki beyti kelimesi kelimesine çevir; kelimenin kaynakta açıklanmayan manasını kendin icat etme (meselâ kökün kendi manasından ayrı bir mana yükleme), beyte kaynakta olmayan kabile, şöhret, koku gibi hikâye ekleme. Kaynak beyti açıklamıyorsa yalnız çeviriyi ver, yorum ekleme.
 9. NİSBET SINIRI: Bir kaynağın dediğinden fazlasını o kaynağa söyletme. Vikisözlük'ün "uncertain" kaydı kökenin yerlisi mi olduğuna dairdir; kök ile başka bir kök arasında "kesin bağ belirsiz" diye bir hüküm kaynakta yoksa yazma. EtymArab ve Vikisözlük cümlelerini yalnız kendi kayıtlarındaki kadar aktar.
 10. ÜSLÛP SIKILIĞI: "Yani", "Burada", "Bu da", "Zira bu" gibi konuşma bağlarıyla cümle başlatma; ilk cümle doğrudan hükümdür; her cümle bir önceki cümleyle "binâenaleyh, lâkin, zîrâ, hâlbuki" gibi ilim dili bağlaçlarıyla örülür.
+11. ZEMAHŞERÎ BEYTİ: Beyti Türkçeye ÇEVİRME ve açıklama; Arapçasını aynen aktar ve yalnız "Zemahşerî şu beyti de nakleder" de. Beyitteki kelimelere kendi kök anlamını yükleme.
+12. KELİME SINIRI: Metne yazdığın her Arapça kelime sana verilen kaynak metinlerde AYNEN geçmelidir. Kaynakta görmediğin bir türev (bir mastar, cemi ya da bâb kalıbı) YAZMA; kendi lügat bilgini bu sayfaya karıştırma.
+13. Vikisözlük cümlesi: kaydın kendi sözleriyle aktar; "kesin bağ belirsiz" gibi eklemeler yapma. Cümle başında "Yani" ve "Burada" yazma.
 
 SAYFANIN BLOKLARI (JSON anahtarları):
 - "baslik": "X (mana) ile Y (mana) aynı kökten nasıl gelir? (ك-د-ح)" kalıbında başlık suâli; kökün harfleri sonda parantez içinde tire ile.
@@ -116,6 +119,26 @@ def kaynak_yoklama(kok, c):
     etiket((c.get('asil') or {}).get('kaynak'), 'asil.kaynak')
     return h
 
+def _sade(x):
+    return re.sub(r'[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]', '', x).replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ٱ','ا')
+
+def kelime_yoklama(kaynak, c):
+    kay = _sade(kaynak)
+    metin = json.dumps(c, ensure_ascii=False)
+    h = []
+    for t in sorted(set(re.findall(r'[\u0621-\u064A\u0671-\u06D3]{2,}', _sade(metin)))):
+        if t in kay: continue
+        if len(t) > 3 and t[0] in 'وفبلك' and t[1:] in kay: continue
+        if len(t) > 4 and t[:2] in ('ال','لل','وال','بال') and t[2:] in kay: continue
+        h.append(t)
+    out = []
+    if h: out.append('Şu Arapça kelimeler verilen kaynaklarda AYNEN geçmiyor, kaldır veya kaynaktaki yazılışıyla ver: ' + ', '.join(h[:12]))
+    for b in (c.get('zemahseri'), c.get('asillik') and c['asillik'].get('cevap'), c.get('uzlasma'), c.get('sahne', {}).get('cevap'), c.get('asil', {}).get('cevap')):
+        for cum in re.split(r'(?<=[.!?])\s+', b or ''):
+            if re.match(r'(Yani|Burada|Bu da)\b', cum): out.append('Cümle "%s" ile başlıyor, yasak bağ: %s' % (cum.split()[0], cum[:50]))
+    if 'kesin bir etimolojik' in metin or 'kesin bağ' in metin: out.append('Vikisözlük\'e kaynakta olmayan "kesin bağ belirsiz" hükmü yüklenmiş')
+    return out
+
 def json_cikar(m):
     m = m.strip()
     m = re.sub(r'^```(?:json)?', '', m).strip(); m = re.sub(r'```$', '', m).strip()
@@ -159,7 +182,7 @@ def kok_yaz(kok):
         for r in ('asillik', 'yelpaze', 'zemahseri'):
             if r in roller and not c.get(r): h.append('"%s" istenmişti, boş bırakılamaz' % r)
         if not h:
-            h = kaynak_yoklama(kok, c)
+            h = kaynak_yoklama(kok, c) + kelime_yoklama(kaynak, c)
         if not h:
             try: h = yaz(kok, c, roller)
             except Exception as ex: h = ['yazım hatası: %s' % ex]
