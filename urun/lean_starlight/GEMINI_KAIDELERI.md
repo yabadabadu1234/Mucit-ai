@@ -19,3 +19,6 @@ Arama ve yinelemeli usuller (dal-sınır, tamsayılı programlama, durum taramas
 
 ## Kayıt: padişahın yönlendirmesi (koordinat sistemi)
 Yeni sohbet açılmaz; Starlight Arena sohbeti (https://gemini.google.com/app/c8596e9eaf6ad06a, "Starlight Arena Yarışması Analizi") kullanılır. Aramayla gelen her çözüm teklifi reddedilir. Aranan: işlem, hücre, sayı bölgelerinden kurulu, birbirine dik eksenli koordinat sistemi; resmi çizilir (dikliği sığdırmak için bagetler ve kürelerle), yalnız güzellik için değil, çözmeyi kolaylaştırmak için. Koordinat sistemi `koordinat/` dizinindedir.
+
+## Kayıt: padişahın yönlendirmesi (açık kapı yasağı)
+Gemini'ye "hangi parçanın açık kaldığını bildir" cümlesi yazılmaz; açık kapı bırakmak onu yeterince düşünmekten alıkoyar. Gemini'den eksiksiz kural istenir; bulana kadar bize dönmemesi, soru sormaması, kısmî sonuç sunmaması bildirilir; kuralın tutmadığı ilk örnekte düzeltip baştan yoklaması beklenir. Tur 32'de benim yazdığım "açık kalanı bildir" cümlesi bu kayıtla hükümsüzdür.

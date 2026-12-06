@@ -114,3 +114,6 @@ Araç düzeltmesi: araclar/hizli.js (1 sn yoklama, yazma düğmesi kalkınca çe
 
 ## Tur 31 (afin normal biçim ve "taramasız" kural)
 Gemini, kapalı öz-beslemeli geçiş kuralları (ölçek ve öteleme çiftleri) ve min(OrtakKurulum + 1 + gösterge) kuralını verdi; üç örnek 5, 6, 8 (gerçek asgarî ile aynı, diziler geçerli). Reddedilenler: OrtakKurulum elle yazılmış tablo ve genel hâli problemin kendisi (döngü); deger = olcek·temel + oteleme tek tabanda boş; 266 ailesinde tutmadığını kendisi yazdı. Ben çekirdeği şöyle indirgedim: afin birleştirmeden sonra program, saf öteleme blokları ile saf ölçek (üs vektörü) bloklarının dizisidir ve iki tür blok da sıralı değişmeli monoidde en kısa toplama-çıkarma zinciri problemidir. Tur 32'de bu çekirdek istendi.
+
+## Tur 32 (çekirdek: en kısa toplama-çıkarma zinciri)
+Gemini elementer matris çarpımı denklemi, ikili işaretli açılımla alt-üst sınır, Fibonacci ile 15/23 örneği ve kendi "açık kalan" listesini (işaretli ağırlık ≥3, yapıştırma, 266 türü) verdi. Reddedildi: matris çarpımı seçimi arama; sınırlar eşit değil; BirlesikKural min'i tarama; Fibonacci yaması. Tur 33'te açık kapı bırakma yasağı ve eksiksiz kural istendi.
