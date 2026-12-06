@@ -40,3 +40,6 @@ Gemini ikinci mertebe koşullu sistemi (çift doğum koşulu, ağırlık birinci
 
 ## Hüküm (F 3-I 431)
 Tur 5-12 çizgisi (örneğin kesirli noktasından aile türetmek; tembel kesim döngüsü; zaman-indisli MILP) padişahın yasağına aykırıdır; kusurlu işaretlidir. Tur 13'ten itibaren yalnız bütün örnekler için tek kapalı denklem sistemi aranır.
+
+## Tur 13
+Gemini yönü değiştirdi: paylaşımlı hesap cebiri (kopyalamalı simetrik monoidal kategori), en az süre = adım idealinin birimi içermediği ilk basamak (Gröbner tabanı, Buchberger); sonlu bir yeniden yazım sistemi olmadığını açıkça yazdı; tropikal izdüşüm ve bölüm cebiri yeniden kurulum yönü olarak sunuldu. Tanım işlenebilir değil (değişken ve denklemler yok); Tur 14'te açık polinom sistemi ve küçük örnekte Gröbner doğrulaması istendi. Kayıt: GEMINI_TUR_13.txt.
