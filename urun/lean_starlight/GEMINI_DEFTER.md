@@ -70,3 +70,6 @@ Gemini aileyi Boole kafesi zeta dönüşümüyle (her maske için "aile, maskeni
 
 ## Tur 22
 Sorumda iki yanlış sayı vardı (hedef 15 ve 23 için 5 ve 6 yazmıştım). Tezgâhta sınır 24, başlangıç {1}, dört işlemle en az adım: hedef 7 → 4, hedef 15 → 4, hedef 23 → 5; yalnız topla ile 5, 5 ve 6'dır. Gemini bunu kendisi de düzeltti. Kaynak yoklandı: Downey–Leong–Sethi, SIAM J. Comput. 10(3), 638–646 (1981), doi 10.1137/0210047: çok hedefli toplama dizisi problemi NP-tamdır; tek hedef için ispat yoktur (karmaşıklığı açıktır). Gemini'nin cevabı: bu indirgeme hedef sayısının sınırsız büyümesi ve ara sayıların sınırsız paylaşımına dayanıyor; yeniden kurulacak iki yer (paylaşımın sınırlanması, ara sayıyı bir kez tüketme kuralı); ikili, çarpan, Zeckendorf açılımlarının tek başına tam olmadığını dürüstçe yazdı; çok hedefte ölçülebilir parametre olarak paylaşım çekirdeğinin boyutunu (iki ya da daha çok işlemde girdi olan ara sayıların adedi) önerdi. Kayıt: GEMINI_TUR_22.txt.
+
+## Padişahın yönlendirmesi (Tur 22 sonrası)
+Padişah: "Hayır, çok hedefli umumi çözüm bulacağız. Bence asıl mesele problemin ayrıklığı, sürekliye çeviren dönüşümler bulmalıyız." Tek hedefe daraltma reddedildi; hedef çok hedefli umumi çözümdür; yön: ayrıklığı sürekliye çeviren dönüşümler. (Bu, padişahın "bence" diyerek verdiği yöndür; kesin hüküm olarak kaydedilmedi.)
