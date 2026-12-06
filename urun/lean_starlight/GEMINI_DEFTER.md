@@ -145,3 +145,12 @@ koordinat/ASAL_INCELEME.md: asal sayılar en az adedi belirlemez; asalın imzas�
 - Maliyet: sinir 200, oda 48 için canlı durum ≈ 7,0×10^46 (hedef kesimleriyle 5,6×10^47); sinir 4096, oda 48 ≈ 10^112.
 - Örnek 9'da dolanım 6,99977: yarıçap cevabı bilerek "kökün içine çekilmiş"; ayar sonuca göre.
 - Tur 37 gönderildi (`GEMINI_MESAJ_37.txt`): durum sayısına bağlı olmayan denklem, çalışan kod ve cevapları bizde saklı YENİ on örnek (`gemini_sinama/yeni10.json`) istendi.
+
+## Padişahın getirdiği "paylaşılan çekirdek" çaresinin yoklaması (Gemini'ye yazılmadı)
+Betikler: `gemini_sinama/cekirdek_yokla.py`, `cekirdek_yokla2.py`, `cekirdek_yokla3.py`.
+- Türetilen kesin formül (oda sınırsız): `Maliyet = min_σ Σ_i T(x_i | B_{i-1})`; σ = hedefleri kapsayan sıralı düğüm dizisi, `B_i = B_{i-1} ∪ {x_i}`, `T(x|B)=0` (x∈B), `T(x|B)=1+min_{a∘b=x}(T(a|B)+T(b|B))` (ağaç sabit noktası).
+- 22 örnekte (sinir 20 ve 24; 1-2 başlangıç; 2-4 hedef) formül gerçek BFS ile **22/22 eşit**.
+- Paylaşımsız ağaç denklemi tek başına: 14 örnekte 14'ünde gerçekten büyük (kesin değil; örn. gerçek 5, ağaç 10).
+- Gereken ekstra paylaşılan düğüm: 22 örnekte 0–2 (hedef sayısı 4'e çıkınca 0–2); iddia (çekirdek küçük) bu ölçekte tutuyor.
+- Oda sınırı hesaba girmiyor: oda 2 örneklerinde oda'lı gerçek 9, oda sınırsız 7 (6 örnekte +1 ile +2 fark); oda 4 örneğinde fark 0.
+- Düğüm dizisini bulmak durum/küme taramasıdır (F 3-I 431); sinir 4096'da C(4096,3) = 1,1×10^10, C(4096,5) ≈ 1,2×10^15 küme.
