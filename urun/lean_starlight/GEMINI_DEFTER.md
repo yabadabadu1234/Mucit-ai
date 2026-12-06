@@ -79,3 +79,6 @@ Gemini ayrık paylaşım yarı-halkasını sürekliye şöyle çevirdi: her say�
 
 ## Tur 24
 Gemini bölüşüm toplamını Kirchhoff–Tutte matris-ağaç determinantına ve Grassmann integraline taşıdı. Kendi tespiti: determinantla kapanan kısım yalnız her adımda en çok bir başlangıç-dışı girdi kullanan işlemlerdir (örnekte yalnız artı bir ve eksi bir merdiveni, altı adım verir); iki başlangıç-dışı girdili işlemler dört fermiyonlu terim doğurur ve sistem serbest fermiyon sınıfından çıkar; çıkışı onarmak için Hubbard–Stratonovich yardımcı alanı önerildi: her iki-girdili tepkime için bir gerçel Gauss alanı, yani tepkime sayısı boyutlu bir integral. Örnekteki "yedi çarpı ağırlık üzeri dört" asgari kümelerden sayıldı, yardımcı alan integralinden türetilmedi; bu yüzden elle doğrulama kanıt sayılmaz. Kayıt: GEMINI_TUR_24.txt.
+
+## Padişahın ikinci yönlendirmesi (Tur 24 sonrası)
+Padişah: "Meselemiz hala kombinatorik düzlemde kaldığı için yol alamadığımızı düşünüyorum, bağımlı bağımsız değişkenleri de tanımlamadık, lineerleştiremedik meseleyi. 48 odayı, seçilen seçilmeyen odaları, seçilen işlemleri, adım sayısını vesaire kayıpsız şekilde lineerleştirmeliyiz." Yön: asıl sistemin bütün değişkenleri (48 oda, seçilen ve seçilmeyen odalar, seçilen işlemler, adım sayısı) bağımlı ve bağımsız diye tanımlanacak ve kayıpsız lineerleştirilecek.
