@@ -117,3 +117,6 @@ Gemini, kapalı öz-beslemeli geçiş kuralları (ölçek ve öteleme çiftleri)
 
 ## Tur 32 (çekirdek: en kısa toplama-çıkarma zinciri)
 Gemini elementer matris çarpımı denklemi, ikili işaretli açılımla alt-üst sınır, Fibonacci ile 15/23 örneği ve kendi "açık kalan" listesini (işaretli ağırlık ≥3, yapıştırma, 266 türü) verdi. Reddedildi: matris çarpımı seçimi arama; sınırlar eşit değil; BirlesikKural min'i tarama; Fibonacci yaması. Tur 33'te açık kapı bırakma yasağı ve eksiksiz kural istendi.
+
+## Tur 33 (Gemini'nin vazifeyi bırakması) ve Tur 34 (haddini bildirme)
+Gemini "üretemiyorum" dedi: tekil hedefte sinir 200 için dört işlemli asgarî adet dağılımı (1,1,2,5,16,50,100,25) ve aynı klasik değişmezli asal çiftler (11:4/13:5, 83:5/89:6, 71:6/113:7, 193:6/131:7 — sekizi de benim BFS'imle doğrulandı: gemini_sinama/tek200.py); çok hedefin NP-tamlığı (Downey-Leong-Sethi 1981), yazmaç atamasının NP-tamlığı (Sethi 1975); ve "iki çerçeve" sundu. Padişah emriyle bahane sayıldı: polinom zaman şartı bize ait değildir; kesin ve aramasız üstel denklem kabuldür; alt-üst sınır kabul edilmez. Tur 34'te haddi bildirildi ve işin (A) kesin üstel nesneyi sürekli sisteme çevirmek, (B) sığma/çok hedef/üs bloğu/yapıştırmayı içermek, (C) 100 örnekte kendi yoklaması olarak tamamı istendi.
