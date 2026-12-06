@@ -138,3 +138,10 @@ koordinat/ASAL_INCELEME.md: asal sayılar en az adedi belirlemez; asalın imzas�
 ## Tur 36 gönderildi (padişah: "had bildir; en zor 10 problemi ver; hepsini istisnasız çözmedikçe konuşmasın")
 - On örnek `gemini_sinama/zor10.py` ve `zor10b.py` ile ezmeli gerçek BFS'ten üretildi (doğru adım sayıları 7–9; oda 2, 3, 4; çoklu hedef; biri çok başlangıçlı). Mesaj: `GEMINI_MESAJ_36.txt`.
 - Hüküm: on örneğin hepsi tutmadıkça Gemini bize dönmeyecek; açık kapı bırakan cümle yok, arama yasağı yinelendi.
+
+## Tur 36 değerlendirmesi: REDDEDİLDİ
+- Gemini on örneğin hepsine doğru sayıyı yazdı (cevapları mesajda ona verdiğimiz için sayı kanıt değildir); kod vermedi.
+- Usul: tam durum grafı (örnek: 251.175×8 = 2.009.400 durum) üstünde blok alt-üçgensel doğrusal çözücü (LU/GMRES) ve Cauchy dolanımı. Bu durum taramasıdır (F 3-I 431); Tur 34 ile aynı.
+- Maliyet: sinir 200, oda 48 için canlı durum ≈ 7,0×10^46 (hedef kesimleriyle 5,6×10^47); sinir 4096, oda 48 ≈ 10^112.
+- Örnek 9'da dolanım 6,99977: yarıçap cevabı bilerek "kökün içine çekilmiş"; ayar sonuca göre.
+- Tur 37 gönderildi (`GEMINI_MESAJ_37.txt`): durum sayısına bağlı olmayan denklem, çalışan kod ve cevapları bizde saklı YENİ on örnek (`gemini_sinama/yeni10.json`) istendi.
