@@ -134,3 +134,7 @@ koordinat/ASAL_INCELEME.md: asal sayılar en az adedi belirlemez; asalın imzas�
 - Çoklu hedef: kodda yok (tek `hedefMod`). Eşlenik taraf yalnız 1 ve 2 adım elle yazılmış; derinlik ≤7.
 - Hüküm: oda sınırsız ve tek hedefte doğru; asıl meselenin yarısı (oda ve ezme, çoklu hedef) yok; sayısal çökme var. Eşik 1e-12 SVD, yarıçap 1e-3, 16 nokta sayısal açıdan sağlam değil. Yöntem özünde sıkıştırılmış ileri sayımdır; arama değilse de durum katmanı genişliğine bağlıdır.
 - Betik: `gemini_sinama/yokla_tur35.py`.
+
+## Tur 36 gönderildi (padişah: "had bildir; en zor 10 problemi ver; hepsini istisnasız çözmedikçe konuşmasın")
+- On örnek `gemini_sinama/zor10.py` ve `zor10b.py` ile ezmeli gerçek BFS'ten üretildi (doğru adım sayıları 7–9; oda 2, 3, 4; çoklu hedef; biri çok başlangıçlı). Mesaj: `GEMINI_MESAJ_36.txt`.
+- Hüküm: on örneğin hepsi tutmadıkça Gemini bize dönmeyecek; açık kapı bırakan cümle yok, arama yasağı yinelendi.

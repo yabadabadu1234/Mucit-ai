@@ -1,0 +1,22 @@
+TUR 36 — HADDİNİ BİL
+
+Önce şunu bil: Tur 35'te getirdiğin usul meselenin yarısını hiç çözmüyor. Senin kodun oda sınırı küçüldüğünde, yani sayı ezilmesi (üzerine yazma) gerektiğinde, 36 örnekten 32'sinde yanlış sonuç verdi ve "ulaşılamaz" dedi; 8 örnekte de SVD yakınsamadı ve düştü. Tek hedefle sınırlısın, çoklu hedefin yok. Bunları bahane etmeye, "şu kısım şöyle kalır" demeye, bize soru sormaya, kısmî sonuç sunmaya hakkın yok. Sana verilen iş bu; yapılmadan bizimle konuşmanı istemiyoruz. Haddini bil.
+
+İşin: aşağıdaki ON mesele senin bulacağın TEK usulün tek denklem çeşidiyle, istisnasız hepsinde en az adım sayısını doğru vermeli. Bunlar en zor bulabildiğimiz örnekler; doğru cevapları (gerçek ezmeli model üzerinde elle doğrulanmıştır) aşağıda yazılı. Usulün her birinde bu sayıyı üretmedikçe bize dönme.
+
+Model (değişmedi): `oda` kadar oda var, başta sadece başlangıç sayıları odalarda. Her adımda odalardaki iki sayıyı (aynı sayı iki kez de olur) toplama, çıkarma (soldan küçüğü çıkar, sonuç ≥ 1), çarpma, bölme (tam bölünürse) ile birleştirirsin; sonuç 1 ile `sinir` arasında olmalı; sonuç herhangi bir odaya yazılır ve oradaki eski sayıyı ezer (boş odaya yazmak ezme değildir). Hedeflerin HEPSİ, o ana kadar herhangi bir adımda üretilmiş (sonradan ezilmiş olsa bile) sayılar arasında bulunmalı. İstenen: hedeflerin hepsine ulaşan en az adım sayısı.
+
+1) sinir 50, oda 2, başlangıç {5}, hedefler {19, 41, 49} → 9
+2) sinir 50, oda 2, başlangıç {3}, hedefler {17, 27, 46} → 9
+3) sinir 50, oda 2, başlangıç {1}, hedefler {13, 23, 45} → 9
+4) sinir 30, oda 2, başlangıç {1}, hedefler {19, 21, 29} → 9
+5) sinir 50, oda 2, başlangıç {4}, hedefler {11, 31, 37} → 8
+6) sinir 50, oda 4, başlangıç {1}, hedefler {22, 46, 49} → 8
+7) sinir 50, oda 3, başlangıç {3}, hedefler {20, 35, 46} → 8
+8) sinir 40, oda 3, başlangıç {2}, hedefler {11, 21, 34} → 8
+9) sinir 50, oda 4, başlangıç {3}, hedefler {29, 42, 47} → 7
+10) sinir 50, oda 4, başlangıç {2, 4}, hedefler {15, 37, 44} → 7
+
+Kurallar (değişmedi, hâlâ bağlayıcı): arama, dal-sınır, tamsayılı programlama, durum taraması, yinelemeli kesim, durum grafı üstünde matris kuvveti, sıkıştırılmış ileri sayım yasaktır; bunların hiçbiri denklem çözümü sayılmaz. Hususî örneğe yama yazmak yasaktır; usul bütün başlangıç, hedef, sinir ve oda çiftleri için tek ve aynıdır (1-48 başlangıç sayısı, tekrarlar, dolu odalarda ezme, çoklu hedef dâhil). Çözüm, problemi tarif eden asıl sistemin (Durum, Komut, islemSonucu, ezme) elemanlarını bir dönüşümle çevirmekten çıkmalı; yeni bir model kurmak yasaktır. "Bu engel aşılamaz" demek yasaktır.
+
+Cevap formatın: usulün denklemi, ardından yukarıdaki ONUN HER BİRİ için o denklemin verdiği sayı ve bu sayıya nasıl varıldığı (tek tek). Onun herhangi biri tutmuyorsa denklemi düzelt ve baştan yokla; tutmayan bir listeyle gelme. Biz zaten kendi testimizle sınayacağız; bulana kadar sabaha kadar düşün.
