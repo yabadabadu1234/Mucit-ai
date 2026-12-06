@@ -3,7 +3,7 @@ import scipy.sparse as sp
 from scipy.optimize import linprog
 from aileler import kur
 from dogruluk import en_az
-def kosullu(sinir,bas,hed,T,aileler=(1,2,3,4,5,6,7,8)):
+def kosullu(sinir,bas,hed,T,aileler=(1,2,3,4,5,6,7,8),sec=None,tam=False):
     A,lo,hi,c,n,R,mi,ai=kur(sinir,bas,hed,T,list(aileler),ham=True)
     A=A.tocsc()
     erisim=[set(bas)]
@@ -24,6 +24,8 @@ def kosullu(sinir,bas,hed,T,aileler=(1,2,3,4,5,6,7,8)):
     bos=np.diff(Ak.indptr)==0
     Ak=Ak[~bos]; lok=lo[~bos]; hik=hi[~bos]
     kos=[(m,t) for t in range(1,T+1) for m in sorted(erisim[t]-set(bas))]
+    tumkos=list(kos)
+    if sec is not None: kos=[k for k in kos if k in sec]
     nc=len(kos)
     toplam=n+nc*nk
     ofs=lambda ci,j: n+ci*nk+pos[j]
@@ -107,7 +109,8 @@ def kosullu(sinir,bas,hed,T,aileler=(1,2,3,4,5,6,7,8)):
     cc=np.zeros(toplam);cc[:n]=c
     t0=time.time()
     res=linprog(cc,A_ub=Aub,b_ub=bub,bounds=(0,1),method="highs")
-    return res.fun if res.status==0 else None,res.status,time.time()-t0,M.shape,nc
+    if tam: return res.fun if res.status==0 else None,res.status,time.time()-t0,M.shape,nc
+    return res.fun if res.status==0 else None,res.status,time.time()-t0,M.shape,nc,(None if res.status!=0 else res.x[:n]),tumkos,mi
 if __name__=="__main__":
     ornek={"a":(30,[4],[11],4),"d":(30,[3],[19,24],5),"c":(30,[1,2],[5,17,26],6)}
     s=ornek[sys.argv[1]]
