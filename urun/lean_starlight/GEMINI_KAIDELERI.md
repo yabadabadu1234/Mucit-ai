@@ -13,3 +13,6 @@ Her turun kaydı `urun/lean_starlight/GEMINI_TUR_NN.txt` (Gemini cevabı) ve `GE
 
 ## Kayıt: F 3-I 431
 Arama ve yinelemeli usuller (dal-sınır, tamsayılı programlama, durum taraması, tembel kesim üretimi) teklif edilmez; hususî örneğe matuf yama ailesi yazılmaz. Çözüm bütün çiftler için tek denklem çeşididir. Tur 5-12'de yazılan aileler ve tembel döngü kusurlu işaretlidir; silinmemiştir.
+
+## Kayıt: F 3-I 432
+Çözüm, asıl sistemin (Durum, Komut, geçiş) elemanlarını bir dönüşümle çevirmekten çıkar; ayrı model kurulmaz. Laplace misaldir; dönüşüm bulunacaktır.
