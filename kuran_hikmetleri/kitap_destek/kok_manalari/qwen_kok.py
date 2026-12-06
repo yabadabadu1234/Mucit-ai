@@ -199,7 +199,18 @@ def kok_yaz(kok):
     return False
 
 if __name__ == '__main__':
-    sonuc = {}
-    for k in sys.argv[1:]:
-        sonuc[k] = kok_yaz(k)
-    print(sonuc)
+    if sys.argv[1] == '--kaynak':
+        k, r = kaynak_metni(sys.argv[2]); print(k); print('\nROLLER:', r)
+    elif sys.argv[1] == '--elle':
+        kok = sys.argv[2]; c = json.load(open(sys.argv[3], encoding='utf-8'))
+        kaynak, roller = kaynak_metni(kok)
+        h = kaynak_yoklama(kok, c) + kelime_yoklama(kaynak, c)
+        for r in ('asillik', 'yelpaze', 'zemahseri'):
+            if r in roller and not c.get(r): h.append('%s istenmişti' % r)
+        if not h: h = yaz(kok, c, roller)
+        print(kok, 'KABUL' if not h else 'RED', h)
+    else:
+        sonuc = {}
+        for k in sys.argv[1:]:
+            sonuc[k] = kok_yaz(k)
+        print(sonuc)
