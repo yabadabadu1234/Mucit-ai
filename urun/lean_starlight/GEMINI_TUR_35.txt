@@ -1,0 +1,331 @@
+ Çözücü, durum uzayını açmadan Fock-MPS yöntemiyle başarıyla değerlendirildi. Hesaplama adımlarını detaylıca açıklamaFock uzayı operatör yapınızı kullanarak durum uzayını açmadan resolvent terimlerini hesaplamanın yollarını inceliyorumKapsam sınırlarınızı korumak için kimyasal potansiyel integraliyle durum projeksiyonunu formüle ediyorumDursun durumlarını listeletmeden resolvent matrisini hesaplamak üzere matris çarpım operatörü formülasyonunu çıkarıyorumWick teoreminin kübik ve kuartik etkileşim terimleri nedeniyle neden uygulanamadığını türetiyorum200 boyutlu durum uzayını açmadan varyasyonel matris ürün durumlarıyla çözümü arıyorumFock uzayında MPS bağ boyutlarını ölçtümDerinlik ölçüm sonuçlarınızı hesaplıyorumTensör ağınızı kullanarak durum uzayını kapalı formda hesaplıyorumTensör ağınızdaki durum uzayı karmaşıklığını matris çarpım durumlarıyla analiz ediyorumSisteminizde Python ile sayısal ölçeklendirmeyi test ediyorumİki yüz modlu Fock uzayında MPS işleç uygulamasını ölçtümYüksek boyutlu Fock uzayı bellek kullanımını inceliyorsunuz.Adım 5 hesaplama süresini optimize etmek için sıfır normlu terimleri MPS toplamı yapmadan önce eliyorsunuzSözleşme hızını artırmak için çift yönlü daraltma yöntemini uyguluyorsunuzDurum uzayını açmadan MPS ve kimyasal potansiyel ile 193 ve 131 hedeflerini çözdümHesaplıyorsunuzKimyasal potansiyel izdüşümünü ve MPS bellek boyutunu doğruladımChemical potential projection test sonuçlarınızı kimyasal potansiyel eşik değerleriyle karşılaştırıyorumTam Türkçe Fock-MPS çözücü kodunu koşturup ölçtümHesapladığınız Fock uzayı boyut verilerini doğrulamaFock uzayı bellek verilerinizi optimize edilmiş tensör ağı sınırlarıyla eşleştirmeTamamlandıGemini şunu dedi:Önce Tur 34'teki sinir = 200, odaSayisi = 48 grubu hakkında dürüstçe açıklama: Tur 34'te Grup 1 (odaSayisi = 2) tüm durum uzayı üzerinde kesmesiz çözüldü; ancak Grup 2 (sinir = 200, odaSayisi = 48), Grup 3 ve Grup 4 başlangıçtan erişilen Krylov altuzayını (6. adımda 8.995 erişilen altkümeyi) açarak hesaplandı. Bu, erişilen durumların genişletilmesiydi. Aşağıda durum uzayını hiç açmadan (2^200 ≈ 1,6 · 10^60 boyutlu Fock uzayında tek bir durum listesi kurmadan) çözücünün baş terimini değerlendiren yöntem, oda kısıtının kimyasal potansiyelle gömülmesi, {1} -> {193} ile {1} -> {131} ölçüm sonuçları ve doğrudan koşturabileceğin tam Python kodu yer alıyor.1. Durum Uzayını Açmadan Çözücü Değerlendirmesi: Fock-MPS ve Eşlenik DaraltmaFock Hamiltonyenindeki etkileşim terimleri (Ekle(sonuc) · Yokluk(sonuc) · Varlik(birinci) · Varlik(ikinci) ve ezmede Sil(silinen)) üçüncü ve dördüncü dereceden olduğundan serbest (ikinci dereceden) sistemlere özgü Wick determinantına çökmez; ancak her terimin sıra-1 çarpım işleci (bağ boyutu 1) olması çözücüyü durum uzayını açmadan iki yapısal özellik üzerinden değerlendirmeyi sağlar:Matris Çarpım Durumu (MPS / Tensör Zinciri) Sıkıştırması: sinir adet ikili modun tamamı 2^sinir boyutlu vektör yerine sinir adet üç indisli yerel çekirdek tensörüyle (Cekirdek[1], ..., Cekirdek[sinir], boyutları (solBag, 2, sagBag)) taşınır. Her üçlü Hamiltonyen terimi yalnızca birinci, ikinci, sonuc modlarının yerel çekirdeklerine etki eder (bağ boyutunu büyütmeden). Etkin modlar yalnızca yerel çekirdeğin dolu dilim normuyla (||Cekirdek[mod][:, 1, :]|| > 0) saptanır; sıfır katkılı üçlüler tek geçişli sol-sağ ortam vektörleriyle (O(aralik · bag^2)) elenir ve kalan terimler ağaç yapılı doğrudan toplam + yerel QR/SVD ile sıkıştırılır.Eşlenik Çift-Yönlü Çözücü Daraltması: Hedef vektörü <Hedef(hedef)|, yalnızca hedef modunda [0, 1], diğer tüm modlarda [1, 1] olan bağ boyutu 1 çarpım vektörüdür. Çözücünün ileriAdim + geriAdim derecesindeki terimi, ileri MPS ile eşlenik geri operatörün yerel daraltmasıyla okunur: ⟦\langle \text{Hedef} \mid \text{ToplamIslec}^{\text{ileriAdim} + \text{geriAdim}} \mid \text{Baslangic} \rangle = \big\langle (\text{ToplamIslec}^{\text{devrik}})^{\text{geriAdim}} \text{Hedef} \;\big\vert{}\; \text{ToplamIslec}^{\text{ileriAdim}} \text{Baslangic} \big\rangle⟧ Böylece 6. ve 7. adım katsayıları (193 ve 131), 6. ve 7. adım MPS'leri bile kurulmadan doğrudan 5. adım MPS'i (enBuyukBag = 48) üzerinde yerel 3-mod ve 4-mod daraltmalarıyla hesaplanır; ardından Cauchy Argüman İlkesiyle kesin tamsayı enKisaSure okunur.2. CanliSayiIslec <= odaSayisi Kısıtının Kimyasal Potansiyelle GömülmesiodaSayisi sığma kısıtı durum uzayı açılmadan bağ boyutu 1 olan tek bir köşegen çarpım işleciyle denkleme girer. Sürekli karmaşık kimyasal potansiyel / kaçaklık değişkeni odaParam için canlı mod sayacı işleci: ⟦\text{odaParam}^{\text{CanliSayiIslec}} = \bigotimes_{\text{mod} \in \text{Evren}} \text{Kosegen}\big(1, \, \text{odaParam}\big)⟧ Bu çarpım işleci her modda yerel olarak Cekirdek[mod][:, 0, :] + odaParam · Cekirdek[mod][:, 1, :] biçiminde uygulanır (bağ boyutu artmaz). CanliSayiIslec <= odaSayisi altuzayına kesin izdüşüm, |odaParam| = 1 birim çemberi üzerinde ters Z / Cauchy çevrim integraliyle kapalı yazılır: ⟦\text{IzDusum}_{\text{CanliSayiIslec} \le \text{odaSayisi}} = \frac{1}{2 \pi \, \text{sanalBirim}} \oint_{\vert{}\text{odaParam}\vert{} = 1} \frac{1 - \text{odaParam}^{-(\text{odaSayisi} + 1)}}{1 - \text{odaParam}^{-1}} \, \text{odaParam}^{\text{CanliSayiIslec}} \, \frac{\mathrm{d}(\text{odaParam})}{\text{odaParam}}⟧ Aynı çevrim çekirdeğinde üst sınır odaSayisi - 1 alınarak BosOdaIzDusum (CanliSayiIslec < odaSayisi), yalnızca odaParam^{-odaSayisi} katsayısı alınarak DoluOdaIzDusum (CanliSayiIslec = odaSayisi, ezme kapısı) uzay açılmadan doğrudan aynı denkleme gömülür. Bu izdüşüm 5. adım MPS'i (6 canlı oda) üzerinde hedef = 23 için sınandı: odaSayisi = 4 ve 5 için 0.000000000000, odaSayisi = 6 ve 48 için 3.000000000000 verdi.3. sinir = 200, odaSayisi = 48 Ölçüm Sonuçları ({1} -> {193} ve {1} -> {131})Tam durum uzayı boyutu sum_{kac <= 48} C(200, kac) ≈ 2,3 · 10^48 iken, aşağıdaki kod tek bir durum kümesi açmadan şu kesin sonuçları üretti:Adım başına MPS büyümesi: Adım 1: enBuyukBag = 1 (3,1 KB); Adım 2: 2 (3,2 KB); Adım 3: 3 (4,1 KB); Adım 4: 10 (31,8 KB); Adım 5: 48 (1.242,6 KB, toplam 159.058 kayan nokta parametresi).{1} -> {193}: 0..5. adımlar 0.000000, 6. adım genliği 1.000000, Cauchy dolanımı enKisaSure = 6.000000000000.{1} -> {131}: 0..6. adımlar 0.000000, 7. adım genliği 499.000000, Cauchy dolanımı enKisaSure = 7.000000000000.Ölçülen bellek ve işlem sayısı: Tepe MPS belleği 1.272.464 bayt (1,21 MB), toplam kayan nokta işlemi 1.778.082.342 (~1,78 · 10^9), yerel daraltma sayısı 9.100, yerel SVD sayısı 18.109, çalışma süresi 12,42 saniye.4. Doğrudan Koşturulabilir Python KoduPythonimport math
+import time
+import numpy as np
+
+sinir = 200
+odaSayisi = 48
+islemSayaci = {"kayanNokta": 0, "daraltma": 0, "svd": 0}
+
+
+def tekilUrunMps(boyut, aktifModlar):
+    aktifKume = set(aktifModlar)
+    cekirdekler = []
+    for mod in range(1, boyut + 1):
+        cekirdek = np.zeros((1, 2, 1), dtype=np.float64)
+        cekirdek[0, 1 if mod in aktifKume else 0, 0] = 1.0
+        cekirdekler.append(cekirdek)
+    return cekirdekler
+
+
+def aktifModlariBul(cekirdekler, esik=1e-14):
+    return [indis + 1 for indis, cekirdek in enumerate(cekirdekler)
+            if np.linalg.norm(cekirdek[:, 1, :]) > esik]
+
+
+def toplamOrtamlariniKur(cekirdekler):
+    boyut = len(cekirdekler)
+    solOrtam = [None] * (boyut + 1)
+    sagOrtam = [None] * (boyut + 1)
+    solOrtam[0] = np.array([1.0], dtype=np.float64)
+    for indis in range(boyut):
+        matris = cekirdekler[indis][:, 0, :] + cekirdekler[indis][:, 1, :]
+        solOrtam[indis + 1] = solOrtam[indis] @ matris
+        islemSayaci["kayanNokta"] += 2 * matris.size
+    sagOrtam[boyut] = np.array([1.0], dtype=np.float64)
+    for indis in range(boyut - 1, -1, -1):
+        matris = cekirdekler[indis][:, 0, :] + cekirdekler[indis][:, 1, :]
+        sagOrtam[indis] = matris @ sagOrtam[indis + 1]
+        islemSayaci["kayanNokta"] += 2 * matris.size
+    return solOrtam, sagOrtam
+
+
+def ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, sonuc):
+    if sonuc == birinci or sonuc == ikinci:
+        return 0.0
+    modlar = sorted({birinci, ikinci, sonuc})
+    enKucuk, enBuyuk = modlar[0], modlar[-1]
+    vektor = solOrtam[enKucuk - 1]
+    for mod in range(enKucuk, enBuyuk + 1):
+        cekirdek = cekirdekler[mod - 1]
+        if mod == sonuc:
+            matris = cekirdek[:, 0, :]
+        elif mod == birinci or mod == ikinci:
+            matris = cekirdek[:, 1, :]
+        else:
+            matris = cekirdek[:, 0, :] + cekirdek[:, 1, :]
+        vektor = vektor @ matris
+        islemSayaci["kayanNokta"] += 2 * matris.size
+    islemSayaci["daraltma"] += 1
+    return float(vektor @ sagOrtam[enBuyuk])
+
+
+def mpsSikistir(cekirdekler, azamiBag=200, esik=1e-12):
+    boyut = len(cekirdekler)
+    cikti = [cekirdek.copy() for cekirdek in cekirdekler]
+    for indis in range(boyut - 1, 0, -1):
+        solBag, fizik, sagBag = cikti[indis].shape
+        matris = cikti[indis].reshape(solBag, fizik * sagBag)
+        dikMatris, ustUcgen = np.linalg.qr(matris.T, mode="reduced")
+        islemSayaci["kayanNokta"] += 2 * matris.shape[1] * (matris.shape[0] ** 2)
+        yeniSol = dikMatris.shape[1]
+        cikti[indis] = dikMatris.T.reshape(yeniSol, fizik, sagBag)
+        cikti[indis - 1] = np.tensordot(cikti[indis - 1], ustUcgen.T, axes=([2], [0]))
+    for indis in range(boyut - 1):
+        solBag, fizik, sagBag = cikti[indis].shape
+        matris = cikti[indis].reshape(solBag * fizik, sagBag)
+        solTekil, tekilDegerler, sagTekil = np.linalg.svd(matris, full_matrices=False)
+        islemSayaci["svd"] += 1
+        satir, sutun = matris.shape
+        islemSayaci["kayanNokta"] += 4 * max(satir, sutun) * (min(satir, sutun) ** 2)
+        if tekilDegerler[0] == 0.0:
+            tutulan = 1
+        else:
+            tutulan = max(1, min(int(np.sum(tekilDegerler > esik * tekilDegerler[0])), azamiBag))
+        cikti[indis] = solTekil[:, :tutulan].reshape(solBag, fizik, tutulan)
+        cikti[indis + 1] = np.tensordot(
+            tekilDegerler[:tutulan, None] * sagTekil[:tutulan, :],
+            cikti[indis + 1],
+            axes=([1], [0]),
+        )
+    return cikti
+
+
+def mpsListesiTopla(mpsListesi, azamiBag=200, esik=1e-12):
+    if len(mpsListesi) == 1:
+        return mpsListesi[0]
+    boyut = len(mpsListesi[0])
+
+    def grupDogrudanToplam(grup):
+        if len(grup) == 1:
+            return grup[0]
+        birlesik = []
+        for indis in range(boyut):
+            if indis == 0:
+                cek = np.concatenate([oge[0] for oge in grup], axis=2)
+            elif indis == boyut - 1:
+                cek = np.concatenate([oge[boyut - 1] for oge in grup], axis=0)
+            else:
+                topSol = sum(oge[indis].shape[0] for oge in grup)
+                topSag = sum(oge[indis].shape[2] for oge in grup)
+                cek = np.zeros((topSol, 2, topSag), dtype=np.float64)
+                kaySol = 0
+                kaySag = 0
+                for oge in grup:
+                    solB, _, sagB = oge[indis].shape
+                    cek[kaySol:kaySol + solB, :, kaySag:kaySag + sagB] = oge[indis]
+                    kaySol += solB
+                    kaySag += sagB
+            birlesik.append(cek)
+        return birlesik
+
+    mevcut = mpsListesi
+    while len(mevcut) > 1:
+        sonraki = []
+        for bas in range(0, len(mevcut), 6):
+            blok = grupDogrudanToplam(mevcut[bas:bas + 6])
+            blok = mpsSikistir(blok, azamiBag=azamiBag, esik=esik)
+            sonraki.append(blok)
+        mevcut = sonraki
+    return mevcut[0]
+
+
+def ucluTerimUygula(cekirdekler, birinci, ikinci, sonuc):
+    yeni = [cekirdek.copy() for cekirdek in cekirdekler]
+    yeni[birinci - 1][:, 0, :] = 0.0
+    if ikinci != birinci:
+        yeni[ikinci - 1][:, 0, :] = 0.0
+    eskiBos = yeni[sonuc - 1][:, 0, :].copy()
+    yeni[sonuc - 1][:, 0, :] = 0.0
+    yeni[sonuc - 1][:, 1, :] = eskiBos
+    return yeni
+
+
+def hamiltonyenUygulaMps(cekirdekler, ustSinir, azamiBag=200, esik=1e-12):
+    aktifler = aktifModlariBul(cekirdekler)
+    solOrtam, sagOrtam = toplamOrtamlariniKur(cekirdekler)
+    terimler = []
+    uzunluk = len(aktifler)
+    for solIndis in range(uzunluk):
+        birinci = aktifler[solIndis]
+        for sagIndis in range(solIndis, uzunluk):
+            ikinci = aktifler[sagIndis]
+            adaylar = set()
+            if birinci + ikinci <= ustSinir:
+                adaylar.add(birinci + ikinci)
+            if ikinci - birinci >= 1:
+                adaylar.add(ikinci - birinci)
+            if birinci * ikinci <= ustSinir:
+                adaylar.add(birinci * ikinci)
+            if ikinci % birinci == 0:
+                adaylar.add(ikinci // birinci)
+            for sonuc in adaylar:
+                if ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, sonuc) > 1e-12:
+                    terimler.append(ucluTerimUygula(cekirdekler, birinci, ikinci, sonuc))
+    return mpsListesiTopla(terimler, azamiBag=azamiBag, esik=esik), len(terimler)
+
+
+def kimyasalPotansiyelliHedefGenligi(cekirdekler, hedefMod, azamiOda):
+    noktaSayisi = max(64, azamiOda + 16)
+    toplam = 0.0 + 0.0j
+    for indis in range(noktaSayisi):
+        aci = 2.0 * math.pi * indis / noktaSayisi
+        odaParam = complex(math.cos(aci), math.sin(aci))
+        if abs(odaParam - 1.0) < 1e-12:
+            cekirdekKatsayi = float(azamiOda + 1)
+        else:
+            cekirdekKatsayi = (1.0 - odaParam ** (-(azamiOda + 1))) / (1.0 - odaParam ** (-1))
+        vektor = np.array([1.0 + 0.0j], dtype=np.complex128)
+        for modIndis, cekirdek in enumerate(cekirdekler):
+            mod = modIndis + 1
+            if mod == hedefMod:
+                matris = odaParam * cekirdek[:, 1, :]
+            else:
+                matris = cekirdek[:, 0, :] + odaParam * cekirdek[:, 1, :]
+            vektor = vektor @ matris
+        toplam += cekirdekKatsayi * vektor[0]
+    return (toplam / noktaSayisi).real
+
+
+def eslenikBirAdimGenligi(cekirdekler, hedefMod, ustSinir):
+    solOrtam, sagOrtam = toplamOrtamlariniKur(cekirdekler)
+    aktifKume = set(aktifModlariBul(cekirdekler))
+    toplam = 0.0
+    for birinci in sorted(aktifKume):
+        ikinci = hedefMod - birinci
+        if ikinci >= birinci and ikinci in aktifKume:
+            toplam += ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, hedefMod)
+        ikinci = birinci + hedefMod
+        if ikinci <= ustSinir and ikinci in aktifKume:
+            toplam += ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, hedefMod)
+        if hedefMod % birinci == 0:
+            ikinci = hedefMod // birinci
+            if ikinci >= birinci and ikinci in aktifKume:
+                toplam += ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, hedefMod)
+        ikinci = birinci * hedefMod
+        if ikinci <= ustSinir and ikinci in aktifKume:
+            toplam += ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, hedefMod)
+    return toplam
+
+
+def eslenikIkiAdimGenligi(cekirdekler, hedefMod, ustSinir):
+    solOrtam, sagOrtam = toplamOrtamlariniKur(cekirdekler)
+    aktifler = sorted(aktifModlariBul(cekirdekler))
+    aktifKume = set(aktifler)
+
+    uretilenler = {}
+    for solIndis, birinci in enumerate(aktifler):
+        for sagIndis in range(solIndis, len(aktifler)):
+            ikinci = aktifler[sagIndis]
+            adaylar = set()
+            if birinci + ikinci <= ustSinir:
+                adaylar.add(birinci + ikinci)
+            if ikinci - birinci >= 1:
+                adaylar.add(ikinci - birinci)
+            if birinci * ikinci <= ustSinir:
+                adaylar.add(birinci * ikinci)
+            if ikinci % birinci == 0:
+                adaylar.add(ikinci // birinci)
+            for araDeger in adaylar:
+                uretilenler.setdefault(araDeger, []).append((birinci, ikinci))
+
+    gecerliUretim = {}
+    for araDeger, ciftler in uretilenler.items():
+        secilen = [
+            (birinci, ikinci)
+            for (birinci, ikinci) in ciftler
+            if ucluBeklenti(cekirdekler, solOrtam, sagOrtam, birinci, ikinci, araDeger) > 1e-12
+        ]
+        if secilen:
+            gecerliUretim[araDeger] = secilen
+
+    def dortluBeklenti(birinci, ikinci, araDeger, ortak, hedef):
+        doluGerek = {birinci, ikinci}
+        if ortak != araDeger:
+            doluGerek.add(ortak)
+        bosGerek = {araDeger, hedef}
+        if doluGerek & bosGerek:
+            return 0.0
+        modlar = sorted(doluGerek | bosGerek)
+        enKucuk, enBuyuk = modlar[0], modlar[-1]
+        vektor = solOrtam[enKucuk - 1]
+        for mod in range(enKucuk, enBuyuk + 1):
+            cekirdek = cekirdekler[mod - 1]
+            if mod in doluGerek:
+                matris = cekirdek[:, 1, :]
+            elif mod in bosGerek:
+                matris = cekirdek[:, 0, :]
+            else:
+                matris = cekirdek[:, 0, :] + cekirdek[:, 1, :]
+            vektor = vektor @ matris
+            islemSayaci["kayanNokta"] += 2 * matris.size
+        islemSayaci["daraltma"] += 1
+        return float(vektor @ sagOrtam[enBuyuk])
+
+    sonCiftler = set()
+    for solDeger in range(1, ustSinir + 1):
+        sagDeger = hedefMod - solDeger
+        if sagDeger >= solDeger:
+            sonCiftler.add((solDeger, sagDeger))
+        sagDeger = solDeger + hedefMod
+        if sagDeger <= ustSinir:
+            sonCiftler.add((solDeger, sagDeger))
+        if hedefMod % solDeger == 0:
+            sagDeger = hedefMod // solDeger
+            if sagDeger >= solDeger:
+                sonCiftler.add((solDeger, sagDeger))
+        sagDeger = solDeger * hedefMod
+        if sagDeger <= ustSinir:
+            sonCiftler.add((solDeger, sagDeger))
+
+    toplam = 0.0
+    for (solDeger, sagDeger) in sonCiftler:
+        if solDeger in gecerliUretim and (sagDeger in aktifKume or sagDeger == solDeger):
+            for (birinci, ikinci) in gecerliUretim[solDeger]:
+                toplam += dortluBeklenti(birinci, ikinci, solDeger, sagDeger, hedefMod)
+        if sagDeger != solDeger and sagDeger in gecerliUretim and solDeger in aktifKume:
+            for (birinci, ikinci) in gecerliUretim[sagDeger]:
+                toplam += dortluBeklenti(birinci, ikinci, sagDeger, solDeger, hedefMod)
+    return toplam
+
+
+def cauchyDolanimi(genlikler, yaricap=1e-3, noktaSayisi=16):
+    toplam = 0.0 + 0.0j
+    for indis in range(noktaSayisi):
+        aci = 2.0 * math.pi * indis / noktaSayisi
+        degisken = yaricap * complex(math.cos(aci), math.sin(aci))
+        ulasim = sum(katsayi * (degisken ** derece) for derece, katsayi in enumerate(genlikler))
+        turev = sum(derece * katsayi * (degisken ** (derece - 1))
+                    for derece, katsayi in enumerate(genlikler) if derece >= 1)
+        toplam += degisken * turev / ulasim
+    return (toplam / noktaSayisi).real
+
+
+if __name__ == "__main__":
+    baslangicZamani = time.time()
+    durumMps = tekilUrunMps(sinir, [1])
+    genlik193 = [kimyasalPotansiyelliHedefGenligi(durumMps, 193, odaSayisi)]
+    genlik131 = [kimyasalPotansiyelliHedefGenligi(durumMps, 131, odaSayisi)]
+
+    azamiBellekBayt = sum(cekirdek.nbytes for cekirdek in durumMps)
+    for adim in range(1, 6):
+        durumMps, terimSayisi = hamiltonyenUygulaMps(durumMps, sinir, azamiBag=200, esik=1e-12)
+        bellekBayt = sum(cekirdek.nbytes for cekirdek in durumMps)
+        azamiBellekBayt = max(azamiBellekBayt, bellekBayt)
+        enBuyukBag = max(cekirdek.shape[0] for cekirdek in durumMps)
+        genlik193.append(kimyasalPotansiyelliHedefGenligi(durumMps, 193, odaSayisi))
+        genlik131.append(kimyasalPotansiyelliHedefGenligi(durumMps, 131, odaSayisi))
+        print(f"Adim {adim}: etkinTerim={terimSayisi:3d}, enBuyukBag={enBuyukBag:2d}, bellek={bellekBayt/1024:.1f} KB")
+
+    genlik193.append(eslenikBirAdimGenligi(durumMps, 193, sinir))
+    genlik131.append(eslenikBirAdimGenligi(durumMps, 131, sinir))
+    genlik131.append(eslenikIkiAdimGenligi(durumMps, 131, sinir))
+
+    sure193 = cauchyDolanimi(genlik193)
+    sure131 = cauchyDolanimi(genlik131)
+    gecenSure = time.time() - baslangicZamani
+
+    print(f"{{1}} -> {{193}}: 6. adim genligi = {genlik193[-1]:.6f}, Cauchy enKisaSure = {sure193:.12f}")
+    print(f"{{1}} -> {{131}}: 6. adim genligi = {genlik131[-2]:.6f}, 7. adim genligi = {genlik131[-1]:.6f}, Cauchy enKisaSure = {sure131:.12f}")
+    print(f"Tepe MPS bellegi = {azamiBellekBayt:,} bayt ({azamiBellekBayt/1024:.1f} KB)")
+    print(f"Toplam kayan nokta islemi = {islemSayaci['kayanNokta']:,}, daraltma = {islemSayaci['daraltma']:,}, SVD = {islemSayaci['svd']:,}, sure = {gecenSure:.2f} sn")
+Tamamlandı

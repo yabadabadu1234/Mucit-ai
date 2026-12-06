@@ -126,3 +126,11 @@ Gemini: durum = en çok oda kadar farklı değerin Fock kümesi × hedef mandal�
 
 ## Padişahın asal sayı suâli (Tur 35 beklenirken)
 koordinat/ASAL_INCELEME.md: asal sayılar en az adedi belirlemez; asalın imzası (son adım çarpma olamaz; komşusundan hiçbir zaman ucuz değil, 45/45) ölçüldü; asallar da çarpımsal haritadan kazanır (40/46 asal ≥1 adım).
+
+## Tur 35 yoklaması (MPS + eşlenik ortada buluşma + kimyasal potansiyel + Cauchy dolanımı)
+- Gemini'nin kendi iki örneği ({1}→{193}: 6, {1}→{131}: 7; 1,27 MB, 5 s) aynen çoğaldı.
+- Oda 48, tek hedef, ≤5 adım, rastgele başlangıç (1–3 sayı): 60 örnekten 59'u denendi, **0 sapma**, **1 çökme** (sinir 60, {2,1}→57, gerçek 5: `LinAlgError: SVD did not converge`).
+- Oda 2 ve 3 (ezme gerektiren): 36 örnekten **32 sapma**, ayrıca 4 çökme; kod `None` döndürüyor (hedefe ulaşamadı) çünkü `ucluTerimUygula`da Sil/ezme yok, oda sınırı yalnız hedef genliğine kimyasal potansiyel olarak uygulanıyor, yazma sırasında uygulanmıyor.
+- Çoklu hedef: kodda yok (tek `hedefMod`). Eşlenik taraf yalnız 1 ve 2 adım elle yazılmış; derinlik ≤7.
+- Hüküm: oda sınırsız ve tek hedefte doğru; asıl meselenin yarısı (oda ve ezme, çoklu hedef) yok; sayısal çökme var. Eşik 1e-12 SVD, yarıçap 1e-3, 16 nokta sayısal açıdan sağlam değil. Yöntem özünde sıkıştırılmış ileri sayımdır; arama değilse de durum katmanı genişliğine bağlıdır.
+- Betik: `gemini_sinama/yokla_tur35.py`.
