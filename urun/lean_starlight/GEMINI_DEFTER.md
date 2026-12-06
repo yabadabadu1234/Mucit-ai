@@ -43,3 +43,6 @@ Tur 5-12 çizgisi (örneğin kesirli noktasından aile türetmek; tembel kesim d
 
 ## Tur 13
 Gemini yönü değiştirdi: paylaşımlı hesap cebiri (kopyalamalı simetrik monoidal kategori), en az süre = adım idealinin birimi içermediği ilk basamak (Gröbner tabanı, Buchberger); sonlu bir yeniden yazım sistemi olmadığını açıkça yazdı; tropikal izdüşüm ve bölüm cebiri yeniden kurulum yönü olarak sunuldu. Tanım işlenebilir değil (değişken ve denklemler yok); Tur 14'te açık polinom sistemi ve küçük örnekte Gröbner doğrulaması istendi. Kayıt: GEMINI_TUR_13.txt.
+
+## Tur 14
+Gemini polinom sistemini tam yazdı (oda seçicileri, işlem seçicileri, aralık çarpım polinomları, tek birleşik işlem polinomu). Tezgâh (grobner.py, grobner_sing.py; Singular, karakteristik 32003): {1}->{4} sinir 4: sure=1 oda=2 taban [1] (doğru); sure=2 oda=2: çözüm var (0,1 sn); sure=2 oda=3: çözüm var (5,8 sn); sure=3 oda=3: 250 sn'de bitmedi. Tanım doğru, maliyet patlıyor. Kayıt: GEMINI_TUR_14.txt.
