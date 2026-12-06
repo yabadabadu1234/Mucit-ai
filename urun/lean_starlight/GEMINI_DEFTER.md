@@ -25,3 +25,6 @@ Gemini zamansız sistem (varlik/uretim) ve yönlü hiper-çizge kesimleri verdi;
 
 ## Tur 9
 Gemini yarı-tanımlı moment matrisi (Lasserre/LS+ tek seviye) önerdi. Tezgâh (sdp.py, CVXPY+Clarabel): {2,1}->{13} 4,0; {4}->{11} 4,0 (ikisi Aile 8 ile zaten kapalıydı); {3}->{19,24} 4,8695/5; {1,2}->{5,17,26} 5,3333/6 (doğrusal sistemle aynı). Süre 51-368 sn. Tek seviye ikili moment ikisini kapatmadı. Kayıt: GEMINI_TUR_09.txt.
+
+## Tur 10
+Gemini koşullu akı (Sherali-Adams birinci mertebe, doğum koşullu) LP'si verdi. Tezgâh (kosullu.py, saf LP, HiGHS): {4}->{11} T=4 4,0/4; {3}->{19,24} T=5 5,0/5 (kapandı; 1.024.892 satır, 18,5 sn). {1,2}->{5,17,26} ve rastgele 60 örnek koşuyor. Kayıt: GEMINI_TUR_10.txt.
