@@ -10,3 +10,6 @@ Padişahın sözleri (özet değil, hüküm sayısıyla):
 
 Döngü: mesaj gönder → cevabı oku → Lean veya sayımla sına → sonucu ve sorunları Gemini'ye bildir → tekrar.
 Her turun kaydı `urun/lean_starlight/GEMINI_TUR_NN.txt` (Gemini cevabı) ve `GEMINI_DEFTER.md` (sınama sonucu).
+
+## Kayıt: F 3-I 431
+Arama ve yinelemeli usuller (dal-sınır, tamsayılı programlama, durum taraması, tembel kesim üretimi) teklif edilmez; hususî örneğe matuf yama ailesi yazılmaz. Çözüm bütün çiftler için tek denklem çeşididir. Tur 5-12'de yazılan aileler ve tembel döngü kusurlu işaretlidir; silinmemiştir.

@@ -37,3 +37,6 @@ Gemini birinci mertebenin yetmeyeceğini (üçlü uyumsuzluk), aktif-destek temb
 
 ## Tur 12
 Gemini ikinci mertebe koşullu sistemi (çift doğum koşulu, ağırlık birinci mertebe kopyadan) ve öngörüleri verdi: {2}->{19,22} T=6 ve {2,5}->{34,14} T=5 için ikinci mertebede tam kapanış; {1,2}->{5,17,26} T=6 için ikinci veya üçüncü. Tezgâh: gemini_sinama/mertebe.py (tembel, aktif destek). Sonuçlar koşuyor. Kayıt: GEMINI_TUR_12.txt.
+
+## Hüküm (F 3-I 431)
+Tur 5-12 çizgisi (örneğin kesirli noktasından aile türetmek; tembel kesim döngüsü; zaman-indisli MILP) padişahın yasağına aykırıdır; kusurlu işaretlidir. Tur 13'ten itibaren yalnız bütün örnekler için tek kapalı denklem sistemi aranır.
