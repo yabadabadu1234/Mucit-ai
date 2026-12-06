@@ -52,3 +52,6 @@ Tur 15 cevabı (bit kodlaması, çok kümeli cebir, Nullstellensatz sertifikası
 
 ## Tur 16
 Gemini asıl sistemi gösterge vektörleri (Boole) ve dört kesilmiş kıvrımla çevirdi; (e) bendinde kendisi en az adımın "kıvrım-destekli minimum-norm zincir denklemi olarak kaldığını" yazdı: çözülebilir sistem çıkmadı. Klasik dönüşümlerin (Fourier/Laplace, Mellin, Möbius) tek başına dört işlemi taşımadığını açıkladı. Tur 17'de Koopman doğrusallaştırması + Z dönüşümü (çözücü matris) önerildi ve boyut indirgemesi istendi. Kayıt: GEMINI_TUR_16.txt.
+
+## Tur 17
+Gemini Koopman geçiş matrisi ve Z dönüşümünü yazdı: çözücü (BirimMatris - z GecisMatrisi)^(-1), en az adım = hedef serisinin değerlemesi. Tezgâhta bağımsız doğrulama: sinir=10, {1}->{7}: katman durum sayıları 1,1,2,7,20; dördüncü adımda hedefe 8 yol; en az adım 4 (Gemini ile uyumlu). Boyut ulaşılabilir alt küme sayısı kadar (üstel). Tur 18'de sayılar üzerinde yaşayan halka (polinom/seri) indirgemesi istendi. Kayıt: GEMINI_TUR_17.txt.
