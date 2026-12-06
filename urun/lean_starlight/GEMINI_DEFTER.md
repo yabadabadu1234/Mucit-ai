@@ -28,3 +28,6 @@ Gemini yarı-tanımlı moment matrisi (Lasserre/LS+ tek seviye) önerdi. Tezgâh
 
 ## Tur 10
 Gemini koşullu akı (Sherali-Adams birinci mertebe, doğum koşullu) LP'si verdi. Tezgâh (kosullu.py, saf LP, HiGHS): {4}->{11} T=4 4,0/4; {3}->{19,24} T=5 5,0/5 (kapandı; 1.024.892 satır, 18,5 sn). {1,2}->{5,17,26} ve rastgele 60 örnek koşuyor. Kayıt: GEMINI_TUR_10.txt.
+
+## Tur 11 (gönderildi)
+Koşullu akı LP'si rastgele örneklerde: biten 35'te boşluk sıfır; 4 örnek 300 sn, {1,2}->{5,17,26} T=6 3000 sn sınırını aştı; bellek 11 GB. Gemini'den bütünlük kanıtı ve boyut indirgemesi istendi. Günlük: gemini_sinama/kosullu_toplu2_gunluk.txt.
