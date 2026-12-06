@@ -16,3 +16,6 @@ Arama ve yinelemeli usuller (dal-sınır, tamsayılı programlama, durum taramas
 
 ## Kayıt: F 3-I 432
 Çözüm, asıl sistemin (Durum, Komut, geçiş) elemanlarını bir dönüşümle çevirmekten çıkar; ayrı model kurulmaz. Laplace misaldir; dönüşüm bulunacaktır.
+
+## Kayıt: padişahın yönlendirmesi (koordinat sistemi)
+Yeni sohbet açılmaz; Starlight Arena sohbeti (https://gemini.google.com/app/c8596e9eaf6ad06a, "Starlight Arena Yarışması Analizi") kullanılır. Aramayla gelen her çözüm teklifi reddedilir. Aranan: işlem, hücre, sayı bölgelerinden kurulu, birbirine dik eksenli koordinat sistemi; resmi çizilir (dikliği sığdırmak için bagetler ve kürelerle), yalnız güzellik için değil, çözmeyi kolaylaştırmak için. Koordinat sistemi `koordinat/` dizinindedir.
