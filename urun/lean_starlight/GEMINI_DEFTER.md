@@ -99,3 +99,7 @@ Yeni sohbet "Neon" kipinde açılamadı (hata 1211: içerik üretilemedi); "Otom
 
 ## Padişahın dördüncü yönlendirmesi: "meselenin temel taşını idrak etmemişsin, başlangıçta 48'e kadar sayı olabilir"
 Kusur: önceki bütün ölçülerimde başlangıç 1-3 sayı ve oda sınırsız kabul edilmişti; "bütün çiftler" iddiası yanlıştı. Düzeltme: MESELE_TARIFI.md yazıldı; üzerine yazmalı gerçek arama ile ölçüldü; dar odada sınırsız model ile gerçek asgarî adet 25/60 örnekte ayrıldı. Sınırsız tarihçeli formül alt sınırdır, çözüm değildir.
+
+## Tur 28 (tam tarifle yeni tur)
+Gemini'nin cevabı: durum = (oda dizilimi, hedef tarihçesi), geçiş matrisi, adım sayısı = matris kuvveti ilk dolu girişi. Bu geniş-önce aramanın matris kuvveti diye yazılışıdır (kendisi de "açık kurmak durum uzayını taramakla aynıdır" dedi); 431 gereği çözüm sayılmaz. Altı örnekte "elle hesap" sonuçlarını benim verdiğim ölçülerle uyuşturdu; bağımsız doğrulama sayılmaz.
+Doğrulanan iki tespit (kume_bfs.py, 100 rastgele örnek, 0 ayrılık): (1) a=b serbest olduğu için aynı sayının ikinci kopyası gereksizdir; durum, en çok oda sayısı kadar FARKLI değerin kümesidir (başlangıçtaki tekrarlar odayı boşaltır). (2) Tarihçede yalnız hedefler tutulur (maske).
