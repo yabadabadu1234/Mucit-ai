@@ -123,3 +123,6 @@ Gemini "üretemiyorum" dedi: tekil hedefte sinir 200 için dört işlemli asgar�
 
 ## Tur 34 (Fock uzayı, çözücü denklem, Cauchy dolanımı)
 Gemini: durum = en çok oda kadar farklı değerin Fock kümesi × hedef mandalı × harita belleği; ToplamIslec = ayni harita + yapParam·geçiş harita; (Birim − z·ToplamIslec)·Çözüm = Başlangıç; ulaşım fonksiyonu det oranı − 1; enKisaSure = sıfır mertebesi (Cauchy dolanımı); enAzYapistirma = baş katsayı polinomunun yapParam dolanımı. Yoklama (koordinat/yapistirma_oda.py): {3}→{11,28} 2 oda (6;1), {1}→{27,29,6} 2 oda (8;2), {1}→{15,23} (6;0), {1}→{15,29} (6;2), {1}→{23} (5;2): Gemini'nin referans değerleri doğru. Ancak operatör boyutu sinir=200, oda=48'de açılamaz; açmadan değerlendirme yolu gösterilmedi, erişilen durumu genişletmek durum taramasıdır. 100/100 yoklama iddiası bağımsız doğrulanamadı. Tur 35: Hamiltonyen yapısından örtük değerlendirme ve oda kısıtının üretici-fonksiyonel gömülüşü istendi.
+
+## Padişahın asal sayı suâli (Tur 35 beklenirken)
+koordinat/ASAL_INCELEME.md: asal sayılar en az adedi belirlemez; asalın imzası (son adım çarpma olamaz; komşusundan hiçbir zaman ucuz değil, 45/45) ölçüldü; asallar da çarpımsal haritadan kazanır (40/46 asal ≥1 adım).
