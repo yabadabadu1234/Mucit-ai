@@ -34,3 +34,6 @@ Koşullu akı LP'si rastgele örneklerde: biten 35'te boşluk sıfır; 4 örnek 
 
 ## Tur 11
 Gemini birinci mertebenin yetmeyeceğini (üçlü uyumsuzluk), aktif-destek tembel koşul üretimini (İndirgeme 3) ve son iki adımı silmeyi (İndirgeme 1, kanıtı verilmedi) önerdi. Tezgâh (tembel.py): {3}->{19,24} 5,0 (6,8 sn); {1,2}->{5,17,26} T=6: 5,6/6; {2,5}->{34,14} T=5: 4,6386/5 (1368 sn); {2}->{19,22} T=6: 5,8889/6; {1,5}->{6,32,21} T=5: 5,0/5. Üç örnek açık: birinci mertebe yetmiyor. Kayıt: GEMINI_TUR_11.txt.
+
+## Tur 12
+Gemini ikinci mertebe koşullu sistemi (çift doğum koşulu, ağırlık birinci mertebe kopyadan) ve öngörüleri verdi: {2}->{19,22} T=6 ve {2,5}->{34,14} T=5 için ikinci mertebede tam kapanış; {1,2}->{5,17,26} T=6 için ikinci veya üçüncü. Tezgâh: gemini_sinama/mertebe.py (tembel, aktif destek). Sonuçlar koşuyor. Kayıt: GEMINI_TUR_12.txt.
