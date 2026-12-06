@@ -55,3 +55,6 @@ Gemini asıl sistemi gösterge vektörleri (Boole) ve dört kesilmiş kıvrımla
 
 ## Tur 17
 Gemini Koopman geçiş matrisi ve Z dönüşümünü yazdı: çözücü (BirimMatris - z GecisMatrisi)^(-1), en az adım = hedef serisinin değerlemesi. Tezgâhta bağımsız doğrulama: sinir=10, {1}->{7}: katman durum sayıları 1,1,2,7,20; dördüncü adımda hedefe 8 yol; en az adım 4 (Gemini ile uyumlu). Boyut ulaşılabilir alt küme sayısı kadar (üstel). Tur 18'de sayılar üzerinde yaşayan halka (polinom/seri) indirgemesi istendi. Kayıt: GEMINI_TUR_17.txt.
+
+## Tur 18
+Gemini sayılar üzerinde yaşayan Boole[x]/(x^(sinir+1)) halkasını kurdu: topla polinom çarpımı, cikar ters-derece çarpımının pozitif kısmı, carp Adams işleci, bol Adams tersi. Gelfand, Witt, Burnside ve Dirichlet–Fourier çift dönüşümünün dört işlemi birlikte köşegenleştirmediğini yazdı. Halkada zaman serisinin değerlemesi paralel derinliği verir; ardışık en az adım için gereken birlikte-bulunabilirlik korelasyonu halkada yoktur. Çare olarak Koopman vektörünün Matris Çarpım Durumu (tensör treni) olarak temsilini önerdi. Bu iddia henüz sınanmadı. Kayıt: GEMINI_TUR_18.txt.
