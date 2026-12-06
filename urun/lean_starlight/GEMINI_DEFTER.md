@@ -49,3 +49,6 @@ Gemini polinom sistemini tam yazdı (oda seçicileri, işlem seçicileri, aralı
 
 ## Tur 15 ve 16
 Tur 15 cevabı (bit kodlaması, çok kümeli cebir, Nullstellensatz sertifikası) kayıtlıdır (GEMINI_TUR_15.txt); padişahın F 3-I 432 hükmü gelince bu yön ayrı sistem kurduğu için yarım bırakıldı. Tur 16: asıl sistemin sekiz elemanı Gemini'ye aynen verildi; dönüşümle çevrilmesi istendi.
+
+## Tur 16
+Gemini asıl sistemi gösterge vektörleri (Boole) ve dört kesilmiş kıvrımla çevirdi; (e) bendinde kendisi en az adımın "kıvrım-destekli minimum-norm zincir denklemi olarak kaldığını" yazdı: çözülebilir sistem çıkmadı. Klasik dönüşümlerin (Fourier/Laplace, Mellin, Möbius) tek başına dört işlemi taşımadığını açıkladı. Tur 17'de Koopman doğrusallaştırması + Z dönüşümü (çözücü matris) önerildi ve boyut indirgemesi istendi. Kayıt: GEMINI_TUR_16.txt.
