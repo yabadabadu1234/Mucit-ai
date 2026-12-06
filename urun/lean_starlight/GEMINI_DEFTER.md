@@ -22,3 +22,6 @@ Gemini Aile 8 (adım 3 uyumlu üretici kesimi), Aile 9 (ilk adım dallanması, B
 
 ## Tur 8
 Gemini zamansız sistem (varlik/uretim) ve yönlü hiper-çizge kesimleri verdi; bütünlüğü Edmonds teoremine dayandırdı (şartı sağlanmıyor). Tezgâh (zamansiz.py, tam ayırmalı kesim döngüsü): {1,2}->{5,17,26} 5,356/6; {3}->{19,24} 4,012/5; {2,1}->{13} 2,655/4; {4}->{11} 2,965/4; {2,3}->{56} 2,837/4: zaman-indisli sistemden zayıf. Kayıt: GEMINI_TUR_08.txt.
+
+## Tur 9
+Gemini yarı-tanımlı moment matrisi (Lasserre/LS+ tek seviye) önerdi. Tezgâh (sdp.py, CVXPY+Clarabel): {2,1}->{13} 4,0; {4}->{11} 4,0 (ikisi Aile 8 ile zaten kapalıydı); {3}->{19,24} 4,8695/5; {1,2}->{5,17,26} 5,3333/6 (doğrusal sistemle aynı). Süre 51-368 sn. Tek seviye ikili moment ikisini kapatmadı. Kayıt: GEMINI_TUR_09.txt.

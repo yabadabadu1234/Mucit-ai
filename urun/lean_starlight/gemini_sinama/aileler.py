@@ -9,7 +9,7 @@ def tavan_deger(bas, t):
     if enb==1: return 1 if t==0 else 2**(2**(t-1))
     return enb**(2**t)
 
-def kur(sinir, bas, hed, T, aileler, tamsayi=False):
+def kur(sinir, bas, hed, T, aileler, tamsayi=False, ham=False):
     R=tepkimeler(sinir); nR=len(R)
     mi=lambda m,t:(m-1)*(T+1)+t
     ai=lambda r,t: sinir*(T+1)+r*T+(t-1)
@@ -125,6 +125,7 @@ def kur(sinir, bas, hed, T, aileler, tamsayi=False):
     c=np.zeros(n)
     for r in range(nR):
         for t in range(1,T+1): c[ai(r,t)]=1
+    if ham: return A.tocsr(),np.array(lo,float),np.array(hi,float),c,n,R,mi,ai
     sonuc=milp(c,constraints=LinearConstraint(A.tocsr(),lo,hi),integrality=np.ones(n) if tamsayi else np.zeros(n),bounds=Bounds(0,1))
     return sonuc, R, mi, ai
 if __name__=="__main__":
