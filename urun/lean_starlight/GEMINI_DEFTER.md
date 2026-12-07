@@ -159,5 +159,5 @@ Betikler: `gemini_sinama/cekirdek_yokla.py`, `cekirdek_yokla2.py`, `cekirdek_yok
 Betikler: `gemini_sinama/dual_gevsetme.py`, `dual_kolay.py`. Kurulum: adım başına sol/sağ seçici (softmax) ve işlem karışımı; hedef kaybı yumuşak-min; sıcaklık 0,5→0,1→0,02; L-BFGS; sonra argmax ile ayrıklaştırma ve gerçek işlemle yürütme.
 - Yeni on örnek, `sure` = gerçek adım sayısı ve +2: 20 ayarda **0/500** doğru program.
 - Düzeneğin sağlığı: 1 adım 50/50, 2 adım 48/50, 3 adım 42/50, **4 adım 0/50**, 5 adım 0/50, iki hedef 5 adım 0/50.
-- Ayrık program sayısı: Π 4(n0+i)² ; başlangıç 1, 5 adım ≈ 8,5×10^8... (aşağıda tablo), 8 adım ≈ 10^14. Boyut `sure × sure`dir ama arama uzayı `sure`nin üstel/faktöriyel fonksiyonudur; sinir yalnız kutu sınırıdır, matris boyutunda görünmez ama arama zorluğundan kurtarmaz.
+- Ayrık program sayısı: Π 4(n0+i)² ; başlangıç {1}: 5 adım 1,47×10^7; 8 adım 1,07×10^14; 12 adım 3,85×10^24; başlangıç 2 sayı, 20 adım 2,87×10^51. Boyut `sure × sure`dir ama arama uzayı `sure`nin üstel/faktöriyel fonksiyonudur; sinir yalnız kutu sınırıdır, matris boyutunda görünmez ama arama zorluğundan kurtarmaz.
 - Doğrusal ve logaritmik haritanın "aynı işleç" sayılması: ln(a+b) ≠ ln a + ln b; iki harita arasındaki geçiş aynı doğrusal olmayan yapıştırmadır (Tur 28–30 bulgusu).
