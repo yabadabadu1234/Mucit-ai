@@ -22,3 +22,7 @@ Yeni sohbet açılmaz; Starlight Arena sohbeti (https://gemini.google.com/app/c8
 
 ## Kayıt: padişahın yönlendirmesi (açık kapı yasağı)
 Gemini'ye "hangi parçanın açık kaldığını bildir" cümlesi yazılmaz; açık kapı bırakmak onu yeterince düşünmekten alıkoyar. Gemini'den eksiksiz kural istenir; bulana kadar bize dönmemesi, soru sormaması, kısmî sonuç sunmaması bildirilir; kuralın tutmadığı ilk örnekte düzeltip baştan yoklaması beklenir. Tur 32'de benim yazdığım "açık kalanı bildir" cümlesi bu kayıtla hükümsüzdür.
+
+## Kayıt: F 3-I 433 (test izni) ve katlama fikri
+- Gemini cevapları kendiliğinden sınanmaz; "test et" denmedikçe test yoktur. Tur 37 cevabı gelirse padişaha okunacak biçimde sunulur.
+- Padişahın verdiği "sayı doğrusu kendi üstüne katlanmış" fikri geliştirilecek matematiksel modeldir; aranan, katlamanın her başlangıç, hedef, sinir ve oda sayısı için tek ve aynı kuralla nasıl kurulacağıdır. Arama ve bütün ihtimalleri yığmak yasaktır.
