@@ -158,6 +158,8 @@
       h += "Noktaya dokun: hangi iki sayıdan, hangi işlemle doğduğu yazılır. Dolgulu noktalar şimdi atılabilen adımlardır.";
     }
     h += "<small>adım: <b>" + adimlar.length + "</b> · dolu oda: " + canliSayi + " / " + odaSayisi + " · atılabilen adım: " + mumkun + "</small>";
+    var araSayi = adimlar.filter(function (a) { return a.z !== hedef; }).length;
+    h += "<small>ara sayı (bükülme): " + araSayi + " · hedef sayının kendisi: " + (adimlar.length - araSayi) + " adım</small>";
     var varis = -1;
     adimlar.forEach(function (a, t) { if (varis < 0 && a.z === hedef) varis = t + 1; });
     if (varis > 0) h += "<small>hedef " + hedef + ", " + varis + ". adımda doğdu.</small>";
