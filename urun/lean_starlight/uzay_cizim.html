@@ -11,16 +11,24 @@
   .cip { display: flex; align-items: center; gap: 6px; padding: 8px 11px; border: 1px solid #2c3446; border-radius: 20px; font-size: 14px; background: #171c27; }
   .cip.kapali { opacity: .35; }
   .nokta { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  button { font-family: inherit; }
   #ayarDugme { margin-left: auto; padding: 8px 14px; border: 1px solid #3a4560; border-radius: 20px; background: #232b3c; color: #e6e9ef; font-size: 14px; }
-  #alt { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 14px; background: rgba(15,18,24,.92); font-size: 17px; min-height: 24px; z-index: 2; }
-  #alt small { display: block; font-size: 13px; color: #9aa4b8; margin-top: 2px; }
-  #sayfa { position: fixed; left: 0; right: 0; bottom: 0; max-height: 58vh; overflow: auto; background: #171c27; border-top: 1px solid #2c3446; padding: 12px 14px 18px; transform: translateY(100%); transition: transform .2s; z-index: 3; font-size: 14.5px; line-height: 1.5; }
+  #alt { position: fixed; left: 0; right: 0; bottom: 0; max-height: 42vh; overflow: auto; padding: 10px 14px 12px; background: rgba(15,18,24,.94); font-size: 16px; z-index: 2; }
+  #alt small { display: block; font-size: 13px; color: #aab3c5; margin-top: 3px; }
+  .oda { display: inline-block; min-width: 26px; text-align: center; margin: 5px 5px 0 0; padding: 6px 9px; border: 1px solid #3a4560; border-radius: 8px; background: #1b2231; font-size: 14px; }
+  .oda.ez { border-color: #ff8a80; background: #3a2226; }
+  .eylem { margin: 7px 8px 0 0; padding: 9px 14px; border: 1px solid #3a4560; border-radius: 18px; background: #2a5d8f; color: #fff; font-size: 14px; }
+  .eylem.gri { background: #232b3c; }
+  #sayfa { position: fixed; left: 0; right: 0; bottom: 0; max-height: 62vh; overflow: auto; background: #171c27; border-top: 1px solid #2c3446; padding: 12px 14px 18px; transform: translateY(100%); transition: transform .2s; z-index: 3; font-size: 14.5px; line-height: 1.5; }
   #sayfa.acik { transform: none; }
   #sayfa label { display: block; margin: 8px 0 2px; }
   #sayfa input[type=range] { width: 100%; }
   #kapat { float: right; padding: 7px 14px; border: 1px solid #3a4560; border-radius: 16px; background: #232b3c; color: #e6e9ef; font-size: 14px; }
   .grup { margin: 10px 0; }
   .grup div { color: #c4ccdb; word-break: break-word; }
+  #izgara { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0; }
+  #izgara button { min-width: 36px; padding: 8px 6px; border: 1px solid #3a4560; border-radius: 8px; background: #1b2231; color: #e6e9ef; font-size: 14px; }
+  #izgara button.secili { background: #2a5d8f; border-color: #6fa8dc; }
 </style>
 </head>
 <body>
@@ -33,7 +41,11 @@
 <div id="sayfa">
   <button id="kapat">Kapat</button>
   <label>sinir: <b id="sinirYazi"></b><input id="sinir" type="range" min="4" max="60" value="16"></label>
+  <label>oda sayısı: <b id="odaYazi"></b><input id="oda" type="range" min="1" max="16" value="4"></label>
   <label>hedef sayı: <b id="hedefYazi"></b><input id="hedef" type="range" min="1" max="16" value="12"></label>
+  <label>başlangıç sayıları (odalara yerleşir, en çok oda sayısı kadar):</label>
+  <div id="izgara"></div>
+  <button class="eylem gri" id="sifirla">Programı sıfırla</button>
   <div id="yollar"></div>
 </div>
 <script>
@@ -41,13 +53,16 @@
   var tuval = document.getElementById("sahne");
   var ctx = tuval.getContext("2d");
   var sinirKayar = document.getElementById("sinir");
+  var odaKayar = document.getElementById("oda");
   var hedefKayar = document.getElementById("hedef");
   var sinirYazi = document.getElementById("sinirYazi");
+  var odaYazi = document.getElementById("odaYazi");
   var hedefYazi = document.getElementById("hedefYazi");
   var altKutu = document.getElementById("alt");
   var sayfa = document.getElementById("sayfa");
   var cipKutu = document.getElementById("cipler");
   var yolKutu = document.getElementById("yollar");
+  var izgaraKutu = document.getElementById("izgara");
 
   var islemler = [
     { ad: "toplama", renk: "#4fc3f7", acik: true },
@@ -55,6 +70,18 @@
     { ad: "çarpma", renk: "#ce93d8", acik: true },
     { ad: "bölme", renk: "#81c784", acik: true }
   ];
+
+  var W = 0, H = 0, oran = 1;
+  var yon = 0.7, egim = 0.45, yakin = 1.0;
+  var sinir = 16, hedef = 12, odaSayisi = 4;
+  var baslangic = [1];
+  var odalar = [];
+  var adimlar = [];
+  var noktalar = [];
+  var secili = null;
+  var bekleyen = null;
+  var bekliyor = false;
+
   islemler.forEach(function (islem) {
     var cip = document.createElement("div");
     cip.className = "cip";
@@ -69,13 +96,6 @@
     cipKutu.appendChild(cip);
   });
 
-  var W = 0, H = 0, oran = 1;
-  var yon = 0.7, egim = 0.45, yakin = 1.0;
-  var sinir = 16, hedef = 12;
-  var noktalar = [];
-  var secili = null;
-  var bekliyor = false;
-
   function metin(n) {
     if (n[3] === 0) return n[0] + " + " + n[1];
     if (n[3] === 1) return Math.max(n[0], n[1]) + " − " + Math.min(n[0], n[1]);
@@ -83,23 +103,89 @@
     return n[0] + " ÷ " + n[1];
   }
 
-  function bilgiYaz() {
-    if (!secili) {
-      altKutu.innerHTML = "Bir noktaya dokun: hangi iki sayıdan, hangi işlemle doğduğunu yazar." +
-        "<small>Parlak noktalar hedef sayının doğum yollarıdır. Hepsinin listesi: Ayar ve yollar.</small>";
-      return;
+  function canli() {
+    var m = {};
+    odalar.forEach(function (v) { if (v !== null) m[v] = true; });
+    return m;
+  }
+
+  function sifirla() {
+    odalar = [];
+    for (var i = 0; i < odaSayisi; i++) odalar.push(i < baslangic.length ? baslangic[i] : null);
+    adimlar = [];
+    secili = null;
+    bekleyen = null;
+  }
+
+  function izgaraKur() {
+    var html = "";
+    for (var v = 1; v <= sinir; v++) {
+      html += '<button data-v="' + v + '"' + (baslangic.indexOf(v) >= 0 ? ' class="secili"' : "") + ">" + v + "</button>";
     }
-    altKutu.innerHTML = "<b>" + metin(secili) + " = " + secili[2] + "</b>  (" + islemler[secili[3]].ad + ")" +
-      "<small>birinci girdi " + secili[0] + ", ikinci girdi " + secili[1] + ", sonuç " + secili[2] + "</small>";
+    izgaraKutu.innerHTML = html;
+  }
+
+  function yollariYaz() {
+    var html = "";
+    islemler.forEach(function (islem, i) {
+      var parcalar = [];
+      noktalar.forEach(function (n) {
+        if (n[3] !== i || n[2] !== hedef) return;
+        if (i === 1 && n[0] < n[1]) return;
+        parcalar.push(metin(n));
+      });
+      html += '<div class="grup"><b style="color:' + islem.renk + '">' + islem.ad + " (" + parcalar.length + ')</b><div>' +
+        (parcalar.length ? parcalar.join(" · ") : "yol yok") + "</div></div>";
+    });
+    yolKutu.innerHTML = html;
+  }
+
+  function bilgiYaz() {
+    var m = canli();
+    var mumkun = 0;
+    noktalar.forEach(function (n) {
+      if (islemler[n[3]].acik && m[n[0]] && m[n[1]]) mumkun++;
+    });
+    var canliSayi = odalar.filter(function (v) { return v !== null; }).length;
+    var h = "";
+    var uygunSecili = secili && m[secili[0]] && m[secili[1]];
+    if (bekleyen) {
+      h += "<b>Odalar dolu.</b> " + metin(bekleyen) + " = " + bekleyen[2] + " sonucu için ezilecek odayı seç:";
+    } else if (secili) {
+      h += "<b>" + metin(secili) + " = " + secili[2] + "</b> (" + islemler[secili[3]].ad + ")";
+      h += uygunSecili ? "" : " — girdilerden biri odalarda yok, bu adım şimdi atılamaz";
+    } else {
+      h += "Noktaya dokun: hangi iki sayıdan, hangi işlemle doğduğu yazılır. Dolgulu noktalar şimdi atılabilen adımlardır.";
+    }
+    h += "<small>adım: <b>" + adimlar.length + "</b> · dolu oda: " + canliSayi + " / " + odaSayisi + " · atılabilen adım: " + mumkun + "</small>";
+    var varis = -1;
+    adimlar.forEach(function (a, t) { if (varis < 0 && a.z === hedef) varis = t + 1; });
+    if (varis > 0) h += "<small>hedef " + hedef + ", " + varis + ". adımda doğdu.</small>";
+    else if (canli()[hedef] && adimlar.length === 0) h += "<small>hedef " + hedef + " zaten başlangıç sayısı: sıfır adım.</small>";
+    h += "<div>";
+    odalar.forEach(function (v, j) {
+      h += '<span class="oda' + (bekleyen ? " ez" : "") + '" data-oda="' + j + '">' + (v === null ? "boş" : v) + "</span>";
+    });
+    h += "</div><div>";
+    if (bekleyen) h += '<button class="eylem gri" data-eylem="vazgec">Vazgeç</button>';
+    else if (uygunSecili) h += '<button class="eylem" data-eylem="at">Bu adımı at</button>';
+    if (adimlar.length && !bekleyen) h += '<button class="eylem gri" data-eylem="geri">Son adımı geri al</button>';
+    h += "</div>";
+    altKutu.innerHTML = h;
   }
 
   function kur() {
     sinir = parseInt(sinirKayar.value, 10);
+    odaKayar.max = String(sinir);
+    if (parseInt(odaKayar.value, 10) > sinir) odaKayar.value = String(sinir);
+    odaSayisi = parseInt(odaKayar.value, 10);
     hedefKayar.max = String(sinir);
     if (parseInt(hedefKayar.value, 10) > sinir) hedefKayar.value = String(sinir);
     hedef = parseInt(hedefKayar.value, 10);
     sinirYazi.textContent = sinir;
+    odaYazi.textContent = odaSayisi;
     hedefYazi.textContent = hedef;
+    baslangic = baslangic.filter(function (v) { return v <= sinir; }).slice(0, odaSayisi);
     noktalar = [];
     var x, y, z;
     for (x = 1; x <= sinir; x++) {
@@ -113,21 +199,80 @@
         if (x % y === 0) noktalar.push([x, y, x / y, 3]);
       }
     }
-    secili = null;
-    var html = "";
-    islemler.forEach(function (islem, i) {
-      var parcalar = [];
-      noktalar.forEach(function (n) {
-        if (n[3] !== i || n[2] !== hedef) return;
-        if (i === 1 && n[0] < n[1]) return;
-        parcalar.push(metin(n));
-      });
-      html += '<div class="grup"><b style="color:' + islem.renk + '">' + islem.ad + ' (' + parcalar.length + ')</b><div>' +
-        (parcalar.length ? parcalar.join(" · ") : "yol yok") + "</div></div>";
-    });
-    yolKutu.innerHTML = html;
+    sifirla();
+    izgaraKur();
+    yollariYaz();
     bilgiYaz();
   }
+
+  function hedefDegisti() {
+    hedef = parseInt(hedefKayar.value, 10);
+    hedefYazi.textContent = hedef;
+    yollariYaz();
+    bilgiYaz();
+  }
+
+  function ekle(n) {
+    var j = odalar.indexOf(null);
+    if (j < 0) {
+      bekleyen = n;
+      bilgiYaz();
+      cizIste();
+      return;
+    }
+    adimlar.push({ x: n[0], y: n[1], z: n[2], i: n[3], oda: j, eski: null });
+    odalar[j] = n[2];
+    secili = null;
+    bilgiYaz();
+    cizIste();
+  }
+
+  function ez(j) {
+    var n = bekleyen;
+    adimlar.push({ x: n[0], y: n[1], z: n[2], i: n[3], oda: j, eski: odalar[j] });
+    odalar[j] = n[2];
+    bekleyen = null;
+    secili = null;
+    bilgiYaz();
+    cizIste();
+  }
+
+  function geriAl() {
+    var a = adimlar.pop();
+    if (!a) return;
+    odalar[a.oda] = a.eski;
+    secili = null;
+    bilgiYaz();
+    cizIste();
+  }
+
+  altKutu.addEventListener("click", function (e) {
+    var eylem = e.target.getAttribute("data-eylem");
+    var oda = e.target.getAttribute("data-oda");
+    if (eylem === "at" && secili) ekle(secili);
+    else if (eylem === "geri") geriAl();
+    else if (eylem === "vazgec") { bekleyen = null; bilgiYaz(); cizIste(); }
+    else if (oda !== null && bekleyen) ez(parseInt(oda, 10));
+  });
+
+  izgaraKutu.addEventListener("click", function (e) {
+    var v = e.target.getAttribute("data-v");
+    if (v === null) return;
+    v = parseInt(v, 10);
+    var yer = baslangic.indexOf(v);
+    if (yer >= 0) baslangic.splice(yer, 1);
+    else if (baslangic.length < odaSayisi) baslangic.push(v);
+    sifirla();
+    izgaraKur();
+    bilgiYaz();
+    cizIste();
+  });
+
+  document.getElementById("sifirla").addEventListener("click", function () {
+    sifirla();
+    bilgiYaz();
+    cizIste();
+  });
 
   function donustur(x, y, z) {
     var px = (x / sinir - 0.5) * 2, py = (y / sinir - 0.5) * 2, pz = (z / sinir - 0.5) * 2;
@@ -135,8 +280,8 @@
     var derin = Math.sin(yon) * px + Math.cos(yon) * py;
     var yukari = pz * Math.cos(egim) - derin * Math.sin(egim);
     var arka = derin * Math.cos(egim) + pz * Math.sin(egim);
-    var olcek = Math.min(W, H * 0.78) * 0.31 * yakin;
-    return [W * 0.5 + yatay * olcek, H * 0.5 - yukari * olcek, arka];
+    var olcek = Math.min(W, H * 0.62) * 0.33 * yakin;
+    return [W * 0.5 + yatay * olcek, H * 0.44 - yukari * olcek, arka];
   }
 
   function cizgi(a, b, renk, kalin, kesik) {
@@ -147,16 +292,15 @@
     ctx.setLineDash([]);
   }
 
-  function yaz(metinYazi, konum, renk, boy, kayma) {
+  function yaz(yazi, konum, renk, boy, kayma) {
     var p = donustur(konum[0], konum[1], konum[2]);
     ctx.fillStyle = renk; ctx.font = boy + "px system-ui, sans-serif";
-    ctx.fillText(metinYazi, p[0] + kayma[0], p[1] + kayma[1]);
+    ctx.fillText(yazi, p[0] + kayma[0], p[1] + kayma[1]);
   }
 
-  function adim() {
-    var hedefAdim = sinir / 6;
+  function adimBoyu() {
     var secenek = [1, 2, 5, 10, 20, 50];
-    for (var i = 0; i < secenek.length; i++) if (secenek[i] >= hedefAdim) return secenek[i];
+    for (var i = 0; i < secenek.length; i++) if (secenek[i] >= sinir / 6) return secenek[i];
     return 50;
   }
 
@@ -169,23 +313,23 @@
     ctx.setTransform(oran, 0, 0, oran, 0, 0);
     ctx.clearRect(0, 0, W, H);
     var s = sinir;
+    var m = canli();
 
     var kose = [[0,0,0],[s,0,0],[s,s,0],[0,s,0],[0,0,s],[s,0,s],[s,s,s],[0,s,s]];
     var kenar = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
     kenar.forEach(function (k) { cizgi(kose[k[0]], kose[k[1]], "#2f3850", 1, false); });
-
     cizgi([0,0,0], [s,0,0], "#8b95ad", 2, false);
     cizgi([0,0,0], [0,s,0], "#8b95ad", 2, false);
     cizgi([0,0,0], [0,0,s], "#8b95ad", 2, false);
 
     var d = [donustur(0,0,hedef), donustur(s,0,hedef), donustur(s,s,hedef), donustur(0,s,hedef)];
-    ctx.fillStyle = "rgba(255,255,255,0.09)";
+    ctx.fillStyle = "rgba(255,255,255,0.08)";
     ctx.beginPath(); ctx.moveTo(d[0][0], d[0][1]);
     ctx.lineTo(d[1][0], d[1][1]); ctx.lineTo(d[2][0], d[2][1]); ctx.lineTo(d[3][0], d[3][1]);
     ctx.closePath(); ctx.fill();
     ctx.strokeStyle = "rgba(255,255,255,0.4)"; ctx.lineWidth = 1; ctx.stroke();
 
-    var a = adim(), v;
+    var a = adimBoyu(), v;
     for (v = a; v <= s; v += a) {
       yaz(String(v), [v, 0, 0], "#c4ccdb", 12, [-4, 15]);
       yaz(String(v), [0, v, 0], "#c4ccdb", 12, [-4, 15]);
@@ -196,25 +340,62 @@
     yaz("sonuç (z)", [0, 0, s], "#ffffff", 14, [-24, -10]);
     yaz("hedef " + hedef, [s, s, hedef], "#ffffff", 13, [4, -4]);
 
-    var vurgu = [];
+    var uygunlar = [];
+    var halkalar = [];
     noktalar.forEach(function (n) {
       if (!islemler[n[3]].acik) return;
       var p = donustur(n[0], n[1], n[2]);
-      if (n[2] === hedef) {
-        vurgu.push([p[0], p[1], p[2], n[3]]);
-      } else {
-        ctx.globalAlpha = 0.5;
+      var uygun = m[n[0]] && m[n[1]];
+      if (uygun) uygunlar.push([p[0], p[1], p[2], n[3]]);
+      else {
+        ctx.globalAlpha = 0.22;
         ctx.fillStyle = islemler[n[3]].renk;
-        ctx.fillRect(p[0] - 1.3, p[1] - 1.3, 2.6, 2.6);
+        ctx.fillRect(p[0] - 1.1, p[1] - 1.1, 2.2, 2.2);
       }
+      if (n[2] === hedef) halkalar.push([p[0], p[1]]);
     });
     ctx.globalAlpha = 1;
-    vurgu.sort(function (u, w) { return u[2] - w[2]; });
-    vurgu.forEach(function (n) {
+    uygunlar.sort(function (u, w) { return u[2] - w[2]; });
+    uygunlar.forEach(function (n) {
       ctx.fillStyle = islemler[n[3]].renk;
-      ctx.beginPath(); ctx.arc(n[0], n[1], 5.2, 0, 6.2832); ctx.fill();
-      ctx.lineWidth = 1.5; ctx.strokeStyle = "#ffffff"; ctx.stroke();
+      ctx.beginPath(); ctx.arc(n[0], n[1], 4.6, 0, 6.2832); ctx.fill();
     });
+    ctx.lineWidth = 1.6; ctx.strokeStyle = "#ffffff";
+    halkalar.forEach(function (p) {
+      ctx.beginPath(); ctx.arc(p[0], p[1], 7.5, 0, 6.2832); ctx.stroke();
+    });
+
+    odalar.forEach(function (deger) {
+      if (deger === null) return;
+      var p1 = donustur(deger, 0, 0), p2 = donustur(0, deger, 0);
+      ctx.fillStyle = "#ffe082"; ctx.strokeStyle = "#0f1218"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(p1[0], p1[1], 7, 0, 6.2832); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.arc(p2[0], p2[1], 7, 0, 6.2832); ctx.fill(); ctx.stroke();
+      yaz(String(deger), [deger, 0, 0], "#ffe082", 13, [-4, -11]);
+      yaz(String(deger), [0, deger, 0], "#ffe082", 13, [-4, -11]);
+    });
+
+    adimlar.forEach(function (adim, t) {
+      [adim.x, adim.y].forEach(function (deger) {
+        for (var q = t - 1; q >= 0; q--) {
+          if (adimlar[q].z === deger) {
+            cizgi([adimlar[q].x, adimlar[q].y, adimlar[q].z], [adim.x, adim.y, adim.z], "#ffe082", 2, true);
+            break;
+          }
+        }
+      });
+    });
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "bold 13px system-ui, sans-serif";
+    adimlar.forEach(function (adim, t) {
+      var p = donustur(adim.x, adim.y, adim.z);
+      ctx.fillStyle = islemler[adim.i].renk;
+      ctx.fillRect(p[0] - 11, p[1] - 11, 22, 22);
+      ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.5;
+      ctx.strokeRect(p[0] - 11, p[1] - 11, 22, 22);
+      ctx.fillStyle = "#0f1218";
+      ctx.fillText(String(t + 1), p[0], p[1] + 1);
+    });
+    ctx.textAlign = "start"; ctx.textBaseline = "alphabetic";
 
     if (secili) {
       var x = secili[0], y = secili[1], z = secili[2];
@@ -227,7 +408,7 @@
       yaz(String(z), [0, 0, z], "#ffffff", 15, [-26, 6]);
       var p = donustur(x, y, z);
       ctx.lineWidth = 3; ctx.strokeStyle = "#ffffff";
-      ctx.beginPath(); ctx.arc(p[0], p[1], 10, 0, 6.2832); ctx.stroke();
+      ctx.beginPath(); ctx.arc(p[0], p[1], 11, 0, 6.2832); ctx.stroke();
     }
   }
 
@@ -239,32 +420,33 @@
 
   function enYakin(cx, cy) {
     var en = null, uzak = 26 * 26;
+    var m = canli();
     noktalar.forEach(function (n) {
       if (!islemler[n[3]].acik) return;
       var p = donustur(n[0], n[1], n[2]);
-      var dx = p[0] - cx, dy = p[1] - cy, m = dx * dx + dy * dy;
-      var oncelik = n[2] === hedef ? 0.5 : 1;
-      if (m * oncelik < uzak) { uzak = m * oncelik; en = n; }
+      var dx = p[0] - cx, dy = p[1] - cy, uzaklik = dx * dx + dy * dy;
+      if (m[n[0]] && m[n[1]]) uzaklik *= 0.5;
+      if (uzaklik < uzak) { uzak = uzaklik; en = n; }
     });
     return en;
   }
 
   var isaretler = {};
-  var baslangic = null;
+  var baslangicDokunus = null;
   var onceki = 0;
 
   function sayisi() { return Object.keys(isaretler).length; }
   function aralik() {
     var k = Object.keys(isaretler);
-    var a = isaretler[k[0]], b = isaretler[k[1]];
-    return Math.sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y));
+    var u = isaretler[k[0]], w = isaretler[k[1]];
+    return Math.sqrt((u.x - w.x) * (u.x - w.x) + (u.y - w.y) * (u.y - w.y));
   }
 
   tuval.addEventListener("pointerdown", function (e) {
     tuval.setPointerCapture(e.pointerId);
     isaretler[e.pointerId] = { x: e.clientX, y: e.clientY };
-    if (sayisi() === 1) baslangic = { x: e.clientX, y: e.clientY, zaman: Date.now() };
-    if (sayisi() === 2) { onceki = aralik(); baslangic = null; }
+    if (sayisi() === 1) baslangicDokunus = { x: e.clientX, y: e.clientY, zaman: Date.now() };
+    if (sayisi() === 2) { onceki = aralik(); baslangicDokunus = null; }
     sayfa.className = "";
   });
   tuval.addEventListener("pointermove", function (e) {
@@ -287,15 +469,15 @@
     if (!kayit) return;
     var tek = sayisi() === 1;
     delete isaretler[e.pointerId];
-    if (tek && baslangic) {
-      var dx = e.clientX - baslangic.x, dy = e.clientY - baslangic.y;
-      if (dx * dx + dy * dy < 64 && Date.now() - baslangic.zaman < 500) {
+    if (tek && baslangicDokunus) {
+      var dx = e.clientX - baslangicDokunus.x, dy = e.clientY - baslangicDokunus.y;
+      if (dx * dx + dy * dy < 64 && Date.now() - baslangicDokunus.zaman < 500 && !bekleyen) {
         secili = enYakin(e.clientX, e.clientY);
         bilgiYaz();
         cizIste();
       }
     }
-    baslangic = null;
+    baslangicDokunus = null;
   }
   tuval.addEventListener("pointerup", birak);
   tuval.addEventListener("pointercancel", birak);
@@ -308,7 +490,8 @@
   document.getElementById("ayarDugme").addEventListener("click", function () { sayfa.className = "acik"; });
   document.getElementById("kapat").addEventListener("click", function () { sayfa.className = ""; });
   sinirKayar.addEventListener("input", function () { kur(); cizIste(); });
-  hedefKayar.addEventListener("input", function () { kur(); cizIste(); });
+  odaKayar.addEventListener("input", function () { kur(); cizIste(); });
+  hedefKayar.addEventListener("input", function () { hedefDegisti(); cizIste(); });
   window.addEventListener("resize", cizIste);
 
   kur();
