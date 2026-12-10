@@ -76,28 +76,24 @@
   }
 
   function altKume(a, b) {
-    var i = 0, j = 0;
-    if (a.length > b.length) return false;
-    while (i < a.length && j < b.length) {
-      if (a[i] === b[j]) { i++; j++; }
-      else if (a[i] > b[j]) j++;
-      else return false;
-    }
-    return i === a.length;
+    return a.length <= b.length && (a.m & ~b.m) === 0n;
+  }
+
+  function sayim(x) {
+    var c = 0;
+    while (x) { x &= x - 1n; c++; }
+    return c;
   }
 
   function birlesim(a, b, ek) {
-    var o = [], i = 0, j = 0, v;
-    while (i < a.length || j < b.length) {
-      if (j >= b.length || (i < a.length && a[i] < b[j])) v = a[i++];
-      else if (i >= a.length || b[j] < a[i]) v = b[j++];
-      else { v = a[i]; i++; j++; }
-      o.push(v);
-    }
-    if (ek !== undefined && o.indexOf(ek) < 0) {
-      o.push(ek);
-      o.sort(function (u, w) { return u - w; });
-    }
+    var m = a.m | b.m;
+    if (ek !== undefined) m |= (1n << BigInt(ek));
+    return { m: m, length: sayim(m) };
+  }
+
+  function degerler(x) {
+    var o = [], v;
+    for (v = 1; v <= sinir; v++) if ((x.m >> BigInt(v)) & 1n) o.push(v);
     return o;
   }
 
@@ -125,7 +121,7 @@
     S = benzersiz(sayilar(girBaslangic.value).filter(function (v) { return v >= 1 && v <= sinir; }));
     T = benzersiz(sayilar(girHedef.value).filter(function (v) { return v >= 1 && v <= sinir; }));
     var P = {}, v;
-    S.forEach(function (s) { P[s] = [[]]; });
+    S.forEach(function (s) { P[s] = [{ m: 0n, length: 0 }]; });
     var kap = {};
     for (v = 1; v <= sinir; v++) kap[v] = kapilar(v);
     var baslama = performance.now();
@@ -179,7 +175,7 @@
   var sonuc = { P: {} };
 
   function ortak(hedefler) {
-    var P = sonuc.P, cur = [[]], i, j, k;
+    var P = sonuc.P, cur = [{ m: 0n, length: 0 }], i, j, k;
     for (k = 0; k < hedefler.length; k++) {
       var h = hedefler[k];
       if (!P[h]) return [];
@@ -275,7 +271,7 @@
     var gruplar = {};
     hepsi.forEach(function (m) { gruplar[m.length] = (gruplar[m.length] || 0) + 1; });
     gosterilen = hepsi.filter(function (m) { return m.length <= enKisa + fazla; }).sort(function (u, w) { return u.length - w.length; });
-    var programlar = gosterilen.map(programKur);
+    var programlar = gosterilen.map(function (x) { return programKur(degerler(x)); });
 
     if (oda < S.length) bilgi += '<small class="hata">Oda sayısı (' + oda + ') başlangıç sayısından (' + S.length + ') az; hesapta oda sayısı başlangıç kadar alındı.</small>';
     bilgi += "<h3>" + c.ad + ": en az " + enKisa + " adım</h3>";
