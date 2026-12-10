@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Tasnif uzayı</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0f1218; color: #e6e9ef; font-family: system-ui, sans-serif; overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
+  #sahne { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #ust { position: fixed; left: 0; right: 0; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px; background: rgba(15,18,24,.88); z-index: 2; }
+  .cip { display: flex; align-items: center; gap: 6px; padding: 7px 11px; border: 1px solid #2c3446; border-radius: 20px; font-size: 13px; background: #171c27; }
+  .cip.kapali { opacity: .35; }
+  .nokta { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+  #ayarDugme { margin-left: auto; padding: 8px 14px; border: 1px solid #3a4560; border-radius: 20px; background: #232b3c; color: #e6e9ef; font-size: 14px; }
+  #alt { position: fixed; left: 0; right: 0; bottom: 0; max-height: 44vh; overflow: auto; padding: 10px 14px 12px; background: rgba(15,18,24,.94); font-size: 15px; line-height: 1.45; z-index: 2; }
+  #alt small { display: block; font-size: 13px; color: #aab3c5; margin-top: 3px; }
+  #alt .hata { color: #ff8a80; }
+  #alt .iyi { color: #81c784; }
+  #alt table { border-collapse: collapse; margin-top: 6px; font-size: 12.5px; }
+  #alt td, #alt th { border: 1px solid #2c3446; padding: 3px 7px; text-align: center; }
+  #alt th { color: #aab3c5; font-weight: normal; }
+  #sayfa { position: fixed; left: 0; right: 0; bottom: 0; max-height: 72vh; overflow: auto; background: #171c27; border-top: 1px solid #2c3446; padding: 12px 14px 18px; transform: translateY(100%); transition: transform .2s; z-index: 3; font-size: 14.5px; line-height: 1.5; }
+  #sayfa.acik { transform: none; }
+  #sayfa label { display: block; margin: 8px 0 2px; }
+  #sayfa input[type=text], #sayfa input[type=number], #sayfa textarea { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #3a4560; border-radius: 8px; background: #0f1218; color: #e6e9ef; font-size: 15px; font-family: inherit; }
+  #sayfa textarea { height: 120px; }
+  .dugme { margin: 8px 8px 0 0; padding: 9px 14px; border: 1px solid #3a4560; border-radius: 18px; background: #232b3c; color: #e6e9ef; font-size: 14px; }
+  .dugme.mavi { background: #2a5d8f; }
+</style>
+</head>
+<body>
+<canvas id="sahne"></canvas>
+<div id="ust">
+  <div id="cipler" style="display:contents"></div>
+  <button id="ayarDugme">Eğri ve oda</button>
+</div>
+<div id="alt"></div>
+<div id="sayfa">
+  <button class="dugme" id="kapat" style="float:right">Kapat</button>
+  <div id="ornekler"></div>
+  <label>sınır</label><input id="girSinir" type="number" value="100">
+  <label>oda sayısı</label><input id="girOda" type="number" value="3">
+  <label>başlangıç sayıları (virgülle)</label><input id="girBaslangic" type="text">
+  <label>hedef sayılar (virgülle)</label><input id="girHedef" type="text">
+  <label>eğri: her satırda bir adım, sayı işlem sayı (işlemler + - * /)</label>
+  <textarea id="girProgram"></textarea>
+  <button class="dugme mavi" id="ciz">Çiz</button>
+</div>
+<script>
+(function () {
+  var tuval = document.getElementById("sahne");
+  var ctx = tuval.getContext("2d");
+  var altKutu = document.getElementById("alt");
+  var sayfa = document.getElementById("sayfa");
+  var girSinir = document.getElementById("girSinir");
+  var girOda = document.getElementById("girOda");
+  var girBaslangic = document.getElementById("girBaslangic");
+  var girHedef = document.getElementById("girHedef");
+  var girProgram = document.getElementById("girProgram");
+  var ornekKutu = document.getElementById("ornekler");
+  var cipKutu = document.getElementById("cipler");
+
+  var islemler = [
+    { ad: "toplama", isaret: "+", renk: "#4fc3f7", acik: true },
+    { ad: "çıkarma", isaret: "−", renk: "#ffb74d", acik: true },
+    { ad: "çarpma", isaret: "×", renk: "#ce93d8", acik: true },
+    { ad: "bölme", isaret: "÷", renk: "#81c784", acik: true }
+  ];
+
+  var ornekler = [
+    { ad: "zorunlu ezme (oda dar)", sinir: 100, oda: 3, baslangic: "1, 3, 5", hedef: "7, 6", program: "1 + 3\n3 + 4\n1 + 5" },
+    { ad: "ezme yok (oda geniş)", sinir: 100, oda: 6, baslangic: "1, 3, 5", hedef: "7, 6", program: "1 + 3\n3 + 4\n1 + 5" },
+    { ad: "ölü ezme", sinir: 100, oda: 3, baslangic: "2", hedef: "16", program: "2 + 2\n4 + 4\n8 + 8" },
+    { ad: "iki hedef, paylaşım", sinir: 1000, oda: 5, baslangic: "2, 3", hedef: "12, 36", program: "2 + 2\n4 * 3\n12 * 3" }
+  ];
+
+  var yon = -0.8, egim = 0.5, yakin = 1.0;
+  var W = 0, H = 0, oran = 1, bekliyor = false;
+  var sinir = 100, odaGir = 3, odaSayisi = 3;
+  var baslangic = [], hedefler = [], dn = [], hatalar = [], sira = [];
+  var katSayisi = 1, ozet = {}, secili = -1, konik = [], tablo = {};
+
+  function sayilar(m) {
+    return m.split(/[^0-9]+/).filter(function (s) { return s !== ""; }).map(function (s) { return parseInt(s, 10); });
+  }
+
+  function ayristir(satir) {
+    var duz = satir.replace(/[×x]/g, "*").replace(/÷/g, "/").replace(/[−–]/g, "-");
+    var m = duz.match(/^\s*(\d+)\s*([+\-*\/])\s*(\d+)\s*(=.*)?$/);
+    if (!m) return null;
+    return { a: parseInt(m[1], 10), islem: "+-*/".indexOf(m[2]), b: parseInt(m[3], 10) };
+  }
+
+  function sonuc(i, a, b) {
+    var z;
+    if (i === 0) { z = a + b; return z <= sinir ? z : null; }
+    if (i === 1) { z = a - b; return b < a && z >= 1 ? z : null; }
+    if (i === 2) { z = a * b; return z <= sinir ? z : null; }
+    if (b > 0 && a % b === 0) { z = a / b; return z >= 1 && z <= sinir ? z : null; }
+    return null;
+  }
+
+  function sonBul(deger) {
+    for (var i = dn.length - 1; i >= 0; i--) if (dn[i].deger === deger) return i;
+    return -1;
+  }
+
+  function hizmetAdi(maske) {
+    if (maske === 0) return "ölü";
+    var p = [];
+    hedefler.forEach(function (h, j) { if (maske & (1 << j)) p.push(h); });
+    return "{" + p.join(",") + "}";
+  }
+
+  function kaynakAdi(maske) {
+    var p = [];
+    baslangic.forEach(function (v, j) { if (maske & (1 << j)) p.push(v); });
+    return "{" + p.join(",") + "}";
+  }
+
+  function hesapla() {
+    sinir = Math.max(2, parseInt(girSinir.value, 10) || 2);
+    odaGir = Math.max(1, parseInt(girOda.value, 10) || 1);
+    baslangic = sayilar(girBaslangic.value).filter(function (v) { return v >= 1 && v <= sinir; }).slice(0, 24);
+    hedefler = sayilar(girHedef.value).filter(function (v) { return v >= 1 && v <= sinir; }).slice(0, 8);
+    dn = []; hatalar = []; secili = -1; tablo = {};
+    baslangic.forEach(function (v, i) {
+      dn.push({ deger: v, kat: 0, islem: -1, a: -1, b: -1, kaynak: 1 << i, hizmet: 0, oda: -1, t: 0, son: 0, sonDugum: -1, ezilen: -1, ezmeTur: 0, olumDugum: -1, kullanim: 0, asil: i, xp: 0 });
+    });
+    var ilk = dn.length;
+    odaSayisi = Math.max(odaGir, ilk);
+    if (ilk > odaGir) hatalar.push("Başlangıç sayısı oda sayısından fazla; oda sayısı başlangıç kadar alındı.");
+    var satirlar = girProgram.value.split("\n").filter(function (s) { return s.trim() !== ""; });
+    satirlar.forEach(function (satir, k) {
+      var s = ayristir(satir);
+      if (!s) { hatalar.push("Satır " + (k + 1) + " okunamadı: " + satir); return; }
+      var ia = sonBul(s.a), ib = sonBul(s.b);
+      if (ia < 0 || ib < 0) { hatalar.push("Satır " + (k + 1) + ": girdilerden biri elde yok."); return; }
+      var z = sonuc(s.islem, s.a, s.b);
+      if (z === null) { hatalar.push("Satır " + (k + 1) + ": " + satir.trim() + " kurala uymuyor."); return; }
+      dn.push({ deger: z, kat: Math.max(dn[ia].kat, dn[ib].kat) + 1, islem: s.islem, a: ia, b: ib, kaynak: dn[ia].kaynak | dn[ib].kaynak, hizmet: 0, oda: -1, t: 0, son: 0, sonDugum: -1, ezilen: -1, ezmeTur: 0, olumDugum: -1, kullanim: 0, asil: dn.length, xp: 0 });
+    });
+
+    sira = [];
+    for (var q = ilk; q < dn.length; q++) sira.push(q);
+    sira.sort(function (u, w) { return dn[u].kat - dn[w].kat || u - w; });
+    sira.forEach(function (n, k) { dn[n].t = k + 1; dn[n].son = k + 1; });
+    sira.forEach(function (n) {
+      var d = dn[n];
+      [d.a, d.b].forEach(function (g, j) {
+        if (j === 1 && d.b === d.a) return;
+        dn[g].kullanim++;
+        if (d.t >= dn[g].son) { dn[g].son = d.t; dn[g].sonDugum = n; }
+      });
+    });
+    dn.forEach(function (d) { if (d.adim === undefined) d.adim = d.islem >= 0; });
+
+    katSayisi = 1;
+    dn.forEach(function (d) { if (d.kat + 1 > katSayisi) katSayisi = d.kat + 1; });
+    var siraKat = {};
+    sira.forEach(function (n) { var k = dn[n].kat; siraKat[k] = (siraKat[k] || 0) + 1; });
+    var sayac = {};
+    sira.forEach(function (n) {
+      var k = dn[n].kat;
+      sayac[k] = (sayac[k] || 0) + 1;
+      dn[n].xp = k + 0.15 + 0.7 * (sayac[k] - 0.5) / siraKat[k] - 0.5 + 0.5;
+    });
+
+    hedefler.forEach(function (h, j) {
+      var i0 = -1;
+      for (var i = 0; i < dn.length; i++) if (dn[i].deger === h) { i0 = i; break; }
+      var yigin = i0 >= 0 ? [i0] : [];
+      while (yigin.length) {
+        var n = yigin.pop();
+        if (dn[n].hizmet & (1 << j)) continue;
+        dn[n].hizmet |= (1 << j);
+        if (dn[n].islem >= 0) { yigin.push(dn[n].a); yigin.push(dn[n].b); }
+      }
+      if (i0 < 0) hatalar.push("Hedef " + h + " eğride elde edilmedi.");
+    });
+
+    var oda = [], r;
+    for (r = 0; r < odaSayisi; r++) oda.push(-1);
+    for (var s0 = 0; s0 < ilk; s0++) { dn[s0].oda = s0; oda[s0] = s0; }
+    var enDolu = ilk, ezmeOlu = 0, ezmeZorunlu = 0;
+    sira.forEach(function (n) {
+      var d = dn[n], t = d.t, sec = -1;
+      for (r = 0; r < odaSayisi; r++) if (oda[r] < 0) { sec = r; break; }
+      if (sec < 0) for (r = 0; r < odaSayisi; r++) if (dn[oda[r]].son <= t) { sec = r; break; }
+      var tur = 0;
+      if (sec < 0) {
+        var uzak = -1;
+        for (r = 0; r < odaSayisi; r++) if (dn[oda[r]].son > uzak) { uzak = dn[oda[r]].son; sec = r; }
+        tur = 2;
+        hatalar.push("Adım " + t + ": oda yetmedi, hâlâ lazım olan " + dn[oda[sec]].deger + " ezildi.");
+      } else if (oda[sec] >= 0) tur = 1;
+      if (oda[sec] >= 0) {
+        d.ezilen = oda[sec]; d.ezmeTur = tur;
+        dn[oda[sec]].olumDugum = n;
+        if (tur === 1) ezmeOlu++; else ezmeZorunlu++;
+      }
+      oda[sec] = n; d.oda = sec;
+      var canli = 0;
+      for (r = 0; r < odaSayisi; r++) if (oda[r] >= 0 && (dn[oda[r]].son > t || oda[r] === n)) canli++;
+      if (canli > enDolu) enDolu = canli;
+    });
+
+    var enBuyuk = 1;
+    baslangic.forEach(function (v) { if (v > enBuyuk) enBuyuk = v; });
+    konik = [enBuyuk];
+    for (var u = 1; u <= katSayisi + 1; u++) {
+      var kk = konik[u - 1];
+      konik.push(Math.min(sinir, Math.max(kk * kk, 2 * kk)));
+    }
+
+    var oluSayi = 0, inenSayi = 0, inenKurallı = 0;
+    dn.forEach(function (d) {
+      if (d.islem < 0) return;
+      var anahtar = d.kat + "|" + d.islem + "|" + d.hizmet;
+      tablo[anahtar] = (tablo[anahtar] || 0) + 1;
+      if (d.hizmet === 0) oluSayi++;
+      if (d.islem === 1 || d.islem === 3) { inenSayi++; if (d.hizmet !== 0) inenKurallı++; }
+    });
+
+    ozet = { enDolu: enDolu, ezmeOlu: ezmeOlu, ezmeZorunlu: ezmeZorunlu, oluSayi: oluSayi, inenSayi: inenSayi, inenKurallı: inenKurallı };
+  }
+
+  function konikKat(h) {
+    for (var t = 0; t < konik.length; t++) if (konik[t] >= h) return t;
+    return -1;
+  }
+
+  function zDeger(d) {
+    return d.hizmet / Math.max(1, (1 << hedefler.length));
+  }
+
+  function nokta(x, y, z) {
+    var px = (x / katSayisi - 0.5) * 2, py = (y / odaSayisi - 0.5) * 1.4, pz = (z - 0.5) * 1.4;
+    var yatay = Math.cos(yon) * px - Math.sin(yon) * py;
+    var derin = Math.sin(yon) * px + Math.cos(yon) * py;
+    var yukari = pz * Math.cos(egim) - derin * Math.sin(egim);
+    var arka = derin * Math.cos(egim) + pz * Math.sin(egim);
+    var olcek = Math.min(W, H * 0.6) * 0.38 * yakin;
+    return [W * 0.5 + yatay * olcek, H * 0.4 - yukari * olcek, arka];
+  }
+
+  function cizgi(a, b, renk, kalin, kesik) {
+    var p = nokta(a[0], a[1], a[2]), q = nokta(b[0], b[1], b[2]);
+    ctx.strokeStyle = renk; ctx.lineWidth = kalin;
+    ctx.setLineDash(kesik ? [5, 4] : []);
+    ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  function yaz(yazi, konum, renk, boy, kayma) {
+    var p = nokta(konum[0], konum[1], konum[2]);
+    ctx.fillStyle = renk; ctx.font = boy + "px system-ui, sans-serif";
+    ctx.fillText(yazi, p[0] + kayma[0], p[1] + kayma[1]);
+  }
+
+  function yer(d) { return [d.xp, d.oda + 0.5, zDeger(d)]; }
+
+  function ciz() {
+    bekliyor = false;
+    W = window.innerWidth; H = window.innerHeight; oran = window.devicePixelRatio || 1;
+    if (tuval.width !== Math.round(W * oran) || tuval.height !== Math.round(H * oran)) {
+      tuval.width = Math.round(W * oran); tuval.height = Math.round(H * oran);
+    }
+    ctx.setTransform(oran, 0, 0, oran, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    var K = katSayisi, R = odaSayisi, r, i;
+
+    var kose = [[0,0,0],[K,0,0],[K,R,0],[0,R,0],[0,0,1],[K,0,1],[K,R,1],[0,R,1]];
+    var kenar = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+    kenar.forEach(function (k) { cizgi(kose[k[0]], kose[k[1]], "#2f3850", 1, false); });
+    cizgi([0,0,0], [K,0,0], "#8b95ad", 2, false);
+    cizgi([0,0,0], [0,R,0], "#8b95ad", 2, false);
+    cizgi([0,0,0], [0,0,1], "#8b95ad", 2, false);
+    for (r = 0; r < R; r++) {
+      cizgi([0, r + 0.5, 0], [K, r + 0.5, 0], "rgba(139,149,173,0.25)", 1, true);
+      yaz("oda " + (r + 1), [0, r + 0.5, 0], "#8b95ad", 11, [-34, 4]);
+    }
+    for (i = 0; i < K; i++) yaz(String(i), [i + 0.5, 0, 0], "#c4ccdb", 12, [-3, 16]);
+    yaz("kat (derinlik)", [K, 0, 0], "#ffffff", 14, [-40, 32]);
+    yaz("oda", [0, R, 0], "#ffffff", 14, [-8, 24]);
+    yaz("hizmet kümesi", [0, 0, 1], "#ffffff", 14, [-30, -10]);
+    var hucre = 1 << hedefler.length;
+    if (hucre <= 16) {
+      for (i = 0; i < hucre; i++) yaz(hizmetAdi(i), [0, 0, i / hucre], "#8b95ad", 10, [-44, 3]);
+    }
+
+    hedefler.forEach(function (h, j) {
+      var k0 = konikKat(h);
+      if (k0 < 0) return;
+      var p1 = nokta(k0, 0, 0), p2 = nokta(k0, R, 0), p3 = nokta(k0, R, 1), p4 = nokta(k0, 0, 1);
+      ctx.fillStyle = "rgba(255,138,128,0.07)";
+      ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.lineTo(p3[0], p3[1]); ctx.lineTo(p4[0], p4[1]); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = "rgba(255,138,128,0.5)"; ctx.lineWidth = 1; ctx.stroke();
+      yaz("hedef " + h + " koni katı", [k0, R, 1], "#ff8a80", 11, [2, -4 - 12 * j]);
+    });
+
+    dn.forEach(function (d) {
+      var p0 = yer(d);
+      var bitis = d.sonDugum >= 0 ? dn[d.sonDugum].xp : d.xp;
+      var renk = d.islem < 0 ? "#ffe082" : islemler[d.islem].renk;
+      if (d.islem >= 0 && !islemler[d.islem].acik) return;
+      cizgi(p0, [bitis, p0[1], p0[2]], renk, 3, false);
+      var son = d.olumDugum >= 0 ? dn[d.olumDugum].xp : K;
+      if (son > bitis) cizgi([bitis, p0[1], p0[2]], [son, p0[1], p0[2]], "rgba(139,149,173,0.4)", 1, true);
+    });
+
+    dn.forEach(function (d) {
+      if (d.islem < 0 || !islemler[d.islem].acik) return;
+      var yd = yer(d), ya = yer(dn[d.a]), yb = yer(dn[d.b]);
+      var renk = islemler[d.islem].renk;
+      cizgi(ya, yd, renk, d.hizmet ? 1.8 : 1, !d.hizmet);
+      if (d.b !== d.a) cizgi(yb, yd, renk, d.hizmet ? 1.8 : 1, !d.hizmet);
+      if (d.ezilen >= 0) {
+        var e = dn[d.ezilen], ye = [d.xp, e.oda + 0.5, zDeger(e)];
+        var rk = d.ezmeTur === 2 ? "#ff5252" : "#ffab40";
+        cizgi(ye, yd, rk, d.ezmeTur === 2 ? 3 : 2, d.ezmeTur === 1);
+        var c = nokta(ye[0], ye[1], ye[2]);
+        ctx.strokeStyle = rk; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.moveTo(c[0] - 7, c[1] - 7); ctx.lineTo(c[0] + 7, c[1] + 7); ctx.moveTo(c[0] + 7, c[1] - 7); ctx.lineTo(c[0] - 7, c[1] + 7); ctx.stroke();
+      }
+    });
+
+    var liste = dn.map(function (d, n) { var p = yer(d), q = nokta(p[0], p[1], p[2]); return { n: n, p: q }; });
+    liste.sort(function (u, w) { return u.p[2] - w.p[2]; });
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "bold 12px system-ui, sans-serif";
+    var yaziAc = dn.length <= 60;
+    liste.forEach(function (o) {
+      var d = dn[o.n], p = o.p;
+      if (d.islem >= 0 && !islemler[d.islem].acik) return;
+      ctx.globalAlpha = d.hizmet === 0 && d.islem >= 0 ? 0.5 : 1;
+      ctx.fillStyle = d.islem < 0 ? "#ffe082" : islemler[d.islem].renk;
+      ctx.beginPath(); ctx.arc(p[0], p[1], d.islem < 0 ? 6 : 5, 0, 6.2832); ctx.fill();
+      ctx.globalAlpha = 1;
+      if (d.kullanim >= 2) { ctx.strokeStyle = "#ffe082"; ctx.lineWidth = 1.5; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.arc(p[0], p[1], 10, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]); }
+      var hedefMi = hedefler.indexOf(d.deger) >= 0 && d.hizmet !== 0;
+      if (hedefMi) { ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(p[0], p[1], 14, 0, 6.2832); ctx.stroke(); }
+      if (yaziAc) { ctx.fillStyle = "#ffffff"; ctx.fillText(String(d.deger), p[0], p[1] - 13); }
+      if (o.n === secili) { ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p[0], p[1], 19, 0, 6.2832); ctx.stroke(); }
+    });
+    ctx.textAlign = "start"; ctx.textBaseline = "alphabetic";
+  }
+
+  function cizIste() {
+    if (bekliyor) return;
+    bekliyor = true;
+    requestAnimationFrame(ciz);
+  }
+
+  function bilgiYaz() {
+    var h = "";
+    if (secili >= 0) {
+      var d = dn[secili];
+      if (d.islem < 0) h += "<b>" + d.deger + "</b> başlangıç, " + (d.oda + 1) + ". odada.";
+      else h += "<b>" + dn[d.a].deger + " " + islemler[d.islem].isaret + " " + dn[d.b].deger + " = " + d.deger + "</b> (" + islemler[d.islem].ad + ")";
+      h += "<small>kat " + d.kat + " · kaynak kümesi " + kaynakAdi(d.kaynak) + " · hizmet kümesi " + hizmetAdi(d.hizmet) + (d.islem >= 0 ? " · oda " + (d.oda + 1) + " · sıra " + d.t : "") + "</small>";
+      if (d.ezilen >= 0) h += "<small class=\"" + (d.ezmeTur === 2 ? "hata" : "") + "\">" + dn[d.ezilen].deger + " sayısının odasına yazıldı: " + (d.ezmeTur === 2 ? "zorunlu ezme (o sayı hâlâ lazımdı)" : "ölü ezme (o sayının işi bitmişti)") + "</small>";
+    } else {
+      h += "Noktaya dokun: kat, kaynak ve hizmet kümesi, oda ve ezme durumu yazılır. Sürükle: döndür. İki parmak: yakınlaştır.";
+    }
+    h += "<small>adım: <b>" + (dn.length - baslangic.length) + "</b> · en çok dolu oda: " + ozet.enDolu + " / " + odaSayisi + " · ölü ezme: " + ozet.ezmeOlu + " · zorunlu ezme: <b>" + ozet.ezmeZorunlu + "</b> · hedefe gitmeyen adım: " + ozet.oluSayi + "</small>";
+    h += "<small>inen adım: " + ozet.inenSayi + " (hedefe hizmet eden: " + ozet.inenKurallı + ", hizmetsiz: " + (ozet.inenSayi - ozet.inenKurallı) + ")</small>";
+    hedefler.forEach(function (hd) {
+      var k0 = konikKat(hd), gercek = -1;
+      for (var i = 0; i < dn.length; i++) if (dn[i].deger === hd) { gercek = dn[i].kat; break; }
+      h += "<small>hedef " + hd + ": eğride kat " + (gercek < 0 ? "yok" : gercek) + " · ışık konisinden en az kat " + (k0 < 0 ? "ulaşılamaz" : k0) + "</small>";
+    });
+    var satirlar = Object.keys(tablo).map(function (a) {
+      var p = a.split("|");
+      return [parseInt(p[0], 10), parseInt(p[1], 10), parseInt(p[2], 10), tablo[a]];
+    }).sort(function (u, w) { return u[0] - w[0] || u[1] - w[1] || u[2] - w[2]; });
+    if (satirlar.length) {
+      h += "<table><tr><th>kat</th><th>işlem</th><th>hizmet kümesi</th><th>sayı</th></tr>";
+      satirlar.forEach(function (s) {
+        h += "<tr><td>" + s[0] + "</td><td>" + islemler[s[1]].ad + "</td><td>" + hizmetAdi(s[2]) + "</td><td>" + s[3] + "</td></tr>";
+      });
+      h += "</table>";
+    }
+    hatalar.forEach(function (e) { h += '<small class="hata">' + e + "</small>"; });
+    if (!hatalar.length) h += '<small class="iyi">Eğri kurala uyuyor, zorunlu ezme yok.</small>';
+    altKutu.innerHTML = h;
+  }
+
+  function yenile() {
+    hesapla();
+    bilgiYaz();
+    cizIste();
+  }
+
+  function enYakin(cx, cy) {
+    var en = -1, uzak = 28 * 28;
+    dn.forEach(function (d, n) {
+      var p0 = yer(d), p = nokta(p0[0], p0[1], p0[2]);
+      var dx = p[0] - cx, dy = p[1] - cy, u = dx * dx + dy * dy;
+      if (u < uzak) { uzak = u; en = n; }
+    });
+    return en;
+  }
+
+  islemler.forEach(function (islem) {
+    var cip = document.createElement("div");
+    cip.className = "cip";
+    cip.innerHTML = '<span class="nokta" style="background:' + islem.renk + '"></span>' + islem.ad;
+    cip.addEventListener("click", function () {
+      islem.acik = !islem.acik;
+      cip.className = islem.acik ? "cip" : "cip kapali";
+      cizIste();
+    });
+    cipKutu.appendChild(cip);
+  });
+
+  ornekler.forEach(function (o) {
+    var dugme = document.createElement("button");
+    dugme.className = "dugme";
+    dugme.textContent = o.ad;
+    dugme.addEventListener("click", function () {
+      girSinir.value = o.sinir; girOda.value = o.oda; girBaslangic.value = o.baslangic; girHedef.value = o.hedef; girProgram.value = o.program;
+      sayfa.className = "";
+      yenile();
+    });
+    ornekKutu.appendChild(dugme);
+  });
+
+  var isaretler = {};
+  var baslangicDokunus = null;
+  var onceki = 0;
+
+  function sayisi() { return Object.keys(isaretler).length; }
+  function aralik() {
+    var k = Object.keys(isaretler);
+    var u = isaretler[k[0]], w = isaretler[k[1]];
+    return Math.sqrt((u.x - w.x) * (u.x - w.x) + (u.y - w.y) * (u.y - w.y));
+  }
+
+  tuval.addEventListener("pointerdown", function (e) {
+    tuval.setPointerCapture(e.pointerId);
+    isaretler[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (sayisi() === 1) baslangicDokunus = { x: e.clientX, y: e.clientY, zaman: Date.now() };
+    if (sayisi() === 2) { onceki = aralik(); baslangicDokunus = null; }
+    sayfa.className = "";
+  });
+  tuval.addEventListener("pointermove", function (e) {
+    var kayit = isaretler[e.pointerId];
+    if (!kayit) return;
+    if (sayisi() === 1) {
+      yon += (e.clientX - kayit.x) * 0.012;
+      egim = Math.max(-1.45, Math.min(1.45, egim + (e.clientY - kayit.y) * 0.012));
+      kayit.x = e.clientX; kayit.y = e.clientY;
+    } else if (sayisi() === 2) {
+      kayit.x = e.clientX; kayit.y = e.clientY;
+      var yeni = aralik();
+      if (onceki > 0) yakin = Math.max(0.4, Math.min(3.5, yakin * yeni / onceki));
+      onceki = yeni;
+    }
+    cizIste();
+  });
+  function birak(e) {
+    var kayit = isaretler[e.pointerId];
+    if (!kayit) return;
+    var tek = sayisi() === 1;
+    delete isaretler[e.pointerId];
+    if (tek && baslangicDokunus) {
+      var dx = e.clientX - baslangicDokunus.x, dy = e.clientY - baslangicDokunus.y;
+      if (dx * dx + dy * dy < 64 && Date.now() - baslangicDokunus.zaman < 500) {
+        secili = enYakin(e.clientX, e.clientY);
+        bilgiYaz();
+        cizIste();
+      }
+    }
+    baslangicDokunus = null;
+  }
+  tuval.addEventListener("pointerup", birak);
+  tuval.addEventListener("pointercancel", birak);
+  tuval.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    yakin = Math.max(0.4, Math.min(3.5, yakin * (e.deltaY < 0 ? 1.1 : 0.9)));
+    cizIste();
+  }, { passive: false });
+
+  document.getElementById("ayarDugme").addEventListener("click", function () { sayfa.className = "acik"; });
+  document.getElementById("kapat").addEventListener("click", function () { sayfa.className = ""; });
+  document.getElementById("ciz").addEventListener("click", function () { sayfa.className = ""; yenile(); });
+  window.addEventListener("resize", cizIste);
+
+  girSinir.value = ornekler[0].sinir; girOda.value = ornekler[0].oda; girBaslangic.value = ornekler[0].baslangic; girHedef.value = ornekler[0].hedef; girProgram.value = ornekler[0].program;
+  yenile();
+})();
+</script>
+</body>
+</html>
