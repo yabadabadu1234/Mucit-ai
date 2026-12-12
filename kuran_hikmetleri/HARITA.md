@@ -1,6 +1,6 @@
 # Kur'ân Hikmetleri Klasörünün Haritası
 
-Bu harita, klasördeki her ana bölümün hangi mertebeye ait olduğunu, onu neyin ürettiğini ve kimin okuduğunu söyler. Düzenin kaidesi `kanun/KOK_KAIDELERI.md` içindeki 429. kaidedir. Haritada yeri olmayan dosya yetim sayılır; yeni bir klasör açan, onun satırını da bu haritaya yazar.
+Bu harita, klasördeki her ana bölümün hangi mertebeye ait olduğunu, onu neyin ürettiğini ve kimin okuduğunu söyler. Düzenin kaidesi `kanun/KOK_KAIDELERI.md` içindeki 431. kaidedir. Haritada yeri olmayan dosya yetim sayılır; yeni bir klasör açan, onun satırını da bu haritaya yazar.
 
 ## Altı mertebe
 

@@ -2,7 +2,7 @@
 """Kur'ân Hikmetleri klasörünün yol defteri.
 
 Klasördeki her bölümün adresi burada bir kere yazılır; betikler adresi buradan alır.
-Bir klasör yer değiştirirse yalnız bu dosya düzeltilir (Tek Menba Kaidesi, 429).
+Bir klasör yer değiştirirse yalnız bu dosya düzeltilir (Tek Menba Kaidesi, 431).
 Mertebelerin tarifi HARITA.md dosyasındadır.
 
 Betiklerde kullanılış:
