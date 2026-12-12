@@ -90,7 +90,7 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 | `nesir/lugat_sayfalari/`, `lugat_kapak/`, `lugat_atlas/` | Lügat resimleri; üreten `alet/kok_manalari/lugat_sayfa.py`, `lugat_kapak.py` ve `lugat_atlas.py`; okuyan kök uzayı ve kavram uzayı sayfaları |
 | `nesir/mustak_listesi/`, `nesir/zihin_haritasi_png/` | Üreten `alet/kok_manalari/zihin_haritasi.py`; okuyan zihin haritası ve kavram uzayı sayfaları |
 | `nesir/apacik_kitap/` | Apaçık Türkçe Baskı; üreten `alet/kok_manalari/apacik_kitap.py` (`kok_kitabi.py`yi kütüphane olarak kullanır) |
-| `nesir/kok_kitabi/` | Kök atlasının önceki baskısı (24 Kasım); akıbeti padişahın kararını bekler |
+| `nesir/kok_kitabi/` | Kök atlasının üretim kayıtları (`KITAP_DURUMU.json`, ölçü ve sınama dosyaları); `alet/kok_manalari/kok_kitabi.py` ciltleri buraya yazar |
 | `nesir/ornek/` | Ankebût 35 ezber sayfası denemeleri |
 
 ## Âlet
@@ -105,13 +105,10 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 | `alet/talebe_sualleri/` | Talebe suâlleri ajan döngüsü; kaideleri `KAIDELER.md`de, kayıtları `veritabani/` altındadır |
 | `alet/illiyet/`, `alet/a3_uret/`, `alet/aws/` | İlliyet ölçüsü ve sayfası, A3 baskı yazıcısı, AWS başlatıcısı |
 
-## Kararı bekleyenler
-
-- `nesir/kok_kitabi/` içindeki atlas PDF'leri: Apaçık Türkçe Baskı atlasın yerini aldıysa kaldırılır.
-
 ## Karara bağlananlar
 
 - `menba/kaynak/Concepts.csv` ve `Relations.csv` (Arabic Ontology): padişahın kararıyla yerinde kalır (12 Aralık 2026).
 - `defter/kelime_kaydi/kuranda_yok/kokler/` içindeki yanlış ayrılmış ve yanlış adlı kökler asıl köklerine katıldı (12 Aralık 2026); taşınamayan kayıtlar `defter/kelime_kaydi/yanlis_kok_arsivi/_yerlesim_defteri.json` içindedir.
 - Eski lügat resmi nesline ait `SAYFA.json`, `KAPAK.json` ve `kucuk_sayfa.py` hiçbir şey okumuyordu; padişahın izniyle silindi (12 Aralık 2026). Yerlerini `nesir/SAYFA2.json`, `nesir/KAPAK2.json` ve `alet/kok_manalari/lugat_kapak.py` tutar.
 - Klasör padişahın izniyle altı mertebeye taşındı (12 Aralık 2026). `kitap_destek/` klasörü dağıtıldı, "_2" ekli lügat klasörlerinin eki kaldırıldı, `suallesmis/` klasörünün adı `eser/kok_maddeleri/` oldu. Eski yerler git tarihinde aranır.
+- Kök atlasının 24 Kasım baskısına ait on PDF (`nesir/kok_kitabi/cilt_0.pdf` ile `cilt_9.pdf` arası, 465 MB) Apaçık Türkçe Baskı yerini aldığı için padişahın izniyle kaldırıldı (12 Aralık 2026); nüshası git tarihindedir.
