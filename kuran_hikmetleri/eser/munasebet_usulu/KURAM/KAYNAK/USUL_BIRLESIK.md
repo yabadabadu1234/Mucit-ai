@@ -5,8 +5,72 @@ Bu belge, Kur'ân-ı Kerîm metnini mevzu özetlerine indirmek yerine **kayıps�
 * **Katman II (Bölüm 8–14 — İleri Matematiksel Modelleme):** Yalnızca Katman I'in ifade edemediği dinamik, çok boyutlu, doğrusal olmayan veya topolojik yapılar metinde mevcutsa çağrılan saf kaideler.
 * **Katman III (Bölüm 15 — İşlem, Çıkarım ve İndirgeme Cebiri):** Beş çekirdek kural, düzeltilmiş yeniden yazım cebiri, geri alınabilir (*istishâb*) çıkarım, deontik evleviyet aksiyomları, zâhirî çelişki çözümleme algoritması, kesin katlama grameri ve tip-güvenli çapraz birleştirme.
 
+## İçindekiler
+
+  - [Önceki Taslakta Tespit Edilen Hatalar ve Sürüm 3.0 İlaveleri](#b1)
+  - [Önceki Sürümlerin Girişleri](#b2)
+- [KATMAN I — MANTIK ÇEKİRDEĞİ](#b3)
+  - [1. Temel Aksiyomlar](#b4)
+  - [2. Matematik ve Mantıktan Alınan 8 Disiplin ve Görev Dağılımı](#b5)
+  - [3. Tam İşaret Alfabesi ve Operatör Öncelik Hiyerarşisi](#b6)
+    - [3.1 Ontoloji, Nitelik ve Mahsusluk (Hasr/Kasr) İşaretleri](#b7)
+    - [3.2 Önermesel ve Niceleyici İşaretler](#b8)
+    - [3.3 Nedensellik, Delil ve Gaye İşaretleri](#b9)
+    - [3.4 Deontik (Hüküm ve Mükellefiyet) İşaretleri](#b10)
+    - [3.5 Modal, Epistemik ve İrade İşaretleri](#b11)
+    - [3.6 Zamansal, Küme ve Belâgat İşaretleri](#b12)
+    - [3.7 Operatör Öncelik Sırası (Yüksekten Düşüğe)](#b13)
+  - [4. Ne İsmiyle Değişken/Sabit Kalır, Ne Operatöre Dönüştürülür?](#b14)
+    - [Sınıf I — Ontolojik Sabitler (İsmiyle ve Büyük Harfle Kalır)](#b15)
+    - [Sınıf II — Bağıntı, Sıfat ve Eylem Yüklemleri (İlişkisel Forma Çevrilir)](#b16)
+    - [Sınıf III — Yapısal Edatlar, Kipler ve Sözdizimsel İşlevler (Tamamen Operatöre Çevrilir)](#b17)
+    - [Sınıf IV — Kanonik Sözlük ve Kök Tutarlılığı Kuralı](#b18)
+  - [5. Karşımıza Çıkacak 16 Kur'ânî Kalıp ve Biçimsel Karşılıkları](#b19)
+  - [6. Denklemleri Bağlama ve Üst Denklem (Faktör) Çıkarma Kuralları](#b20)
+    - [6.1 Âyetten Âyete Zorunlu Geçiş (Bağlantı) Tipleri](#b21)
+    - [6.2 Yedi Cebirsel Üst-Denklem (Faktörleme) Kuralı](#b22)
+    - [6.3 Beş Katmanlı Denklem Mimarisi ($L_0 \to L_4$)](#b23)
+  - [7. Sekiz Zorunlu Doğrulama Testi ve Çalışma Protokolü](#b24)
+    - [Uygulama Protokolü (Adım Adım İş Akışı)](#b25)
+- [KATMAN II — İLERİ MATEMATİKSEL MODELLEME](#b26)
+  - [8. En Umumi Senaryolar İçin Matematiksel Seçim Matrisi](#b27)
+  - [9. Değişken Rolleri, Uzaylar ve Sınır Kaideleri](#b28)
+  - [10. Analitik ve Dinamik Kaideler (Değişim, Duyarlılık ve Birikim)](#b29)
+    - [10.1 Zaman Ölçekleri Kalkülüsü ($\mathbb{T},\ f^\Delta$)](#b30)
+    - [10.2 Kısmî Türev / Marjinal Duyarlılık ($\frac{\partial y}{\partial x_i}$)](#b31)
+    - [10.3 Standart Dışı Analiz / Sonsuz Küçük Hassasiyet ($d\alpha \in {}^*\mathbb{R}$)](#b32)
+    - [10.4 Ağırlıklı Birikim İntegrali ve Dönüşüm Operatörleri](#b33)
+  - [11. Cebirsel ve Çok Boyutlu Kaideler](#b34)
+    - [11.1 Lineer Cebir Kaideleri (Vektör Uzayı, Baz, Operatör, Özdeğer, Çekirdek, İzdüşüm)](#b35)
+    - [11.2 Genel $(p,q)$-Tensör ve Daraltma Kaideleri](#b36)
+    - [11.3 Tropikal Cebir (*Max-Plus / Min-Plus*) Kaideleri](#b37)
+    - [11.4 Soyut Cebir, İşlem Özellikleri ve Bölüm Yapıları ($G/N$)](#b38)
+  - [12. Gayrı Lineer Dinamikler ve Etkileşim Sistemleri Kaideleri](#b39)
+    - [12.1 Birleşik (Coupled) Denklem Sistemleri](#b40)
+    - [12.2 Doğrusal Olmayan Ölçeklenme ve Asimetri](#b41)
+    - [12.3 Geri Besleme Döngüleri (`↻⁺`, `↻⁻`, `↻⁰`)](#b42)
+    - [12.4 Eşik, Faz Geçişi, Histerezis ve Çatallanma (`⋔`)](#b43)
+    - [12.5 Çoklu Aktör / Stratejik Etkileşim (Oyun ve Ortalama Alan)](#b44)
+  - [13. Topolojik, Dereceli, Hiyerarşik, Kategorik ve Varyasyonel Kaideler](#b45)
+    - [13.1 Sabit Noktasız Kapsam Cebiri (*Locale / Heyting Cebiri*)](#b46)
+    - [13.2 Kafes-Değerli Dereceli Üyelik (*Lattice-Valued Fuzzy Logic*)](#b47)
+    - [13.3 Ultrametrik Hiyerarşi (*p-Adik Yakınlık*) ve Öz-Benzerlik (*Self-Similarity*)](#b48)
+    - [13.4 Kategori Teorisi ve Değişmeli Diyagramlar](#b49)
+    - [13.5 Kısıt Uzayı ve Varyasyonel Denge ($\Omega,\ \delta S = 0$)](#b50)
+  - [14. Katman II Genişletilmiş Operatör Özeti ve Yükseltme Kuralları](#b51)
+    - [14.1 Katman II Sembol Özeti (Katman I Alfabesine Ek)](#b52)
+    - [14.2 $L_0 \to L_4$ Yükseltme](#b53)
+- [KATMAN III — İŞLEM, ÇIKARIM VE İNDİRGEME CEBİRİ](#b54)
+  - [15. İşlem, Çıkarım ve Çözümleme Kaideleri](#b55)
+    - [15.1 Beş Çekirdek Kural (Düzeltilmiş)](#b56)
+    - [15.2 Düzeltilmiş Yeniden Yazım Cebiri (1–8)](#b57)
+    - [15.3 Sekiz Adımlı Zâhirî Çelişki Çözümleme Protokolü (9–16)](#b58)
+    - [15.4 Kesin Katlama Grameri (17–22)](#b59)
+    - [15.5 Tip-Güvenli Çapraz Birleştirme ve Hiperkenar İndirgemesi (23–26)](#b60)
+
 ---
 
+<a id="b1"></a>
 ## Önceki Taslakta Tespit Edilen Hatalar ve Sürüm 3.0 İlaveleri
 
 | # | Tespit Edilen Kusur / Eksik | Sürüm 3.0 Düzeltmesi ve İlavesi |
@@ -22,6 +86,7 @@ Bu belge, Kur'ân-ı Kerîm metnini mevzu özetlerine indirmek yerine **kayıps�
 
 ---
 
+<a id="b2"></a>
 ## Önceki Sürümlerin Girişleri
 
 Bu belge, Kur'ân-ı Kerîm'in metnini mevzu özetlerine indirmek yerine **kayıpsız, geri-açılabilir, tümevarımsal bir biçimsel mantık ve denklem sistemine** dönüştürmek için geliştirilmiş eksiksiz usûl şartnamesidir. Amaç, tek bir âyetin tek bir işlevsel unsurunu dahi dışarıda bırakmadan atomik denklemler kurmak ve bunları cebirsel/mantıksal faktörleme kurallarıyla üst denklemlere yükseltmektir.
@@ -30,8 +95,10 @@ Bu belge, Sürüm 1.0'da kurulan **Mantık Çekirdeğini (Katman I)** eksiksiz k
 
 ---
 
+<a id="b3"></a>
 # KATMAN I — MANTIK ÇEKİRDEĞİ
 
+<a id="b4"></a>
 ## 1. Temel Aksiyomlar
 
 1. **Kayıpsızlık (Geri-Açılabilirlik) Aksiyomu:** Hiçbir üst denklem, alt denklemlerdeki bilgiyi özetleyerek silemez. Her üst denklem $F$, altındaki $E_1, \dots, E_n$ denklemlerinin **geri-açılabilir (invertible)** bir katlamasıdır:
@@ -48,6 +115,7 @@ Bu belge, Sürüm 1.0'da kurulan **Mantık Çekirdeğini (Katman I)** eksiksiz k
 
 ---
 
+<a id="b5"></a>
 ## 2. Matematik ve Mantıktan Alınan 8 Disiplin ve Görev Dağılımı
 
 Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; içinde varlık ilişkileri, emir–yasak normları, değişmez yasalar, zaman katmanları, temsiller ve âyetler arası bağlar vardır. Bu nedenle tek bir mantık sistemi yetersiz kalır; matematiğin sekiz belirli alt disiplini görev sınırları çizilerek usûle alınır (Katman II'nin on dört yapısal senaryosu Bölüm 8'dedir):
@@ -67,8 +135,10 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 
 ---
 
+<a id="b6"></a>
 ## 3. Tam İşaret Alfabesi ve Operatör Öncelik Hiyerarşisi
 
+<a id="b7"></a>
 ### 3.1 Ontoloji, Nitelik ve Mahsusluk (Hasr/Kasr) İşaretleri
 
 | İşaret | Adı | Biçimsel Anlamı | Dil / Belâgat Karşılığı |
@@ -81,6 +151,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `≡` | **Mantıksal Özdeşlik** | İki denklem veya kavram her bağlamda eşdeğerdir | *Tekâfü' / Ayniyet* |
 | `≇` | **Mutlak Tenzih / Benzemezlik** | `X ≇ Y` := $X$, $Y$ ile hiçbir ortak benzerlik taşımaz | *Tenzih* (`ليس كمثله شيء`) |
 
+<a id="b8"></a>
 ### 3.2 Önermesel ve Niceleyici İşaretler
 
 | İşaret | Adı | Biçimsel Anlamı | Kullanım Kuralı |
@@ -95,6 +166,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `⊬` | **Karşı-Olgusal Şart** | `φ ⊬ ψ` := Eğer $\varphi$ olsaydı $\psi$ olurdu (ama $\varphi$ gerçekleşmedi) | `لو` (harf-i imtinâ' li-imtinâ') |
 | `∀, ∃, ∃!, ∄` | **Niceleyiciler** | Tümü / En az biri / Yalnızca tek biri / Hiçbiri | Umum (`كلّ`), husus, tevhid (`إلٰه واحد`), cins nefyi (`لا ريب`) |
 
+<a id="b9"></a>
 ### 3.3 Nedensellik, Delil ve Gaye İşaretleri
 
 | İşaret | Adı | Biçimsel Anlamı | Dil / Belâgat Karşılığı |
@@ -106,6 +178,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `⊥` | **Çelişki / Bâtıl / Hüsran** | Mantıksal çöküş, geçersizlik veya mutlak kayıp | *Bâtıl, dalâl, hüsran* |
 | `⊤` | **Hak / Sabit Gerçek** | Mutlak doğruluk, sarsılmaz hakikat | *Hak, sıdk, yakîn* |
 
+<a id="b10"></a>
 ### 3.4 Deontik (Hüküm ve Mükellefiyet) İşaretleri
 
 | İşaret | Adı | Biçimsel Anlamı | Fıkhî / Usûlî Karşılık |
@@ -120,6 +193,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `⊘(φ \| γ)` | **Ruhsat / İstisna** | $\gamma$ mazereti (zaruret, hastalık, yolculuk, ikrah) altında $\varphi$ yükümlülüğü kalkar veya hafifler | *Ruhsat, ref'-i harac, teklîf-i mâ lâ yutâkın nefyi* |
 | `⤏` | **Hüküm Güncelleme / Tahsis** | `H₁ ⤏[tür] H₂` ($H_2$, $H_1$'i takyîd, tahsîs veya nesh eder) | *Takyîd, tahsîs, nesh, beyân* |
 
+<a id="b11"></a>
 ### 3.5 Modal, Epistemik ve İrade İşaretleri
 
 | İşaret | Adı | Biçimsel Anlamı | Kur'ânî Karşılık |
@@ -133,6 +207,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `G(φ)` | **Gayb Alanı** | Beşerî duyularla doğrudan erişilemeyen hakikat | *Gayb* |
 | `Req(x ↦ y, φ)` | **Yakarış / Talep** | $x$'in $y$'den $\varphi$'yi istemesi | *Dua, istiğfar, istiane* |
 
+<a id="b12"></a>
 ### 3.6 Zamansal, Küme ve Belâgat İşaretleri
 
 | İşaret | Adı | Biçimsel Anlamı | Kur'ânî Karşılık |
@@ -152,6 +227,7 @@ Kur'ân metni yalnızca önermesel doğru–yanlış yargılarından oluşmaz; i
 | `⟦ψ⟧` | **Ara Cümle / İtirâz Parantezi** | Ana çıkarım zincirini koparmadan araya giren cümle | *İ'tirâz cümlesi* |
 | `⌘[A B B′ A′]` | **Ayna / Kiazm Yapısı** | Ögelerin merkezî eksene göre ters simetrik dizilişi | *Kiazm, halka yapısı* |
 
+<a id="b13"></a>
 ### 3.7 Operatör Öncelik Sırası (Yüksekten Düşüğe)
 
 Parantez karmaşasını önlemek için bağlama gücü kesin sıraya bağlanır:
@@ -163,10 +239,12 @@ Parantez karmaşasını önlemek için bağlama gücü kesin sıraya bağlanır:
 
 ---
 
+<a id="b14"></a>
 ## 4. Ne İsmiyle Değişken/Sabit Kalır, Ne Operatöre Dönüştürülür?
 
 Her kelimeyi sembole boğmak metni okunmaz kılar; her şeyi düzyazı bırakmak ise cebiri yok eder. Bu sınırı çizen **Dört Sınıflı Dönüşüm Kuralı** uygulanır:
 
+<a id="b15"></a>
 ### Sınıf I — Ontolojik Sabitler (İsmiyle ve Büyük Harfle Kalır)
 Dönüştürülmez; sistemin temel yapı taşlarıdır:
 * **Mutlak Sabit:** `Allah` (zâtı temsil eder; esmâsı ise `{...}` nitelik kümesinde taşınır).
@@ -174,12 +252,14 @@ Dönüştürülmez; sistemin temel yapı taşlarıdır:
 * **Tarihî Şahıs ve Topluluk Sabitleri:** `Âdem`, `Nûh`, `İbrâhîm`, `Mûsâ`, `Îsâ`, `Firavun`, `Kârûn`, `İsrâîloğulları`, `Âd`, `Semûd`, `Kureyş`.
 * **Değer ve Kavram Sabitleri:** `Hamd`, `Tevhid`, `Şirk`, `Hidayet`, `Dalâlet`, `Takvâ`, `Adalet`, `Zulüm`, `Rızık`, `Rahmet`, `Azap`, `Sabır`, `Şükür`, `İnfak`, `Mîzan`, `Ahit`.
 
+<a id="b16"></a>
 ### Sınıf II — Bağıntı, Sıfat ve Eylem Yüklemleri (İlişkisel Forma Çevrilir)
 Tek başına yüzen kelimeler olarak bırakılmaz; **kimin kime / neye etki ettiği** açıkça yazılır:
 * **Tekli Nitelik (Vasıf):** `Müttakî(x)`, `Sâlih(x)`, `Zâlim(x)` veya varlık içine gömülü `Allah{Rahmân, Rahîm}`.
 * **İkili/Üçlü İlişki (Morfizma):** `Rabb(Allah → Âlemler)`, `Yarat(Allah → x)`, `İndir(Allah → Kitap → Resûl)`, `Mâlik(Allah → DinGünü)`.
 * **Bileşik Vasıf (Katlanabilir Küme):** Bir grubun âyetlerde sayılan vasıfları küme tanımı olarak tutulur: `Müttakî(x) := {v₁(x) ∧ v₂(x) ∧ ... ∧ vₙ(x)}`.
 
+<a id="b17"></a>
 ### Sınıf III — Yapısal Edatlar, Kipler ve Sözdizimsel İşlevler (Tamamen Operatöre Çevrilir)
 Hiçbir edat veya kip düz kelime olarak bırakılmaz; tamamı Bölüm 3'teki operatörlere dönüştürülür:
 * Tahsis ve takdim–tehir → `↦!`
@@ -191,12 +271,14 @@ Hiçbir edat veya kip düz kelime olarak bırakılmaz; tamamı Bölüm 3'teki op
 * Pekiştirme (`إنّ، لَـ، قد، نون التوكيد`) → `↑!` / `↑!!`
 * Retorik sorular (`أليس، أفلا، هل`) → `?⊤` veya `?⊥`
 
+<a id="b18"></a>
 ### Sınıf IV — Kanonik Sözlük ve Kök Tutarlılığı Kuralı
 * Bütün $L_0$ formülleri tek bir **Kanonik Kavram Sözlüğü** üzerinden yazılır; aynı Arapça kavram farklı sûrelerde farklı Türkçe adlarla anılmaz (örneğin bir yerde *hidayet*, başka yerde *doğru yol* denip bağlantı koparılmaz; tek kanonik isim seçilir).
 * Yakın anlamlı ama farklı incelikli kelimeler (*hamd* vs. *şükür*; *hasene* vs. *birr* vs. *ma'rûf*; *kâfir* vs. *fâsık* vs. *mücrim*) **asla aynı değişkene indirgenmez**; her biri kendi adını korur, aralarındaki kapsama ilişkisi `⊂` ile ayrıca kaydedilir.
 
 ---
 
+<a id="b19"></a>
 ## 5. Karşımıza Çıkacak 16 Kur'ânî Kalıp ve Biçimsel Karşılıkları
 
 Herhangi bir âyeti okurken karşılaşılan yapı aşağıdaki karar tablosuna göre kodlanır:
@@ -222,10 +304,12 @@ Herhangi bir âyeti okurken karşılaşılan yapı aşağıdaki karar tablosuna 
 
 ---
 
+<a id="b20"></a>
 ## 6. Denklemleri Bağlama ve Üst Denklem (Faktör) Çıkarma Kuralları
 
 Atomik $L_0$ denklemleri biriktikçe, "buradan buraya nasıl geçildi?" ve "bu beş âyet aslında hangi tek denklemin açılımı?" sorularını çözen iki mekanizma devreye girer: **Bağlantı Operatörleri** ve **Cebirsel Faktörleme Kuralları**.
 
+<a id="b21"></a>
 ### 6.1 Âyetten Âyete Zorunlu Geçiş (Bağlantı) Tipleri
 
 İki ardışık denklem ($E_i$ ve $E_{i+1}$) arasına mutlaka şu 8 yönlü bağdan en az biri atanır; bağsız yan yana dizilim kabul edilmez:
@@ -239,6 +323,7 @@ Atomik $L_0$ denklemleri biriktikçe, "buradan buraya nasıl geçildi?" ve "bu b
 7. **Temsîl / Misal (`E_i ≅[Temsîl] E_{i+1}`):** Önceki soyut hüküm somut bir mesel veya tarihî kıssayla yapısal olarak canlandırılır.
 8. **Te'kîd / Tezyîl (`E_i ⟲[Tezyîl] E_{i+1}`):** Önceki bölüm genel bir ilâhî yasa veya esmâ mührüyle kapatılır.
 
+<a id="b22"></a>
 ### 6.2 Yedi Cebirsel Üst-Denklem (Faktörleme) Kuralı
 
 Biriken $L_0$ denklemleri şu 7 kuraldan biri sağlandığında **üst denkleme** katlanır:
@@ -263,6 +348,7 @@ Biriken $L_0$ denklemleri şu 7 kuraldan biri sağlandığında **üst denkleme*
    Uzun vasıf zincirleri (örneğin bir grubun 8 özelliği) tek bir tanımlı terime ($X$) katlanır; üst denklem sadeleşirken $X$'in tanımı bütün alt maddeleri korur.
 7. **Halka ve Ayna (Kiazm) Katlaması (Ç3):** $\sigma(A)=A',\ \sigma(B)=B'$ olmak üzere $A \cdot B \cdot B' \cdot A' \;\Longrightarrow\; \text{Ayna}(\sigma;\ \text{Eksen}(B,B');\ A)$; halka için $A \cdot \text{İç} \cdot A' \;\Longrightarrow\; \text{Çerçeve}(\sigma;\ \text{İç})$.
 
+<a id="b23"></a>
 ### 6.3 Beş Katmanlı Denklem Mimarisi ($L_0 \to L_4$)
 
 | Katman | Adı | Kapsam | Çıktı Biçimi |
@@ -275,6 +361,7 @@ Biriken $L_0$ denklemleri şu 7 kuraldan biri sağlandığında **üst denkleme*
 
 ---
 
+<a id="b24"></a>
 ## 7. Sekiz Zorunlu Doğrulama Testi ve Çalışma Protokolü
 
 Herhangi bir $L_1$–$L_3$ üst denklemi kesinleşmeden önce şu sekiz testten geçmek zorundadır:
@@ -288,6 +375,7 @@ Herhangi bir $L_1$–$L_3$ üst denklemi kesinleşmeden önce şu sekiz testten 
 7. **Kaide Saflığı Testi:** Üst denklemlerde türetilen her kural, tikel örneklerden bağımsız ve geri-açılabilir midir; yoksa bir örnek yanlışlıkla genel kaide yerine mi konulmuştur?
 8. **Çelişkisizlik ve Sonlanma Testi:** Kullanılan yazım kuralları kesin azalan sonlanma ölçüsüne uymalı, zâhirî çatışmalar Bölüm 15.4 protokolünden geçirilmiş olmalıdır.
 
+<a id="b25"></a>
 ### Uygulama Protokolü (Adım Adım İş Akışı)
 1. **Metin ve İrâb Tespiti:** Her âyet önce Arapça aslına göre cümle öğelerine, edatlarına ve zamir mercilerine ayrılır.
 2. **$L_0$ Kodlaması:** Bölüm 3–5 kurallarına göre âyetin kayıpsız atomik denklemi yazılır.
@@ -298,8 +386,10 @@ Herhangi bir $L_1$–$L_3$ üst denklemi kesinleşmeden önce şu sekiz testten 
 
 ---
 
+<a id="b26"></a>
 # KATMAN II — İLERİ MATEMATİKSEL MODELLEME
 
+<a id="b27"></a>
 ## 8. En Umumi Senaryolar İçin Matematiksel Seçim Matrisi
 
 Herhangi bir âyet ($L_0$) veya âyet grubu ($L_1$–$L_4$) incelenirken, karşılaşılan **soyut yapısal senaryoya** göre hangi matematik dalının çağrılacağı aşağıdaki karar tablosuyla belirlenir:
@@ -322,6 +412,7 @@ Herhangi bir âyet ($L_0$) veya âyet grubu ($L_1$–$L_4$) incelenirken, karş�
 | **14** | Çoklu aktörlerin karşılıklı stratejik etkileşimi ve kısıt altında denge yörüngesi | **Oyun Teorisi ve Varyasyonel Kısıt Yapısı** | $\Omega(x)$, $\delta S = 0$, $u_i^* \leftrightarrow \bar{s}$ |
 ---
 
+<a id="b28"></a>
 ## 9. Değişken Rolleri, Uzaylar ve Sınır Kaideleri
 
 Katman II'ye geçilen her denklemde terimler düz sembol olarak bırakılmaz; **altı işlevsel rol**den birine atanır:
@@ -336,23 +427,28 @@ Katman II'ye geçilen her denklemde terimler düz sembol olarak bırakılmaz; **
 **Ayrıştırma Kaidesi:** Bir denklemde $u$ (kontrol) ile $C$ (sabit) ve $\theta$ (bağlam) ayrıştırılmadan üst denkleme çıkılmaz; böylece **değişmez yasa**, **iradî tercih** ve **bağlamsal şart** hiçbir katmanda birbirine karışmaz.
 ---
 
+<a id="b29"></a>
 ## 10. Analitik ve Dinamik Kaideler (Değişim, Duyarlılık ve Birikim)
 
+<a id="b30"></a>
 ### 10.1 Zaman Ölçekleri Kalkülüsü ($\mathbb{T},\ f^\Delta$)
 Metinlerdeki süreçler kimi zaman **sürekli** bir gelişim, kimi zaman da **ani/kesikli** bir hâl değişimi gösterir. Yapay süreklilik varsaymamak için zaman ekseni genel bir zaman ölçeği $\mathbb{T}$ olarak tanımlanır ve tek bir **delta türevi** ($f^\Delta$) kullanılır:
 * Sürekli aralıkta: $f^\Delta(t) = \frac{df}{dt}$ (yön ve değişim hızı: $>0$ artış, $<0$ azalış, $=0$ durağanlık).
 * Kesikli adımda ($t_k \to t_{k+1}$): $f^\Delta(t_k) = f(t_{k+1}) - f(t_k)$ (hâl sıçraması).
 * İkinci mertebe değişim ($f^{\Delta\Delta}$): Artışın veya çözülmenin **ivmelenmesini** (hızlanarak derinleşmesini veya yavaşlayarak sönümlenmesini) kaydeder.
 
+<a id="b31"></a>
 ### 10.2 Kısmî Türev / Marjinal Duyarlılık ($\frac{\partial y}{\partial x_i}$)
 Bir çıktı $y = f(x_1, \dots, x_n)$ birden fazla değişkene bağlıyken metin özellikle tek bir etkenin bağımsız etkisini vurguluyorsa, diğer değişkenler sabit tutularak kısmî türev yazılır:
 * $\frac{\partial y}{\partial x_i} > 0$: Pozitif marjinal etki.
 * $\frac{\partial y}{\partial x_i} = 0$: İlgili değişkenin (veya dış uyaranın) mevcut durumda çıktı üzerinde **etkisiz kalması** (duyarsızlaşma).
 
+<a id="b32"></a>
 ### 10.3 Standart Dışı Analiz / Sonsuz Küçük Hassasiyet ($d\alpha \in {}^*\mathbb{R}$)
 Bir ölçekte "ne kadar küçük olursa olsun sıfırlanamayacak" bir unsur ifade edildiğinde, klasik limit yaklaşımıyla ihmal yapmak yerine **hiperreel sonsuz küçük ($d\alpha \neq 0$)** kullanılır:
 $$\forall\, d\alpha \in {}^*\mathbb{R}\setminus\{0\} : \quad \text{Ölçü}(d\alpha) \neq 0$$
 
+<a id="b33"></a>
 ### 10.4 Ağırlıklı Birikim İntegrali ve Dönüşüm Operatörleri
 Tekil eylemlerin bir aralık $[t_a, t_b] \subset \mathbb{T}$ boyunca toplanması gerektiğinde **ağırlıklı integral** kullanılır:
 $$I_{[t_a, t_b]} = \int_{t_a}^{t_b} \mathcal{W}(\vec{c}(t)) \cdot \phi(t)\,\Delta t$$
@@ -361,8 +457,10 @@ $$I_{[t_a, t_b]} = \int_{t_a}^{t_b} \mathcal{W}(\vec{c}(t)) \cdot \phi(t)\,\Delt
 * **Açık Üst Sınır ($t_b \to t_{\text{son}}$):** Etkisi öznenin doğrudan eylem anından sonra da süren birikimler için üst sınır açık/uzatılmış olarak işaretlenir.
 ---
 
+<a id="b34"></a>
 ## 11. Cebirsel ve Çok Boyutlu Kaideler
 
+<a id="b35"></a>
 ### 11.1 Lineer Cebir Kaideleri (Vektör Uzayı, Baz, Operatör, Özdeğer, Çekirdek, İzdüşüm)
 * **Baz Ayrıştırması ($\{\vec{e}_1, \dots, \vec{e}_m\}$):** Bir bölümde veya sûrede birbirine indirgenemeyen temel eksenler **lineer bağımsız baz vektörleri** olarak belirlenir.
 * **Dikgenlik ($\vec{e}_i \;\text{⟂}\; \vec{e}_j$):** Bir eksendeki artışın diğer eksendeki eksikliği telafi edemediği (ikame edilemez) iki ayrı sorumluluk veya nitelik dikgen olarak kodlanır.
@@ -371,6 +469,7 @@ $$I_{[t_a, t_b]} = \int_{t_a}^{t_b} \mathcal{W}(\vec{c}(t)) \cdot \phi(t)\,\Delt
 * **Dik İzdüşüm ($\text{proj}_U(E)$):** Birden fazla boyuta dokunan bir denklem $E$'den yalnızca seçili bir alt-uzay $U$'daki saf bileşeni çekmek için kullanılır; asıl denklem bozulmaz.
 * **Bağımsızlık / Rank Testi ($\text{rank}$):** $L_1 \to L_3$ yükseltmesinde bir yeni denklemin mevcut bazların doğrusal bileşimi (pekiştirme/tekrar) mi, yoksa **rank'ı artıran bağımsız yeni bir eksen** mi olduğu denetlenir.
 
+<a id="b36"></a>
 ### 11.2 Genel $(p,q)$-Tensör ve Daraltma Kaideleri
 Üç veya daha fazla bağımsız eksenin aynı anda etkileştiği herhangi bir ilişkide, iki boyutlu tablo veya düz önerme bilgi kaybına yol açtığından **genel $(p,q)$-tensör** kurulur:
 $$\mathcal{T}^{i_1 \dots i_p}_{j_1 \dots j_q}$$
@@ -379,70 +478,86 @@ $$\mathcal{T}^{i_1 \dots i_p}_{j_1 \dots j_q}$$
 * **Kesit Alma (*Slicing*):** Bir veya birkaç indeks sabitlendiğinde ($j_k = c_0$) o özel koşula ait tikel denklem kayıpsız çekilir.
 * **Tensör Daraltması (*Contraction* — $\text{Daralt}_{j_k}(\mathcal{T})$):** Bir eksen üzerinden tüm örnekler ortaklaştırıldığında tensörün derecesi bir azalır ve o eksenden bağımsız **evrensel değişmez üst denklem** ($L_2/L_3$) elde edilir.
 
+<a id="b37"></a>
 ### 11.3 Tropikal Cebir (*Max-Plus / Min-Plus*) Kaideleri
 Bir sonucun toplamayla değil **en baskın/en ağır/en zayıf tek şartla** belirlendiği veya ardışık eşiklerin senkronize edildiği doğrusal olmayan yapılarda Tropikal Yarı-Halka kullanılır:
 $$a \oplus_T b := \max(a, b) \;\; (\text{veya } \min(a,b)), \qquad a \otimes_T b := a + b$$
 Bu dönüşümle karmaşık sıralama–öncelik–engel zincirleri **doğrusal cebir formuna** indirgenerek sadeleştirilir.
 
+<a id="b38"></a>
 ### 11.4 Soyut Cebir, İşlem Özellikleri ve Bölüm Yapıları ($G/N$)
 * **İşlem Özellikleri:** Birleşmelerin değişmeli olup olmadığı ($a \circ b \stackrel{?}{=} b \circ a$), tersinir olup olmadığı ($a^{-1}$ var mı?) ve etkisiz eleman ($e$) açıkça kontrol edilir.
 * **Bölüm Yapısı (*Quotient Structure* — $S / \sim$):** Alt katmanda aynı yapısal işlevi gören denklik sınıfları ($\sim$) tek bir **bölüm elemanına** indirgenir. Üst denklem bu bölüm yapısı üzerinde kurulur; her bölüm elemanının temsil ettiği denklik sınıfı saklı kaldığından işlem **tamamen kayıpsızdır**.
 ---
 
+<a id="b39"></a>
 ## 12. Gayrı Lineer Dinamikler ve Etkileşim Sistemleri Kaideleri
 
+<a id="b40"></a>
 ### 12.1 Birleşik (Coupled) Denklem Sistemleri
 İki veya daha fazla durum değişkeni ($s_1, s_2, \dots, s_k$) birbirinin değişim oranına girdi oluyorsa, bunlar ayrı ayrı satırlara bölünmez; **tek birleşik sistem** olarak yazılır:
 $$\begin{cases} s_1^\Delta = F_1(s_1, \dots, s_k;\, u_1, \theta) \\ \vdots \\ s_k^\Delta = F_k(s_1, \dots, s_k;\, u_k, \theta) \end{cases}$$
 
+<a id="b41"></a>
 ### 12.2 Doğrusal Olmayan Ölçeklenme ve Asimetri
 $f(a + b) \neq f(a) + f(b)$ veya $f(-a) \neq -f(a)$ koşulu görüldüğünde sistem açıkça **gayrı lineer** olarak etiketlenir:
 * **Süperlineer Katlanma:** $f(\alpha) \gg c\cdot \alpha$.
 * **İşaret Asimetrisi:** Pozitif ve negatif bölgelerde farklı çarpan/kural uygulanması ($f^+ \neq -f^-$).
 
+<a id="b42"></a>
 ### 12.3 Geri Besleme Döngüleri (`↻⁺`, `↻⁻`, `↻⁰`)
 Bir sürecin çıktısı tekrar kendi girdisine bağlanıyorsa kapalı çevrim türü belirtilir:
 * **Yükselten Pozitif Geri Besleme (`↻⁺`):** Durumdaki pozitif artışın aynı yönde daha güçlü artışı tetiklemesi.
 * **Yıkıcı Pozitif Geri Besleme (`↻⁻`):** Sapmanın kendi kendini büyüterek sistemi hızla uzaklaştırması.
 * **Dengeleyici Negatif Geri Besleme (`↻⁰`):** Sapma algılandığında sistemi denge noktasına geri çeken düzeltici mekanizma.
 
+<a id="b43"></a>
 ### 12.4 Eşik, Faz Geçişi, Histerezis ve Çatallanma (`⋔`)
 * **Kritik Eşik ve Faz Geçişi ($s > s_{\text{kr}}$):** Bir durum değişkeni kritik eşiği aştığında sistemin tepki kuralı niteliksel olarak değişir ($F_{\text{öncesi}} \to F_{\text{sonrası}}$).
 * **Geri Dönüşsüzlük / Histerezis:** Belirli bir zaman veya eşik duvarı ($t \ge t_{\text{kapı}}$) geçildikten sonra ters operatörün ($\mathcal{R}^{-1}$) tanımlı olmaktan çıkması.
 * **Çatallanma (*Bifurcation* — `⋔`):** Bir dış kontrol/imtihan parametresi $\beta$ kritik değer $\beta_c$'yi aştığında tek görünen bir kümenin veya yörüngenin iki ya da daha fazla ayrık dala bölünmesi: $X \xrightarrow{\;\beta > \beta_c\;} X_1 \bowtie X_2$.
 * **Kararlılık ve Çekiciler (*Attractors*):** Küçük bozucu etkilere rağmen korunan denge **kararlı**, küçük sarsıntıda dağılan denge **kararsız**, uzun vadede tüm yörüngelerin toplandığı nihai bölgeler **çekici** olarak işaretlenir.
 
+<a id="b44"></a>
 ### 12.5 Çoklu Aktör / Stratejik Etkileşim (Oyun ve Ortalama Alan)
 Bireysel karar değişkeni $u_i$ ile topluluğun ortalama durumu $\bar{s}$ arasında çift yönlü etkileşim bulunduğunda (birey topluluğa bakarak karar verir, bireylerin toplamı topluluğu değiştirir), yapı **çift yönlü aktör–topluluk sistemi** olarak kodlanır.
 ---
 
+<a id="b45"></a>
 ## 13. Topolojik, Dereceli, Hiyerarşik, Kategorik ve Varyasyonel Kaideler
 
+<a id="b46"></a>
 ### 13.1 Sabit Noktasız Kapsam Cebiri (*Locale / Heyting Cebiri*)
 Keskin tekil noktalarla değil, **genişlik, kapsama ve kesişim bölgeleriyle** tanımlanan kavram veya hükümlerde noktasal küme yerine bölge kafesi kullanılır:
 * Kapsama ($U \le V$), kesişim ($U \wedge V$), birleşim ($U \vee V$) ve göreli tümleme ($U \Rightarrow V$).
 
+<a id="b47"></a>
 ### 13.2 Kafes-Değerli Dereceli Üyelik (*Lattice-Valued Fuzzy Logic*)
 İkili (`0/1`) sınıflamanın yetersiz kaldığı ama metinde sayısal yüzde de verilmediği dereceli hâllerde, keyfî $[0,1]$ sayısı atamak yerine **sıralı soyut kafes** $(L, \preceq)$ üzerinde üyelik tanımlanır:
 $$\mu_A(x) \in L, \qquad \bot_L \prec l_1 \prec l_2 \prec \dots \prec \top_L$$
 
+<a id="b48"></a>
 ### 13.3 Ultrametrik Hiyerarşi (*p-Adik Yakınlık*) ve Öz-Benzerlik (*Self-Similarity*)
 * **Ultrametrik Yakınlık:** İki kavramın veya iki hükmün yapısal yakınlığı doğrusal metin mesafesiyle değil, denklem ağacındaki **en derin ortak üst-düğüm** ile ölçülür: $d(x, z) \le \max\big(d(x, y),\, d(y, z)\big)$.
 * **Ölçek Değişmezliği / Öz-Benzerlik ($L_k \simeq L_{k+m}$):** Aynı biçimsel denklem yapısı farklı ölçeklerde (küçük birim ↔ büyük birim) yapısal olarak kendini tekrarlıyorsa, bu tekrar ayrı kurallar gibi çoğaltılmaz; **ölçek-değişmez tek denklem** olarak işaretlenir.
 
+<a id="b49"></a>
 ### 13.4 Kategori Teorisi ve Değişmeli Diyagramlar
 İki farklı alan ($\mathcal{C}$ ve $\mathcal{D}$) arasında yalnızca tekil nesne benzetmesi değil **ilişki ağı aktarımı** yapıldığında, yapı **fonktör** $F: \mathcal{C} \to \mathcal{D}$ ile kodlanır:
 $$f: A \to B \text{ in } \mathcal{C} \;\Longrightarrow\; F(f): F(A) \to F(B) \text{ in } \mathcal{D}, \qquad F(g \circ f) = F(g) \circ F(f)$$
 İki farklı çıkarım yolunun aynı sonuca ulaşması **değişmeli diyagram** (*commutative diagram*) ile tescil edilir.
 
+<a id="b50"></a>
 ### 13.5 Kısıt Uzayı ve Varyasyonel Denge ($\Omega,\ \delta S = 0$)
 * **Kısıt Uzayı ($\Omega$):** Her deontik yükümlülük veya eylem kuralı, geçerli imkân/kısıt kümesi $\Omega$ içinde tanımlanır: $\varphi \in \Omega$.
 * **Kısıt Gevşetme (*Constraint Relaxation*):** Dış parametre $\theta$ sınır koşulunu zorladığında $\Omega \to \Omega'$ genişlemesi (ruhsat/istisna) otomatik işlenir.
 * **Varyasyonel Denge ($\delta S = 0$):** İki karşıt aşırılık arasında tanımlanan ideal yörünge, kısıtlar altında denge/ekstremum koşulu olarak formülleştirilir.
 ---
 
+<a id="b51"></a>
 ## 14. Katman II Genişletilmiş Operatör Özeti ve Yükseltme Kuralları
 
+<a id="b52"></a>
 ### 14.1 Katman II Sembol Özeti (Katman I Alfabesine Ek)
 
 | Sembol | Adı | Genel Kullanım Koşulu |
@@ -460,6 +575,7 @@ $$f: A \to B \text{ in } \mathcal{C} \;\Longrightarrow\; F(f): F(A) \to F(B) \te
 | `↻⁺ / ↻⁻ / ↻⁰`, `s > s_kr`, `⋔` | **Gayrı Lineer Yapılar** | Geri besleme türleri, eşik/faz geçişi ve parametre çatallanması |
 | `μ_A(x) ∈ L`, `d_p`, `δS = 0` | **Kafes, Ultrametrik, Denge** | Dereceli üyelik, hiyerarşik yakınlık ve kısıtlı denge yörüngesi |
 
+<a id="b53"></a>
 ### 14.2 $L_0 \to L_4$ Yükseltme
 
 Katman II araçları, Bölüm 6.3'teki 5 katmanlı mimariye ($L_0 \to L_4$) şu kurallarla eklemlenir:
@@ -472,12 +588,15 @@ Katman II araçları, Bölüm 6.3'teki 5 katmanlı mimariye ($L_0 \to L_4$) şu 
 
 ---
 
+<a id="b54"></a>
 # KATMAN III — İŞLEM, ÇIKARIM VE İNDİRGEME CEBİRİ
 
+<a id="b55"></a>
 ## 15. İşlem, Çıkarım ve Çözümleme Kaideleri
 
 Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme kuralıdır**; adlandırma veya etiket yoktur. Tek yönlü yazım oku `⟼` her adımda tersinir bir iz (`⊳ iz`) bırakır.
 
+<a id="b56"></a>
 ### 15.1 Beş Çekirdek Kural (Düzeltilmiş)
 
 **Ç1. Nakil Kapsamı (`Aktar[s](φ)`).** Bir söyleyenin aktarılan sözünü dış doğruluk katmanından yalıtan kapsam operatörüdür:
@@ -507,6 +626,7 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 * **Evleviyet (*Mefhûm-ı Muvâfakat*):** `(a ≺ b) ∧ F(a) ⊢ F(b)` (daha hafifi yasaksa ağırı evleviyetle yasaktır) ve `(a ≺ b) ∧ P_zayıf(b) ⊢ P_zayıf(a)`.
 * **Vâcibin Mukaddimesi:** `O(φ) ∧ □(φ → ψ) ⊢ O(ψ)` (zorunlu bir fiilin tek zorunlu ön şartı da zorunludur).
 
+<a id="b57"></a>
 ### 15.2 Düzeltilmiş Yeniden Yazım Cebiri (1–8)
 
 | # | Kural | Biçim | Kesin Şart ve Etki |
@@ -520,6 +640,7 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 | **7** | **Bağlama Bağlı Yazım** | `L ⟼_θ R` | Kural yalnızca geçerli bağlam kümesi `θ ∈ Θ(kural)` içinde yürür. |
 | **8** | **Bileşke Kuralı** | `(⟼₁ ; ⟼₂)` | İki kesin azalan ve tersinir adımın bileşkesi de kesin azalan ve tersinirdir. |
 
+<a id="b58"></a>
 ### 15.3 Sekiz Adımlı Zâhirî Çelişki Çözümleme Protokolü (9–16)
 
 İki denklem ($E_1, E_2$) normal biçimde çatışır görünürse (`E₁ ∧ E₂ ⊢_NB ⊥`), çözüm **değişmez şu sırayla** yürür:
@@ -535,6 +656,7 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 | **15** | **Adım 6 — Nesh** | `H₁ ▷ H₂` ($H_1$ önce, $H_2$ sonra) ve açık kaldırma delili var mı? | Evetse `H₁ ⤏[nesh] H₂` kaydı düşülür. |
 | **16** | **Adım 7 — Tevakkuf** | Hiçbir adım çözmedi mi? | `Çat*(E₁, E₂)` işaretlenir; iki denklem de **silinmeden** muhafaza edilir. |
 
+<a id="b59"></a>
 ### 15.4 Kesin Katlama Grameri (17–22)
 
 | # | Kural | Biçim ve Şart |
@@ -546,6 +668,7 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 | **21** | **Yorum Yasağı** | `Atom(üst) ⊆ ⋃ Atom(çocuk)`; yeni sembol yalnızca `:=` tanım katlamasıyla ve tam açılımıyla girebilir. |
 | **22** | **Kanonik Katlama Denetimi** | Aynı atom kümesi için iki farklı geçerli katlama ağacı kurulursa her ikisi de saklanır ve aralarındaki dönüşüm (`≡_NB` veya farklı `proj_U`) açıkça yazılır. |
 
+<a id="b60"></a>
 ### 15.5 Tip-Güvenli Çapraz Birleştirme ve Hiperkenar İndirgemesi (23–26)
 
 | # | Kural | Biçim | Etki |

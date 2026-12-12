@@ -4,8 +4,55 @@
 
 **Bu nüshanın hâli.** Evvelki üç nüshadan birincisi anlaşılmazdı, ikincisi bilgiyi kırpmıştı, üçüncüsü bilgiyi tam taşıyor ama üslûbu kuru ve kırıktı (CLAUDE.md § 3-I 327, 328, 329). Bu nüshada kaynağın her tarifi, her formülü, her misali, her dipnotu ve her itirazı yine vardır; fakat anlatış öğretici bir muallimin ağzından, Osmanlı Türkçesiyle, her bahis bir girizgâhla açılarak yapılmıştır. Okuyanın hiçbir ismi ve hiçbir terimi bilmediği farz edilmiştir. Roberts'ın kendi sözü ile benim çıkarımım karışmasın diye çıkarımlar en sonda ayrı bir bölümde toplandı. Aynı sebepten, her bahsin başındaki **Girizgâh** paragrafları ve içlerindeki gündelik misaller (çarşıda pazarlık, doktor ve hasta, sigara, ev almak, "Ali gelmedi" gibi) **benimdir**, Roberts'ın değildir; Roberts'ın kendi misalleri numaralarıyla ve adlarıyla gelir: (D0), (5), (13), (32), (43), (52), (57), (63) gibi. İngilizce terimler ilk geçtikleri yerde parantezle bir kerre yazıldı.
 
+## İçindekiler
+
+- [0. Evvelâ şu: bir sözün "yerinde" olması ne demektir?](#b1)
+- [1. Mukaddime: "bilgi yapısı" denince ne anlaşılır, Roberts ne anlıyor? (s. 1–3)](#b2)
+- [2. Birinci bölüm: konuşma bir oyundur, oyunun skor tahtasında sualler yazılıdır (s. 3–26)](#b3)
+  - [2.1 Konuşmak bir oyun oynamaktır](#b4)
+  - [2.2 Hamlenin iki yüzü: önkabul edilen ve ortaya konan](#b5)
+  - [2.3 Usul: sualler arasında iktiza, üst sual ve alt sual](#b6)
+  - [2.4 Görünürdeki karşı misaller](#b7)
+  - [2.5 Örtük sual ve uyum](#b8)
+  - [2.6 Bölüm 1.1: Sualin anlam bilgisi — sual nedir, cevap nedir?](#b9)
+  - [2.7 Bölüm 1.2: Bilgi yapısının biçimsel tarifi — bir konuşmanın künyesi](#b10)
+  - [2.8 Misal (D0): "Kim ne yedi?" — yığının nefes alıp vermesi](#b11)
+  - [2.9 Usulün tarifi: Strat(q)](#b12)
+  - [2.10 İtiraz: sualler birbirini gerektirmek zorunda mıdır? (13)–(14)](#b13)
+  - [2.11 Yığın kesintisiz olmak zorunda değildir; sualin yığından çıkması](#b14)
+  - [2.12 Alâkanın tarifi (15) ve sonuçları](#b15)
+  - [2.13 Bölüm 1.3: Suallerin pragmatiği — bir sual sorulunca ortak zeminde ne değişir?](#b16)
+  - [2.14 Önkabulün sualde yürümesi meselesi ve Heim'in cevabı](#b17)
+  - [2.15 von Stechow ile karşılaştırma (19), (20)](#b18)
+  - [2.16 Sual ile emir arasında: Roberts bir tercih yapıyor](#b19)
+- [3. İkinci bölüm: vurgu hangi suale cevap verildiğini haber verir (s. 26–59)](#b20)
+  - [3.1 Bölüm 2.1: İngilizce tonlama odağının önkabulleri](#b21)
+  - [3.2 İngilizce odağın fonolojisi: (22) ve (23)](#b22)
+  - [3.3 Odak şıkları (24), uygunluk (25) ve ilk misal](#b23)
+  - [3.4 Odak önkabulü (26), (28), (29) ve "Kim kimi davet etti?" misali](#b24)
+  - [3.5 Kadmon ve Roberts'ın misali (30): "Şarkıların çoğunu sevmiyor"](#b25)
+  - [3.6 Özet: odağın işlevi](#b26)
+- [4. Bölüm 2.2: Vurgunun peşi sıra sürüklediği olgular — "yalnız" kelimesi ve zıtlık](#b27)
+  - [4.1 Odağa bağlanma bir sohbet imasıdır (2.2.1)](#b28)
+  - [4.2 Misal (32): "Mary yemeğe yalnız LYN'i davet etti"](#b29)
+  - [4.3 (32) başka hangi suallere alâkalı olabilir? İki tür özellik](#b30)
+  - [4.4 Rooth, von Stechow ve Krifka'nın yanlış tahmin ettiği durumlar: Kadmon'un misali (36)–(39)](#b31)
+  - [4.5 Sualde odağa bağlanma (40)–(42)](#b32)
+  - [4.6 Alan seçimi bir sohbet imasıdır; ima iptali itirazına cevap](#b33)
+  - [4.7 Yöntem bakımından kazanç](#b34)
+- [5. Bölüm 2.2.2: Zıtlık ve şıklar](#b35)
+  - [5.1 Zıt konulu sözlerde odak önkabulleri: A ve B konturu (43)–(51)](#b36)
+  - [5.2 Bir söz içinde zıt odak (2.2.2.2)](#b37)
+  - [5.3 Dar zıtlık sorun çıkarır: "Amerikalı çiftçi" (57)–(62)](#b38)
+  - [5.4 Evet/hayır sualı ile şıklı sual (63)–(65)](#b39)
+- [6. Üçüncü bölüm: aynı yapı başka hangi meselelere uzanır? (s. 59–63)](#b40)
+- [7. Kaynakça (s. 64–69)](#b41)
+- [8. Bozuk çıkan simgeler](#b42)
+- [9. Bize bağ (ÇIKARIM; Roberts'ın sözü değildir, padişahın sözü de değildir, hüküm değildir, hiçbiri verimizde sınanmamıştır)](#b43)
+
 ---
 
+<a id="b1"></a>
 ## 0. Evvelâ şu: bir sözün "yerinde" olması ne demektir?
 
 İki arkadaş bir kapının önünde Ali'yi bekliyor. Biri sükûtu bozup "Ali gelmedi" diyor. Söz yerindedir; kimse yadırgamaz. Fakat aynı iki arkadaş, Ali'yi hiç anmadan, yarınki havadan konuşuyor olsalar ve biri birdenbire "Ali gelmedi" dese, öteki şaşırır: bu söz nereden çıktı? Hattâ kapıda Ali'yi beklerken biri "Hava iyi" dese, o da yersiz kaçar. Kelimeler doğru, mana sahih, hüküm de belki gerçeğe uygun; lâkin söz yerinde değil. Demek ki bir sözün yerinde olması, doğru olmasından ayrı bir şarta bağlıdır.
@@ -20,6 +67,7 @@ Bağlam, biçimsel anlam bilgisinin âdeti üzere bir **demet** (tuple) olarak, 
 
 ---
 
+<a id="b2"></a>
 ## 1. Mukaddime: "bilgi yapısı" denince ne anlaşılır, Roberts ne anlıyor? (s. 1–3)
 
 **Girizgâh.** Bir kelimenin iki ayrı mana taşıması, bir ilmin ikiye bölünmesine sebep olur. "Bilgi yapısı" tabiri de öyledir. Roberts'tan evvel bu tabirle cümlenin içini, Roberts'la beraber ise konuşmanın dışını, yani konuşanların yürüttüğü araştırmayı kastettiler. Aradaki farkı görmedikçe nottan hiçbir şey çıkmaz; o yüzden evvelâ iki mananın ne olduğuna bakalım.
@@ -38,8 +86,10 @@ Bağlam, biçimsel anlam bilgisinin âdeti üzere bir **demet** (tuple) olarak, 
 
 ---
 
+<a id="b3"></a>
 ## 2. Birinci bölüm: konuşma bir oyundur, oyunun skor tahtasında sualler yazılıdır (s. 3–26)
 
+<a id="b4"></a>
 ### 2.1 Konuşmak bir oyun oynamaktır
 
 **Girizgâh.** İki kişi çarşıda pazarlık ederken, bir doktor hastasını muayene ederken, iki talebe imtihan için ders çalışırken ne yapıyorlar? Her birinde birtakım *maksat* var ve her birinde söylenen söz o maksada hizmet ediyor ya da etmiyor. Bunu bir oyuna benzetmek, sözün neden bazen yerinde bazen yersiz kaldığını hesaba katmanın en kısa yoludur; çünkü oyunda bir hamle, oyunun hâline ve gayesine göre iyi ya da kötü olur, doğru ya da yanlış olmaktan ayrı olarak. Roberts bu benzetmeyi ciddiye alıp parça parça açıyor.
@@ -56,6 +106,7 @@ Bir oyunun başlıca unsurları **gayeleri**, oyuncuların uyduğu **kaideleri**
 
 **Hamleler.** Hamleler iki cinstir (emir kipleri bir yana bırakılır). Hamleler, oyunun gayeleriyle münasebetlerine göre sınıflanan ve kaidelerin tarif ettiği kabul edilebilir davranış çeşitlerine giren dilî davranışlardır. Carlson'un (1982) **hazırlık hamleleri** (setup moves) dediği şey **sualdir**; **netice hamleleri** (payoff moves) dediği şey ise **iddiadır**, yani suallerin cevaplarıdır. Roberts hamlelerin bu yorumunda **söz edimi** (speech act) olmadığını özellikle belirtir: hamle, söz edimlerinde kullanılan **anlamsal nesnedir**; söz edimi ise hamleyi ortaya koyma fiilidir. Usullere biraz sonra döneceğiz.
 
+<a id="b5"></a>
 ### 2.2 Hamlenin iki yüzü: önkabul edilen ve ortaya konan
 
 **Girizgâh.** "Ahmet hâlâ sigara içiyor mu?" diye sorana *Ahmet'in bir zamanlar sigara içtiği* bir şey olarak zaten verilmiştir; asıl sorulan, şimdiki hâldir. Her hamlenin böyle iki yüzü var: söylenirken bilinmiş farz edilen kısım ve bilinmesi arzu edilen kısım. Roberts bu iki yüze ad koyuyor ve sualin ne olduğunu bu çerçevede tarif ediyor.
@@ -76,6 +127,7 @@ Sual, konuşanlarca **kabul edilirse**, onları ortak bir gayeye, yani cevabı b
 
 **Mevzu dışı söz.** Üzerinde konuşulan sualle ilgisi olmayan iddiaya mevzudan sapma (non sequitur) denir. Soyut olarak bilgi verici olsa bile böyle bir iddia **kötü stratejidir** ve konuşmanın o anki gayelerine bağlı olmamayı, yani **iş birliği eksikliğini** gösterir. Aynı zamanda getiriyi de azamîleştirmez: iyi usulcüler iddialarını, tetikleyecekleri **ilgili çıkarımların sayısını artıracak** şekilde kurarlar; bu çıkarımların ise söylemin plan yapısının doğurduğu **söylem bölütlenmesiyle** kolaylaştığını varsaymak makuldür (Grosz ve Sidner 1986; Sperber ve Wilson 1986, gerçi bunlar "söylem bölütlenmesi" tabirini kullanmaz).
 
+<a id="b6"></a>
 ### 2.3 Usul: sualler arasında iktiza, üst sual ve alt sual
 
 **Girizgâh.** Bir doktor "Hastanın neyi var?" sualine doğrudan cevap veremez; evvelâ ateşine, sonra tahlillerine, sonra geçmiş hastalıklarına bakar. Büyük bir suale küçük suallerle yaklaşmak, her aklı başında araştırmacının âdetidir. Roberts bu âdeti şöyle tarife sokuyor: hangi sual hangi sualin altında yer alır, ve alt suallere cevap vermek üst suale cevap vermeye nasıl yarar?
@@ -88,6 +140,7 @@ Bu bağlantıyı hassas hâle getirmek için sualler arasında bir **iktiza** (e
 
 Fakat dediğimiz gibi, bir sual kabul edilip onu cevaplamaya karar verdikten sonra, ya cevaplanıncaya ya da şimdilik cevaplanamaz olduğu anlaşılıncaya kadar peşini bırakmayız. Konuşanların bu peşteki usulü, **alt sualleri** de peşlemeye karar vermeyi kapsayabilir; yani birbirine bağlı bir sual serisi, aralarındaki en genel, mantıkça en kuvvetli sualı cevaplama usulünü gerçekleştirebilir. Demek ki bir tahkik usulü, **iktizayla kısmen sıralanmış bir sual kümesinin hiyerarşik yapısına** sahiptir. Gerçek işler bundan karmaşıktır: gerçek bir usuldeki sualler arasında mantıkî bağ, yalnız belli **bağlamsal iktizalar** sayesinde kurulmuş olabilir. Fakat Roberts sonra gelen kısımda usullerin bu **idealleştirilmiş mantıkî yapıya** sahip olduğunu, ama bağlama göre nispetlendirilmiş şekilde, varsayar.
 
+<a id="b7"></a>
 ### 2.4 Görünürdeki karşı misaller
 
 **Girizgâh.** Her kaide, gözle görülen istisnalarıyla sınanır. Roberts'ın "kabul edilen sual cevaplanıncaya kadar yığında kalır" hükmüne karşı, insanın günlük konuşmasından akla ilk gelen iki itiraz var: peş peşe sual sorup cevap beklemeyenler ve konuşmanın ortasında birdenbire konuyu değiştirenler. Roberts ikisini de ele alıp kaideyi zayıflatmadan cevaplıyor.
@@ -98,6 +151,7 @@ Birinci misal: Bir konuşan, bir üst sualin ilgili alt sualinin birkaçını pe
 
 İkinci misal: Biri bir anda **ilham** yaşar; az önce konuşulan bir bilginin şu an uyuyan başka bir suale nasıl dokunduğunu fark eder ve onu araya sokar. Bu konuşmayı raydan çıkarabilir. Sonra ya önceki usule dönmeye çalışırız ya da onu bırakıp devam ederiz. Ancak bunlar kaidelerin **ihlalleridir** ve kaidelerin genel kuvvetini ancak teyit eder. (Ayrıca bkz. 2.2.1'de düzeltme bağlamlarında üzerinde konuşulan suale dair kısa tartışma; oradaki sualler söylemin kendisi hakkında bir tür **üst sual** (metaquestion) olurlar.)
 
+<a id="b8"></a>
 ### 2.5 Örtük sual ve uyum
 
 **Girizgâh.** Pek çok konuşmada kimse "şu suali tartışalım" demez; yine de dinleyen, konuşmanın hangi suale cevap olduğunu anlar. Nasıl? Roberts bu "açıkça sorulmayan sual" meselesine iki cevap veriyor: planı okuyarak çıkarım yapmak ve sessizce kabul etmek (uyum).
@@ -110,6 +164,7 @@ Bu yüzden söylem oyunundaki hamle kavramı **esas itibariyle anlamsaldır**. S
 
 Bu bölümün geri kalanında Roberts önce, söylemi suale dayandıran bir görüşe zemin olmak üzere, 1.1'de sualin anlam bilgisini çizer; sonra 1.2'de önerdiği bilgi yapısı kavramının biçimsel tarifini verir; son olarak 1.3'te sualler ve cevapların pragmatiğine, bilgi yapısındaki rollerinin bir neticesi olarak döner.
 
+<a id="b9"></a>
 ### 2.6 Bölüm 1.1: Sualin anlam bilgisi — sual nedir, cevap nedir?
 
 **Girizgâh.** "Mary kimi davet etti?" sualine hangi sözler cevap olur? "Alice'i." "Alice'i ve Grace'i." "Kimseyi." Peki "Grace'i etmedi" cevap mıdır? Yarım cevap mıdır? Bir suale verilebilecek cevapların hepsini, tam ve eksik olanlarını, ayrı ayrı ve eksiksiz tarif edebilmek için sualin kendisinin ne olduğunu evvelâ tarif etmek lâzımdır. Roberts bunu yapıyor: sual, bir önermeler kümesidir; cevap, o kümenin elemanları hakkında verilen hükümdür.
@@ -170,6 +225,7 @@ Burada sunulan sual anlam bilgisi **durağandır**. Bu, bir sonraki bölümde su
 
 ---
 
+<a id="b10"></a>
 ### 2.7 Bölüm 1.2: Bilgi yapısının biçimsel tarifi — bir konuşmanın künyesi
 
 **Girizgâh.** Bir futbol maçının skor tahtasına baktığımızda neleri görürüz? Hangi takım kaç attı, dakika kaç, kimler sahada. Maçı oynayanlar bu bilgileri kafalarında zaten taşırlar, tahta onları ortaya koyar. Konuşmanın da böyle bir tahtası olsa, üzerinde ne yazar? Roberts bunu tek bir **demet** olarak yazıyor: hangi hamleler yapıldı, hangisi sual hangisi iddia, hangisi kabul edildi, o anda ortak zemin ne, ve en mühimi: o anda üzerinde konuşulan sualler hangileri.
@@ -205,6 +261,7 @@ CG'nin değeri üzerine konan şart, onu önceki her hamlenin ortak zemininin ü
 
 (10g)'in (iii) fıkrasının sebebini hemen aşağıda tartışacağız. Fakat evvelâ bu mesele salt soyut kalmasın diye, QUD yığınının nasıl işlediğini çok yalın ve fazlasıyla açık bir söylem üzerinde gösterelim.
 
+<a id="b11"></a>
 ### 2.8 Misal (D0): "Kim ne yedi?" — yığının nefes alıp vermesi
 
 **Girizgâh.** Kâğıt üstünde yığın kuru bir kavram. Onu canlı görmek için en küçük sahne yetişir: iki şahıs, iki yiyecek. Biri "Kim ne yedi?" diye sorsun. Bu sual dört küçük sualden oluşur ve onlar sırayla cevaplandıkça yığın dolup boşalır. Aşağıdaki sahneyi dikkatle izleyin; Roberts'ın bütün tarifi bu tek misalde görülür.
@@ -244,6 +301,7 @@ QUD(1) = ∅ · QUD(a) = ⟨1⟩ · QUD(ai) = ⟨1, a⟩ · QUD(Ans(ai)) = ⟨1,
 
 (10g-iii)'ü sağlamak için, yukarıda listelenen sıralı kümelerin her birinde her unsurun tam cevabı, **solundaki** her unsurun kısmî cevabını gerektirmelidir. Meselâ ⟨1, b, bii⟩ verildiğinde bii'yi cevaplamak b'ye ve 1'e kısmî cevap olmalı, b'yi cevaplamak 1'e kısmî cevap olmalıdır. Bunu (11)'deki olgular tam olarak söylemektedir.
 
+<a id="b12"></a>
 ### 2.9 Usulün tarifi: Strat(q)
 
 **Girizgâh.** Bir general harp planını nasıl anlatır? "Şu şehri almak için şu iki tepeyi alacağım; o tepeleri almak için şunları yapacağım." Plan, bir hedefle onu gerçekleştirmek için alt hedeflerden oluşur. Roberts usulü de böyle tarif ediyor: her sual için, onu cevaplamak üzere yürütülen alt tahkiklerin kümesi.
@@ -259,6 +317,7 @@ Bir q sualı için Strat'ın verdiği ⟨q, S⟩ ikilisini "q'yu, S'deki alt tah
 
 Son satır bize şunu söyler: D0, 1'i iki alt tahkik yürüterek cevaplama usulünü içerir: a'yı ai ve aii'yi cevaplayarak, b'yi bi ve bii'yi cevaplayarak. (10g-iii)'ün istediği cevap ilişkisi ve (12)'de Strat'ın QUD ile tarifi sayesinde şunu garanti ederiz: bir q sualı, ancak q'nun tam cevabı q′'nün kısmî cevabını bağlamca gerektiriyorsa, q′'yu cevaplama usulünün parçasıdır. Daha karmaşık usullerin ⟨q, S⟩'in ikinci unsurunun sıralanmasını gerektirmesi mümkündür, ama Roberts bunu araştırmaz. Bir usulün iyi biçimli olup olmadığına, temelde, **akılcı mülahazalar** ve ortak zeminde mevcut bilgiler (dolayısıyla hangi bağlamsal çıkarımların yapılabileceği) karar verir.
 
+<a id="b13"></a>
 ### 2.10 İtiraz: sualler birbirini gerektirmek zorunda mıdır? (13)–(14)
 
 **Girizgâh.** "Üst sual alt suali gerektirir" demek kolay; fakat günlük konuşmada öyle olmayan misaller bulunur. Meselâ yemek sofrasında "John ne tür deniz ürünü yer?" sualının ardından biri "John istiridyeye alerjik değil mi?" diye sorar. İkinci sual birinciyi gerektirir mi? Roberts, kendi şartını (10g-iii) bu yüzden kasten gevşek bırakıyor ve itirazı bir "köprü sualiyle" gideriyor.
@@ -273,6 +332,7 @@ Fakat bu görünür güçlük şu müşahede ile çözülür: (13b)'nin cevabı,
 **(14)** What reasons would John have for not eating clams? (John'un istiridye yememesi için hangi sebepleri olabilir?)
 (14) de "kişi yememek için sebebi yoksa yer" varsayımı altında John'un istiridye yiyip yemeyeceğini araştırmanın bir yoludur; dolayısıyla (14)'ün cevabı (13a)'nın kısmî cevabını bağlamca gerektirir. Roberts (13b)'nin örtük olarak (14) gibi bir **köprü sualı** (bridging question) varsaydığını, böylece ortaya çıkan söylemin (10g-iii) bakımından iyi biçimli olduğunu söyler.
 
+<a id="b14"></a>
 ### 2.11 Yığın kesintisiz olmak zorunda değildir; sualin yığından çıkması
 
 **Girizgâh.** Yığına konulan her sual, cevap bulunca mı çıkar, yoksa başka yolu da var mıdır? Bu nokta, günlük konuşmada "bunu geçelim, şuna bakalım" dediğimiz anlarla ilgili olduğu için ehemmiyetlidir.
@@ -281,6 +341,7 @@ QUD fonksiyonu, tarif edildiği hâliyle, **kesintisiz bir sual dizisi** sırala
 
 QUD'un tarifinde bir sualin, **cevaplandığında veya pratikte cevaplanamaz bulunduğunda** yığından atıldığını varsaymıştık. Bir sualin yığından atılmasının bir yolu daha vardır: yığında **kendisinden aşağıdaki** bir sual cevaplanırsa, cevaplanan sual doğrudan "daha yüksek" suallerin iktizasını vermese bile, atılabilir. Bu, QUD yığınını daha büyük bir usulün parçası olarak görürsek anlamlıdır. Her sualı sırayla taahhüt ediyorsak, sonraki her sualin yığındakilere, dolaylı da olsa, yardım etmesi gerekir; ama gerçek taahhüdümüz **genel usule** aittir, bu yüzden her sual için taahhüdümüz yığında altındaki önceki suallere bağlı olarak nispîdir. O zaman alttaki bir q'nun cevaplanması, Strat(q)'daki daha yüksek suallere olan taahhüdümüzü ortadan kaldırır. Misal (13): (13b)'den sonra "John kosher yiyor" denirse, konuşanlar, John'un istiridyeye alerjik olup olmadığı cevapsız sualini bırakabilirler, çünkü onlar asıl daha geniş sual (13a) ile ilgilenmektedir ve ona artık kısmî cevaba sahiptirler.
 
+<a id="b15"></a>
 ### 2.12 Alâkanın tarifi (15) ve sonuçları
 
 **Girizgâh.** Bu nottaki en mühim hükme geldik: "alâkalı söz" ne demektir? Şimdiye kadar hamleleri, yığını ve usulü kurduk. Bütün bu kuruluşun sebebi, sonunda şu kısa tarifi mümkün kılmaktır.
@@ -297,6 +358,7 @@ Daha önce söylediğimiz gibi, bir söylemdeki bütün hamlelerin soru olmayanl
 
 ---
 
+<a id="b16"></a>
 ### 2.13 Bölüm 1.3: Suallerin pragmatiği — bir sual sorulunca ortak zeminde ne değişir?
 
 **Girizgâh.** İddia edilen söz ortak zemine girer, bunu biliyoruz: "Ali geldi" denince herkes Ali'nin geldiğini kabul etmiş olur. Peki "Ali geldi mi?" diye sorulunca ne girer ortak zemine? Hiçbir şey girmezmiş gibi görünür, çünkü sual bir hüküm değildir. Roberts'ın cevabı: sual de ortak zemini değiştirir, ama başka türlü; yığına yeni bir madde ekler ve konuşanları bir taahhüde bağlar.
@@ -315,6 +377,7 @@ QUD yığınına ekleme **güçlü bir taahhüt** getirir: konuşanlar bir sual�
 
 Sualların pragmatiğine dair başka önemli yönler de vardır ki Roberts burada ayrıntılı tartışmaya yer bulamaz (Groenendijk ve Stokhof 1984 ile Ginzburg 1995a,b'ye, ve bu çerçevede uzun bir inceleme için Roberts'ın hazırlıkta olan çalışmasına bakınız).
 
+<a id="b17"></a>
 ### 2.14 Önkabulün sualde yürümesi meselesi ve Heim'in cevabı
 
 **Girizgâh.** "Ahmet bırakmış mıdır sigarayı?" gibi bir sualde, Ahmet'in bir zamanlar sigara içtiği zımnen kabul edilmiştir. Bu zımnî kabul, sualin yalnız bir parçasında değil bütününde hissedilir. Nasıl olur da "bir önermeler kümesi" olan sual, kümenin her elemanının taşıdığı bu önkabulü bütünüyle devralır? Roberts bunun hâlâ çözülmemiş olduğunu söylüyor ve dinamik görüşün çözebileceğini umuyor.
@@ -330,6 +393,7 @@ Heim'de (1982, 1983, 1992) iddialar için önkabul uygunluğu, onların **bağla
 
 Ancak bağlamları güncelleyen ve dolayısıyla C + φ'yi veren fonksiyon, ancak eklenecek φ'nin bütün önkabulleri bağlam kümesince gerektirilirse tanımlıdır. Dolayısıyla olumsuz iddiayı Heim'in teknik anlamında güncelleme imkânının kendisi, olumsuzlamanın kapsamındaki malzemenin önkabullerinin sağlanmasını gerektirir. Önkabul yayılımı olgularını, güncelleme işleminin tabiatından ve olumsuzlamanın standart anlam bilgisinden çıkararak Heim'in olumsuz iddiaların önkabul yayılımı özelliklerini izah ettiği iddia edilebilir. Sualler için de istediğimiz tam olarak bu tür bir izahtır. Roberts, von Stechow'un (1991) anlam bilgisine **zorlamasız** biçimde böyle bir izahı ekleyemeyeceğini söyler. Ama bilgi yapısı çerçevesinin dinamik hâli böyle bir izah sunma potansiyeline sahiptir, tabiî bu daha sonraki çalışmaya kalmıştır.
 
+<a id="b18"></a>
 ### 2.15 von Stechow ile karşılaştırma (19), (20)
 
 **Girizgâh.** Roberts'ın sual görüşü, kendisinden ödünç aldığı bir başka hocanın (von Stechow'un) görüşüne çok benzer ve yine de farklıdır. Fark, sualin sorulmuş olmasının anlama mı yoksa pragmatiğe mi ait sayılmasındadır. Aşağıda iki görüşün aynı neticeyi nasıl farklı yollardan verdiği görülür.
@@ -345,6 +409,7 @@ von Stechow'un sualleri, öteki önermeler gibi, ortak zemine doğrudan katkı y
 
 Önemle belirtelim: sualların önkabul yayılma özelliği, (19)'daki anlam bilgisi örneğindeki muameleden **kendiliğinden çıkmaz**, her ne kadar bunda sualin ortaya koyduğu muhteva ortak zemine doğrudan eklense de. Ortaya konan muhtevanın kendisi yalnız dolaylı olarak sualin q-şıklarından birine bağlıdır; dolayısıyla o, q-şıkların önkabullerini kendiliğinden taşımaz, çünkü von Stechow'un anlam bilgisinde sorgu işlecinin kendisinin önkabullere karşı bir **tıkaç** olmasını, onların bütün suale yayılmasını engellemesini önleyecek bir şey yoktur.
 
+<a id="b19"></a>
 ### 2.16 Sual ile emir arasında: Roberts bir tercih yapıyor
 
 **Girizgâh.** Sual bir tür emir midir? "Cevap ver!" demek ile "Cevap verir misin?" demek birbirine çok yakındır. Eğer sual emre benziyorsa, emre "Hayır" diyebildiğimiz gibi suale de "Hayır" diyebilmemiz gerekirdi. Roberts'ın tercihini belirleyen, işte bu denemedir.
@@ -353,8 +418,10 @@ Hatırlayalım ki sual, en azından bazı bakımlardan emre benzer; bu sual anla
 
 ---
 
+<a id="b20"></a>
 ## 3. İkinci bölüm: vurgu hangi suale cevap verildiğini haber verir (s. 26–59)
 
+<a id="b21"></a>
 ### 3.1 Bölüm 2.1: İngilizce tonlama odağının önkabulleri
 
 **Girizgâh.** "Ali'yi AHMET gördü" dese biri, bu cümlenin hangi suale cevap olduğu hemen anlaşılır: "Ali'yi kim gördü?" Vurgu Ahmet'in üzerine düşünce, dinleyen farkına bile varmadan şu hükmü kabul eder: "bu söz, failin kim olduğunu soran bir suale cevaptır." Demek ki vurgu, sözün içine saklanmış bir işarettir: ağızdan çıkan sesin yükselişi, aslında konuşmanın hangi sual üzerinde döndüğünü ilân eder. Roberts'ın ikinci bölümdeki bütün mesaisi, bu saklı ilânın tam mahiyetini ve neticelerini çıkarmaktır.
@@ -367,6 +434,7 @@ Arzu edilen fazlalığı gerçekleştirmek için kullandığımız araçlardan b
 
 **Kapsam sınırı.** Roberts burada **yalnız İngilizce tonlama odağının** rolünü ele aldığını, bütün dillerde geçerli bir dilbilimsel olgu olan "Odak" hakkında iddiada bulunmadığını açıkça belirtir. Rooth (1996) ile birlikte, bunun yerine belli dillerdeki belli geleneksel unsurların ayrıntılı çözümlemelerine ihtiyaç olduğunu savunur. Bununla beraber bilgi yapısının insan söyleminin evrenseli olduğunu varsayar. Araştırmacıların bilgi yapısının evrensellerine (konu, odak, tema/reme vb.) dair ısrarlı sezgilerini ve odağın sual–cevap paradigmasıyla ısrarlı bağlantısını açıklamak gerekir. Söylem bu önerdiği işlevsel yapıya sahipse, bu sezgilerin epey bir kısmını izah etmiş oluruz ve dilden dile değişen söz dizimsel kurguların ve başka geleneksel etkenlerin bu işlevleri biraz farklı yollarla yerine getirmesi ihtimalini açık bırakırız.
 
+<a id="b22"></a>
 ### 3.2 İngilizce odağın fonolojisi: (22) ve (23)
 
 **Girizgâh.** Vurgunun hangi sesin üzerine düştüğünü söylemek için evvelâ vurgunun ne olduğunu bilmek lâzımdır. Bu kısa bahis, İngilizce cümlelerde sesin nasıl yükselip alçaldığını yöneten kaideleri sıralar. Okuyan bunlardan yalnız şu neticeyi alsın: her tonlama öbeğinde en az bir odaklı öğe vardır ve vurgu daima bir odaklı öğenin içine düşer.
@@ -394,6 +462,7 @@ Bu bölümde odaklı öğenin seçiminin önemine odaklanılsa da, diğer etkenl
 
 **(22d)'ye özel dikkat.** Roberts, bütün vurgu tonlarının odaklı öğeler içinde olması gerektiği varsayımına (22d) dikkat çeker (Selkirk 1984: 282'deki Odağın Vurgu Tonuna Hâkimiyeti). Bu varsayımdan şu çıkar: bir söz, bir öğe x üzerinde tek bir **dar** (çoğu zaman "zıt" denen) odak taşıyorsa, sözün geri kalanı hiçbir tonlama belirginliği taşımaz, yerli konuşanın kulağında **düz** bir kontur olarak duyulur. Selkirk vurgu tonu yerleşimini "eski" ve "yeni" bilgi bakımından konuşur: sözün vurgusuz kalan öğeleri (ya da en azından başka şartlarda normalde vurgu alacak isim öbekleri ve diğer argümanlar) "eski bilgi", vurgulu öğeleri "yeni bilgi" sayılır; ama Selkirk bu terimlere vermek istediği anlamı kesinleştirmez. Roberts'ın hesabı bu terimlere daha kesin bir anlam verebilir: **eski**, "üzerinde konuşulan sual tarafından verilmiş" ile aynı anlamdadır; **yeni** ise (burada ilgili anlamıyla) "üzerinde konuşulan sual tarafından verilmemiş" demektir. (Dipnot 19: Selkirk, vurgusuz isim öbeklerinin bazen odaklı öğe içinde öbek sonunda bile bulunduğuna ve yine de burada kastedilen anlamda eski bilgi gibi göründüğüne işaret eder. Roberts bunun, odağın fonolojik temsilinin bazı yönlerini yeniden gözden geçirmemiz gerektiğini düşündürdüğünü, ama bunu bu makalede araştıramayacağını söyler.)
 
+<a id="b23"></a>
 ### 3.3 Odak şıkları (24), uygunluk (25) ve ilk misal
 
 **Girizgâh.** Bir sualin cevabı olan söz ile sualin kendisi birbirine tam oturmalı. "Mary kimi davet etti?" sualine "Mary KİMSEYİ davet etti" desek yerli yerindedir; "MARY kimseyi davet etti" desek garip gelir. İkincisi niçin garip? Çünkü ikinci cümlenin vurgusu, başka bir şıklar kümesini çağırıyor. Roberts bu "oturma" hâline *uygunluk* der ve onu şıkların eşitliği olarak tarif eder.
@@ -412,6 +481,7 @@ Bir sözün odak şıkları şöyle tarif edilir:
 (5) a. Who did Mary invite? b. Mary invited [nobody]_F.
 (5b)'nin odak şıkları kümesi (bu bağlamda ampirik olarak doğru olan odakla) (5a)'nın q-şıklar kümesiyle aynıdır. Uygunluk, cevabın karşılık gelen şıklar kümesinin **içinde** olmasını gerektirmez (bu bakımdan bir önceki bölümdeki cevap tarifine benzer), yalnız cevap ile sualin **aynı şıklar kümesini çağırmasını** ister. Ayrıca bu sual ve cevap kuramı (5a) gibi bir suale **varlık önkabulü** yüklemez. Sualin q-şık kümesindeki önermelerin hepsi bir kişinin davet edildiğini gerektirir, ama bunlar sadece sorulurlar, iddia edilmezler; yukarıda tarif edilen sual–cevap ilişkisi cevabın q-şıklarından biri olmasını gerektirmez. Hepsi yanlış olabilir, (5b)'nin gerektirdiği gibi, ve o durumda bir varlık imâsı yoktur.
 
+<a id="b24"></a>
 ### 3.4 Odak önkabulü (26), (28), (29) ve "Kim kimi davet etti?" misali
 
 **Girizgâh.** Şimdiye kadar yalnız iddiaların vurgusuna baktık. Oysa sualler de vurgu taşır ve suallerin birbirini takip etmesi de yerinde ya da yersiz olabilir. "Kim kimi davet etti?" sualinin ardından "Mary kimi davet etti?" diye sorulur ve bu yerindedir; fakat vurgu fiilin üzerine konsa o ikinci sual yersiz kalırdı. Roberts, hem iddiayı hem sualı kapsayan genel bir hüküm arıyor.
@@ -449,6 +519,7 @@ Açıktır ki *Who did Mary_F invite?* sualinin q-şık kümesi, *Who invited wh
 
 **Önemli kayıt.** Bu tonlama odağı anlayışında odak bir önkabul tetikler, ama sözün uygun olması veya uyumlu olması gereken şıklar kümesinin tabiatını **tek başına belirlemez** (Kadmon ve Roberts 1986). İşleç kapsamı belirsizlikleri yüzünden, çoğu misalde, üzerinde konuşulan sualin gerçekte ne olduğunu, dolayısıyla sözün kendi doğruluk şartlarının ne olması gerektiğini dolaylı yoldan belirlemek için, önceki söylemin yapısı hakkında oldukça **zengin bilgiye** de ihtiyacımız vardır.
 
+<a id="b25"></a>
 ### 3.5 Kadmon ve Roberts'ın misali (30): "Şarkıların çoğunu sevmiyor"
 
 **Girizgâh.** "Şarkıların ÇOĞUNU sevmiyor" cümlesini işiten biri iki şey anlayabilir: ya "sevmediği şarkılar çoktur" ya da "çoğunu sevdiği doğru değildir, belki yarısını sever". İki mananın doğruluk şartları farklıdır; ve sözün kendisi hangisini kastettiğini yalnız vurguyla bildirmez. Roberts bunun, odağın önkabulünün tek başına kâfi olmadığını gösteren örnek olduğunu söylüyor.
@@ -461,6 +532,7 @@ b. **¬(most)**: q-alt(30) = { ¬δ songs(λx . likes(he, x)) : |δ| ∈ ∆ }
 
 Bu şık kümeleri farklı sualara karşılık gelir. (30a) için sual kabaca *Sevmediği şarkıların oranı nedir?*; (30b) için ise *Onun sevdiğini inkâr ettiğim şarkıların oranı nedir?* Sözdeki odak onu iki suale de prensipte uygun kılar, dolayısıyla söz önkabulünde **müphemdir**. Gerçek söyleniş bağlamı genelde müphemliği giderir. Gidermezse, yani dinleyici yetersiz bağlamla böyle bir sözle karşılaşırsa, Kadmon ve Roberts'ın (1986) tartıştığı gibi, hatıra getirilebilecek **en basit bağlam** varsayılan kabul olur; burada bu, *most*'un geniş kapsamlı olduğu **inkârsız bağlamdır**. Öteki okumayı kurmak, bir iddiayı, onun inkârını ve bir düzeltmeyi içeren daha karmaşık bir bağlam gerektirir; bu yüzden sözü "mavi gökten" duyunca onu hatırlama ihtimalimiz daha azdır. (Dipnot 23: Kadmon ve Roberts bu misalin bütün tonlama konturunu, vurgu tonlarını, yerlerini, öbek vurgularını ve sınır tonlarını çözümler; bu, bahsedilen okumaların her birinde aynıdır. Her okumanın ortaya çıkabileceği bağlam türlerinin ayrıntılı bir hesabını da verirler.)
 
+<a id="b26"></a>
 ### 3.6 Özet: odağın işlevi
 
 **Girizgâh.** Buraya kadar ne gördük? Vurgu, hangi suale cevap verildiğini bildiren bir önkabuldür. Peki bu önkabulün konuşanlara faydası nedir? Cevap: konuşmayı hem sağlamlaştırır hem kısaltır. Aşağıdaki kısa özet bunu söylüyor.
@@ -469,12 +541,14 @@ Bu şık kümeleri farklı sualara karşılık gelir. (30a) için sual kabaca *S
 
 ---
 
+<a id="b27"></a>
 ## 4. Bölüm 2.2: Vurgunun peşi sıra sürüklediği olgular — "yalnız" kelimesi ve zıtlık
 
 **Girizgâh.** "Mary yalnız Lyn'i yemeğe davet etti" cümlesinde "yalnız"ın neyi dışladığı, yani "Lyn'den başka kimseyi" mi yoksa "yemekten başka bir şeye davet etmedi" mi demek istediği, vurguya göre değişir. Bu olguya dilbilimde *odağa bağlanma* denir ve yıllarca "yalnız" gibi kelimelerin sözlük anlamına gizli bir odak duyarlılığı ilâve etmeyi gerektirdiği sanıldı. Roberts, böyle bir ilâveye lüzum olmadığını, aynı neticenin sadece alâka ilkesinden çıktığını göstermek istiyor.
 
 2.2.1'de Roberts, 2.1'deki kuramın İngilizce odak hakkındaki en çok tartışılan olgulardan birine tatbikini gösterir: **odağa bağlanma** (association with focus). 2.2.2'de ise zıt konularda, zıt odaklı çiftlerde ve şıklar olarak yorumlanan evet/hayır sualarında kullanılan, çoğunlukla "zıt" denen odak kullanımlarına genişletmeleri kısaca ele alır.
 
+<a id="b28"></a>
 ### 4.1 Odağa bağlanma bir sohbet imasıdır (2.2.1)
 
 Son on yılın biçimsel odak literatüründeki en ilginç çalışmalar, Jackendoff'un (1972) **odağa bağlanma** dediği olguyu ele alanlardır: olumsuzlama, *only*, *even*, kip işleçleri ve sıklık zarfları gibi bazı işleçlerin yorumunun kısmen, içinde bulundukları sözün tonlama odağı yapısına bağlı olması eğilimi. Rooth (1985) bu odak duyarlılığının ele aldığı işleçlerin **sözlük anlamının** parçası olduğunu ve işleçlerin **alan kısıtlamasının** belirlenmesine etki ettiğini savunmuştu. Temelde, alanın, işlecin mantıkî biçimdeki kapsamı olan öğeye karşılık gelen, odağa göre belirlenen şık kümesinin (bir alt kümesi) olduğunu söyledi ve bunu *only* gibi bir işlecin sözlük anlamının parçası olarak belirledi. Daha yakın zamanda von Stechow (1991) ve Krifka (1992) (başkaları arasında) yapılandırılmış önermeler çerçevesinde benzer bir yaklaşımı benimsediler: onlarda yapılandırılmış bir anlam ilgili sözün odak yapısını yansıtır, odak ile zemine ayrılmış sıralı bir çifttir. Odağa duyarlı işleçlerden birinin sözlük anlamı, kapsamındaki öğenin yapılandırılmış anlamının her iki yönüne de başvurur.
@@ -497,6 +571,7 @@ Buna göre, Rooth'u izleyen odağa bağlanma analizi, *only*'nin ortaya konan mu
 (25) Bir β hamlesi ?(α) sualine uygundur ancak ve ancak ‖β‖ = q-alt(α).
 (28) ∗β sözündeki tonlama odağının önkabulü: β, söylendiği anda üzerinde konuşulan suale uygundur.
 
+<a id="b29"></a>
 ### 4.2 Misal (32): "Mary yemeğe yalnız LYN'i davet etti"
 
 **Girizgâh.** Cümlenin tek başına söylendiğini düşünelim; "yalnız" burada nelerin dışlandığını nasıl bilir? İki hâl var: söz hiçbir şey öncesiz söylenirse, ve söz bir sualin ardından söylenirse. İlkinde söz saçma kalır, ikincisinde yerli yerine oturur; ve oturuşun sebebi "yalnız"ın içinde değil, sualin içindedir.
@@ -526,6 +601,7 @@ Elbette, daha önce gördüğümüz gibi, (32) tonlama yoluyla üzerinde konuşu
 
 **Portner'ın notu.** Paul Portner (kişisel görüşme) dikkat çekmiştir ki bu, alanın Rooth'un özelliklerinin öz alt kümesi olmayacağını garanti etmez. Elbette Rooth da, p-kümelerinin geleneksel hesabı ve *only* için odağa duyarlı sözlük anlamının verdiği alanın yanında ek, **bağlamca verilmiş kısıtlamaları** da kabul etmişti. Buna ⟨(34), (32)⟩ gibi söylemlerde ihtiyaç duyulabilir. Mary'nin bir ziyaretçi meslektaşını yemeğe davet ettiğini ve bölümündeki başka birini de onlara eşlik etmeye çağırmak istediğini konuşanların zaten bildiği bir senaryo düşünelim. O zaman alternatif özellikler kümesi, bölümündeki öteki bütün insanları, Lyn dâhil ama ziyaretçi hariç, içermelidir. (32) bu bağlamda söylenirse, Mary'nin dünyada Lyn'den başka kimseyi yemeğe davet etmediğini gerektirmez ve konuşanın da davet edilmiş olmasıyla tutarlı olur.
 
+<a id="b30"></a>
 ### 4.3 (32) başka hangi suallere alâkalı olabilir? İki tür özellik
 
 **Girizgâh.** Bir söz, hangi sualleri ele alabilir, hangilerini alamaz? Roberts burada iki ayrı özellik türü ayırıyor: konuşanların zaten bildiği şeylerle bağlanan özellikler (bunlar hiçbir şeyi ayırt etmez) ve bağlamdan tamamen bağımsız özellikler (bunlar sözü genellikle alâkasız kılar, ama sürpriz bir bağlam sözü yine alâkalı yapabilir).
@@ -538,6 +614,7 @@ Peki (32)'nin alâkalı biçimde hitap edebileceği başka sualler hangileridir?
 
 Fakat şimdi bağlamın, Mary'nin arkadaşlarından biri ya da birkaçıyla yemek yiyeceğini gerektirdiğini varsayalım. Ayrıca Mary'nin arkadaşı Lyn'in aynı zamanda diş hekimi olduğunu ve Mary'nin diş bakımına dikkat etmesi için onu hep azarladığını, ama yalnız ikisi baş başayken azarladığını varsayalım. Son olarak, Lyn'in hatırlatmalarının genellikle etkili olduğunu, yani Mary arkadaş grubundan yalnız Lyn'le yemek yemişse (Lyn onu azarladığı için) ertesi sabah dişlerini fırçalamayı hatırlayacağını kabul edelim. Böyle bir durumda (32)'nin önkabul ettiği (33), yalnız söz konusu arkadaş grubunun yemek için düşünülen kişiler olduğuna dair bağlamca gerektirilmiş kısıtlamayla, "Mary dişlerini fırçaladı mı?" sualini cevaplamak için **makul bir usulün parçası** olurdu, çünkü (32) o sualin cevabını bağlamca gerektirir. **Alâka özünde bağlama bağlıdır.** Ama (32) yine de ancak *only*'nin "hiçbir" (no) yorumunu kısıtlayacak doğru alan seçilirse, yani belirgin arkadaş grubu seçilirse, "Mary dişlerini fırçaladı mı?" sualinin cevabını gerektirir. Demek ki mantıkça bağımsız özellikler bazen alâkalı olabilir, ama bu tamamen bağlama bağlıdır.
 
+<a id="b31"></a>
 ### 4.4 Rooth, von Stechow ve Krifka'nın yanlış tahmin ettiği durumlar: Kadmon'un misali (36)–(39)
 
 **Girizgâh.** Bir kuramın gücü, onu yıkmaya çalışan misallere karşı nasıl durduğuyla ölçülür. Rooth, von Stechow ve Krifka'nın kuramlarına karşı bilinen bir misal tipi var: "yalnız"ın alanını sözün içinden hesaplayan kuramlar, bu misalde yanlış doğruluk şartı verir. Roberts, aynı misalin kendi kuramında nasıl hesap edildiğini gösteriyor.
@@ -561,6 +638,7 @@ Bu elbette (35) ile aynı sual değildir. (37b), (36)'daki bütün alâkalı öz
 
 **Rakipler.** Benzer misaller için Partee (1991) tonlamasız gömülü odaklar bulunduğunu iddia etti; Roberts'ın hesabı, **yüzeyde karşılığı olmayan soyut odak** sayıltısından kaçınarak onunkinden üstün görünür. Vallduví (1990) benzer misalleri Rooth'un genel yaklaşımını itibarsızlaştırmak için kullandı, fakat odağa bağlanma etkileri için genel bir izah vermedi. Burada tarif edilen çerçevede odağın katkısı geleneksel olduğu için (Rooth 1985'te olduğu gibi ortaya konan değil, önkabul edilen şekilde), hem klasik odağa bağlanma misallerini hem (37) gibi misallerin mümkün olmasını açıklayabiliriz.
 
+<a id="b32"></a>
 ### 4.5 Sualde odağa bağlanma (40)–(42)
 
 **Girizgâh.** Şimdiye kadar "yalnız" iddialarda göründü. Aynı kelime sualde de aynı işi görür mü? "Mary yalnız LYN'i mi davet etti?" Roberts'ın hesabı bu ikinci kullanımı da ilâve bir varsayım olmadan açıklıyor.
@@ -575,6 +653,7 @@ Bu hesabın bir diğer erdemi, odağa bağlanma etkilerini iddialarda olduğu gi
 
 (42)'nin ne anlama geldiği, ancak (40)'ın söyleniş bağlamı, yani QUD yığını ve kısmen yansıttığı usul göz önüne alınarak verilebilir. Bir ihtimal, (35)'te ele alınanla aynı sual olmasıdır. O zaman (40)'ın alâkalı olması, dolayısıyla (35)/(42)'ye hitap etmesi için, (40)'ın (35)'i cevaplama usulünün parçası olması gerekir. Ama (35)'in, Mary'nin yalnız belli özelliklerinin alâkalı olduğu bir taksim kurduğunu görmüştük. (35)'i ele alma usulünün parçası olmak için (40)'a cevap vermek, (35)'e en azından kısmî cevap gerektirmeli, dolayısıyla Mary'nin alâkalı özelliklerden hangisine sahip olduğuyla ilgili olmalıdır. Bu da, (32) için yapıldığı gibi, (40)'ta *only*'nin doğru alan kısıtlamasını verir. (41) ise **geniş odaklıdır**, bu yüzden yalnız Büyük Sual'i önkabul eder, ki kendi cevabı onu cevaplamaya yönelik bir usulün parçasıdır. Ama Büyük Sual *only*'nin alan kısıtlaması için ipucu vermez; burada yalnız ek bağlamsal etkenler yardım edebilir, ki bu yerindedir. Önceki misalde gördüğümüz gibi, tonlama odağı ilgili işleçlerin amaçlanan alan kısıtlamasını her zaman vermez.
 
+<a id="b33"></a>
 ### 4.6 Alan seçimi bir sohbet imasıdır; ima iptali itirazına cevap
 
 **Girizgâh.** Eğer "yalnız"ın alanı sohbet imasıyla seçiliyorsa, ima iptal edilebilir demektir; yani konuşan "yalnız Lyn'i davet etti, ama bunu falan alan için kastetmedim" diyebilir mi? Roberts, ima iptalinin yanlış anlaşıldığını söyleyerek bu itirazı gideriyor.
@@ -583,16 +662,19 @@ Son olarak, bu hesapta *only*'nin amaçlanan alanının seçiminin tamamen **pra
 
 Bu yaklaşımın odağa bağlanmanın sağlam olgularını izah etmek için fazla zayıf olduğu itirazı yöneltilebilir. Meselâ **ima iptali** ne olacak? Bu imâlı hesap odağa bağlanmanın iptal edilebilir olmasını mı öngörür? Roberts ayrıntıya girmeden kısaca cevap verir. Welker'i (1994) izleyerek, ima iptalinin genelde yanlış anlaşıldığına inanır. Belirli bir bağlam verildiğinde, sohbet imalarının iptali, Karttunen ve Peters (1979) anlamındaki geleneksel imalarının, yani önkabullerin iptali kadar mümkündür. Klasik "ima iptali" örneklerinde (Grice 1989'daki ima makaleleri ya da Levinson 1983'ün üçüncü bölümü) olan şey, konuşanın sözünün amaçlanan **bağlamını netleştirmesi** ve çoğu zaman özellikle ele alınan sual ile onun tahkik usulündeki yeri hakkındaki bir yanlış anlamayı **düzeltmesidir**. Yani "ima iptali" daha yerinde olarak "**(konuşan tarafından) sonradan açıklama ve (dinleyici tarafından) amaçlanan bağlamın gözden geçirilmesi**" diye adlandırılabilir. Bazen bu, sohbet ehliyetindeki kusurlardan zorunlu olur; diğer hâllerde konuşan imayı **bilerek** kurmuş olabilir ve sonradan sorumluluk almamak için kasıtlı olmadığını söylemeye çalışabilir (önkabuller alanındaki dedikoducu misaline paralel bir sohbet imâsı). Bu çerçevede iptal bir mesele değildir. Bilgi yapısı kuramı, hem sözün söylendiği "bağlamın" ne olduğunu hem de bir sözün o bağlamda alâkalı olması için neyin gerektiğini çok kesin belirtir, dolayısıyla öngörüler açık ve nettir. "İptal", teori dışı bir **yanlış anlaşma** türüdür.
 
+<a id="b34"></a>
 ### 4.7 Yöntem bakımından kazanç
 
 Bu, burada önerilen türden pragmatik analiz çerçevesinin yöntemsel avantajlarını gösterir. Belirli bir örneğin "söylenme bağlamı"ndan söz etmek yaygındır; ama bu çerçeve, özellikle bir sualle uygunluk önkabulü, bizi sözün bağlamının **somut yönlerine** bakmaya ve bunların yorumu doğrudan nasıl etkilediğini öngörmeye zorlar. InfoStr gibi bir yapı varsayarsak, sual ve cevapların rol ve ilişkileri iyi tanımlanmıştır; dolayısıyla üzerinde konuşulan sualı belirlemek bize neyin alâkalı olduğu hakkında bilgi verir, alan kısıtlaması gibi mantıkî yorum yönlerini sınırlar ve bağlamın yorumu şimdiye dek hayli esrarengiz biçimde nasıl etkilediğini aydınlatmaya başlar. Bu, yorumun pragmatik yönleri hakkında **yanlışlanabilir öngörüler** yapmamıza imkân verir (Kadmon ve Roberts 1986'ya da bakınız) ve pragmatik açıklamaların kuramlarımızın anlamsal mimarisini geliştirmeye alternatif olarak kullanılmasını meşrulaştırır. Odağa bağlanma için *only* gibi işleçlerin alanı, yalnızca bağımsız olarak temellendirilmiş (15), (25) ve (28) ilkelerini varsayarak pragmatik olarak verilir. Sözlük anlamı hakkında ek hiçbir şart gerekmez, yapılandırılmış önerme gerekmez, yüzey yapıları işaretlemek için odakla ilişkili özel anaforik unsurlar gerekmez. Bilgi yapısı genel bir pragmatik açıklama çerçevesi olarak bağımsız temellendirildiği sürece, bu izahın **ek maliyeti sıfırdır**.
 
 ---
 
+<a id="b35"></a>
 ## 5. Bölüm 2.2.2: Zıtlık ve şıklar
 
 **Girizgâh.** Bir cümlede iki kelime vurgulandığında, onlar birbirine zıt şeyler olabilir: "Ahmet çayı sever, Mehmet kahveyi." Burada vurgu iki yerdedir, ama ikisi aynı çeşit vurgu değildir; biri sesi yükselterek bitirir, öteki düşürerek. İngilizce konuşanlar bu iki ayrı eğriyi sezgiyle ayırır, ve her biri farklı bir sual dizisini haber verir. Roberts bu "iki eğri" olgusunu, evvelki bölümlerde kurduğu yapıyla açıklayabileceğini söylüyor.
 
+<a id="b36"></a>
 ### 5.1 Zıt konulu sözlerde odak önkabulleri: A ve B konturu (43)–(51)
 
 Jackendoff (1972) tek bir sözdeki birden çok odağın **iki ayrı tonlama konturu** taşıyabileceği ilginç bir olguyu tartıştı; bunlara **A-kontur** ve **B-kontur** dedi. J. Pierrehumbert'in (1980) ve ortaklarının geliştirdiği kontur çözümlemesi terimleriyle Jackendoff'un konturlarının her biri bir tonlama öbeğinin tamamını içerir gibi görünür: odaklı alt öğe üzerinde bir **L+H\*** vurgu tonu (dipnot 27: bazen bana basit bir H\* vurgu tonu gibi geliyor, ama J. Pierrehumbert ve Hirschberg 1990'daki gibi L+H\* varsayıyorum), bir **L–** öbek vurgusu ve farklı sınır tonları: A-konturlar için **L%**, B-konturlar için **H%**. (Ana dili İngilizce olanlar bunun nasıl duyulduğunu aşağıdaki sual/cevap eşleşmelerinden ve bunların cevaptaki tonlama için sonuçlarından yeniden kurabilmelidir.) Jackendoff, B-konturlu öbekteki odaklı öğeye **bağımsız odak**, A-konturlu öbekteki odaklı öğeye **bağımlı odak** dedi ve bu vurguların kullanımının belli sual–cevap eşleşmeleriyle nasıl ilişkili olduğunu gösterdi. Ayrıca B-kontur genelde tek başına kullanılmaz, bir A-kontur varlığını varsayar. Meselâ Jackendoff'un (43a) ve (43b) misalleri:
@@ -647,6 +729,7 @@ Dolayısıyla (43a) ve (43b), odağın aynı yerleşimi sebebiyle ikisi de (45)'
 
 Bu zenginleştirilmiş söylemlerde, meselâ ⟨(45), (46a), (43a)⟩, cevap yani (43a) hem doğrudan üzerinde konuşulan suale (46a) hem de üst suale (45) uygundur. Ama bu tek başına bütün ⟨(45), {⟨(46a), ∅⟩}⟩ usulünün önkabul edildiğini söylemez; o, B-vurgusu seçiminin önkabullerinden çıkmalıdır. Bu, (28)'de formüle edilen odak önkabulünün gerekli olduğunu ama bir İngilizce cümlenin prozodik yapısının bütün önkabullerini yakalamak için **henüz yeterli olmadığını** gösterir. Tam yeterli bir hesap vermek için yalnız odaklı öğelerin seçimine değil, tonlama öbeklemesine ve seçilen tonlama öbekleriyle ilişkili öbek vurguları ile sınır tonu türlerine (ve büyük ihtimalle seçilen belirli vurgu tonlarına) da bakmamız gerekir. Prozodik yapının karmaşıklığı ve zenginliği anlam ve pragmatik odak çalışmalarında sıkça gözden kaçırılır ve bu bazen bazı örnek türlerinin kritik şekilde yanlış çözümlenmesine yol açar. Bunlardan birini bir sonraki bölümde göreceğiz.
 
+<a id="b37"></a>
 ### 5.2 Bir söz içinde zıt odak (2.2.2.2)
 
 **Girizgâh.** Zıtlık bazen iki ayrı cümle arasında değil, tek cümlenin içinde kurulur: "Mary Sue'ya Cumhuriyetçi dedi, sonra O ONA hakaret etti." Burada ikinci kısımdaki "o" ve "ona" zamirleri kimleri gösteriyor? Cevap, vurgudan çıkar: roller tersine döner. Roberts bu hükmün de ek bir zıtlık kaidesi gerektirmeden, kendi çerçevesinden çıktığını gösteriyor.
@@ -685,6 +768,7 @@ Schwarzschild'in bu tür örnekleri izah etmek için önerdiği ilke burada sunu
 
 Ancak bu ilkenin burada sunulan hesaptan ve genel Gricecı ilkelerden çıktığı gösterilebilir. Anlam özdeşliğinin olmaması (56a), Grice'in "olabildiğince bilgilendirici ol" diyen **Kemiyet-1** maksiminden çıkar; yerine koyma maddesi (56b) ise bu örneklerdeki iki yan cümlenin **aynı suale** hitap ettiği kabulünden ve uygunluktan çıkar.
 
+<a id="b38"></a>
 ### 5.3 Dar zıtlık sorun çıkarır: "Amerikalı çiftçi" (57)–(62)
 
 **Girizgâh.** Bir kuram, kendi hükmünü yıkacakmış gibi görünen bir misalle karşılaşınca ya misali reddeder ya kendini düzeltir. Roberts üçüncü bir yol tutuyor: misalin yazılışını sorguluyor. Rooth'un meşhur misalinde "AMERİKALI çiftçi KANADALI çiftçiyle konuşuyordu" cümlesi sıfatları vurgulamış gibi yazılmıştır; oysa bu yazılış, cümlenin gerçek vurgusunu doğru yansıtmıyor olabilir.
@@ -724,6 +808,7 @@ Görünen o ki (62) gibi örneklerde, (60)'ta çözümlenen (59) gibi, zıtlık 
 
 Elbette (60)'ın, mavi gökten söylenen (59)'un doğru çözümlemesi olup olmadığını belirlemek, Roberts'ın girişmeye hazır olmadığı **fonetik analiz** gerektirir. Fakat (57)'nin doğru çözümleme olmadığı, odağın vurgusuzlaştırma ile ilişkisinden ve bunun sonuçlarından açıkça görülüyor. Belki buradan çıkacak ders, bir sözün odak yapısı hakkında iddialarda bulunurken daha dikkatli olmamız gerektiğidir; çünkü birincil vurgu veya zıtlık izleniminden **daha fazla** hususun dikkate alınması gerekir. Ayrıca tartışma, tonlamanın pragmatiği hakkında başka önemli sualler doğurur; zıtlığı iletmede de rol oynayan görünen **tonlama öbeklemesinin** işlevi bunların başında gelir. Bu tür örneklerde zıtlığın tonlamanın **metadilsel** bir kullanımını içerdiği şüphem, Horn'un metadilsel olumsuzlamasında ve şıklı sualler denen olguda odağın oynadığı rolden kısmen esinlenmiş ve güçlenmiştir; şimdi bu olguya dönelim.
 
+<a id="b39"></a>
 ### 5.4 Evet/hayır sualı ile şıklı sual (63)–(65)
 
 **Girizgâh.** "Kahve mi istersin, çay mı?" sualine "Evet" demek yerindedir, "Kahve" demek de yerindedir. Yani aynı cümle iki ayrı sual olabilir: biri evet/hayır sualı (bir şey içmek ister misin?), biri şıklı sual (bunlardan hangisini?). Sesin yükselip düşmesi hangisinin kastedildiğini haber veriyor. Roberts bunu da kendi çerçevesinde, ekstra bir mantık kaidesi icat etmeden izah ediyor.
@@ -757,6 +842,7 @@ Bu metadilsel ayrılma anlayışı, Horn'un (65) gibi örneklerini de açıklama
 
 ---
 
+<a id="b40"></a>
 ## 6. Üçüncü bölüm: aynı yapı başka hangi meselelere uzanır? (s. 59–63)
 
 **Girizgâh.** Bir kuramın değeri, kendi doğduğu mesele dışında kaç meseleyi çözebildiğiyle ölçülür. Roberts bu son kısımda, "konuşanlar bir sual üzerinde konuşur" fikrinin, odak meselesinden çok uzaktaki beş ayrı meseleye nasıl bağlandığını kısaca çiziyor. Beşinin ortak ipliği, konuşanın **plan ve niyetidir**.
@@ -777,12 +863,14 @@ Bu metadilsel ayrılma anlayışı, Horn'un (65) gibi örneklerini de açıklama
 
 ---
 
+<a id="b41"></a>
 ## 7. Kaynakça (s. 64–69)
 
 Roberts'ın kaynakça listesindeki başlıca isimler: Beckman ve Ayers 1997; Beckman ve J. B. Pierrehumbert 1986; Bolinger 1961; Büring 1999; Calcagno 1996; Carlson 1982; Culicover ve Rochemont 1983; von Fintel 1994, 2004; Ginzburg 1994, 1995a,b, 1996; Grice 1989; Groenendijk ve Stokhof 1984; Grosz ve Sidner 1986; Halliday 1967; Hamblin 1973; Heim 1982, 1983, 1992; Higginbotham 1996; Hintikka 1972, 1981; Hintikka ve Saarinen 1979; Hirschberg 1985; Horn 1985, 1989; Jackendoff 1972; Jacobson 1995; Kadmon 2001; Kadmon ve Roberts 1986; Karttunen 1973; Karttunen ve Peters 1979; Krifka 1992; Ladd 1980; Levinson 1983; Lewis 1969, 1979; Liberman ve J. Pierrehumbert 1984; Mann ve Thompson 1987; McCafferty 1987; McNally 1998; Partee 1991; Perrault 1990; J. Pierrehumbert 1980; J. Pierrehumbert ve Hirschberg 1990; Rochemont ve Culicover 1990; Rooth 1985, 1992a,b, 1996; Schwarzschild 1994a,b; Searle 1969; Selkirk 1984; Sperber ve Wilson 1986; Stalnaker 1978; Thomason 1990; Vallduví 1990, 1993; Vallduví ve Zacharski 1994; Walker 1993; Ward 1985; Welker 1994; von Stechow 1991; Wittgenstein 1953. Tam künyeler PDF'in son sayfalarındadır; kaynakça bu notun asıl konusu olmadığından metne alınmadı.
 
 ---
 
+<a id="b42"></a>
 ## 8. Bozuk çıkan simgeler
 
 Bu bahsin evvelki nüshası, metin çıkarıcının bozduğu simgeleri sayıp "bağlamdan düzeltildi" diyordu. Bu usul bırakıldı (CLAUDE.md § 3-I 330); 69 sayfa görüntü olarak yeniden okundu ve her formül sayfadaki hâliyle denendi. Netice:
@@ -796,6 +884,7 @@ Bu bahsin evvelki nüshası, metin çıkarıcının bozduğu simgeleri sayıp "b
 
 ---
 
+<a id="b43"></a>
 ## 9. Bize bağ (ÇIKARIM; Roberts'ın sözü değildir, padişahın sözü de değildir, hüküm değildir, hiçbiri verimizde sınanmamıştır)
 
 **Girizgâh.** Bu nottaki bütün anlatış Roberts'ındır. Şimdi şu suali soruyoruz: Kur'ân'ı ezberleyen birinin, âyetlerin neden o sırayla geldiğini kavramasına Roberts'ın yapısı yardım eder mi? Aşağıdaki altı bağ benim okumamdır; üçüncü kısımda şart koşulan ölçütlerden ikincisi ("sorumuza değiyor mu") için yazıldı. Yoklama yapılmadıkça, yani Fâtiha ve 83. âyet verisinde sayıyla sınanmadıkça "matematik bulundu" denmez (3-I 326 (3)).
