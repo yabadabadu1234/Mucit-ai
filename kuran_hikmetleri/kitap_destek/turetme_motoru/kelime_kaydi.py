@@ -64,19 +64,55 @@ import kaikki_suz as KS
 HAM_KAIKKI = os.path.join(KOK, 'kaynak', 'lugat', 'ham', 'kaikki_arabic.jsonl.xz')
 
 
-def kaikki_yukle(yol):
+def kaikki_yukle(yol, oncelik=(), siklik=None):
+    """Kaikki dökümünü okur, her maddeye kökünü (e['k']) koyar. Kök kutusu olmayan fiil
+    çekimlerinin kökü KS.kalip_koku ile asıl fiilden veya bâbın vezninden bulunur; bu yolla
+    tek köke indirilemeyenlerin sıraları ikinci değer olarak döner (vikisozluk 'bag': kalıp belirsiz).
+    oncelik: Kur'ân kökleri ile lügatlerin kök kümeleri; siklik: kökün Kur'ân'daki geçiş sayısı."""
     yol = yol or HAM_KAIKKI
     assert os.path.exists(yol), 'ham Kaikki dökümü yok: %s' % yol
     import lzma
     liste = []
+    kalip = {}
+    tablo = collections.defaultdict(set)
+    asil = collections.defaultdict(set)
     for ln in (lzma.open(yol, 'rt', encoding='utf-8') if yol.endswith('.xz') else open(yol, encoding='utf-8')):
         d = json.loads(ln)
         e = KS.siki(d)
         k = KS.kok_bul(d)
         if k:
             e['k'] = k
+            if d['pos'] == 'verb':
+                r = I.normala(k.replace(' ', ''))
+                for b in KS.tablo_bicimleri(d):
+                    tablo[b, KS.harfle(d['word'])].add(r)
+                for b in [d['word'], KS.harfle(d['word'])] + [f['form'] for f in d.get('forms', []) or [] if 'canonical' in (f.get('tags') or [])]:
+                    asil[b].add(r)
+        else:
+            b = KS.kalip_bilgisi(d)
+            if b:
+                kalip[len(liste)] = b + (KS.cekim_bicimleri(d),)
         liste.append(e)
-    return liste
+    yuzey = collections.defaultdict(set)
+    for i, b in kalip.items():
+        yuzey[b[:2]].add(KS.harfle(liste[i]['w']))
+    oncelik = list(oncelik)
+    oncelik[1:1] = [{I.normala(e['k'].replace(' ', '')) for e in liste if e.get('k')}]
+    belirsiz = {}
+    kardes = collections.defaultdict(collections.Counter)
+    for i, (fiil, bab, unlu, cekimler) in kalip.items():
+        e = liste[i]
+        cekim_kok = set().union(set(), *[tablo.get((c, KS.harfle(fiil)), set()) for c in cekimler])
+        k, nasil, adaylar = KS.kalip_koku(fiil, bab, unlu, e.get('fo') or [], cekim_kok, asil, yuzey[(fiil, bab)], oncelik, siklik or {})
+        if k:
+            e['k'] = k
+            if nasil == 'kalıp: belirsiz':
+                belirsiz[i] = adaylar
+            else:
+                kardes[fiil, bab][k] += 1
+    for i, adaylar in belirsiz.items():
+        liste[i]['k'] = KS.belirsiz_sec(adaylar, kardes[kalip[i][:2]], siklik or {})
+    return liste, set(belirsiz)
 
 
 KISA_HAREKE = re.compile('[\u064b-\u0650\u0652\u0670]')
@@ -121,7 +157,9 @@ def uret():
     kuran_kokleri = {I.normala(k['kok']) for k in kel if k['kok']} | set(kokdb)
     mk = MK.yukle()
     cb = CB.yukle()
-    kk = kaikki_yukle(sys.argv[1] if len(sys.argv) > 1 else '')
+    kk, kk_belirsiz = kaikki_yukle(sys.argv[1] if len(sys.argv) > 1 else '',
+                                   [kuran_kokleri, set(mk), set(cb) | set(EA.yukle()) | set(AS.yukle())],
+                                   {k_: len(v_) for k_, v_ in morf.items()})
     kk_kokleri = {kaikki_kok(e) for e in kk if e.get('k')}
     kq = KQ.yukle()
     lem_kok = {}
@@ -138,7 +176,7 @@ def uret():
     kq_yeni = {h_ for h_ in kq_hedef.values() if h_ not in kuran_kokleri}
     kokler_ad = sorted(kuran_kokleri | set(mk) | kk_kokleri | set(EA.yukle()) | set(CB.yukle()) | set(AS.yukle()) | kq_yeni)
     kk_atama = [kaikki_kok(e) for e in kk]
-    kk_yol = ['kök' if a else '' for a in kk_atama]
+    kk_yol = [('kalıp belirsiz' if i in kk_belirsiz else 'kök') if a else '' for i, a in enumerate(kk_atama)]
     lemma_kok = {}
     for e, a in zip(kk, kk_atama):
         if a:
