@@ -57,6 +57,9 @@ Bu harita, klasördeki her ana bölümün hangi mertebeye ait olduğunu, onu ney
 ## Kararı bekleyenler
 
 - `kitap_destek/kok_manalari/kok_kitabi/` içindeki atlas PDF'leri: Apaçık Türkçe Baskı atlasın yerini aldıysa kaldırılır.
-- `kitap_destek/kok_manalari/SAYFA.json`, `KAPAK.json` ve `kucuk_sayfa.py`: kaldırılan eski lügat resmi nesline aittir; artık hiçbir şey onları okumuyor.
-- `kaynak/Concepts.csv` ve `kaynak/Relations.csv`: Arabic Ontology verisidir. Lisansı dağıtımı yasakladığı için 372. kaide bu veriyi yalnız yerelde tutar; fakat bu iki dosya `.gitignore`un kapsamadığı bir yerde durduğundan depoya girmiştir.
-- `kelime_kaydi/kuranda_yok/kokler/`: 7.016 kökün 795'i, ilk harfi atılınca bir Kur'ân köküne dönüşüyor; ön ekle yanlış ayrılmış görünüyorlar ve tashih bekliyorlar.
+
+## Karara bağlananlar
+
+- `kaynak/Concepts.csv` ve `kaynak/Relations.csv` (Arabic Ontology): padişahın kararıyla yerinde kalır (12 Aralık 2026).
+- `kelime_kaydi/kuranda_yok/kokler/` içindeki yanlış ayrılmış ve yanlış adlı kökler asıl köklerine katıldı (12 Aralık 2026); taşınamayan kayıtlar `kelime_kaydi/yanlis_kok_arsivi/_yerlesim_defteri.json` içindedir.
+- `kitap_destek/kok_manalari/SAYFA.json`, `KAPAK.json` ve `kucuk_sayfa.py`: eski lügat resmi nesline aitti, hiçbir şey okumuyordu; padişahın izniyle silindi (12 Aralık 2026). Yerlerini `SAYFA2.json`, `KAPAK2.json` ve `lugat_kapak.py` tutar.
