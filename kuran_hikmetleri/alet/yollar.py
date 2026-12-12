@@ -13,6 +13,7 @@ Betiklerde kullanılış:
 from pathlib import Path
 
 KH = Path(__file__).resolve().parents[1]      # kuran_hikmetleri/ (sitenin vitrini)
+FIHRIST = KH / '00_FIHRIST.md'                # sûre cetveli ve kimlik düzeni
 DEPO = KH.parent                              # deponun kökü
 
 # Altı mertebe
@@ -28,6 +29,7 @@ KOK_KAIDELERI = KANUN / 'KOK_KAIDELERI.md'
 
 # Menba
 KAYNAK = MENBA / 'kaynak'
+KONU_DIZINI = KAYNAK / 'konu_dizini' / 'KONU_DIZINI.md'   # bir meâlin konu fihristi
 VERI_HARICI = MENBA / 'veri_harici'
 YOL_ISTIKRASI = MENBA / 'yol_istikrasi'
 LUGAT_AJAN_CIKTISI = MENBA / 'lugat_ajan_ciktisi'

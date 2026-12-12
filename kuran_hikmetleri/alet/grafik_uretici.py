@@ -95,7 +95,7 @@ def load_all_surah_data():
     surahs = []
     
     # 00_FIHRIST.md üzerinden ana listeyi çek
-    fihrist_file = BASE_DIR / "00_FIHRIST.md"
+    fihrist_file = Y.FIHRIST
     fihrist_meta = {}
     if fihrist_file.exists():
         with open(fihrist_file, "r", encoding="utf-8") as f:

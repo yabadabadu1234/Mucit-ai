@@ -1,4 +1,4 @@
-"""Konu dizininden (00_FIHRIST.md, 'Kısımlar' bölümünden sonra) âyet haritası üretir.
+"""Konu dizininden (menba/kaynak/konu_dizini/KONU_DIZINI.md) âyet haritası üretir.
 
 Her sûre bir satırdır; her âyet bir hücredir. Hücrenin rengi, o âyetin kaç konu girdisinde
 anıldığını gösterir. Hücrenin üzerine gelindiğinde konu adları listelenir.
@@ -14,15 +14,16 @@ from pathlib import Path
 import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
 import yollar as Y
 BASE = Y.KH
-FIHRIST = BASE / "00_FIHRIST.md"
+FIHRIST = Y.FIHRIST          # sûre adları ve âyet sayıları buradan
+KONU_DIZINI = Y.KONU_DIZINI  # konular buradan
 CIKTI = BASE / "konu_haritasi.html"
 TOPLAM_AYET = 6236
 
 
 def konulari_oku():
     """(konu, [(sûre, başlangıç, bitiş), ...]) listesi."""
-    satirlar = FIHRIST.read_text(encoding="utf-8").splitlines()
-    bas = next(i for i, s in enumerate(satirlar) if s.startswith("*'(rivayet)'"))
+    satirlar = KONU_DIZINI.read_text(encoding="utf-8").splitlines()
+    bas = satirlar.index("---")  # dosyanın başındaki tanıtma yazısı bu çizgide biter
     konular = []
     for ham in satirlar[bas + 1:]:
         s = ham.strip()
@@ -162,7 +163,7 @@ def bolum_html(anilma, adlar, sayilar):
     <style>{KONU_HARITA_CSS}</style>
     <div class="page doc-page konu-harita">
       <h2>Konu haritası · Kur'ân âyetlerinin konu yoğunluğu</h2>
-      <p class="kh-not">Her hücre bir âyettir; koyu olan, konu dizininde daha çok anılmış âyettir. Üzerine gelin: âyet numarası ve konuları görünür. Kaynak: 00_FIHRIST.md konu dizini ({sum(len(v) for v in anilma.values())} âyet-konu girişi, {len(anilma)} farklı âyet).</p>
+      <p class="kh-not">Her hücre bir âyettir; koyu olan, konu dizininde daha çok anılmış âyettir. Üzerine gelin: âyet numarası ve konuları görünür. Kaynak: menba/kaynak/konu_dizini/KONU_DIZINI.md ({sum(len(v) for v in anilma.values())} âyet-konu girişi, {len(anilma)} farklı âyet).</p>
       {"".join(satirlar)}
       <p class="kh-not">Açık gri: hiçbir konuda anılmamış âyet. Koyu mavi: en çok konuda anılan âyetler (en fazla {en_cok} konu).</p>
     </div>
@@ -216,7 +217,7 @@ def html_uret(anilma, adlar, sayilar):
 </style></head>
 <body>
 <h1>Konu Haritası · Kur'ân âyetlerinin konu yoğunluğu</h1>
-<p class="not">Her hücre bir âyettir; koyu olan, konu dizininde daha çok anılmış âyettir. Üzerine gelin: âyet numarası ve konuları görünür. Kaynak: 00_FIHRIST.md konu dizini ({sum(len(v) for v in anilma.values())} âyet-konu girişi, {len(anilma)} farklı âyet).</p>
+<p class="not">Her hücre bir âyettir; koyu olan, konu dizininde daha çok anılmış âyettir. Üzerine gelin: âyet numarası ve konuları görünür. Kaynak: menba/kaynak/konu_dizini/KONU_DIZINI.md ({sum(len(v) for v in anilma.values())} âyet-konu girişi, {len(anilma)} farklı âyet).</p>
 {"".join(satirlar)}
 <p class="lejant">Açık gri: hiçbir konuda anılmamış âyet. Koyu mavi: en çok konuda anılan âyetler (en fazla {en_cok} konu).</p>
 </body></html>
