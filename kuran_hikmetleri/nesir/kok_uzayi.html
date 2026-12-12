@@ -39,7 +39,7 @@ button{cursor:pointer}button:hover{border-color:var(--vurgu)}button:focus-visibl
 @media(max-width:700px){button,input{min-height:38px}#ara{width:120px}#lej{display:none}#panel{width:calc(100vw - 16px);top:auto;bottom:8px;max-height:45vh}#mini{display:none}}
 </style></head><body>
 <div id="yuk"></div>
-<div id="ust"><a href="../../kuran_hikmetleri_kitap.html">← Kitap</a><b>Kur'ân kök uzayı</b>
+<div id="ust"><a href="../kuran_hikmetleri_kitap.html">← Kitap</a><b>Kur'ân kök uzayı</b>
 <button id="bIcin" title="İçindekiler (T)">☰</button><input id="ara" list="sl" placeholder="sûre, 2:255, kök veya meal" aria-label="Ara"><datalist id="sl"></datalist>
 <button id="bSig" title="Tümünü sığdır (0)">⌂</button><button id="bYak" title="Yakınlaş (+)">＋</button><button id="bUzak" title="Uzaklaş (−)">－</button><button id="bGeri" title="Geri (Backspace)">↶</button><button id="bTur" title="Âyet türü süzgeci (K)">✦ hepsi</button><button id="bOY" title="Önceki yeni kök getiren âyet (P)">⇤✦</button><button id="bSY" title="Sonraki yeni kök getiren âyet (N)">✦⇥</button>
 <button id="bPng" title="Görünümü PNG kaydet">⤓</button><button id="bTema" title="Tema (D)">☾</button><button id="bYar" title="Yardım (?)">?</button><span id="yol"></span></div>
@@ -88,11 +88,11 @@ function yuk(k){let r=IMG.get(k);if(r){IMG.delete(k);IMG.set(k,r);return r.ok?r.
  if(IMG.size>420){const ilk=IMG.keys().next().value,o=IMG.get(ilk);if(!ilk.includes('atlas')){o.im.src='';IMG.delete(ilk)}}
  r={ok:false,im:new Image(),src:k};IMG.set(k,r);r.im.onload=()=>{r.ok=true;AKT--;kirli=true;kuyruk()};r.im.onerror=()=>{AKT--;kuyruk()};KUY.push(r);kuyruk();return null}
 const ATL=D.ATL;
-function atlCiz(m,i,p){const q=ATL.M[m],im=yuk('lugat_atlas_2/a'+m+'_'+Math.floor(i/(q.c*q.r))+'.webp');if(!im)return false;const j=i%(q.c*q.r);ctx.drawImage(im,(j%q.c)*q.w,Math.floor(j/q.c)*q.h,q.w,q.h,p[0],p[1],p[2],p[3]);return true}
+function atlCiz(m,i,p){const q=ATL.M[m],im=yuk('lugat_atlas/a'+m+'_'+Math.floor(i/(q.c*q.r))+'.webp');if(!im)return false;const j=i%(q.c*q.r);ctx.drawImage(im,(j%q.c)*q.w,Math.floor(j/q.c)*q.h,q.w,q.h,p[0],p[1],p[2],p[3]);return true}
 function hucre(p,i){if(!p[8])return false;const ek=p[2]*S*dpr;
- if(ek>=330){const t=yuk('lugat_kapak_2/'+p[4]+'_1.webp');if(t){ctx.drawImage(t,p[0],p[1],p[2],p[3]);return true}}
+ if(ek>=330){const t=yuk('lugat_kapak/'+p[4]+'_1.webp');if(t){ctx.drawImage(t,p[0],p[1],p[2],p[3]);return true}}
  if(ek>=120&&atlCiz(1,i,p))return true;if(atlCiz(0,i,p))return true;return ek>=120&&atlCiz(1,i,p)}
-function onYukle(){const a=ATL.M[0],n=a.c*a.r;for(let k=0;k<a.n;k++){const m=k;setTimeout(()=>yuk('lugat_atlas_2/a0_'+m+'.webp'),400+k*60)}}
+function onYukle(){const a=ATL.M[0],n=a.c*a.r;for(let k=0;k<a.n;k++){const m=k;setTimeout(()=>yuk('lugat_atlas/a0_'+m+'.webp'),400+k*60)}}
 /* --- önbellek katmanı (uzak görünüm) --- */
 let CK=null,CKT=null;let CKP=3.2;
 function katman(){if(CK&&CKT===koyu)return CK;CKT=koyu;CKP=Math.min(3.2,8000/Math.max(D.W,D.H));const w=Math.round(D.W*CKP),h=Math.round(D.H*CKP);CK=document.createElement('canvas');CK.width=w;CK.height=h;const c=CK.getContext('2d');c.setTransform(CKP,0,0,CKP,0,0);const sv=[ctx.font];
@@ -178,7 +178,7 @@ function kokGit(j){secK=j;const p=D.GP[j];git(p[0]-p[2],p[1]-p[3],p[2]*3,p[3]*3)
 /* --- galeri --- */
 function galeriAc(p,i){const g=$('gal'),s=$('gals'),nc=p[8],nl=p[5]-nc;$('galb').textContent=p[6]+' · '+(KA[p[6]]||'')+' · '+p[5]+' sayfa (kapak '+nc+', lügat '+nl+')';s.innerHTML='';let ilk=null;
  const ekle=(u,et)=>{const f=document.createElement('figure'),im=document.createElement('img');im.src=u;im.alt=et;im.onclick=()=>im.classList.toggle('b');f.appendChild(im);const c=document.createElement('div');c.textContent=et;f.appendChild(c);s.appendChild(f);ilk=ilk||u};
- for(let k=1;k<=nc;k++)ekle('lugat_kapak_2/'+p[4]+'_'+k+'.webp','Kapak '+k+'/'+nc);for(let k=1;k<=nl;k++)ekle('lugat_sayfalari_2/'+p[4]+'_'+k+'.webp','Lügat '+k+'/'+nl);
+ for(let k=1;k<=nc;k++)ekle('lugat_kapak/'+p[4]+'_'+k+'.webp','Kapak '+k+'/'+nc);for(let k=1;k<=nl;k++)ekle('lugat_sayfalari/'+p[4]+'_'+k+'.webp','Lügat '+k+'/'+nl);
  $('gald').href=ilk||'#';$('galn').textContent=(nc+nl)+' sayfa · ← → ile gez · sayfaya tıkla: büyüt';g.style.display='block';document.body.style.overflow='hidden';g.focus()}
 document.addEventListener('pointerdown',e=>{const g=$('gal');if(g.style.display==='block'&&!g.contains(e.target))galeriKapat()});
 function galeriKapat(){$('gal').style.display='none';document.body.style.overflow='hidden'}
