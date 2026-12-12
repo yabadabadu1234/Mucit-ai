@@ -30,7 +30,7 @@ Bundan sonra `Y.KELIME_KAYDI`, `Y.KAYNAK`, `Y.KOK_MADDELERI` gibi adlar kullanı
 
 | Dosya | Mertebe | Üreten | Okuyan |
 | :-- | :-- | :-- | :-- |
-| `00_FIHRIST.md` | Eser | Elle | `alet/derle.py`, deponun `README.md` dosyası |
+| `00_FIHRIST.md` | Eser | Elle | `alet/derle.py`, `alet/grafik_uretici.py`, `alet/konu_haritasi.py` (sûre cetveli), deponun `README.md` dosyası. Kimlik düzenini ve sûre cetvelini tutar; konu dizini menbadadır |
 | `kuran_hikmetleri_kitap.html`, `kuran_hikmetleri.pdf` | Neşir | `alet/derle.py` (`alet/derleme_yapilandirma.json` ile) | Site; yayımdaki ana sayfa budur |
 | `kuran_hikmetleri_lugat.html`, `etimoloji/*.html` | Neşir | `alet/derle.py` | Site |
 | `kuran_hikmetleri_elif_cuzu.html`, `elif_cuzu/` | Neşir | Üreteni depoda bulunamadı | Site |
@@ -50,15 +50,15 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 
 | Dosya | Not |
 | :-- | :-- |
-| `kanun/KOK_KAIDELERI.md` | Kök çalışmasının yürürlükteki kaideleri; deponun `CLAUDE.md` dosyası buraya atıf yapar |
-| `kanun/ANLIK_KAIDELER_ARSIVI.md` | Kaldırılmış ve değişmiş kaidelerin arşivi |
+| `kanun/KOK_KAIDELERI.md` | Kök çalışmasının yürürlükteki kaideleri, dokuz bâb hâlinde; baştaki fihrist bâbları, her kaidenin altındaki satır sonradan dokunan kaideleri gösterir. Deponun `CLAUDE.md` dosyası buraya atıf yapar |
+| `kanun/ANLIK_KAIDELER_ARSIVI.md` | Bir günün meselesi için konmuş kaidelerin (380–399) arşivi, üç bâb hâlinde |
 | `kanun/KATEGORI_AGACI.md`, `kanun/KOK_UZAYI_ZIYADELER.md`, `kanun/USUL_TEKLIFLERI.md` | Kategori ağacının, kök uzayı ziyadelerinin ve usul tekliflerinin hükümleri |
 
 ## Menba
 
 | Klasör | Not |
 | :-- | :-- |
-| `menba/kaynak/` | Sure metni, tefsir, lügat ham asılları (`lugat/ham/`), Mekâyîs, Şâmile metinleri. `menba/kaynak/sozluk/kelimeler.json` ise `alet/sozluk_uret.py`nin neşridir. `Concepts.csv` ve `Relations.csv` Arabic Ontology verisidir |
+| `menba/kaynak/` | Sure metni, tefsir, lügat ham asılları (`lugat/ham/`), Mekâyîs, Şâmile metinleri. `menba/kaynak/sozluk/kelimeler.json` ise `alet/sozluk_uret.py`nin neşridir. `Concepts.csv` ve `Relations.csv` Arabic Ontology verisidir. `konu_dizini/` bir meâlin konu fihristidir, `alet/konu_haritasi.py` okur; `zaruret_zinciri_sohbeti/` eski zaruret zincirinin çıktığı sohbetin ham dökümüdür |
 | `menba/veri_harici/` | Dışarıdan alınmış morfoloji ve meal verisi; lisansları `README.md`dedir |
 | `menba/lugat_ajan_ciktisi/` | `tercume/` ve `kirp/` ajanların ham çıktısıdır; kök kaydındaki `ek_lugat` alanı bunlardan kurulur. Ajanlar bu dosyalara bakarak kaldıkları yerden devam eder; bu yüzden silinmez |
 | `menba/yol_istikrasi/` | Gemini'ye giden parçalar (`KULLIYAT_*`, `KALAN/`), ham cevaplar (`CIKTI/`, `SOHBET/`), birleşik veri ve `YOL_CETVELI.md` |
@@ -68,7 +68,7 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 | Klasör | Not |
 | :-- | :-- |
 | `defter/kelime_kaydi/` | `kuranda_var/kokler/` Kur'ân'daki 1.661 kökün tek kaydıdır; `kuranda_yok/` Kur'ân'da geçmeyen kökleri ve kelimeleri, `yanlis_kok_arsivi/` ise katılan köklerin yerleşim defterini tutar. Üreten: `alet/turetme_motoru/kelime_kaydi.py` ve `kok_sadelestir.py` |
-| `defter/kok_esas/` | Kök esas manaları (`KOK_ESAS_MANALARI.*`), kök bölüşümü, kategori ağacı (`agac/`, `kategori/`), tercümeler (`tercume/`, `tercume_ek/`) ve kısa anlam, edat ve türev düzeltmeleri. `agac/` dosyalarını `alet/kok_manalari/agac_oku.py` ve `kok_sadelestir.py`, `tercume/` ve `tercume_ek/` dosyalarını `alet/kok_manalari/topla.py` okur |
+| `defter/kok_esas/` | Kök esas manaları (`KOK_ESAS_MANALARI.*`; okunur defter harf bâblarına ayrılmıştır ve `alet/kok_manalari/topla.py --yalniz-md` ile JSON'dan yazılır), kök bölüşümü, kategori ağacı (`agac/`, `kategori/`), tercümeler (`tercume/`, `tercume_ek/`) ve kısa anlam, edat ve türev düzeltmeleri. `agac/` dosyalarını `alet/kok_manalari/agac_oku.py` ve `kok_sadelestir.py`, `tercume/` ve `tercume_ek/` dosyalarını `alet/kok_manalari/topla.py` okur |
 
 ## Eser
 
@@ -77,8 +77,8 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 | `eser/sureler/<no>-<ad>/` | Her surenin notları (`sure.md` ve ekleri) |
 | `eser/kok_maddeleri/` | Kök maddeleri: `taslak/` → `alet/kok_manalari/kok_sayfasi_denetle.py` → `<kök>.json` ve `<kök>.html` |
 | `eser/etimoloji_maddeleri/` | Mühürlü etimoloji maddeleri; `_taslak/` yalnız henüz mühürlenmemiş taslakları tutar |
-| `eser/munasebet_usulu/`, `eser/zaruret_zinciri/`, `eser/sorular/`, `eser/lugat_verisi/` | Usul yazıları, zaruret zinciri, sorular ve işaretli lügat paketleri |
-| `eser/nazm_elle/`, `eser/renk_elle/` | Nazım bloklarının ve renklerin elle yapılan düzeltmeleri |
+| `eser/munasebet_usulu/`, `eser/zaruret_zinciri/`, `eser/sorular/`, `eser/lugat_verisi/` | Usul yazıları, zaruret zinciri (eseri `DUZELTILMIS_ZINCIR.md`dir), sorular ve işaretli lügat paketleri. Uzun usul belgelerinin başında içindekiler vardır |
+| `eser/nazm_elle/`, `eser/renk_elle/` | Nazım bloklarının ve renklerin elle yapılan düzeltmeleri. Nazm dosyalarında her blok ve her kelime bir satırdır; biçimi `alet/nazm_bicimle.py` korur |
 | `eser/usul_denemeleri/` | Usul defterleri, denemeler ve gösterimler: `BAKARA_1-10_MUHUR.json` mühürlü örnek, `turetme_sablonu/`, `veled_graf/` ve diğerleri |
 
 ## Neşir
@@ -112,3 +112,4 @@ Betikler klasörün kökünden çalıştırılır; meselâ `python3 alet/derle.p
 - Eski lügat resmi nesline ait `SAYFA.json`, `KAPAK.json` ve `kucuk_sayfa.py` hiçbir şey okumuyordu; padişahın izniyle silindi (12 Aralık 2026). Yerlerini `nesir/SAYFA2.json`, `nesir/KAPAK2.json` ve `alet/kok_manalari/lugat_kapak.py` tutar.
 - Klasör padişahın izniyle altı mertebeye taşındı (12 Aralık 2026). `kitap_destek/` klasörü dağıtıldı, "_2" ekli lügat klasörlerinin eki kaldırıldı, `suallesmis/` klasörünün adı `eser/kok_maddeleri/` oldu. Eski yerler git tarihinde aranır.
 - Kök atlasının 24 Kasım baskısına ait on PDF (`nesir/kok_kitabi/cilt_0.pdf` ile `cilt_9.pdf` arası, 465 MB) Apaçık Türkçe Baskı yerini aldığı için padişahın izniyle kaldırıldı (12 Aralık 2026); nüshası git tarihindedir.
+- Dosyaların iç nizamı padişahın izniyle yenilendi (12 Aralık 2026): kaide defterleri bâblara ayrıldı, fihristin sonundaki konu dizini ve zaruret zincirinin sohbet dökümü menbaya alındı, kök esas manaları harf bâblarına ayrıldı, uzun usul belgelerine içindekiler, nazm dosyalarına satır düzeni geldi. `eser/munasebet_usulu/KURAM/KAYNAK/USUL_V1.md`, `V2` ve `V3` birleşik metinde bulunmayan paragraflar taşıdıkları için yerinde kaldı; akıbetleri padişahın kararını bekler.
