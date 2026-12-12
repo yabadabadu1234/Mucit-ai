@@ -299,7 +299,8 @@
     "mihveri_tr": "✅Karşılıksız faydalı olanı hâvz etme: çukurdaki su ve bulut ve vâdideki odun gibi. Bundandır: «el-hibe: bedellerden ve garazlardan hâli bağış» {Bana ihtiyarlığımda İsmâîl'i ve İshâk'ı bağışlayan Allah'a hamdolsun} [İbrâhîm: 39], (ihtiyarlığından sonra İsmâîl Hâcer'den, sonra İshâk Sâre'den bağışlandı) ve bundandır Îsâ'nın annesine hibesi — hepsine ve Nebîmize en faziletli salât ve selâm olsun {Ben yalnızca Rabbinin elçisiyim; sana tertemiz bir oğlan bağışlamak (li-ehebe) için} [Meryem: 19]. Ve bundan: «evhebe lekeş-şey'»: onu almana ve ona nâil olmana imkân verdiğinde ve yanında hazırlanmış olduğunda: devam etti» (hâvza müsait). Ve asıldan yine: «hebnî fe'altü zâlik»: yânî beni say ve addet (öyle itikad et ve onu zihninde hâvz et).✅"
   },
   "zemahseri": {
-    "durum": "Esâsü'l-Belâğa'da madde yok"
+    "hakikat": "وسطعت الهبوة والهبوات. وصار هباءً وهو دقاق التراب الساطع في الجوّ كالدخان وما ينبث في ضوء الشمس. وتراب ورماد هاب. قال مالك بن الرّيب:\nترى جدثاً قد جرّت الريح فوقه ... تراباً كلون القسطلانيّ هابيا\nوهبا الغبار يهبو. وأهبى الفرس: أثار الغبار.",
+    "mecaz_var": false
   },
   "ontoloji": [
     {
@@ -703,6 +704,49 @@
       "misal": "_ الغنيّ ببعض ماله لجاره المحتاج",
       "veri_kaynagi": "43",
       "ust": []
+    },
+    {
+      "id": "47929",
+      "arapca": [
+        "سَأَلَ",
+        "اِنْتَدَبَ",
+        "نَعى",
+        "أَهَابَ",
+        "أَهَابَ ب",
+        "دَعَا1",
+        "دَعَا1 إلى",
+        "دَعَا1 ب",
+        "دَعَا1 على",
+        "دَعَا1 ل"
+      ],
+      "ingilizce": [],
+      "tanim": "طلب منه وأشاد به لتقديم شيء ما",
+      "misal": "_ أهالي الأسرى كل الشرفاء للوقوف بجانب أبنائهم الذين يعانون في السجون الاسرائيلية",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "52827",
+      "arapca": ["اِلْتَهَبَ", "شَاطَ1", "شَاطَ1 ب", "شَاطَ1 في", "اِحْتَرَقَ"],
+      "ingilizce": [],
+      "tanim": "تلف الشيء بسب ب ارتفاع درجته حرارته ونشوب النار فيه",
+      "misal": "_ الطعام فألقته باسمة للقط",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "ek"
+    },
+    {
+      "id": "303059176",
+      "arapca": ["تَهَيَّبَ", "تَهَيَّبَ من"],
+      "ingilizce": [],
+      "tanim": "تهيَّب الرَّجلُ الأسدَ/ تهيَّب الرَّجلُ من الأسد:- خافه خوفًا شديدًا، تردَّد يتهيَّب الجبانُ من المغامرة والمجازفة \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000369", "terror"]
+      ],
+      "bag": "belirsiz"
     }
   ],
   "ontoloji_tr": [
@@ -1616,6 +1660,97 @@
       "etiket": ["form-iv", "no-gloss"],
       "okunus": ["ʔawhibī", "ʔawhaba"],
       "etimoloji": 1
+    },
+    {
+      "madde": "تهب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهب (form I)\n# تَهُبُّ (tahubbu) /ta.hub.bu/: inflection of هَبَّ (habba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَهُبَّ (tahubba) /ta.hub.ba/: inflection of هَبَّ (habba):\n## second-person masculine singular non-past active subjunctive/jussive\n## third-person feminine singular non-past active subjunctive/jussi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahubbu", "habba", "tahubba"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مهيب",
+      "tur": "name",
+      "baslik": "مُهِيب • (muhīb) m",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["a male given name, Muhib"],
+      "okunus": ["muhīb"],
+      "ipa": ["/mu.hiːb/"],
+      "bag": "müştak",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألتهب",
+      "tur": "verb",
+      "baslik": "ألتهب (form VIII)\n# أَلْتَهِبُ (ʔaltahibu) /ʔal.ta.hi.bu/: first-person singular non-past active indicative of اِلْتَهَبَ (iltahaba)\n# أَلْتَهِبَ (ʔaltahiba) /ʔal.ta.hi.ba/: first-person singular non-past active subjunctive of اِلْتَهَبَ (iltahaba)\n# أَلْتَهِبْ (ʔaltahib) /ʔal.ta.hib/: first-person singular non-past active jussive of اِلْتَهَبَ (iltahaba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔaltahibu", "iltahaba", "ʔaltahiba"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "التهبا",
+      "tur": "verb",
+      "baslik": "التهبا (form VIII)\n# اِلْتَهَبَا (iltahabā) /il.ta.ha.baː/: third-person masculine dual past active of اِلْتَهَبَ (iltahaba)\n# اِلْتَهِبَا (iltahibā) /il.ta.hi.baː/: second-person dual imperative of اِلْتَهَبَ (iltahaba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["iltahabā", "iltahaba", "iltahibā"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "التهبنا",
+      "tur": "verb",
+      "baslik": "اِلْتَهَبْنَا • (iltahabnā) (form VIII) /il.ta.hab.naː/\n# first-person plural past active of اِلْتَهَبَ (iltahaba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["iltahabnā", "iltahaba"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهبا (form I)\n# تَهُبَّا (tahubbā) /ta.hub.baː/: inflection of هَبَّ (habba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَهِبَّا (tahibbā) /ta.hib.baː/: inflection of هَبَّ (habba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahubbā", "habba", "tahibbā"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهبان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهبان (form I)\n# تَهُبَّانِ (tahubbāni) /ta.hub.baː.ni/: inflection of هَبَّ (habba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَهِبَّانِ (tahibbāni) /ta.hib.baː.ni/: inflection of هَبَّ (habba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahubbāni", "habba", "tahibbāni"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهبون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهبون (form I)\n# تَهُبُّونَ (tahubbūna) /ta.hub.buː.na/: second-person masculine plural non-past active indicative of هَبَّ (habba)\n# تَهِبُّونَ (tahibbūna) /ta.hib.buː.na/: second-person masculine plural non-past active indicative of هَبَّ (habba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahubbūna", "habba", "tahibbūna"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهبين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهبين (form I)\n# تَهُبِّينَ (tahubbīna) /ta.hub.biː.na/: second-person feminine singular non-past active indicative of هَبَّ (habba)\n# تَهِبِّينَ (tahibbīna) /ta.hib.biː.na/: second-person feminine singular non-past active indicative of هَبَّ (habba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahubbīna", "habba", "tahibbīna"],
+      "etimoloji": 1,
+      "bag": "ek"
     }
   ],
   "vikisozluk_etimolojiler": [
@@ -1657,6 +1792,13 @@
     {
       "metin": "فَعَّال (faʕʕāl)-type adjective indicating doing something frequently",
       "kognatlar": []
+    },
+    {
+      "metin": "Derived from the active participle of the verb أَهَابَ (ʔahāba, “to frighten”).",
+      "kognatlar": [
+        ["أَهَابَ", "أهاب#Arabic"],
+        ["frighten", "frighten"]
+      ]
     }
   ],
   "kuran": {

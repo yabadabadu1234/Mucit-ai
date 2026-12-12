@@ -30,7 +30,8 @@
     "fasil_ozeti": "° معنى الفصل المعجمي (هو) : تسيب بالغ لرقة - كالهُرار: استطلاق بطون الإبل - في (هرر)، وكالهَوْر: البُحيرة التي تتسع - واليَهيرة الناقة الموصوفتين - في (هور وهير)، وكالذي يهرب مبعدًا - في (هرب). وكالذي يُهرع: يَجري، ويَهْرَع: يتابع سيلانه - في (هرع)."
   },
   "zemahseri": {
-    "durum": "Esâsü'l-Belâğa'da madde yok"
+    "hakikat": "ورجل هرّاءٌ: يبيع الثياب الهرويّة. وسمعت في رواية الهرّاء عن الفرّاء كذا، وهرّيت\nالثوب: اتخذته هروباً. قال:\nيا قوم هل أخبرتم أو سمعتم ... بما احتال مذ ضمّ المواريث مصعب\nرأيتك هرّيت العمامة بعد ما ... مكثت زماناً قاصعاً لا تعصّب\nقصع عمامته إذا حسرها. وضربه بالهراوة والهراوي. وهروت عبدي وتهرّيته: ضربته بها.",
+    "mecaz_var": false
   },
   "ontoloji": [
     {
@@ -41,6 +42,16 @@
       "misal": "هَجَمَ ال_ على فأرٍ وَأكَلَه",
       "veri_kaynagi": "43",
       "ust": []
+    },
+    {
+      "id": "54508",
+      "arapca": ["هَوَى1", "هَوَى إلى", "هَوَى على", "هَوَى في", "هَوَيَانٌ", "اِنْهِيَارٌ", "اِنْهَارَ"],
+      "ingilizce": [],
+      "tanim": "وصف لوقوع منشأ ما أو جزء منه إذا تحطَّمَ من علوٍّ ممّا يجعله غير صالح للاستخدام",
+      "misal": "حَدَثَ _ للمبنى الذي نعمل فيه بسبب الزلزال",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
     }
   ],
   "vikisozluk": [
@@ -296,6 +307,65 @@
       ],
       "etimoloji": 5,
       "bag": "belirsiz"
+    },
+    {
+      "madde": "تهر",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تهر (form I)\n# تَهِرُّ (tahirru) /ta.hir.ru/: inflection of هَرَّ (harra):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهَرُّ (tuharru) /tu.har.ru/: inflection of هَرَّ (harra) and هُرَّ (hurra):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indica",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahirru", "harra", "tuharru"],
+      "bag": "müştak",
+      "etimoloji": 4
+    },
+    {
+      "madde": "انهارا",
+      "tur": "verb",
+      "baslik": "اِنْهَارَا • (inhārā) (form VII) /in.haː.raː/\n# inflection of اِنْهَارَ (inhāra):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["inhārā", "inhāra"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "تهرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهرا (form I)\n# تَهِرَّا (tahirrā) /ta.hir.raː/: inflection of هَرَّ (harra):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهَرَّا (tuharrā) /tu.har.raː/: inflection of هَرَّ (harra) and هُرَّ (hurra):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctiv",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahirrā", "harra", "tuharrā"],
+      "etimoloji": 4,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهران (form I)\n# تَهِرَّانِ (tahirrāni) /ta.hir.raː.ni/: inflection of هَرَّ (harra):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهَرَّانِ (tuharrāni) /tu.har.raː.ni/: inflection of هَرَّ (harra) and هُرَّ (hurra):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahirrāni", "harra", "tuharrāni"],
+      "etimoloji": 4,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهرون (form I)\n# تَهِرُّونَ (tahirrūna) /ta.hir.ruː.na/: second-person masculine plural non-past active indicative of هَرَّ (harra)\n# تُهَرُّونَ (tuharrūna) /tu.har.ruː.na/: second-person masculine plural non-past passive indicative of هَرَّ (harra) and هُرَّ (hurra)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahirrūna", "harra", "tuharrūna"],
+      "etimoloji": 4,
+      "bag": "ek"
+    },
+    {
+      "madde": "تهرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهرين (form I)\n# تَهِرِّينَ (tahirrīna) /ta.hir.riː.na/: second-person feminine singular non-past active indicative of هَرَّ (harra)\n# تُهَرِّينَ (tuharrīna) /tu.har.riː.na/: second-person feminine singular non-past passive indicative of هَرَّ (harra) and هُرَّ (hurra)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahirrīna", "harra", "tuharrīna"],
+      "etimoloji": 4,
+      "bag": "ek"
     }
   ],
   "vikisozluk_etimolojiler": [
