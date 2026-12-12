@@ -1,4 +1,6 @@
 import sys, re, json, html, collections, pathlib, time
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
@@ -11,12 +13,12 @@ import morfo as MO_M
 MO_H = MO_M.kok_isimleri_h()
 
 E = html.escape
-CIKTI = HERE / 'apacik_kitap'
+CIKTI = Y.APACIK_KITAP
 ARAP = '؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿'
 AR_PARCA = re.compile('[%s][%s‌‍ـ ]*[%s]|[%s]' % (ARAP, ARAP, ARAP, ARAP))
-KUR = HERE.parent.parent / 'kaynak' / 'sure'
+KUR = Y.KAYNAK / 'sure'
 AGAC = agac_oku()
-KAVRAM = json.load(open(HERE / 'KAVRAM_UZAYI.json', encoding='utf-8'))
+KAVRAM = json.load(open(Y.NESIR / 'KAVRAM_UZAYI.json', encoding='utf-8'))
 SINIF = {'sâlim': 'sâlim (sağlam kök)', 'muzâ‘af': 'muzâ‘af (ikiz harfli kök)', 'misâl': 'misâl (ilk harfi illetli kök)', 'ecvef': 'ecvef (ortası illetli, içi oyuk kök)', 'nâkıs': 'nâkıs (sonu illetli, eksik kök)', 'mehmûz': 'mehmûz (hemzeli kök)'}
 ESER_AD = {'Kubbealtı Lügati': 'Kubbealtı Sözlüğü'}
 ESER_SIRA = ['Kubbealtı Lügati', 'Kamus', 'Vankulu', 'Luggat', 'Lugat-ı Remzi', 'Kamus-u Türki']
@@ -64,16 +66,16 @@ def anlam(k, fl):
     return KK.EM.LEX[k][1] if fl else KK.KA.get(k, '')
 
 
-def _yukle(ad):
-    y = HERE / ad
+def _yukle(y):
+    y = pathlib.Path(y)
     return json.load(open(y, encoding='utf-8')) if y.exists() else {}
 
 
-KISA_DUZ = {k: v['duzeltme'] for k, v in _yukle('kisa_anlam_duzeltme.json').items() if v.get('duzeltme')}
+KISA_DUZ = {k: v['duzeltme'] for k, v in _yukle(Y.KOK_ESAS / 'kisa_anlam_duzeltme.json').items() if v.get('duzeltme')}
 _AD_IDX = {a: i for i, (a, f) in enumerate(KK.CESIT)}
 import unicodedata
-SINIF_DUZ = {unicodedata.normalize('NFD', k): _AD_IDX[v['sinif']] for k, v in _yukle('turev_sinif_duzeltme.json').items()}
-EDAT_DUZ = {k: v['duzeltme'] for k, v in _yukle('edat_token_anlamlari.json').items() if v.get('duzeltme')}
+SINIF_DUZ = {unicodedata.normalize('NFD', k): _AD_IDX[v['sinif']] for k, v in _yukle(Y.KOK_ESAS / 'turev_sinif_duzeltme.json').items()}
+EDAT_DUZ = {k: v['duzeltme'] for k, v in _yukle(Y.KOK_ESAS / 'edat_token_anlamlari.json').items() if v.get('duzeltme')}
 
 
 def kisa_anlam(k, fl):
@@ -285,7 +287,7 @@ def kok_bolumu(no, k, fl):
     sinif = SINIF.get((d or {}).get('sinif'), (d or {}).get('sinif', ''))
     bas = '<div class="kb"><b>%d. %s — %s</b><div>İlk geçtiği âyet: %s · Kur’ân’da %d âyette, %d geçiş%s · Sınıf: %s%s</div>%s</div>' % (
         no, ar(k), E(kisa_anlam(k, 0)), ilk, f[0], f[1], ' · yalnız bir âyette geçer' if f[0] == 1 else '', E(sinif), (' · Fiil kökü: %s' % E(d['fiil'])) if d and d.get('fiil') else '', anlam_ailesi(k))
-    sayfa = _yukle('suallesmis/%s.json' % k)
+    sayfa = _yukle(Y.KOK_MADDELERI / ('%s.json' % k))
     if sayfa.get('bloklar'):
         return '<div class="kk">%s%s</div>' % (bas, sayfa_metni(sayfa))
     return '<div class="kk">%s%s%s<p><b class="et">Kök anlamı:</b> %s</p><p><b class="et">Temel anlamı:</b> %s</p>%s</div>' % (

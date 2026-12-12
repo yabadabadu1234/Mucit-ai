@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import glob
 import json
@@ -47,7 +49,7 @@ def calis(paket, yaz=False):
     hatalar = []
     for f in sorted(glob.glob(os.path.join(paket, 'kokler', '*', '*.json'))):
         p = json.load(open(f, encoding='utf-8'))
-        yol = os.path.join(K, 'kelime_kaydi', p['dizin'], 'kokler', p['kok'] + '.json')
+        yol = os.path.join(Y.KELIME_KAYDI, p['dizin'], 'kokler', p['kok'] + '.json')
         d = json.load(open(yol, encoding='utf-8'), object_pairs_hook=collections.OrderedDict)
         degisti = False
         for o in p['ogeler']:

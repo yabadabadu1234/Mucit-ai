@@ -1,12 +1,14 @@
 """Kök başına KAPAK sayfası: yalnız kökün adı ve manası, iri puntoyla (A5); harita ikinci mertebede iken bu sayfa okunur.
-Tek komut: python3 lugat_kapak.py [--isci N]. Çıktı: lugat_kapak_2/<no>_<sayfa>.webp ve ilk sayfanın önizlemesi <no>_1_k.webp; KAPAK2.json kökün kapak sayfası sayısını tutar.
+Tek komut: python3 lugat_kapak.py [--isci N]. Çıktı: nesir/lugat_kapak/<no>_<sayfa>.webp ve ilk sayfanın önizlemesi <no>_1_k.webp; KAPAK2.json kökün kapak sayfası sayısını tutar.
 Lügat sayfaları (lugat_sayfa.py) aynen durur; galeri önce kapağı, sonra lügat sayfalarını gösterir."""
 import json, sys, tempfile, subprocess, pathlib
 from concurrent.futures import ProcessPoolExecutor
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from lugat_sayfa import temiz, KR, YAZI, DPI, hepsi
-CIKTI = HERE / 'lugat_kapak_2'
+CIKTI = Y.LUGAT_KAPAK
 CSS = '''
 @font-face{font-family:Amiri;src:url("file://%(y)s/Amiri-Regular.ttf");font-weight:400}
 @font-face{font-family:Amiri;src:url("file://%(y)s/Amiri-Bold.ttf");font-weight:700}
@@ -73,7 +75,7 @@ def uret(P, KSZ):
 def kos(a): return uret(*a)
 
 if __name__ == '__main__':
-    CIKTI.mkdir(exist_ok=True); L, KSZ = hepsi(); SJ = HERE / 'KAPAK2.json'
+    CIKTI.mkdir(exist_ok=True); L, KSZ = hepsi(); SJ = Y.NESIR / 'KAPAK2.json'
     sayfa = json.load(open(SJ)) if SJ.exists() and '--yeniden' not in sys.argv else {}
     for f in ([] if '--yeniden' in sys.argv else CIKTI.glob('*.webp')):
         a, b_ = f.stem.split('_')[:2]

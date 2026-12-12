@@ -15,6 +15,8 @@ import kategori_agaci as KA
 from yerlesim import kare, izgara, sureler
 from olay_uzayi import olay
 from kok_uzayi import yerlesim
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 A = oku(); KT = KA.oku()
 DUR = set('bir ve ile için gibi veya şey şeyin olmak etmek yapmak kılmak vermek'.split())
@@ -81,14 +83,14 @@ for u, L in KA.AGAC:
     H[u] = {a: [{'ad': b['ad'], 'asillar': [ad(i) + ' ' + N[i][2] for i in b['uyeler']]} for b in BOL if b['kavram'] == c] for c, a in L}
 json.dump({'hiyerarsi': H, 'asillar': {ad(i): {'kok': N[i][0], 'asil': N[i][2], 'kavram': KA.KOD[N[i][3]][1], 'ust': KA.KOD[N[i][3]][0], 'bolge': BOL[bolge[i]]['ad'],
            'xy': [round(float(P[i, 0]), 1), round(float(P[i, 1]), 1)], 'komsu': [ad(j) for j in np.argsort(-sim[i])[:4]]} for i in range(len(N))}},
-          open(HERE / 'KAVRAM_UZAYI.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          open(Y.NESIR / 'KAVRAM_UZAYI.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 RENK = ['#7a7a7a', '#5a7a2a', '#b3541e', '#2f6fb3', '#8a3fa0', '#a0304a', '#2c8c7c', '#b8860b', '#6b5a3a']
 def halka(g): return [round(c, 1) for xy in g.exterior.coords for c in xy]
 HUC = [[halka(hucre[i]), ust_i[N[i][3]], 0.3] for i in range(len(N))]
 KAVS = [[[], o[5], [o[0] + o[2] / 2, o[1] + o[3] / 2, o[2] * 0.96, o[3] * 0.9], [o[0] + o[2] / 2, o[1] + bas(o[2]) / 2 + 1, o[2] * 0.96, bas(o[2]) * 0.9]] for o in ODAS]
 VER = {ad(i): [float(P[i, 0]), float(P[i, 1]), KA.KOD[N[i][3]][1], BOL[bolge[i]]['ad'], N[i][2], [ad(j) for j in np.argsort(-sim[i])[:4]], N[i][0], i, round(IC[i], 2), A[N[i][0]][N[i][1]]] for i in range(len(N))}
-KH = HERE.parent.parent
-KEL = json.load(open(KH / 'kaynak' / 'sozluk' / 'kelimeler.json', encoding='utf-8'))
+KH = Y.KH
+KEL = json.load(open(Y.KAYNAK / 'sozluk' / 'kelimeler.json', encoding='utf-8'))
 ILK = collections.defaultdict(list)
 for e in KEL:
     if e.get('ilk'): ILK[e['ilk']].append(e['kelime'])
@@ -96,8 +98,8 @@ from kuran_kokleri import kokler
 KL = kokler(); NO = {(k, fl): n for n, (k, fl, _) in enumerate(KL)}
 KOKA = collections.defaultdict(list)
 for k, fl, (s_, a_, w_, m_) in sorted(KL, key=lambda z: z[2]): KOKA['%d:%d' % (s_, a_)].append([k, fl])
-SAYFA = json.load(open(HERE / 'SAYFA2.json')) if (HERE / 'SAYFA2.json').exists() else {}
-KAPAK = json.load(open(HERE / 'KAPAK2.json')) if (HERE / 'KAPAK2.json').exists() else {}
+SAYFA = json.load(open(Y.NESIR / 'SAYFA2.json')) if (Y.NESIR / 'SAYFA2.json').exists() else {}
+KAPAK = json.load(open(Y.NESIR / 'KAPAK2.json')) if (Y.NESIR / 'KAPAK2.json').exists() else {}
 SUR = sureler()
 QX, QY, QW, QH = 1900, 40, 1720, 1720
 KRW = 5200; KY = 100; OX = QX + 1860 + KRW + 160
@@ -121,10 +123,10 @@ from lugat_atlas import uret as atlas_uret
 ATL = atlas_uret([p[4] for p in GP], [p[8] for p in GP])
 lej = ''.join(f'<span><i style="background:{RENK[u]}"></i>{a}</span>' for u, (a, _) in enumerate(KA.AGAC))
 VERI = json.dumps({'V': VER, 'H': HUC, 'B': [], 'K': KAVS, 'R': RENK, 'O': ODAS, 'BL': BLK, 'QS': QS, 'QK': QK, 'QA': QA, 'QW': QW_, 'GS': GS, 'GK': GK, 'GA': GA, 'GP': GP, 'OO': olay(OX, QY, QW, QH), 'OX': OX, 'KW': KRW, 'ATL': ATL}, ensure_ascii=False, separators=(',', ':'))
-HTML = (HERE / 'kavram_uzayi_sablon.html').read_text(encoding='utf-8').replace('__LEJ__', lej).replace('__VERI__', VERI).replace('__V__', __import__('hashlib').md5((HERE/'mustak_cizim.js').read_bytes()).hexdigest()[:8])
-(HERE / 'kavram_uzayi.html').write_text(HTML, encoding='utf-8')
+HTML = (HERE / 'kavram_uzayi_sablon.html').read_text(encoding='utf-8').replace('__LEJ__', lej).replace('__VERI__', VERI).replace('__V__', __import__('hashlib').md5((Y.NESIR / 'mustak_cizim.js').read_bytes()).hexdigest()[:8])
+(Y.NESIR / 'kavram_uzayi.html').write_text(HTML, encoding='utf-8')
 if '--png' in sys.argv:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium-1194/chrome-linux/chrome'); g = b.new_page(viewport={'width': 1500, 'height': 1560}, device_scale_factor=2)
-        g.goto((HERE / 'kavram_uzayi.html').as_uri()); g.wait_for_timeout(1500); g.screenshot(path=str(HERE / 'kavram_uzayi.png')); b.close()
+        g.goto((Y.NESIR / 'kavram_uzayi.html').as_uri()); g.wait_for_timeout(1500); g.screenshot(path=str(Y.NESIR / 'kavram_uzayi.png')); b.close()

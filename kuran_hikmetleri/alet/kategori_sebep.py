@@ -5,6 +5,8 @@ import re
 
 from nltk.corpus import wordnet as W
 
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 KOK = os.path.dirname(os.path.abspath(__file__))
 
 LEX_TR = {
@@ -27,7 +29,7 @@ ESIK_DERINLIK = 4
 
 
 def yukle_en2tr():
-    yol = os.path.join(KOK, 'kitap_destek', 'turetme_motoru', 'veri', 'tr_vikisozluk.json')
+    yol = os.path.join(str(Y.TURETME_MOTORU), 'veri', 'tr_vikisozluk.json')
     return json.load(open(yol, encoding='utf-8'))['en2tr']
 
 
@@ -80,7 +82,7 @@ def sebep_bul(kumeler):
     return None, secilen
 
 
-CEVIRI_YOL = os.path.join(KOK, 'kitap_destek', 'turetme_motoru', 'veri', 'wordnet_tanim_tr.json')
+CEVIRI_YOL = os.path.join(str(Y.TURETME_MOTORU), 'veri', 'wordnet_tanim_tr.json')
 
 
 def ceviri_yukle():
@@ -115,7 +117,7 @@ class Etiket:
 
 def cebel_ozetleri():
     import sys
-    sys.path.insert(0, os.path.join(KOK, 'kitap_destek', 'turetme_motoru'))
+    sys.path.insert(0, str(Y.TURETME_MOTORU))
     import cebel as CB
     oz = {}
     for k, v in CB.yukle().items():

@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import json
 import os
@@ -5,7 +7,7 @@ import re
 
 import istikak as I
 
-KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kaynak', 'sozluk')
+KOK = os.path.join(Y.KAYNAK, 'sozluk')
 GECMIS = re.compile(r'^(.*?)(d[ıiuü]|t[ıiuü])(m|n|k|nız|niz|nuz|nüz|lar|ler)?$')
 GENIS = re.compile(r'^(.*?)([ae]r|[ıiuü]r)(im|ım|um|üm|iz|ız|uz|üz|sin|sın|sun|sün|ler|lar)?$')
 EDILGEN = re.compile(r'^(.{2,}?)(il|ıl|ul|ül)$')

@@ -1,10 +1,12 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import os
 import re
 import subprocess
 
 import kaikki_suz as K
 
-PDF = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'jeffery_foreign_vocabulary_of_the_quran_brill_reprint.pdf')
+PDF = os.path.join(Y.KAYNAK, 'lugat', 'ham', 'jeffery_foreign_vocabulary_of_the_quran_brill_reprint.pdf')
 DIL = ('Persian', 'Syriac', 'Hebrew', 'Ethiopic', 'Abyssinian', 'Greek', 'Aramaic', 'Akkadian', 'Latin', 'Coptic', 'Nabataean', 'Sabaean', 'Egyptian', 'Indian', 'Sanskrit', 'Babylonian', 'Mandaean', 'Assyrian', 'Armenian', 'Turkish', 'Jewish', 'Christian', 'Amharic', 'Talmudic', 'Pehlevi', 'Middle Persian')
 
 ARAPCA = {

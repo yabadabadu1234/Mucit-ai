@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import concurrent.futures
 import json
 import os
@@ -6,7 +8,7 @@ import subprocess
 import sys
 import time
 
-KOKLER = os.environ.get('KOKLER_DIZIN') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kelime_kaydi', 'kuranda_var', 'kokler')
+KOKLER = os.environ.get('KOKLER_DIZIN') or os.path.join(Y.KELIME_KAYDI, 'kuranda_var', 'kokler')
 OPENCODE = os.path.expanduser('~/.opencode/bin/opencode')
 MODEL = 'opencode/deepseek-v4.1-flash-free'
 YEDEK = 'opencode/big-pickle'

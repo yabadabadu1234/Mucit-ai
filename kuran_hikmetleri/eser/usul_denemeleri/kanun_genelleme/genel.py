@@ -2,9 +2,11 @@
 ve demet yapışma şartı (yerel kanunlar kesişimde uyuşuyor mu)."""
 import json, pathlib, itertools
 from harf_vasif import SINIF, norm
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-VERI = json.loads((ROOT / 'kaynak/lugat/kok_anlamlari.json').read_text(encoding='utf-8'))
+ROOT = Y.KH
+VERI = json.loads((Y.KAYNAK / 'lugat/kok_anlamlari.json').read_text(encoding='utf-8'))
 MANA = {'KES': ['kes', 'kopar', 'kır', 'yar', 'ayır', 'biç', 'böl', 'sök', 'parçala', 'kısalt', 'yırt', 'del'],
         'SEV': ['sevin', 'neşe', 'rahatlık']}
 AD = {'KES': 'Kes', 'SEV': 'Sev'}

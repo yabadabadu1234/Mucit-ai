@@ -1,8 +1,10 @@
 import collections
 from pathlib import Path
 
-KOK = Path(__file__).resolve().parents[2]
-MORFOLOJI = KOK / "veri_harici" / "eyupipler" / "quran-morphology.txt"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KOK = Y.KH
+MORFOLOJI = Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt"
 
 
 def ayetler():

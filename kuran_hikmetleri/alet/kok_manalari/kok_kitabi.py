@@ -4,6 +4,8 @@ Basamaklar: I bütün harita · II bölge haritaları · III sûre haritası · 
 Harita şekilleri kök uzayının yerleşiminden (yerlesim_onbellek.json) vektörel (SVG) çizilir; âyet metni, meal ve kök sayfaları kaynaktan aynen gelir.
 Çıktı: kok_kitabi/cilt_<n>.pdf ve kok_kitabi/KITAP_DURUMU.json"""
 import runpy, json, sys, re, html, math, pathlib, collections, functools, subprocess, time
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as YL
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 NS = runpy.run_path(str(HERE / 'kok_uzayi_uret.py'))
@@ -15,7 +17,7 @@ import edat_manalari as EM
 import morfo as MF
 sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
 import mesmu as MS
-CIKTI = HERE / 'kok_kitabi'
+CIKTI = YL.KOK_KITABI
 YAZI = HERE / 'yazi'
 SERIF = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf', 100)
 AMIRI_L = ImageFont.truetype(str(HERE / 'yazi' / 'Amiri-Regular.ttf'), 100)
@@ -579,7 +581,7 @@ def sayfa_kapak(c_ad, alt):
     return '<section class="kapak"><div class="k1">KUR’ÂN KÖK ATLASI</div><div class="k2">yaklaştırma usulüyle bir okuma kitabı</div><div class="k3 ar">القرآن الكريم · جذور</div><div class="k4">%s</div><div class="k5">%s</div></section>' % (E(c_ad), E(alt))
 
 def sayfa_kunye():
-    return '<section class="sf kunye"><h1 class="sb">Künye</h1><p>Bu kitap, <b>Kur’ân kök uzayı</b> haritasından (kok_uzayi.html) çıkarılmıştır; haritadaki her oda ve her kök bu kitapta bir sayfa olarak durur.</p><table class="kt"><tr><td>sûre</td><td>%d</td></tr><tr><td>kısım</td><td>%d</td></tr><tr><td>âyet</td><td>6236 (yeni kök getiren %d · getirmeyen %d)</td></tr><tr><td>kök ve lügat başlığı</td><td>%d (kök %d · lügat başlığı %d)</td></tr><tr><td>kök sayfası (lügat)</td><td>%d</td></tr></table><p class="kn"><b>Kaynaklar.</b> Âyet metni: Kur’ân-ı Kerîm metni, kaynak/sure dosyaları (Arapça aynen, hiçbir harf eksiltilmedi). Meal: Hayrat Neşriyat (tipografik apostrof ’ ile). Kök ve kelime çözümlemesi: Quranic Arabic Corpus morfolojisi 0.4. Kök sayfaları: Kubbealtı Lügati, Kamus, Vankulu, Luggat, Mekâyîs ve Cebel mihveri (Türkçe tercümeleriyle), Arabic Ontology (ücretsiz sürüm, CC-BY-4.0, SinaLab), EtymArab, Vikisözlük (CC-BY-SA); atıf ayrıntıları kök sayfalarının içindedir.</p><p class="kn"><b>Dürüstlük notu.</b> Kelime–kök hizası âyetlerin %%%.1f’inde kurulabilmiştir; kalan âyetlerde kelime kelime işaretleme yapılmaz, kök listesi yine verilir. “Lügat başlığı” harf, zamir, edat ve özel adlar gibi kökü olmayan kelimelerdir.</p></section>' % (
+    return '<section class="sf kunye"><h1 class="sb">Künye</h1><p>Bu kitap, <b>Kur’ân kök uzayı</b> haritasından (kok_uzayi.html) çıkarılmıştır; haritadaki her oda ve her kök bu kitapta bir sayfa olarak durur.</p><table class="kt"><tr><td>sûre</td><td>%d</td></tr><tr><td>kısım</td><td>%d</td></tr><tr><td>âyet</td><td>6236 (yeni kök getiren %d · getirmeyen %d)</td></tr><tr><td>kök ve lügat başlığı</td><td>%d (kök %d · lügat başlığı %d)</td></tr><tr><td>kök sayfası (lügat)</td><td>%d</td></tr></table><p class="kn"><b>Kaynaklar.</b> Âyet metni: Kur’ân-ı Kerîm metni, menba/kaynak/sure dosyaları (Arapça aynen, hiçbir harf eksiltilmedi). Meal: Hayrat Neşriyat (tipografik apostrof ’ ile). Kök ve kelime çözümlemesi: Quranic Arabic Corpus morfolojisi 0.4. Kök sayfaları: Kubbealtı Lügati, Kamus, Vankulu, Luggat, Mekâyîs ve Cebel mihveri (Türkçe tercümeleriyle), Arabic Ontology (ücretsiz sürüm, CC-BY-4.0, SinaLab), EtymArab, Vikisözlük (CC-BY-SA); atıf ayrıntıları kök sayfalarının içindedir.</p><p class="kn"><b>Dürüstlük notu.</b> Kelime–kök hizası âyetlerin %%%.1f’inde kurulabilmiştir; kalan âyetlerde kelime kelime işaretleme yapılmaz, kök listesi yine verilir. “Lügat başlığı” harf, zamir, edat ve özel adlar gibi kökü olmayan kelimelerdir.</p></section>' % (
         len(SU), len(R['KI']), sum(1 for k in ORD if YENI[k]), sum(1 for k in ORD if not YENI[k]), len(KOK_SIRASI), sum(1 for x in KOK_SIRASI if x[1] == 0), sum(1 for x in KOK_SIRASI if x[1] == 1), sum(SAYFA.get(str(n), 0) for n in range(len(KOK_SIRASI))), 100 * len(DS) / 6236)
 
 def merdiven():

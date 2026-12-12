@@ -1,7 +1,9 @@
 import json, subprocess
 from pathlib import Path
-B = Path(__file__).resolve().parent
-P = B / "kaynak" / "lugat" / "pilot" / "kategori"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH  # sayfa vitrine yazılır
+P = Y.KAYNAK / "lugat" / "pilot" / "kategori"
 d = json.loads((P / "kategori.json").read_text(encoding="utf-8"))
 K, A = d["kokler"], d["ad"]
 n = len(K)
@@ -57,7 +59,7 @@ table.m{{border-collapse:collapse;font-size:12px}}table.m td,table.m th{{border:
 <li>Kesişim tensörü formülü ve "hacim ∝ ⟨x,y⟩" iddiaları metinde ispatsızdır; bu sayfada kullanılmadı.</li>
 <li>Kısmî korelasyon ile Gram tersi sağlam araçtır ve kullanıldı; fakat korelasyon nedensellik veya anlamsal bağımlılık değil, embedding uzayındaki doğrusal bağımlılık söyler.</li>
 </ul>
-<p>Veri: <a href="kaynak/lugat/pilot/kategori/kategori.json">kategori.json</a> · <a href="kaynak/lugat/pilot/kategori/kategori.dot">kategori.dot</a></p>
+<p>Veri: <a href="menba/kaynak/lugat/pilot/kategori/kategori.json">kategori.json</a> · <a href="menba/kaynak/lugat/pilot/kategori/kategori.dot">kategori.dot</a></p>
 {t1.replace("<table", "<div class='sc'><table", 1)}</div>
 {t2.replace("<table", "<div class='sc'><table", 1)}</div>
 </body></html>"""

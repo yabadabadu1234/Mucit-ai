@@ -1,9 +1,11 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import os
 import re
 
 import istikak as I
 
-YOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kaynak', 'lugat', 'mekayis_samela.txt')
+YOL = os.path.join(Y.KAYNAK, 'lugat', 'mekayis_samela.txt')
 HRK = re.compile('[ًٌٍَُِْٰـ]')
 BAS = re.compile(r'^\(([^)]{2,12})\)\s+(ال\S+(?:\s+ال\S+)?\s+و?ال\S+)')
 SAYFA = re.compile(r'^\(\d+/\d+\)$')

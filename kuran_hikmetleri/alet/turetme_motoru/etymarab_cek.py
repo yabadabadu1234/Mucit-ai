@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as YL
 import glob
 import html
 import json
@@ -8,8 +10,8 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-HAM = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'etymarab_polyglotta.jsonl.xz')
-KOKLER = os.path.join(os.path.dirname(__file__), '..', '..', 'kelime_kaydi', 'kuranda_var', 'kokler')
+HAM = os.path.join(YL.KAYNAK, 'lugat', 'ham', 'etymarab_polyglotta.jsonl.xz')
+KOKLER = os.path.join(YL.KELIME_KAYDI, 'kuranda_var', 'kokler')
 HOST = 'https://polyglotta.uio.no/index.php'
 HARF = {'ʔ': '', 'ʕ': 'ع', 'B': 'ب', 'T': 'ت', 'Ṯ': 'ث', 'Ǧ': 'ج', 'Ḥ': 'ح', 'Ḫ': 'خ', 'D': 'د', 'Ḏ': 'ذ', 'R': 'ر', 'Z': 'ز', 'S': 'س', 'Š': 'ش', 'Ṣ': 'ص', 'Ḍ': 'ض', 'Ṭ': 'ط', 'Ẓ': 'ظ', 'Ġ': 'غ', 'F': 'ف', 'Q': 'ق', 'K': 'ك', 'L': 'ل', 'M': 'م', 'N': 'ن', 'H': 'ه', 'W': '', 'Y': ''}
 

@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import difflib
 import json
 import os
@@ -14,7 +16,7 @@ ARAPCA = re.compile('[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]')
 HAREKE = re.compile('[ً-ٰٟـۖ-ۭ]')
 HARF_ESIT = {0x623: 0x627, 0x625: 0x627, 0x622: 0x627, 0x671: 0x627, 0x649: 0x64a, 0x629: 0x647, 0x624: 0x648, 0x626: 0x64a, 0x621: None}
 LATIN_ESIT = str.maketrans({'â': 'a', 'î': 'i', 'û': 'u', 'ı': 'i', 'ş': 's', 'ç': 'c', 'ğ': 'g', 'ö': 'o', 'ü': 'u'})
-KOK_YOL = {'kuranda_var': os.path.join(K, 'kelime_kaydi', 'kuranda_var', 'kokler'), 'kuranda_yok': os.path.join(K, 'kelime_kaydi', 'kuranda_yok', 'kokler')}
+KOK_YOL = {'kuranda_var': os.path.join(Y.KELIME_KAYDI, 'kuranda_var', 'kokler'), 'kuranda_yok': os.path.join(Y.KELIME_KAYDI, 'kuranda_yok', 'kokler')}
 
 
 def isaretli_ayir(metin):

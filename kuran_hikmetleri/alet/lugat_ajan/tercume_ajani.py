@@ -1,6 +1,8 @@
 import sys, os, json, re, time; sys.path.insert(0, os.path.dirname(__file__))
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 from madde import maddeler; from istemci import sor
-MODEL = os.environ.get('TERCUME_MODEL', 'deepseek-v4.1-flash'); CIK = os.path.join(os.path.dirname(__file__), 'tercume'); os.makedirs(CIK, exist_ok=True)
+MODEL = os.environ.get('TERCUME_MODEL', 'deepseek-v4.1-flash'); CIK = str(Y.AJAN_TERCUME); os.makedirs(CIK, exist_ok=True)
 ISTEM = '''Sen klasik Arap lügatini Türkçeye çeviren bir mütercimsin. Sana verilen Arapça lügat metninin TAMAMINI Türkçeye çevir.
 Kaideler:
 - Bütün nesir cümleleri Türkçe olacak; Arapça cümle bırakmak yasaktır.
@@ -30,7 +32,7 @@ def isle(kok):
     return sum(len(m['parcalar']) for m in D['maddeler'])
 if __name__ == '__main__':
     from concurrent.futures import ThreadPoolExecutor
-    K = sys.argv[1:] or sorted(f[:-5] for f in os.listdir('/home/user/Mucit-ai/kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler') if f.endswith('.json'))
+    K = sys.argv[1:] or sorted(f[:-5] for f in os.listdir(Y.KELIME_KAYDI / 'kuranda_var' / 'kokler') if f.endswith('.json'))
     def bitti(k):
         y = os.path.join(CIK, k + '.json')
         return os.path.exists(y) and json.load(open(y)).get('tamam')

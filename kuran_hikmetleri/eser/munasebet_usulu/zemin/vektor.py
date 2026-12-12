@@ -10,7 +10,9 @@ DTYPE = torch.bfloat16 if os.environ.get("ZEMIN_DTYPE") == "bf16" else torch.flo
 PENCERE = 2048
 ADIM = 1536
 KOMSU = PENCERE - ADIM
-ONBELLEK = Path(__file__).resolve().parents[2] / ".hf_cache" / "zemin"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+ONBELLEK = Y.KH / ".hf_cache" / "zemin"
 
 
 class Zemin:

@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import json, glob, os, collections, re
 import turkce as T
 import mustak_lugat as ML
@@ -5,7 +7,7 @@ import lugat_yapisi as LY
 import kok_sadelestir as KS
 import mesmu as MS
 LUG = ML.yukle()
-KLAS = os.environ.get('KELIME_KAYDI') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kelime_kaydi')
+KLAS = os.environ.get('KELIME_KAYDI') or os.path.join(Y.KELIME_KAYDI)
 say = collections.Counter()
 for f in glob.glob(os.path.join(KLAS, 'kuranda_*', 'kokler', '*.json')):
     d = MS.genislet(json.load(open(f, encoding='utf-8'))); k = d['kok']

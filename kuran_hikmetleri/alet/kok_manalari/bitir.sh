@@ -1,8 +1,8 @@
 #!/bin/bash
-cd /home/user/Mucit-ai/kuran_hikmetleri/kitap_destek/kok_manalari
+cd "$(dirname "$0")"
 python3 kok_sayfasi_denetle.py "$@" || exit 1
-cd /home/user/Mucit-ai
-for k in "$@"; do git add "kuran_hikmetleri/kitap_destek/kok_manalari/suallesmis/$k.json" "kuran_hikmetleri/kitap_destek/kok_manalari/suallesmis/$k.html" "kuran_hikmetleri/kitap_destek/kok_manalari/suallesmis/taslak/$k.json"; done
+cd ../../..
+for k in "$@"; do git add "kuran_hikmetleri/eser/kok_maddeleri/$k.json" "kuran_hikmetleri/eser/kok_maddeleri/$k.html" "kuran_hikmetleri/eser/kok_maddeleri/taslak/$k.json"; done
 git commit -qm "Kök sayfası (Claude payı): $* (F 3-I 422)
 
 Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

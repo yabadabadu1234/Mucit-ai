@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import concurrent.futures
 import glob
@@ -14,7 +16,7 @@ import kok_sadelestir as KS
 import mesmu as MS
 
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-GIRDI = os.path.join(KOK, 'kelime_kaydi')
+GIRDI = os.path.join(Y.KELIME_KAYDI)
 CIKTI = os.path.join(GIRDI, 'osmanlica')
 HAFIZA = os.path.join(CIKTI, '_hafiza.jsonl')
 SAGLAYICI = os.environ.get('OSM_SAGLAYICI', 'evren')

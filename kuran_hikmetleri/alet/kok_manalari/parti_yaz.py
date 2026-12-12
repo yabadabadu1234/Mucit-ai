@@ -1,5 +1,7 @@
 import json,sys,re
-d=json.load(open('KOK_ESAS_MANALARI.json',encoding='utf-8'))
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+d=json.load(open(Y.KOK_ESAS / 'KOK_ESAS_MANALARI.json',encoding='utf-8'))
 ks=list(d); a,b=int(sys.argv[1]),int(sys.argv[2])
 hk=re.compile('[ً-ْٰ]')
 for k in ks[a:b]:

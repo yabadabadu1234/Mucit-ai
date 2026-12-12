@@ -1,7 +1,7 @@
 // Kök uzayı 100 ziyade sınaması: node ziyade_sina.js  (her madde ayrı sınanır; sayı en sonda yazılır)
 const {chromium}=require('playwright');const path=require('path');
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1600,height:900}});const hata=[];pg.on('pageerror',e=>hata.push(String(e)));
-const URL='http://localhost:8765/kitap_destek/kok_manalari/kok_uzayi.html';await pg.goto(URL);await pg.waitForTimeout(2500);
+const URL='http://localhost:8765/nesir/kok_uzayi.html';await pg.goto(URL);await pg.waitForTimeout(2500);
 const R=[];const T=(n,ad,f)=>R.push([n,ad,f]);
 const E=(f)=>pg.evaluate('('+f+')()');
 const mesafe=`(a,b)=>{const dx=Math.max(a[0]-(b[0]+b[2]),b[0]-(a[0]+a[2]),0),dy=Math.max(a[1]-(b[1]+b[3]),b[1]-(a[1]+a[3]),0);return Math.hypot(dx,dy)}`;

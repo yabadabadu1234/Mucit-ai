@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Kur'ân metninden sözlük: sırayla karşılaşılan farklı kelimeler; kök, kelime türü, fiil babı ve zaman.
 
-Kaynak: veri_harici/eyupipler/quran-morphology.txt (kelime çözümleme etiketleri).
+Kaynak: menba/veri_harici/eyupipler/quran-morphology.txt (kelime çözümleme etiketleri).
 Anlam (lugat) bu betikte üretilmez; hazır sözlük kopyalanmaz.
 """
 import json
@@ -10,9 +10,11 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
-MORFOLOJI = BASE / "veri_harici" / "eyupipler" / "quran-morphology.txt"
-CIKTI = BASE / "kaynak" / "sozluk" / "kelimeler.json"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE = Y.KH
+MORFOLOJI = Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt"
+CIKTI = Y.KAYNAK / "sozluk" / "kelimeler.json"
 # Morfoloji etiketleri -> tek Türkçe karşılık. Kısaltma sözlükte görünmez.
 TUR = {"N": "İsim", "V": "Fiil", "P": "Harf"}
 ZAMAN = {"PERF": "Mâzî", "IMPF": "Muzâri", "IMPV": "Emir"}

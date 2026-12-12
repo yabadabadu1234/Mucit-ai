@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import os
 import re
@@ -5,7 +7,7 @@ import zipfile
 
 import kaikki_suz as K
 
-ZIP = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'muhassas_ibn_sida_shamile_htm.zip')
+ZIP = os.path.join(Y.KAYNAK, 'lugat', 'ham', 'muhassas_ibn_sida_shamile_htm.zip')
 ONEK = ('وال', 'فال', 'بال', 'لل', 'كال', 'ال', 'و', 'ف', 'ب', 'ل', 'ك')
 
 

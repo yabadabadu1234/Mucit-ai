@@ -1,7 +1,7 @@
 // Kök uzayı: yeni kök getirmeyen âyetler + meal ziyadeleri (F 3-I 412). node ziyade2_sina.js
 const {chromium}=require('playwright');
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1600,height:900}});const hata=[];pg.on('pageerror',e=>hata.push(String(e)));
-const URL='http://localhost:8765/kitap_destek/kok_manalari/kok_uzayi.html';await pg.goto(URL);await pg.waitForTimeout(3000);
+const URL='http://localhost:8765/nesir/kok_uzayi.html';await pg.goto(URL);await pg.waitForTimeout(3000);
 const R=[];const T=(n,ad,f)=>R.push([n,ad,f]);const E=(f)=>pg.evaluate('('+f+')()');
 T(1,'6236 âyet odası: 1122 yeni kök getiren, 5114 getirmeyen',()=>E(`()=>{const A=KOK.D.AY;return A.length===6236&&A.filter(a=>a[7]>0).length===1122&&A.filter(a=>a[7]===0).length===5114}`));
 T(2,'tür ayrımı: dolgu rengi farklı (piksel)',async()=>{const q=await E(`()=>{const A=KOK.D.AY;const y=A.findIndex(a=>a[7]>0);const s=parseInt(A[y][4]);const n=A.findIndex(a=>a[7]===0&&parseInt(a[4])===s);return [y,n]}`);const ren=[];for(const i of q){await E(`()=>{KOK.odakAyar(null);const a=KOK.D.AY[${i}];KOK.git(a[0],a[1],a[2],a[3],false,0.5)}`);await pg.waitForTimeout(900);ren.push(await E(`()=>{const a=KOK.D.AY[${i}],st=KOK.state(),c=document.getElementById('c'),x=Math.round((st.TX+(a[0]+a[2]-0.9)*st.S)*(c.width/c.clientWidth)),y=Math.round((st.TY+(a[1]+a[3]-0.9)*st.S)*(c.height/c.clientHeight));return Array.from(c.getContext('2d').getImageData(x,y,1,1).data).join(',')}`))}return ren[0]!==ren[1]});

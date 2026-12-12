@@ -1,6 +1,8 @@
 import os, json, pathlib, collections, math
 import numpy as np
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 HERE = pathlib.Path(__file__).resolve().parent
 G = pathlib.Path(os.environ["EVREN_GOMME_DIZIN"])
 rng = np.random.default_rng(7)
@@ -11,7 +13,7 @@ K = np.load(G / "kok.npy"); A = np.load(G / "ayet.npy")
 akey = json.load(open(G / "ayet_anahtar.json")); aidx = {k: i for i, k in enumerate(akey)}
 kenar = json.load(open(HERE / "metin_kenarlari.json", encoding="utf-8"))
 ayet_kok = collections.defaultdict(set); kok_ayet = collections.defaultdict(set)
-for l in open(B / "veri_harici/eyupipler/quran-morphology.txt", encoding="utf-8"):
+for l in open(Y.VERI_HARICI / "eyupipler/quran-morphology.txt", encoding="utf-8"):
     p = l.rstrip("\n").split("\t")
     if len(p) < 4: continue
     s, a, _, _ = p[0].split(":")

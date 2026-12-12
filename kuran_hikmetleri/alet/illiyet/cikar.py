@@ -1,9 +1,11 @@
 import json, collections, pathlib
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 PENCERE = 8
 def ayetler():
     v = collections.OrderedDict()
-    for l in open(B / "veri_harici" / "eyupipler" / "quran-morphology.txt", encoding="utf-8"):
+    for l in open(Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt", encoding="utf-8"):
         p = l.rstrip("\n").split("\t")
         if len(p) < 4:
             continue

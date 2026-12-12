@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import html
 import json
 import os
@@ -13,7 +15,7 @@ import istikak as I
 
 API = 'https://lugat-api.osmanlica.online/api/kelime?kelime='
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-ONBELLEK = os.path.join(KOK, 'kaynak', 'lugat', 'osmanlica_sorgular.jsonl')
+ONBELLEK = os.path.join(Y.KAYNAK, 'lugat', 'osmanlica_sorgular.jsonl')
 HRK = re.compile('[ًٌٍَُِّْٰـ]')
 CEV = {'ٱ': 'ا', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ى': 'ي', 'ؤ': 'ء', 'ئ': 'ء', 'ة': 'ه', 'ک': 'ك', 'ی': 'ي', 'ڤ': 'ف', 'پ': 'ب', 'چ': 'ج', 'ژ': 'ز', 'گ': 'ك'}
 ZAYIF = set('اويء')
@@ -157,7 +159,7 @@ def lemma_tara(kok, lemma):
 
 
 def tum_tara(isci=12):
-    kel = json.load(open(os.path.join(KOK, 'kaynak', 'sozluk', 'kelimeler.json'), encoding='utf-8'))
+    kel = json.load(open(os.path.join(Y.KAYNAK, 'sozluk', 'kelimeler.json'), encoding='utf-8'))
     isler = sorted({(I.normala(k['kok']), k['lem']) for k in kel if k['kok'] and k['lem'] and k['tur'] != 'Harf'})
     ob = yukle_onbellek()
     yap = [(k, l) for k, l in isler if k + '|' + l not in ob]

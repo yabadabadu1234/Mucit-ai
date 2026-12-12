@@ -2,10 +2,12 @@
    python3 zihin_haritasi.py --png خلق علم ...  -> seçilen köklerin resimleri (zihin_haritasi_png/)"""
 import json, sys, pathlib
 from agac_oku import oku
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 A = oku()
-KOK = HERE.parents[1] / 'kelime_kaydi/kuranda_var/kokler'
-SA = HERE / 'mustak_listesi'; SA.mkdir(exist_ok=True)
+KOK = Y.KELIME_KAYDI / 'kuranda_var/kokler'
+SA = Y.MUSTAK_LISTESI; SA.mkdir(exist_ok=True)
 sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
 import mesmu as MS
 SIN = {'mesmu': 2, 'kiyasi': 1, 'aykiri': 0}
@@ -36,7 +38,7 @@ input{font:inherit;padding:6px 10px;border:1px solid var(--cizgi);border-radius:
 #liste a.sec{background:#b8860b33}
 svg{width:100%;height:calc(100vh - 140px);display:block}#ag{display:none;overflow:auto;height:calc(100vh - 140px)}#ag svg{height:auto}
 .ar{font-family:Amiri,serif}text{fill:var(--yazi)}path{fill:none}</style></head><body>
-<header><a href="../../kuran_hikmetleri_kitap.html" style="color:inherit;margin-right:10px">← Kitap</a><input id="ara" placeholder="kök ara (خلق)"><button id="dug" style="font:inherit;padding:5px 10px">Müştak listesi</button><span id="bilgi" style="color:var(--ince);font-size:14px"></span></header>
+<header><a href="../kuran_hikmetleri_kitap.html" style="color:inherit;margin-right:10px">← Kitap</a><input id="ara" placeholder="kök ara (خلق)"><button id="dug" style="font:inherit;padding:5px 10px">Müştak listesi</button><span id="bilgi" style="color:var(--ince);font-size:14px"></span></header>
 <div id="liste"></div><svg id="s"></svg><div id="ag"></div>
 <script>const A=__VERI__;
 const R=['#b3541e','#2f6fb3','#3f7f3a','#8a3fa0','#b8860b','#2c8c7c','#a0304a','#5a6b2a'];
@@ -84,11 +86,11 @@ function agCiz(k){agYukle(k,()=>{const D=SA[k];let h='',y=20;const S=19,X0=20,X1
  document.getElementById('ag').innerHTML=`<svg viewBox="0 0 1100 ${y+20}" style="width:1100px;max-width:100%;height:auto">${h}</svg>`;document.getElementById('bilgi').textContent=`${D.length} bâb · ${n} müştak · koyu: lügatte/Kur'ân'da geçen · gri: geçmeyen ama kaideye uygun (kıyâsî) · kırmızı: kaideye aykırı uydurma`})}
 document.getElementById('dug').onclick=()=>{agAcik=!agAcik;document.getElementById('ag').style.display=agAcik?'block':'none';s.style.display=agAcik?'none':'block';document.getElementById('dug').textContent=agAcik?'Türeme ağacı':'Müştak listesi';const k=decodeURIComponent(location.hash.slice(1))||'خلق';agAcik?agCiz(k):ciz(k)};
 const eskiCiz=ciz;ciz=function(k){eskiCiz(k);if(agAcik)agCiz(k)};</script></body></html>"""
-cikti = HERE / 'zihin_haritasi.html'
+cikti = Y.NESIR / 'zihin_haritasi.html'
 cikti.write_text(HTML.replace('__VERI__', json.dumps(A, ensure_ascii=False)), encoding='utf-8')
 if '--png' in sys.argv:
     from playwright.sync_api import sync_playwright
-    d = HERE / 'zihin_haritasi_png'; d.mkdir(exist_ok=True)
+    d = Y.ZIHIN_HARITASI_PNG; d.mkdir(exist_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/opt/pw-browsers/chromium-1194/chrome-linux/chrome'); pass
         for k in [a for a in sys.argv[sys.argv.index('--png') + 1:] if not a.startswith('--')]:

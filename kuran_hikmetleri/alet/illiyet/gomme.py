@@ -1,6 +1,8 @@
 import os, sys, json, re, pathlib, time, urllib.request
 import numpy as np
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 OUT = pathlib.Path(os.environ["EVREN_GOMME_DIZIN"])
 OUT.mkdir(parents=True, exist_ok=True)
 def gom(metin):
@@ -28,13 +30,13 @@ def toplu(ad, metinler, parca=32):
     np.save(yol, M)
     return M
 if __name__ == "__main__":
-    kok = json.load(open(B / "kaynak/lugat/kok_anlamlari.json", encoding="utf-8"))
+    kok = json.load(open(Y.KAYNAK / "lugat/kok_anlamlari.json", encoding="utf-8"))
     kmet = [f"{x['kok']}: {x['turkce']}" for x in kok]
     json.dump([x["kok"] for x in kok], open(OUT / "kokler.json", "w", encoding="utf-8"), ensure_ascii=False)
     toplu("kok", kmet)
     ay, anahtar = [], []
     for s in range(1, 115):
-        d = json.load(open(B / f"kaynak/sure/{s}.json", encoding="utf-8"))
+        d = json.load(open(Y.KAYNAK / f"sure/{s}.json", encoding="utf-8"))
         for v in d["verses"]:
             t = v["turkish"]
             if isinstance(t, str):

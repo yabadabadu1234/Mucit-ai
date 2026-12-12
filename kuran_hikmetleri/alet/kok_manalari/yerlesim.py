@@ -1,5 +1,7 @@
 import math, re, json, pathlib
-KH = pathlib.Path(__file__).resolve().parent.parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KH = Y.KH
 def kare(oge, x, y, w, h, sag=False):
     X0, W0 = x, w
     oge = [o for o in oge if o[1] > 0]; top = sum(a for _, a in oge); o = {}
@@ -43,15 +45,15 @@ def izgara(n, x, y, w, h, sag=False):
     cs, co, ro = best; ox = x + (w - co * cs) / 2; oy = y + (h - ro * cs) / 2
     return [((ox + (co - 1 - j % co) * cs) if sag else (ox + (j % co) * cs), oy + (j // co) * cs, cs) for j in range(n)]
 def sureler():
-    BT = (KH / 'kaynak' / 'sure_bolumlemeleri' / 'sure_bolumlemeleri.md').read_text(encoding='utf-8')
+    BT = (Y.KAYNAK / 'sure_bolumlemeleri' / 'sure_bolumlemeleri.md').read_text(encoding='utf-8')
     BK = {}
     for m in re.finditer(r'^## (\d+)\. .*?$(.*?)(?=^## \d+\. |\Z)', BT, re.M | re.S):
         z = re.search(r'\*\*A\. Kitap verisi.*?\*\*(.*?)(?=\n\*\*B\.|\Z)', m.group(2), re.S)
         BK[int(m.group(1))] = [(x.strip(), int(b), int(c or b)) for x, b, c in re.findall(r'^- (.*?) \(Âyet (\d+)(?:-(\d+))?\)\s*$', z.group(1), re.M)]
     SUR = []
     for s in range(1, 115):
-        d = next(KH.glob('sureler/%03d-*/sure.md' % s)); t = d.read_text(encoding='utf-8')
-        adi = re.search(r'^# S\d+ · (.*)$', t, re.M).group(1); na = len(json.load(open(KH / 'kaynak' / 'sure' / f'{s}.json', encoding='utf-8'))['verses'])
+        d = next(Y.SURELER.glob('%03d-*/sure.md' % s)); t = d.read_text(encoding='utf-8')
+        adi = re.search(r'^# S\d+ · (.*)$', t, re.M).group(1); na = len(json.load(open(Y.KAYNAK / 'sure' / f'{s}.json', encoding='utf-8'))['verses'])
         KIS = [(x + (' (%d)' % b if b == c else ' (%d-%d)' % (b, c)), list(range(b, c + 1))) for x, b, c in BK[s]]
         assert sorted(a for _, L in KIS for a in L) == list(range(1, na + 1)), s
         SUR.append((s, adi, na, KIS))

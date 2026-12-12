@@ -1,5 +1,7 @@
 import re, json, subprocess, html, sys
-SRC='/home/user/Mucit-ai/kuran_hikmetleri/kaynak/lugat/etimoloji/ولد.md'
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+SRC=str(Y.ETIMOLOJI_MADDELERI / 'ولد.md')
 raw=open(SRC,encoding='utf-8').read()
 def clean(s): return re.sub(r'\*+','',s)
 lines=raw.split('\n'); title=None; secs=[]; cur=None; buf=[]

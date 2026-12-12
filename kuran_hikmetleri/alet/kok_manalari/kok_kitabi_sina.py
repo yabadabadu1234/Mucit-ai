@@ -2,11 +2,13 @@
 Tek komut: python3 kok_kitabi_sina.py   (önce python3 kok_kitabi.py ile ciltler üretilmiş olmalı)
 Denetim, üreticinin çıktısını (HTML ve PDF) ve kaynak veriyi bağımsız okuyarak yapar."""
 import re, json, html, sys, pathlib, collections, random, subprocess, glob
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import kok_kitabi as K
 import pypdf
-CK = HERE / 'kok_kitabi'; GC = CK / 'gecici'
+CK = Y.KOK_KITABI; GC = CK / 'gecici'
 CILTLER = sorted(int(re.search(r'cilt_(\d+)\.pdf', str(p)).group(1)) for p in CK.glob('cilt_*.pdf'))
 H = {n: (GC / ('cilt_%d.html' % n)).read_text(encoding='utf-8') for n in CILTLER}
 HEPSI = ''.join(H.values())
@@ -135,7 +137,7 @@ T(60, '6236 âyetin hepsi kitapta (sayfa ya da giriş)', lambda: len(set(SAYFA_A
 def metin_aynen():
     kaynak = {}
     for k in K.ORD:
-        v = json.load(open(K.NS['KH'] / 'kaynak' / 'sure' / ('%s.json' % k.split(':')[0]), encoding='utf-8'))['verses'][int(k.split(':')[1]) - 1]
+        v = json.load(open(Y.KAYNAK / 'sure' / ('%s.json' % k.split(':')[0]), encoding='utf-8'))['verses'][int(k.split(':')[1]) - 1]
         kaynak[k] = ' '.join(v['arabic'].split())
     SON = lambda a: ' ﴿' + ''.join(chr(0x660 + int(c)) for c in str(a)) + '﴾'
     hata = 0

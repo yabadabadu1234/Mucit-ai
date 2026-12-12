@@ -1,22 +1,24 @@
 """Tek komut: python3 kok_uzayi_uret.py [--png] [--hucre N]  → kok_uzayi.html (yalnız Kur'ân kök uzayı; F 3-I 401).
 Eski kavram_uzayi.html ve üreticisi silinmedi, yalnız siteden bağlantısı çıkarıldı."""
 import json, sys, collections, pathlib, colorsys, re, datetime
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as YL
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent.parent))
+sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent))
 from yerlesim import sureler
 from kuran_kokleri import kokler, tum, ilkler
 import mushaf_dizgi as MD
 import kok_uzayi_yerlesim as Y
 from lugat_atlas import uret as atlas_uret
 from mevzu_kumeleri import kume_adi
-KH = HERE.parent.parent
+KH = YL.KH
 KL = kokler(); NO = {(k, fl): n for n, (k, fl, _) in enumerate(KL)}
 KOKA = collections.defaultdict(list)
 for k, fl, (s_, a_, w_, m_) in sorted(KL, key=lambda z: z[2]): KOKA['%d:%d' % (s_, a_)].append([k, fl])
-SAYFA = json.load(open(HERE / 'SAYFA2.json')); KAPAK = json.load(open(HERE / 'KAPAK2.json'))
+SAYFA = json.load(open(YL.NESIR / 'SAYFA2.json')); KAPAK = json.load(open(YL.NESIR / 'KAPAK2.json'))
 if '--hucre' in sys.argv: Y.CELL = float(sys.argv[sys.argv.index('--hucre') + 1])
 SUR = sureler()
-OB = HERE / 'yerlesim_onbellek.json'
+OB = YL.NESIR / 'yerlesim_onbellek.json'
 if OB.exists() and '--yerlesimi-yeniden' not in sys.argv: R = json.load(open(OB, encoding='utf-8'))
 else:
     R = Y.kur(SUR, KOKA, NO, SAYFA, KAPAK); json.dump(R, open(OB, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -53,7 +55,7 @@ R['KU'] = [[k, hexrenk(HUE[k], 0.58, 0.78) if HUE[k] is not None else hexrenk(40
 AYK, KEL, SAY, ILKT = tum(); ILKL = ilkler()
 ME = {}; AK = {}; DS = {}
 for s_, adi, na, KIS in SUR:
-    V_ = json.load(open(KH / 'kaynak' / 'sure' / ('%d.json' % s_), encoding='utf-8'))['verses']
+    V_ = json.load(open(YL.KAYNAK / 'sure' / ('%d.json' % s_), encoding='utf-8'))['verses']
     for ay in range(1, na + 1):
         key = '%d:%d' % (s_, ay); ME[key] = Y.meal(s_, ay)
         AK[key] = [[k, fl, yn, key if yn else ILKT[(k, fl)]] for k, fl, yn in AYK[key]]
@@ -68,7 +70,7 @@ R['ME'] = ME; R['AK'] = AK; R['DS'] = DS
 R['KF'] = {(k if fl == 0 else k + '·'): v for (k, fl), v in SAY.items()}
 KA = {}
 for p in R['GP']:
-    f = KH / 'kelime_kaydi' / 'kuranda_var' / 'kokler' / (p[6] + '.json')
+    f = YL.KELIME_KAYDI / 'kuranda_var' / 'kokler' / (p[6] + '.json')
     if f.exists():
         d = json.load(open(f, encoding='utf-8'))
         if d.get('anlam'): KA[p[6]] = d['anlam']
@@ -102,11 +104,11 @@ msu = asgari_bosluk(R['SU'])
 print('harita %.0f x %.0f · hücre eni %.1f · hücre alanı oranı %.3f · çakışma sûre/kısım/âyet %d/%d/%d · sûreler arası en küçük boşluk %.2f (hedef %.1f)' % (R['W'], R['H'], Y.CELL, sum(g[2] * g[3] for g in R['GP']) / (R['W'] * R['H']), cak, ck, ca, msu, Y.BOS_S))
 print('kümeler:', {k: sum(1 for n, v in KUME.items() if v == k and n in SUD) for k in KUL}, '· ton:', len(set(TON.values())))
 H = (HERE / 'kok_uzayi_sablon.html').read_text(encoding='utf-8').replace('__VERI__', json.dumps(R, ensure_ascii=False, separators=(',', ':')))
-(HERE / 'kok_uzayi.html').write_text(H, encoding='utf-8')
+(YL.NESIR / 'kok_uzayi.html').write_text(H, encoding='utf-8')
 if '--png' in sys.argv:
     from playwright.sync_api import sync_playwright
     C = sorted(pathlib.Path('/opt/pw-browsers').glob('chromium-*/chrome-linux*/chrome'))[-1]
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=str(C)); g = b.new_page(viewport={'width': 1600, 'height': 900})
-        g.goto((HERE / 'kok_uzayi.html').as_uri()); g.wait_for_timeout(2500); g.screenshot(path='/tmp/claude-0/-home-user-Mucit-ai/f97a4c25-0a1c-5d8a-b776-060c21e96245/scratchpad/ku_uzak.png')
+        g.goto((YL.NESIR / 'kok_uzayi.html').as_uri()); g.wait_for_timeout(2500); g.screenshot(path='/tmp/claude-0/-home-user-Mucit-ai/f97a4c25-0a1c-5d8a-b776-060c21e96245/scratchpad/ku_uzak.png')
         g.evaluate('()=>KOK.ayGit("2:255")'); g.wait_for_timeout(2500); g.screenshot(path='/tmp/claude-0/-home-user-Mucit-ai/f97a4c25-0a1c-5d8a-b776-060c21e96245/scratchpad/ku_yakin.png'); b.close()

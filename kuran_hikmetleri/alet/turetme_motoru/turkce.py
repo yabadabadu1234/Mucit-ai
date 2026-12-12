@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import json
 import os
 import re
@@ -9,7 +11,7 @@ VOW = 'aeıioöuü'
 ARKA = 'aıou'
 KESIK = 'çfhkpsşt'
 UN4 = {'a': 'ı', 'ı': 'ı', 'e': 'i', 'i': 'i', 'o': 'u', 'u': 'u', 'ö': 'ü', 'ü': 'ü'}
-DB_YOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'kaynak', 'lugat', 'kok_anlamlari.json')
+DB_YOL = os.path.join(Y.KAYNAK, 'lugat', 'kok_anlamlari.json')
 
 ARAPCA_ET = set('emr sabr şükr kahr zikr nazar fikr ferm zann hükm affet'.split())
 GECISSIZ = set('''ol gel git dur otur kalk uyu uyan öl doğ uç koş yürü gül ağla yüksel büyü küçül düş çık gir in bin yat kal geç kaç var yaşa

@@ -1,4 +1,6 @@
 import sys, re, json, html, pathlib, collections
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / 'turetme_motoru'))
 import istikak
@@ -393,7 +395,7 @@ for r in rows:
     groups.setdefault(r['grup'], []).append(r)
 
 HUCRE = {}
-_hp = HERE / 'suallesmis' / (K + '_hucre_metinleri.jsonl')
+_hp = Y.KOK_MADDELERI / (K + '_hucre_metinleri.jsonl')
 if _hp.exists():
     for _l in _hp.read_text(encoding='utf-8').splitlines():
         if _l.strip():
@@ -507,7 +509,7 @@ parts.append('<tfoot><tr class="ft"><td colspan="3">%s%d biçimden kaçı hangi 
 for mi in range(NM):
     parts.append('<td><i class="dot d"></i> %d · <i class="dot h"></i> %d · <i class="dot x"></i> %d<br><span style="font-weight:400;color:var(--mu)">çok manalı grup: %d</span></td>' % (cnt[mi][D], cnt[mi][H], cnt[mi][X], multi[mi]))
 parts.append('</tr></tfoot></table></div></div><script>%s</script></body></html>' % js)
-outp = HERE / 'suallesmis' / (K + '_mustak_tablosu.html')
+outp = Y.KOK_MADDELERI / (K + '_mustak_tablosu.html')
 outp.write_text(''.join(parts), encoding='utf-8')
 print(len(rows), len(out), [dict(c) for c in cnt], multi)
 print('yazılan hücre:', len(HUCRE), '/', len(out)*NM, '| reddedilen:', len(RED))

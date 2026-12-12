@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import glob
 import json
@@ -7,11 +9,11 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 K = os.path.join(HERE, '..', '..')
-KD = os.path.join(K, 'kelime_kaydi', 'kuranda_var')
+KD = os.path.join(Y.KELIME_KAYDI, 'kuranda_var')
 KOK = os.path.join(KD, 'kokler')
-AGAC = os.path.join(K, 'kitap_destek', 'kok_manalari', 'agac')
-AJAN = os.path.join(K, 'kitap_destek', 'lugat_ajan')
-ETIM = os.path.join(K, 'kaynak', 'lugat', 'etimoloji')
+AGAC = os.path.join(Y.AGAC)
+AJAN = os.path.join(Y.LUGAT_AJAN_CIKTISI)
+ETIM = os.path.join(Y.ETIMOLOJI_MADDELERI)
 sys.path.insert(0, HERE)
 import baz_fiil as BF
 import mesmu as MS
@@ -411,7 +413,7 @@ def esitle(w):
 def form_dizini():
     F = collections.defaultdict(set)
     for ad in ('kuranda_var', 'kuranda_yok'):
-        yol = os.path.join(K, 'kelime_kaydi', ad, 'kokler')
+        yol = os.path.join(Y.KELIME_KAYDI, ad, 'kokler')
         for f in sorted(os.listdir(yol)):
             d = json.load(open(os.path.join(yol, f), encoding='utf-8'))
             for rows in MS.mustak_tam(d).values():
@@ -477,7 +479,7 @@ def vik_ekle(d, rec, bag):
 
 def kelimeleri_dagit(yaz=False):
     F = form_dizini()
-    kd = os.path.join(K, 'kelime_kaydi', 'kuranda_yok', 'kelimeler')
+    kd = os.path.join(Y.KELIME_KAYDI, 'kuranda_yok', 'kelimeler')
     kayitlar = collections.OrderedDict()
     for f in sorted(os.listdir(kd)):
         j = json.load(open(os.path.join(kd, f), encoding='utf-8'))
@@ -507,7 +509,7 @@ def kelimeleri_dagit(yaz=False):
         sayac[kaynak + ' ' + t] += 1
     yer = {}
     for ad in ('kuranda_var', 'kuranda_yok'):
-        yol = os.path.join(K, 'kelime_kaydi', ad, 'kokler')
+        yol = os.path.join(Y.KELIME_KAYDI, ad, 'kokler')
         for f in os.listdir(yol):
             yer[f[:-5]] = os.path.join(yol, f)
     eklenen = collections.Counter()
@@ -541,7 +543,7 @@ def kelimeleri_dagit(yaz=False):
         if yaz:
             open(yer[k], 'w', encoding='utf-8').write(okunur(d) + '\n')
     if yaz:
-        open(os.path.join(K, 'kelime_kaydi', 'kuranda_yok', 'koksuz.json'), 'w', encoding='utf-8').write(okunur({'aciklama': 'Köke bağlanamayan lügat, ontoloji, renk ve Jeffery kayıtları; kaynağa göre', 'kaynaklar': koksuz}) + '\n')
+        open(os.path.join(Y.KELIME_KAYDI, 'kuranda_yok', 'koksuz.json'), 'w', encoding='utf-8').write(okunur({'aciklama': 'Köke bağlanamayan lügat, ontoloji, renk ve Jeffery kayıtları; kaynağa göre', 'kaynaklar': koksuz}) + '\n')
     return len(kayitlar), sayac, eklenen, {k: len(v) for k, v in koksuz.items()}
 
 
@@ -603,19 +605,19 @@ if __name__ == '__main__' and '--dagit' in sys.argv:
 elif __name__ == '__main__' and '--fihrist' in sys.argv:
     tohum()
     for ad in ('kuranda_var', 'kuranda_yok'):
-        fihrist(os.path.join(K, 'kelime_kaydi', ad))
+        fihrist(os.path.join(Y.KELIME_KAYDI, ad))
 elif __name__ == '__main__' and '--kirp' in sys.argv:
-    print(kirp(os.path.join(K, 'kelime_kaydi', 'kuranda_yok' if '--yok' in sys.argv else 'kuranda_var', 'kokler'), '--yaz' in sys.argv))
+    print(kirp(os.path.join(Y.KELIME_KAYDI, 'kuranda_yok' if '--yok' in sys.argv else 'kuranda_var', 'kokler'), '--yaz' in sys.argv))
 elif __name__ == '__main__':
     kay = sys.argv[sys.argv.index('--kaynak') + 1] if '--kaynak' in sys.argv else None
     hed = None
     yok = '--yok' in sys.argv
     if yok:
-        kay = kay or os.path.join(K, 'kelime_kaydi', 'kuranda_yok', 'kokler')
-        hed = os.path.join(K, 'kelime_kaydi', 'kuranda_yok', 'kokler')
+        kay = kay or os.path.join(Y.KELIME_KAYDI, 'kuranda_yok', 'kokler')
+        hed = os.path.join(Y.KELIME_KAYDI, 'kuranda_yok', 'kokler')
     n, a, e, y, k = calis('--yaz' in sys.argv, kay, hed)
     if '--yaz' in sys.argv and not k:
-        fihrist(os.path.join(K, 'kelime_kaydi', 'kuranda_yok') if yok else None)
+        fihrist(os.path.join(Y.KELIME_KAYDI, 'kuranda_yok') if yok else None)
     print(n, a, e, y, len(k))
     for ad, L in list(k.items())[:5]:
         print(ad, L[:2])

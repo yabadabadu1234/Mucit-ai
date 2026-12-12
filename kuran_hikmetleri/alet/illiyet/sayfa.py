@@ -1,9 +1,11 @@
 import json, pathlib, collections, subprocess, re, html
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 H = pathlib.Path(__file__).resolve().parent
 kenar = json.load(open(H / "metin_kenarlari.json", encoding="utf-8"))
 olcu = json.load(open(H / "olcu.json", encoding="utf-8")); olcu2 = json.load(open(H / "olcu_dengeli.json", encoding="utf-8"))
-anlam = {x["kok"]: x["turkce"] for x in json.load(open(B / "kaynak/lugat/kok_anlamlari.json", encoding="utf-8"))}
+anlam = {x["kok"]: x["turkce"] for x in json.load(open(Y.KAYNAK / "lugat/kok_anlamlari.json", encoding="utf-8"))}
 def kisa(k, n=46):
     t = re.split(r"[;(]", anlam.get(k, ""))[0].strip(); return t[:n]
 ref = set(); yon = collections.defaultdict(lambda: {"neden": [], "netice": []})
@@ -17,7 +19,7 @@ for k in yon:
     for a in ("neden", "netice"): yon[k][a].sort(key=lambda e: -e["m"])
 ay = {}
 for s in range(1, 115):
-    d = json.load(open(B / f"kaynak/sure/{s}.json", encoding="utf-8"))
+    d = json.load(open(Y.KAYNAK / f"sure/{s}.json", encoding="utf-8"))
     for v in d["verses"]:
         key = f"{s}:{v['verseNumber']}"
         if key in ref:

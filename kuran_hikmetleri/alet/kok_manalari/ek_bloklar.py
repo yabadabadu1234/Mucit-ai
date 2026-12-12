@@ -4,7 +4,9 @@ import kok_sayfasi_taslak as T
 
 ADLAR = (('EtymArab','EtymArab'),('Vikisözlük','Vikisözlük'),('Kamus','Kamus'),('Vankulu','Vankulu'),('Kubbealtı','Kubbealtı'),('Luggat','Luggat'),('Mekâyîs','Mekâyîs'),('İbn Fâris','Mekâyîs'),('Cebel','Cebel'),('Zemahşerî','Esâsü\'l-Belâğa'))
 
-KAYIT = pathlib.Path(__file__).resolve().parents[2] / 'kelime_kaydi' / 'kuranda_var' / 'kokler'
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KAYIT = Y.KELIME_KAYDI / 'kuranda_var' / 'kokler'
 
 def veri_kaynaklari(kok):
     d = json.load(open(KAYIT / (kok + '.json'), encoding='utf-8'))

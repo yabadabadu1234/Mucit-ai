@@ -1,10 +1,12 @@
 import json, pathlib, sys
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import mushaf_dizgi as M
 SUT = 4; COLS = 104; ADIM = 6; BOSLUK = 3
 def fatiha_ayetleri():
-    v = json.load(open(HERE.parent.parent / 'kaynak' / 'sure' / '1.json', encoding='utf-8'))['verses']
+    v = json.load(open(Y.KAYNAK / 'sure' / '1.json', encoding='utf-8'))['verses']
     return [v[i]['arabic'].strip().split() for i in range(1, 7)]
 # Yapı ağacı: padişahın Fâtiha şemasından okunmuş KAYIT (veri; kural değil). (ad, ayet_no, ilk, son, saf, şerit, derinlik)
 DUGUM = [

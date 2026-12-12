@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import concurrent.futures
 import glob
 import json
@@ -77,7 +79,7 @@ if __name__ == '__main__':
     sinir = int(sys.argv[2])
     kume = sys.argv[3] if len(sys.argv) > 3 else 'kuranda_var'
     paralel = int(sys.argv[4]) if len(sys.argv) > 4 else 4
-    dosyalar = sorted(glob.glob(os.path.join(KOK, 'kelime_kaydi', kume, 'kokler', '*.json')))[:sinir]
+    dosyalar = sorted(glob.glob(os.path.join(Y.KELIME_KAYDI, kume, 'kokler', '*.json')))[:sinir]
     say = {'tamam': 0, 'hata': 0, 'atla': 0}
     with concurrent.futures.ThreadPoolExecutor(paralel) as ex:
         for i, (f, s) in enumerate(ex.map(lambda f: isle(anahtar, model, f), dosyalar)):

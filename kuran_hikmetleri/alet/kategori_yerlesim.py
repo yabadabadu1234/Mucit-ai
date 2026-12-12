@@ -14,7 +14,9 @@ from scipy.sparse import csr_matrix, diags
 from scipy.stats import rankdata
 from sklearn.decomposition import TruncatedSVD
 
-KOK = os.path.dirname(os.path.abspath(__file__))
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KOK = str(Y.KH)  # sayfa vitrine yazılır
 CIKTI = os.path.join(KOK, 'kategori_yerlesim.html')
 GRID_ARALIK = 2
 USULLER = [
@@ -88,10 +90,10 @@ def yukle():
     if onbellek and os.path.exists(onbellek):
         return pickle.load(open(onbellek, 'rb'))
     ham = []
-    sys.path.insert(0, os.path.join(KOK, 'kitap_destek', 'turetme_motoru'))
+    sys.path.insert(0, str(Y.TURETME_MOTORU))
     import awn_tasnif as AW
     kok_syn, lem_syn = AW.yukle()
-    for f in sorted(glob.glob(os.path.join(KOK, 'kelime_kaydi', 'kuranda_*', 'kokler', '*.json'))):
+    for f in sorted(glob.glob(os.path.join(str(Y.KELIME_KAYDI), 'kuranda_*', 'kokler', '*.json'))):
         d = gorunum(json.load(open(f, encoding='utf-8')), os.sep + 'kuranda_var' + os.sep in f)
         d['_syn'] = AW.synset_adlari(d, kok_syn, lem_syn)
         p = d.get('prototip_yayilim_tasnif') or {}
@@ -114,7 +116,7 @@ def ek_bilgi(dugumler):
     from nltk.corpus import wordnet as W
     ceviri = SB.ceviri_yukle()
     ek = {}
-    for dosya in glob.glob(os.path.join(KOK, 'kelime_kaydi', 'kuranda_*', 'kokler', '*.json')):
+    for dosya in glob.glob(os.path.join(str(Y.KELIME_KAYDI), 'kuranda_*', 'kokler', '*.json')):
         d = gorunum(json.load(open(dosya, encoding='utf-8')))
         kw = []
         for k in d.get('kelimeler', []):

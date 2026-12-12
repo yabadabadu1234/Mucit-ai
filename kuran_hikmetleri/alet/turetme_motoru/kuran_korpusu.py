@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as YL
 import collections
 import lzma
 import os
@@ -6,7 +8,7 @@ import re
 import istikak as I
 import kaikki_suz as K
 
-HAM = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'quranic_arabic_corpus_morphology_0.4.txt.xz')
+HAM = os.path.join(YL.KAYNAK, 'lugat', 'ham', 'quranic_arabic_corpus_morphology_0.4.txt.xz')
 KAYNAK = 'Quranic Arabic Corpus 0.4 (Kais Dukes, Leeds Üniversitesi; GNU GPL; http://corpus.quran.com)'
 BW = {"'": 'ء', '|': 'آ', '>': 'أ', '&': 'ؤ', '<': 'إ', '}': 'ئ', 'A': 'ا', 'b': 'ب', 'p': 'ة', 't': 'ت', 'v': 'ث', 'j': 'ج', 'H': 'ح', 'x': 'خ', 'd': 'د', '*': 'ذ', 'r': 'ر', 'z': 'ز', 's': 'س', '$': 'ش', 'S': 'ص', 'D': 'ض', 'T': 'ط', 'Z': 'ظ', 'E': 'ع', 'g': 'غ', 'f': 'ف', 'q': 'ق', 'k': 'ك', 'l': 'ل', 'm': 'م', 'n': 'ن', 'h': 'ه', 'w': 'و', 'Y': 'ى', 'y': 'ي', 'F': 'ً', 'N': 'ٌ', 'K': 'ٍ', 'a': 'َ', 'u': 'ُ', 'i': 'ِ', '~': 'ّ', 'o': 'ْ', '`': 'ٰ', '{': 'ٱ', '^': 'ٓ', '#': 'ۜ', '@': 'ۣ', '_': 'ـ', ':': 'ۚ', '[': 'ۖ', ']': 'ۗ', '-': '', ';': '', ',': '', '.': '', 'M': 'ۢ', 'L': 'ۖ', 'O': 'ۥ', 'P': 'ۦ', 'Q': 'ۧ', 'R': 'ۨ', 'U': 'ۡ', 'V': 'ۤ', 'W': 'ۧ', 'X': 'ۜ', 'B': '', 'C': '', 'G': '', 'I': '', 'J': '', '0': '', '1': '', '2': '', '3': '', '4': '', '5': '', '6': '', '7': '', '8': '', '9': '', '+': ''}
 BAB = {'(II)': 'II', '(III)': 'III', '(IV)': 'IV', '(V)': 'V', '(VI)': 'VI', '(VII)': 'VII', '(VIII)': 'VIII', '(IX)': 'IX', '(X)': 'X', '(XI)': 'XI', '(XII)': 'XII'}

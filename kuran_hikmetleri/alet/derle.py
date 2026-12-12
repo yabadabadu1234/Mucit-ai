@@ -32,9 +32,11 @@ from mevzu_kumeleri import mevzu_pasta
 from konu_haritasi import harita_bolumu
 from konu_ag import ag_bolumu
 
-BASE_DIR = Path(__file__).resolve().parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE_DIR = Y.KH  # vitrin: çıktılar ve sitedeki bağlantılar buna göredir
 REPO_ROOT = BASE_DIR.parent
-CONFIG_PATH = BASE_DIR / "derleme_yapilandirma.json"
+CONFIG_PATH = Y.ALET / "derleme_yapilandirma.json"
 PARCA_DIR = BASE_DIR / "parcalar"
 MOD_AYAR = {"mod": "gelistirme"}
 TEMBEL = {"acik": False}
@@ -527,8 +529,8 @@ def lugat_sayfasi(surahs_data):
     """Lugat sayfası: başta sarf-nahiv (daima açık), sonra sûre → mevzu → kelime tablosu. Tablolar mevzu açılınca oluşturulur (tembel); arama bir dizin üzerinden çalışır."""
     from html import escape
     md_conv = get_markdown_converter()
-    sarf_html = md_conv.convert((BASE_DIR / "kaynak/sozluk/SARF_NAHIV.md").read_text(encoding="utf-8"))
-    etim_kaynak = BASE_DIR / "kaynak/lugat/etimoloji"
+    sarf_html = md_conv.convert((Y.KAYNAK / "sozluk/SARF_NAHIV.md").read_text(encoding="utf-8"))
+    etim_kaynak = Y.ETIMOLOJI_MADDELERI
     etim_cikti = BASE_DIR / "etimoloji"
     etim_cikti.mkdir(exist_ok=True)
     etim_var = set()
@@ -537,10 +539,10 @@ def lugat_sayfasi(surahs_data):
         (etim_cikti / f"{p.stem}.html").write_text(md_conv.convert(p.read_text(encoding="utf-8")), encoding="utf-8")
         etim_var.add(p.stem)
     pilot_var = kok_sayfasi.hepsini_uret(md_conv)
-    kayitlar = json.loads((BASE_DIR / "kaynak/sozluk/kelimeler.json").read_text(encoding="utf-8"))
+    kayitlar = json.loads((Y.KAYNAK / "sozluk/kelimeler.json").read_text(encoding="utf-8"))
     karsiliklar = json.loads(kelime_mealli.SOZLUK.read_text(encoding="utf-8"))["translations"]
     kok_anlam = {x["kok"]: x["turkce"] for x in json.loads(
-        (BASE_DIR / "kaynak/lugat/kok_anlamlari.json").read_text(encoding="utf-8"))}
+        (Y.KAYNAK / "lugat/kok_anlamlari.json").read_text(encoding="utf-8"))}
     kok_gecisi = {}
     for k in kayitlar:
         kok_gecisi[k["kok"]] = kok_gecisi.get(k["kok"], 0) + k["adet"]
@@ -641,7 +643,7 @@ def lugat_sayfasi(surahs_data):
   <h1>Lugat · Kur'ân'da ilk geçen kelimeler</h1>
   <p>Toplam {toplam} kelime. Kelimeler sûre → mevzu sırasıyla, Kur'ân metnindeki ilk geçtikleri yere göre dizilmiştir. Bir mevzu açılınca o mevzunun bütün kelimeleri, âyet numarasıyla tek tabloda görünür. Arama tüm kelimelerde çalışır; bir sonucu tıklayınca ilgili âyet açılır.</p>
   <div class="not"><strong>Kök anlamı notu:</strong> Kök anlamları Türkçe karşılıklardır; doğrulanmamıştır. Belirsiz köklerde (?) işaretli kayıtlar için birden çok ihtimal sıralanmıştır; bu köklerin Arapça'daki varlığı meçhuldür.</div>
-  <div class="not"><strong>Lugat notu:</strong> Lugat sütunundaki Türkçe karşılıklar, <em>veri_harici/eyupipler/word-translations-tr.json</em> dosyasından alınmıştır; hazır bir sözlük olup karşılıklar tek tek doğrulanmamıştır. Karşılığı olmayanlar "—" ile işaretlidir.</div>
+  <div class="not"><strong>Lugat notu:</strong> Lugat sütunundaki Türkçe karşılıklar, <em>menba/veri_harici/eyupipler/word-translations-tr.json</em> dosyasından alınmıştır; hazır bir sözlük olup karşılıklar tek tek doğrulanmamıştır. Karşılığı olmayanlar "—" ile işaretlidir.</div>
   <section class="sarf">{sarf_html}</section>
   <ul id="sonuclar" style="display:none"></ul>
   <div id="agac">{"".join(bolumler)}</div>
@@ -729,7 +731,7 @@ def build_unified_html(config, surahs_data):
 
         elif tur == "SOZLUK":
             body_sections.append(sozluk_bolumu(
-                BASE_DIR / item.get("sarf_dosya", "kaynak/sozluk/SARF_NAHIV.md"),
+                BASE_DIR / item.get("sarf_dosya", "menba/kaynak/sozluk/SARF_NAHIV.md"),
                 md_conv,
             ))
 
@@ -795,7 +797,7 @@ def build_unified_html(config, surahs_data):
             sure_grafik_dahil = item.get("sure_grafik_dahil_et", True)
 
             for sno in range(1, 115):
-                matches = list((BASE_DIR / "sureler").glob(f"{sno:03d}-*"))
+                matches = list((Y.SURELER).glob(f"{sno:03d}-*"))
                 if not matches:
                     continue
                 sdir = matches[0]
@@ -925,7 +927,7 @@ def build_unified_html(config, surahs_data):
         '<button type="button" class="menu-sekme" onclick="surelerAc()">Sureler</button>'
         '<a class="menu-sekme" href="kuran_hikmetleri_lugat.html">Lugat</a>'
         '<a class="menu-sekme" href="kuran_hikmetleri_elif_cuzu.html">Elif Cüzü</a>'
-        '<a class="menu-sekme" href="kategori_yerlesim.html">Kategori Yerleşimi</a><a class="menu-sekme" href="kitap_destek/kok_manalari/zihin_haritasi.html">Kök Zihin Haritası</a><a class="menu-sekme" href="kitap_destek/kok_manalari/kok_uzayi.html">Kök Uzayı</a>'
+        '<a class="menu-sekme" href="kategori_yerlesim.html">Kategori Yerleşimi</a><a class="menu-sekme" href="nesir/zihin_haritasi.html">Kök Zihin Haritası</a><a class="menu-sekme" href="nesir/kok_uzayi.html">Kök Uzayı</a>'
         '</div>'
         '<nav class="kenar" id="kenar"><div class="kenar-ust"><span>Sureler</span>'
         '<button type="button" class="kenar-kapat" onclick="surelerKapat()" title="Kapat">&#10005;</button></div>'
@@ -1673,7 +1675,7 @@ def watch_and_compile():
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         config = json.load(f)
 
-    watch_dirs = config.get("izleme_ayarlari", {}).get("klasorler", ["sureler", "kaynak"])
+    watch_dirs = config.get("izleme_ayarlari", {}).get("klasorler", ["eser/sureler", "menba/kaynak"])
     extensions = tuple(config.get("izleme_ayarlari", {}).get("uzantilar", [".md", ".json", ".html"]))
     poll_interval = config.get("izleme_ayarlari", {}).get("kontrol_araligi_saniye", 3)
 

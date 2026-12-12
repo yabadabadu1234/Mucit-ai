@@ -4,6 +4,8 @@ Komutlar:  python3 mushaf_sina.py sanat DEV|TEST     -> maskeli iskeletler (okuy
            python3 mushaf_sina.py puan okuyucu.json DEV|TEST  -> insan/ajan okuyucusunun puanı
            python3 mushaf_sina.py kararlilik          -> iki ayrı süreçte aynı yerleşim mi"""
 import sys, json, pathlib, hashlib, subprocess, itertools
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import mushaf_dizgi as M
@@ -11,7 +13,7 @@ AN = json.load(open(HERE / 'mushaf' / 'anahtar.json', encoding='utf-8'))
 WREF = 26.0; SUT = 4; COLS = int(WREF * SUT)
 def ayet(k):
     s, a = map(int, k.split(':'))
-    return json.load(open(M.HERE.parent.parent / 'kaynak' / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses'][a - 1]['arabic'].strip(), a
+    return json.load(open(Y.KAYNAK / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses'][a - 1]['arabic'].strip(), a
 
 def tokenler(arapca, sayi):   # yerleşimdeki jeton dizisi (âyet sonu işareti son kelimeye yapışık)
     return arapca.split()

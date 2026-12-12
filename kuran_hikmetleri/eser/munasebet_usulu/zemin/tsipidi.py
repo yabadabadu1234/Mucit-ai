@@ -6,12 +6,14 @@ import numpy as np
 
 from vektor import ONBELLEK
 
-KOK = Path(__file__).resolve().parents[2]
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KOK = Y.KH
 
 
 def kisimlar():
     d = {}
-    for f in sorted(glob.glob(str(KOK / "sureler" / "*" / "sure.md"))):
+    for f in sorted(glob.glob(str(Y.SURELER / "*" / "sure.md"))):
         t = open(f, encoding="utf-8").read()
         for s, k, a, b in re.findall(r"\*\*K(\d+)-(\d+)\*\* — .*?\((\d+)-(\d+)\)", t):
             d.setdefault(int(s), []).append((int(k), int(a), int(b)))

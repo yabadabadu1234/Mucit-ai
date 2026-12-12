@@ -1,7 +1,9 @@
 import json, re, html, pathlib, unicodedata
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
-KOKLER = HERE.parent.parent / 'kelime_kaydi' / 'kuranda_var' / 'kokler'
-CIKTI = HERE / 'suallesmis'
+KOKLER = Y.KELIME_KAYDI / 'kuranda_var' / 'kokler'
+CIKTI = Y.KOK_MADDELERI
 KELIME_SIRASI = ['Kamus', 'Vankulu', 'Kubbealtı Lügati', 'Luggat']
 
 OKUNUS = ("Â, î ve û uzun ünlülerdir. Kelime içindeki kesme işareti (') hemze ya da ayn harfini gösterir. Kâf, sâd, dâd, tâ ve zâ harfleri kalın okunan harflerdir; Türkçe yazımda k, s, d, t ve z ile gösterilir. Parantez içindeki Arapça kelime, Türkçe okunuşunun hemen yanına yazılan aslıdır.")

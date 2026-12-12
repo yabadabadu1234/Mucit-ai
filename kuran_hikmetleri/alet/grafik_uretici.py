@@ -17,10 +17,12 @@ import subprocess
 from html import escape as html_escape
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE_DIR = Y.KH  # vitrin: grafikler ve html_grafikler buraya yazılır
 REPO_ROOT = BASE_DIR.parent
-KAYNAK_SURE_DIR = BASE_DIR / "kaynak" / "sure"
-SURELER_DIR = BASE_DIR / "sureler"
+KAYNAK_SURE_DIR = Y.KAYNAK / "sure"
+SURELER_DIR = Y.SURELER
 GRAFIKLER_DIR = BASE_DIR / "grafikler"
 GRAFIKLER_SURE_DIR = GRAFIKLER_DIR / "sureler"
 HTML_OUT_DIR = BASE_DIR / "html_grafikler"
@@ -64,7 +66,7 @@ def _d_konulari():
     if _D_KONULAR is not None:
         return _D_KONULAR
     _D_KONULAR = {}
-    metin = (BASE_DIR / "kaynak" / "sure_bolumlemeleri" / "sure_bolumlemeleri.md").read_text(encoding="utf-8")
+    metin = (Y.KAYNAK / "sure_bolumlemeleri" / "sure_bolumlemeleri.md").read_text(encoding="utf-8")
     for sno_str, govde in re.findall(r"^## (\d+)\. .*?\n(.*?)(?=^## \d+\. |\Z)", metin, re.M | re.S):
         bolum = re.search(r"\*\*D\. Feyzül Furkan\*\*(.*)", govde, re.S)
         if not bolum:
@@ -649,7 +651,7 @@ function showSurahModal(sno) {{
 KELIME_RENKLERI = ["#dc2626", "#2563eb", "#16a34a", "#9333ea", "#ea580c",
                    "#0891b2", "#be185d", "#ca8a04", "#4f46e5", "#0d9488"]
 
-ELMALILI_DIZIN = BASE_DIR / "kaynak" / "tafseer" / "elmalili"
+ELMALILI_DIZIN = Y.KAYNAK / "tafseer" / "elmalili"
 _ELMALILI_BASLIK = re.compile(r"^(?:\d+/(\d+)\.|(\d+)((?:-\d+)*)-)\s*((?:.*))$", re.S)
 _ELMALILI_BOLUM = re.compile(r"^\d+-[A-ZÇĞİÖŞÜ' ]+:\s*$")
 

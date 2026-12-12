@@ -4,6 +4,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 KOK = Path(__file__).resolve().parent
 SORU = {
     "ne", "nasıl", "kim", "kimin", "kime", "kimden", "kimlerin", "kimler", "kimdir", "nedir", "nereden", "hangi", "neden", "niçin",
@@ -36,7 +38,7 @@ def konum(r):
 
 
 def meal():
-    d = json.load(open(KOK.parent / "nazm_blok.json", encoding="utf-8"))
+    d = json.load(open(Y.KH / "nazm_blok.json", encoding="utf-8"))
     return {(v["s"], v["a"]): " ".join(b[1] for b in v["b"]) for v in d.values()}
 
 

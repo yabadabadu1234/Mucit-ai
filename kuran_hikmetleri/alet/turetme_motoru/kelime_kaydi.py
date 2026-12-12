@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import gzip
 import json
@@ -22,10 +24,10 @@ import wikt
 import kok_sadelestir as KS
 
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-SOZ = os.path.join(KOK, 'kaynak', 'sozluk')
-ETI = os.path.join(KOK, 'kaynak', 'lugat', 'etimoloji')
-HAR = os.path.join(KOK, 'veri_harici')
-CIKTI = os.path.join(KOK, 'kelime_kaydi', 'KELIME_KAYDI.json.gz')
+SOZ = os.path.join(Y.KAYNAK, 'sozluk')
+ETI = os.path.join(Y.ETIMOLOJI_MADDELERI)
+HAR = os.path.join(Y.VERI_HARICI)
+CIKTI = os.path.join(Y.KELIME_KAYDI, 'KELIME_KAYDI.json.gz')
 
 def okunur(o, g=0, en=110):
     ic = '  ' * (g + 1)
@@ -61,7 +63,7 @@ def etimoloji():
 import kaikki_suz as KS
 
 
-HAM_KAIKKI = os.path.join(KOK, 'kaynak', 'lugat', 'ham', 'kaikki_arabic.jsonl.xz')
+HAM_KAIKKI = os.path.join(Y.KAYNAK, 'lugat', 'ham', 'kaikki_arabic.jsonl.xz')
 
 
 def kaikki_yukle(yol, oncelik=(), siklik=None):
@@ -147,7 +149,7 @@ def uret():
     eti = etimoloji()
     wk = wikt.yukle()
     wtr = oku_json(os.path.join(HAR, 'eyupipler', 'word-translations-tr.json'))
-    trw = oku_json(os.path.join(KOK, 'kitap_destek', 'turetme_motoru', 'veri', 'tr_vikisozluk.json'))
+    trw = oku_json(os.path.join(Y.TURETME_MOTORU, 'veri', 'tr_vikisozluk.json'))
     morf = morfoloji()
     osm = OS.yukle_onbellek()
     osm_kok = collections.defaultdict(dict)
@@ -316,8 +318,8 @@ def uret():
             renk_yer['kelime'] += 1
 
     import csv
-    ont_yol = os.path.join(KOK, 'kaynak', 'Concepts.csv')
-    ont_iliski = os.path.join(KOK, 'kaynak', 'Relations.csv')
+    ont_yol = os.path.join(Y.KAYNAK, 'Concepts.csv')
+    ont_iliski = os.path.join(Y.KAYNAK, 'Relations.csv')
     ont = {}
     for ln in csv.DictReader(open(ont_yol, encoding='utf-8')):
         ont[ln['conceptId']] = ln
@@ -352,7 +354,7 @@ def uret():
                 kd_ekle(y, 'arabic_ontology', kayit)
                 ont_yer['kelime'] += 1
 
-    pilot = os.path.join(KOK, 'kaynak', 'lugat', 'pilot')
+    pilot = os.path.join(Y.KAYNAK, 'lugat', 'pilot')
     pilot_say = 0
     for alt, ad in (('kategori', 'kategori.json'), ('lean', 'صبر.json'), ('sema', 'صبر.json')):
         yol = os.path.join(pilot, alt, ad)
@@ -454,7 +456,7 @@ def tasnif(kok):
 
 def yaz():
     d = uret()
-    taban = os.path.join(KOK, 'kelime_kaydi')
+    taban = os.path.join(Y.KELIME_KAYDI)
     import shutil
     for eski in ('kokler', 'kelimeler', 'koksuz.json', 'FIHRIST.json', 'kuranda_var', 'kuranda_yok'):
         yol = os.path.join(taban, eski)

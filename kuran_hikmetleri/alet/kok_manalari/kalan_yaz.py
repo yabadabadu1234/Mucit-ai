@@ -1,6 +1,8 @@
 import json,sys,re,pathlib
-KOK=pathlib.Path('../../kelime_kaydi/kuranda_var/kokler')
-d=json.load(open('KOK_ESAS_MANALARI.json',encoding='utf-8'))
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+KOK=Y.KELIME_KAYDI / 'kuranda_var' / 'kokler'
+d=json.load(open(Y.KOK_ESAS / 'KOK_ESAS_MANALARI.json',encoding='utf-8'))
 hk=re.compile('[ً-ْٰ]'); out={}
 for k,v in d.items():
     m=hk.sub('',v['mekayis_asil']); m=re.sub(r'^\([^)]*\)\s*','',m)

@@ -1,10 +1,12 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import json
 import os
 import re
 import sys
 
 K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-KD = os.path.join(K, 'kelime_kaydi')
+KD = os.path.join(Y.KELIME_KAYDI)
 SIRA = 'ءبتثجحخدذرزسشصضطظعغفقكلمنهوياة'
 GURULTU = re.compile('[ـً-ْٰ]')
 GENISLIK = 100

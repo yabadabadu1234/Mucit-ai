@@ -2,11 +2,13 @@ import os, json, pathlib
 import numpy as np
 from scipy.cluster.hierarchy import linkage, to_tree, fcluster
 from scipy.spatial.distance import squareform
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 HERE = pathlib.Path(__file__).resolve().parent
 G = pathlib.Path(os.environ["EVREN_GOMME_DIZIN"])
 kokler = json.load(open(G / "kokler.json", encoding="utf-8")); idx = {k: i for i, k in enumerate(kokler)}
-anlam = {x["kok"]: x["turkce"] for x in json.load(open(B / "kaynak/lugat/kok_anlamlari.json", encoding="utf-8"))}
+anlam = {x["kok"]: x["turkce"] for x in json.load(open(Y.KAYNAK / "lugat/kok_anlamlari.json", encoding="utf-8"))}
 K = np.load(G / "kok_anlam.npy").astype(np.float64); n = len(K)
 Kc = K - K.mean(0); Kc /= np.linalg.norm(Kc, axis=1, keepdims=True)
 S = Kc @ Kc.T; D = np.arccos(np.clip(S, -1, 1)); np.fill_diagonal(D, 0)

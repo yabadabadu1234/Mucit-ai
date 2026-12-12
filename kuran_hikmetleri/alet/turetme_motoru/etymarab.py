@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import collections
 import json
 import lzma
@@ -7,7 +9,7 @@ import re
 import istikak as I
 import kaikki_suz as K
 
-HAM = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'etymarab_polyglotta.jsonl.xz')
+HAM = os.path.join(Y.KAYNAK, 'lugat', 'ham', 'etymarab_polyglotta.jsonl.xz')
 
 
 def kok_adaylari(ar):

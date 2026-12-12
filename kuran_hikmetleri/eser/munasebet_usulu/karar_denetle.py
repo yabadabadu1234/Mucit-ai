@@ -1,3 +1,5 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import copy
 import json
 import re
@@ -34,7 +36,7 @@ def sadelestir(m):
 
 
 def blok_tablosu():
-    d = json.load(open(__file__.rsplit("/", 1)[0] + "/../nazm_blok.json", encoding="utf-8"))
+    d = json.load(open(Y.KH / "nazm_blok.json", encoding="utf-8"))
     return {(v["s"], v["a"]): v["b"] for v in d.values()}
 
 

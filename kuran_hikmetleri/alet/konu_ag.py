@@ -15,7 +15,9 @@ import numpy as np
 from konu_haritasi import konulari_oku
 from konu_vektor import ONBELLEK
 
-BASE = Path(__file__).resolve().parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE = Y.KH
 
 
 def koordinatlar(vektorler):

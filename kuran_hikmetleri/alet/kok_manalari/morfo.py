@@ -1,6 +1,8 @@
 """Quranic Arabic Corpus morfolojisinden kelime parçaları (önek · gövde · sonek) ve köklerin Kur'ân'daki isim biçimleri.
 Kullanan: kok_kitabi.py (lügat başlığı biçimleri, müştak kartında Kur'ân'da görülen biçimler)."""
 import lzma, re, collections
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 from kuran_kokleri import KH, bw, lugat_basligi, BW
 BWH = dict(BW, a='\u064e', u='\u064f', i='\u0650', o='\u0652', F='\u064b', N='\u064c', K='\u064d')
 BWH['~'] = '\u0651'
@@ -19,7 +21,7 @@ def iskelet(s):
 
 def yukle():
     KELIME = collections.OrderedDict()                                # (s,a,w) -> [segment]
-    with lzma.open(KH / 'kaynak' / 'lugat' / 'ham' / 'quranic_arabic_corpus_morphology_0.4.txt.xz', 'rt', encoding='utf-8') as f:
+    with lzma.open(Y.KAYNAK / 'lugat' / 'ham' / 'quranic_arabic_corpus_morphology_0.4.txt.xz', 'rt', encoding='utf-8') as f:
         for ln in f:
             if not ln.startswith('('): continue
             loc, form, tag, ft = ln.rstrip('\n').split('\t')

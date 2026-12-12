@@ -4,7 +4,9 @@ import numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 import munasebet_geometri as G
 H = pathlib.Path(__file__).resolve().parent
-SURE = H.parents[3] / 'kaynak' / 'sure'
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+SURE = Y.KAYNAK / 'sure'
 AD = {0: 'emir', 1: 'ruhsat', 2: 'yasak', 3: 'gerekçe', 4: 'ilke'}
 P = {
  '5:1-2': dict(s=5, r=[1, 2], baslik='Mâide 1–2', parca=[

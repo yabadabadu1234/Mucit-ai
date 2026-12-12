@@ -16,11 +16,13 @@ from pathlib import Path
 
 import networkx as nx
 
-BASE_DIR = Path(__file__).resolve().parent
-MORFOLOJI = BASE_DIR / "veri_harici" / "eyupipler" / "quran-morphology.txt"
-KOK_ANLAM = BASE_DIR / "kaynak" / "lugat" / "kok_anlamlari.json"
-ETIM = BASE_DIR / "kaynak" / "lugat" / "etimoloji"
-PILOT = BASE_DIR / "kaynak" / "lugat" / "pilot"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE_DIR = Y.KH  # sayfa vitrine yazılır
+MORFOLOJI = Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt"
+KOK_ANLAM = Y.KAYNAK / "lugat" / "kok_anlamlari.json"
+ETIM = Y.ETIMOLOJI_MADDELERI
+PILOT = Y.KAYNAK / "lugat" / "pilot"
 CIKTI = BASE_DIR / "kok_agi.html"
 
 DUGUM_SAYISI = 650

@@ -1,6 +1,8 @@
 import json,os,re,csv,collections,sys
-K=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')
-sys.path.insert(0,os.path.join(K,'kitap_destek','turetme_motoru'))
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+K=str(Y.KH)
+sys.path.insert(0,str(Y.TURETME_MOTORU))
 import istikak as I
 import mesmu as MS
 KAYDET = '--yaz' in sys.argv
@@ -20,14 +22,14 @@ def okunur(o,g=0,en=110):
     return json.dumps(o,ensure_ascii=False)
 yol={}
 for ad in ('kuranda_var','kuranda_yok'):
-    d=os.path.join(K,'kelime_kaydi',ad,'kokler')
+    d=os.path.join(Y.KELIME_KAYDI,ad,'kokler')
     for fn in os.listdir(d): yol[fn[:-5]]=os.path.join(d,fn)
 mus=collections.defaultdict(set)
 for k in sorted(yol):
     j=json.load(open(yol[k],encoding='utf-8'))
     for v in MS.mustak_tam(j).values():
         for r in v: mus[f(r[2])].add(k)
-kel=json.load(open(K+'/kaynak/sozluk/kelimeler.json',encoding='utf-8'))
+kel=json.load(open(str(Y.KAYNAK)+'/sozluk/kelimeler.json',encoding='utf-8'))
 kk={}
 for x in kel:
     if x['kok']:
@@ -38,9 +40,9 @@ D=os.path.dirname(os.path.abspath(__file__))
 for fn in sorted(os.listdir(D+'/cikti')):
     for x in json.load(open(D+'/cikti/'+fn,encoding='utf-8')):
         for w in x['kelimeler']: ov[(x['id'],w['kelime'])]=w
-ont={r['conceptId']:r for r in csv.DictReader(open(K+'/kaynak/Concepts.csv',encoding='utf-8'))}
+ont={r['conceptId']:r for r in csv.DictReader(open(str(Y.KAYNAK)+'/Concepts.csv',encoding='utf-8'))}
 ust=collections.defaultdict(list)
-for r in csv.DictReader(open(K+'/kaynak/Relations.csv',encoding='utf-8')):
+for r in csv.DictReader(open(str(Y.KAYNAK)+'/Relations.csv',encoding='utf-8')):
     for alan,ad in (('subTypeOfID','alt_tur_of'),('partOfID','parca_of'),('instanceOfID','ornek_of')):
         v=r[alan]
         if v and v!='NULL': ust[r['concept_id']].append([ad,v])

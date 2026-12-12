@@ -6,6 +6,8 @@ import math, json, pathlib, functools, sys
 from PIL import ImageFont
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mushaf_dizgi as MD
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as YL
 HERE = pathlib.Path(__file__).resolve().parent
 KH = HERE.parent.parent
 CH = 210 / 148; ORAN = 148 / 210
@@ -24,7 +26,7 @@ def snap(v, s=ADIM): return math.ceil(v / s - 1e-9) * s
 
 _AYET = {}
 def ayet_metin(s, a):
-    if s not in _AYET: _AYET[s] = json.load(open(KH / 'kaynak' / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
+    if s not in _AYET: _AYET[s] = json.load(open(YL.KAYNAK / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
     t = _AYET[s][a - 1]['arabic'].strip()
     return t + ' \ufd3f' + ''.join(chr(0x660 + int(c)) for c in str(a)) + '\ufd3e'
 
@@ -57,7 +59,7 @@ def ayet_sekilleri(s, a, n, c):
 
 @functools.lru_cache(maxsize=None)
 def meal(s, a):
-    if s not in _AYET: _AYET[s] = json.load(open(KH / 'kaynak' / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
+    if s not in _AYET: _AYET[s] = json.load(open(YL.KAYNAK / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
     t = (_AYET[s][a - 1].get('turkce') or _AYET[s][a - 1].get('turkish') or {}).get('hayrat_nesriyat') or ''
     return ' '.join(t.replace('`', '\u2019').split())
 
@@ -72,7 +74,7 @@ def meal_satirlari(s, a, genislik):
     return tuple(o)
 
 def _AYET_HAM(s, a):
-    if s not in _AYET: _AYET[s] = json.load(open(KH / 'kaynak' / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
+    if s not in _AYET: _AYET[s] = json.load(open(YL.KAYNAK / 'sure' / ('%d.json' % s), encoding='utf-8'))['verses']
     return _AYET[s][a - 1]['arabic'].strip()
 
 def shelf(olc, Wmax, bas, ic, bos):

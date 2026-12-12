@@ -1,10 +1,12 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import os
 import re
 import zipfile
 
 import istikak as I
 
-ZIP = os.path.join(os.path.dirname(__file__), '..', '..', 'kaynak', 'lugat', 'ham', 'zemahseri_esasul_belaga_shamile_htm.zip')
+ZIP = os.path.join(Y.KAYNAK, 'lugat', 'ham', 'zemahseri_esasul_belaga_shamile_htm.zip')
 KAYNAK = "Zemahşerî, Esâsü'l-Belâğa (tahkik: Muhammed Bâsil Uyûnü's-Sûd, Dâru'l-Kütübi'l-İlmiyye 1998; Şâmile, yazıya geçirilmiş metin)"
 KITAP = {'الهمزة': 'ء', 'الباء': 'ب', 'التاء': 'ت', 'الثاء': 'ث', 'الجيم': 'ج', 'الحاء': 'ح', 'الخاء': 'خ', 'الدال': 'د', 'الذال': 'ذ', 'الراء': 'ر', 'الزاي': 'ز', 'السين': 'س', 'الشين': 'ش', 'الصاد': 'ص', 'الضاد': 'ض', 'الطاء': 'ط', 'الظاء': 'ظ', 'العين': 'ع', 'الغين': 'غ', 'الفاء': 'ف', 'القاف': 'ق', 'الكاف': 'ك', 'اللام': 'ل', 'الميم': 'م', 'النون': 'ن', 'الواو': 'و', 'الهاء': 'ه', 'الياء': 'ي'}
 BASLIK = re.compile(r'^([ء-ي]{1,2})(?:\s([ء-ي]{1,2}))(?:\s([ء-ي]{1,2}))?$')

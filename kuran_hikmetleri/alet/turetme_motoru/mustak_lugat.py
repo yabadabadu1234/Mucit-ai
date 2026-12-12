@@ -1,9 +1,11 @@
 """Lügatte geçen müştakları Osmanlıca lügatlerde arar. Okunuş Arapça harekeden, ince ve kalın iki ünlü uyumuyla üretilir;
 madde ancak Arapça yazılışı müştakla aynıysa kabul edilir. Sonuç önbelleğe yazılır."""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 import json, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
 import osmanlica_lugat as O
-ONB = os.environ.get('MUSTAK_ONB') or os.path.join(O.KOK, 'kaynak', 'lugat', 'mustak_osmanlica.jsonl')
+ONB = os.environ.get('MUSTAK_ONB') or os.path.join(Y.KAYNAK, 'lugat', 'mustak_osmanlica.jsonl')
 UNSUZ = {'ب': 'b', 'ت': 't', 'ث': 's', 'ج': 'c', 'ح': 'h', 'خ': 'h', 'د': 'd', 'ذ': 'z', 'ر': 'r', 'ز': 'z', 'س': 's', 'ش': 'ş', 'ص': 's',
          'ض': 'z', 'ط': 't', 'ظ': 'z', 'غ': 'g', 'ف': 'f', 'ق': 'k', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n', 'ه': 'h'}
 def okunus(w, kip):

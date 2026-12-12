@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Kelime mealli veri: her âyetin kelimelerini, Türkçe karşılıklarıyla birlikte üretir.
 
-Kaynak: veri_harici/eyupipler (morfoloji + Arabça→Türkçe sözlük).
+Kaynak: menba/veri_harici/eyupipler (morfoloji + Arabça→Türkçe sözlük).
 Sözlükte karşılığı olmayan kelimelerin anlamı boş bırakılır; bu sayı derleme sırasında raporlanır.
 """
 
@@ -10,9 +10,11 @@ import json
 import re
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-MORFOLOJI = BASE_DIR / "veri_harici" / "eyupipler" / "quran-morphology.txt"
-SOZLUK = BASE_DIR / "veri_harici" / "eyupipler" / "word-translations-tr.json"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE_DIR = Y.KH
+MORFOLOJI = Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt"
+SOZLUK = Y.VERI_HARICI / "eyupipler" / "word-translations-tr.json"
 
 
 def yukle():

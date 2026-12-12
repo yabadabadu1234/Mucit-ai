@@ -4,7 +4,7 @@
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 KOK="$1"; ROL="$2"
-DIR="$(cd "$(dirname "$0")/../../kelime_kaydi/osmanlica/kuranda_var/calisma/$KOK" && pwd)"
+DIR="$(cd "$(dirname "$0")/../../defter/kelime_kaydi/osmanlica/kuranda_var/calisma/$KOK" && pwd)"
 cd "$DIR"
 okuma="Önce $DIR/USUL.md dosyasını baştan sona oku (usul, biçim, görev ve durum protokolü). Sonra $DIR/KAYNAKLAR/ klasöründeki BÜTÜN dosyaları baştan sona oku; hüküm ve delil yalnız onlardan çıkar."
 if [ "$ROL" = "tercuman" ]; then

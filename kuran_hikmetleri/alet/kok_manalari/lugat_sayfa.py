@@ -1,14 +1,16 @@
 """Kök başına lügat sayfaları. Tek komut: python3 lugat_sayfa.py [--dene kök ...] [--isci N]
 Evvelâ boş PDF sayfasına (A5) yazı yerleşir: başlık, kökün manası, lügat metinleri; yazı ebadı burada ayarlanır.
-Sonra her PDF sayfası görüntü olur: lugat_sayfalari_2/<no>_<sayfa>.webp; SAYFA2.json kökün sayfa sayısını tutar."""
+Sonra her PDF sayfası görüntü olur: nesir/lugat_sayfalari/<no>_<sayfa>.webp; SAYFA2.json kökün sayfa sayısını tutar."""
 import json, re, sys, os, html, pathlib, subprocess, tempfile, collections, lzma, hashlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'turetme_motoru'))
 from ehemmiyet_isaretle import ehemmiyetli
 from multiprocessing import Pool
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
 HERE = pathlib.Path(__file__).resolve().parent
-KH = HERE.parent.parent
-KR = KH / 'kelime_kaydi' / 'kuranda_var'
-CIKTI = HERE / 'lugat_sayfalari_2'
+KH = Y.KH
+KR = Y.KELIME_KAYDI / 'kuranda_var'
+CIKTI = Y.LUGAT_SAYFALARI
 YAZI = HERE / 'yazi'
 DPI = 110
 
@@ -134,7 +136,7 @@ def is_(a):
     return no, (kok_sayfa(ad) if fl == 0 else koksuz_sayfa(ad, KSZ.get(ad, [])))
 
 if __name__ == '__main__':
-    CIKTI.mkdir(exist_ok=True); L, KSZ = hepsi(); SJ = HERE / 'SAYFA2.json'
+    CIKTI.mkdir(exist_ok=True); L, KSZ = hepsi(); SJ = Y.NESIR / 'SAYFA2.json'
     sayfa = json.load(open(SJ)) if SJ.exists() else {}
     for f in CIKTI.glob('*.webp'):
         a, b = f.stem.split('_')[:2]

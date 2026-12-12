@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Kök sayfası üreticisi: kaynak/lugat/pilot/<kök>.json + etimoloji/<kök>.md -> kok/<kök>.html
+"""Kök sayfası üreticisi: menba/kaynak/lugat/pilot/<kök>.json + eser/etimoloji_maddeleri/<kök>.md -> kok/<kök>.html
 
 Sayfa katmanları: kapsül · şecere · âyet haritası · komşu kökler · geri çağırma · tam şerh.
 Âyet metni, Türkçe meal ve kök geçişleri kaynaklardan okunur; elle yazılan yalnız pilot JSON'dur.
@@ -12,10 +12,12 @@ import subprocess
 from html import escape
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-MORFOLOJI = BASE_DIR / "veri_harici" / "eyupipler" / "quran-morphology.txt"
-PILOT_DIZIN = BASE_DIR / "kaynak" / "lugat" / "pilot"
-ETIM_DIZIN = BASE_DIR / "kaynak" / "lugat" / "etimoloji"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+BASE_DIR = Y.KH  # kök sayfaları vitrindeki kok/ klasörüne yazılır
+MORFOLOJI = Y.VERI_HARICI / "eyupipler" / "quran-morphology.txt"
+PILOT_DIZIN = Y.KAYNAK / "lugat" / "pilot"
+ETIM_DIZIN = Y.ETIMOLOJI_MADDELERI
 CIKTI_DIZIN = BASE_DIR / "kok"
 MEAL_ANAHTAR = "diyanet_vakfi"
 
@@ -161,7 +163,7 @@ def morfoloji_oku(kok):
 
 def meal_oku(sure, ayet, onbellek):
     if sure not in onbellek:
-        onbellek[sure] = json.loads((BASE_DIR / "kaynak" / "sure" / f"{sure}.json").read_text(encoding="utf-8"))["verses"]
+        onbellek[sure] = json.loads((Y.KAYNAK / "sure" / f"{sure}.json").read_text(encoding="utf-8"))["verses"]
     for v in onbellek[sure]:
         if v["verseNumber"] == ayet:
             return re.sub(r"<[^>]+>", "", v["turkish"].get(MEAL_ANAHTAR, "") or "")

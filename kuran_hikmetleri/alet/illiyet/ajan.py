@@ -1,7 +1,9 @@
 import os, json, pathlib, itertools
 import numpy as np
 from scipy.cluster.hierarchy import linkage, fcluster
-B = pathlib.Path(__file__).resolve().parent.parent
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+B = Y.KH
 HERE = pathlib.Path(__file__).resolve().parent
 G = pathlib.Path(os.environ["EVREN_GOMME_DIZIN"])
 rng = np.random.default_rng(17)

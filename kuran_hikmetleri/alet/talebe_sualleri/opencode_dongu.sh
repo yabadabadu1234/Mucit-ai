@@ -3,7 +3,7 @@
 set -u
 CILT="$1"; ILK="$2"; SON="$3"
 KOK="$(git rev-parse --show-toplevel)"; cd "$KOK"
-TD=kuran_hikmetleri/kitap_destek/talebe_sualleri
+TD=kuran_hikmetleri/alet/talebe_sualleri
 MODEL="${OPENCODE_MODEL:-opencode/deepseek-v4.1-flash-free}"
 for ((s=ILK; s<=SON; s++)); do
   f="$TD/veritabani/cilt_$CILT/sayfa_$(printf %04d $s).json"

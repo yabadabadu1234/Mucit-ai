@@ -8,7 +8,7 @@ const path = require('path');
 const args = process.argv.slice(2);
 const arg = (ad, varsayilan) => { const i = args.indexOf(ad); return i >= 0 ? args[i + 1] : varsayilan; };
 const DIR = __dirname;
-const HTML = path.resolve(arg('--html', path.join(DIR, '..', 'kuran_hikmetleri_kitap.html')));
+const HTML = path.resolve(arg('--html', path.join(DIR, '..', '..', 'kuran_hikmetleri_kitap.html')));
 const CIKTI = path.resolve(arg('--cikti', path.join(DIR, 'sayfalar')));
 const VW = Number(arg('--vw', 1404));
 const DSF = Number(arg('--dsf', 1.6));

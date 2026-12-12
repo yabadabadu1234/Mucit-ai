@@ -4,7 +4,9 @@ import numpy as np
 import networkx as nx
 import kok_sayfasi as ks
 
-CIKTI = Path(__file__).resolve().parent / "kaynak" / "lugat" / "pilot" / "kategori"
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+CIKTI = Y.KAYNAK / "lugat" / "pilot" / "kategori"
 CIKTI.mkdir(parents=True, exist_ok=True)
 ONBELLEK = Path(os.environ.get("EVREN_ONBELLEK", "/tmp/evren_gomme.json"))
 KOKLER = ["صبر", "شكر", "رضو", "وكل", "خوف", "رجو", "حمد", "وقي", "كفر", "ظلم", "عدل", "هدي", "غفر"]
