@@ -299,6 +299,10 @@
       "metin": "(كَنَّ) الْكَافُ وَالنُّونُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى سَتْرٍ أَوْ صَوْنٍ. يُقَالُ كَنَنْتُ الشَّيْءَ فِي كِنِّهِ، إِذَا جَعَلْتَهُ فِيهِ وَصُنْتَهُ. وَأَكْنَنْتُ الشَّيْءَ: أَخْفَيْتُهُ. وَالْكِنَانَةُ الْمَعْرُوفَةُ، وَهِيَ الْقِيَاسُ. وَمِنَ الْبَابِ الْكُنَّةُ، كَالْجَنَاحِ يُخْرِجُهُ الرَّجُلُ مِنْ حَائِطِهِ، وَهُوَ كَالسُّتْرَةِ. وَمِنَ الْبَابِ الْكَانُونُ، لِأَنَّهُ يَسْتُرُ مَا تَحْتَهُ. وَرُبَّمَا سَمَّوُا الرَّجُلَ الثَّقِيلَ كَانُونًا. قَالَ الْحُطَيْئَةُ:\nأَغِرْبَالًا إِذَا اسْتُودِعْتِ سِرًّا ... وَكَانُونًا عَلَى الْمُتَحَدِّثِينَا\nفَأَمَّا الْكَنَّةُ فَشَاذَّةٌ عَنْ هَذَا الْأَصْلِ، وَيُقَالُ إِنَّهَا امْرَأَةُ الِابْنِ. قَالَ:\nإِنَّ لَنَا لَكَنَّهْ ... سِمْعَنَّةً نِظْرَنَّهْ.",
       "baslik_tr": "✅Kenne (كَنَّ)✅",
       "metin_tr": "✅(Kenne) Kâf ve nûn, örtmeye veya korumaya delâlet eden tek asıldır. ‘Kenentü’ş-şey’e fî kinnihî’: onu kınnına koydum ve korudum. ‘Eknentü’ş-şey’e’: onu gizledim. ‘Kinâne’ bilinen şeydir, yani okluk. Bu bâbdan ‘künne’, bir adamın duvarından çıkardığı kanat gibi şeydir; o bir siper gibidir. Bu bâbdan ‘kânûn’ da: altındakini örttüğü için. Bazan ağır adama da ‘kânûn’ derler. Hutay’e dedi:\nSır emanet edildiğinde elek miydin ... konuşanlara karşı ocak mıydın\n‘Kenne’ ise bu asıldan şâzdır; oğlun karısı olduğu söylenir. Şöyle denmiştir:\nBizim bir gelinimiz var ... fazla dinler, fazla bakar.✅"
+    },
+    {
+      "baslik": "أَكَنَ",
+      "metin": "(أَكَنَ) الْهَمْزَةُ وَالْكَافُ وَالنُّونُ لَيْسَتْ أَصْلًا، وَذَلِكَ أَنَّ الْهَمْزَةَ فِيهِ مُبْدَلَةٌ مِنْ وَاوٍ. وَالْأَصْلُ وُكْنَةٌ، وَهُوَ عُشُّ الطَّائِرِ. وَقَدْ ذُكِرَ فِي كِتَابِ الْوَاوِ."
     }
   ],
   "cebel": {
@@ -952,6 +956,30 @@
       "okunus": ["kanannā", "kanna", "kuninnā"],
       "etimoloji": 6,
       "bag": "belirsiz"
+    },
+    {
+      "madde": "أكن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أكن (form I)\n# أَكُنُّ (ʔakunnu) /ʔa.kun.nu/: first-person singular non-past active indicative of كَنَّ (kanna)\n# أُكَنُّ (ʔukannu) /ʔu.kan.nu/: first-person singular non-past passive indicative of كَنَّ (kanna)\n# أَكُنَّ (ʔakunna) /ʔa.kun.na/: first-person singular non-past active subjunctive/jussive of كَنَّ (kanna)\n# أُكَنَّ (ʔukanna) /ʔu.kan.na/: first-person singular non-past passive subjunct",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔakunnu", "kanna", "ʔukannu"],
+      "bag": "müştak",
+      "etimoloji": 6
+    },
+    {
+      "madde": "أكنة",
+      "tur": "noun",
+      "baslik": "أُكْنَة • (ʔukna) f (plural أُكَن (ʔukan))",
+      "esanlamli": ["وُكْنَة"],
+      "anlam": ["bird's nest"],
+      "okunus": ["ʔukna"],
+      "ipa": ["/ʔuk.na/"],
+      "torunlar": [
+        ["ota", "اكنه", "ükne"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 10
     }
   ],
   "vikisozluk_etimolojiler": [
@@ -1020,6 +1048,12 @@
       "kognatlar": [
         ["كَ", "ك#Arabic"],
         ["أَنَّ", "أن#Arabic"]
+      ]
+    },
+    {
+      "metin": "related to وَكَنَ (wakana).",
+      "kognatlar": [
+        ["وَكَنَ", "وكن#Arabic"]
       ]
     }
   ],
@@ -1558,6 +1592,7 @@
   },
   "tr_ek_belirsiz": {
     "اكن": "oldu, idi",
-    "اكنة": "örtüler, perdeler"
+    "اكنة": "örtüler, perdeler",
+    "اكون": "oldu, idi"
   }
 }
