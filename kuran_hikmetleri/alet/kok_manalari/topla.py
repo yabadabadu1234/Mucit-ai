@@ -1,7 +1,39 @@
-"""Kur'ân köklerinin esas manalarını kök dosyalarındaki sözlüklerden toplar (sebep yok, yalnız mana listesi)."""
+"""Kur'ân köklerinin esas manalarını kök dosyalarındaki sözlüklerden toplar (sebep yok, yalnız mana listesi).
+
+Kullanım (kuran_hikmetleri/ içinden):
+    python3 alet/kok_manalari/topla.py               # kök dosyalarından JSON'u ve okunur defteri yeniden kurar
+    python3 alet/kok_manalari/topla.py --yalniz-md   # yalnız okunur defteri (.md) mevcut JSON'dan yazar
+"""
 import json, glob, re, pathlib
 import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
 import yollar as Y
+
+# Kökün ilk harfine göre bâb adları (hece sırası; Unicode sırası da aynıdır)
+HARF_ADI = {'ء': 'Hemze', 'ب': 'Bâ', 'ت': 'Tâ', 'ث': 'Sâ', 'ج': 'Cîm', 'ح': 'Hâ', 'خ': 'Hı', 'د': 'Dâl', 'ذ': 'Zâl',
+            'ر': 'Râ', 'ز': 'Zâ', 'س': 'Sîn', 'ش': 'Şîn', 'ص': 'Sâd', 'ض': 'Dâd', 'ط': 'Tı', 'ظ': 'Zı', 'ع': 'Ayn',
+            'غ': 'Gayn', 'ف': 'Fâ', 'ق': 'Kâf', 'ك': 'Kef', 'ل': 'Lâm', 'م': 'Mîm', 'ن': 'Nûn', 'ه': 'He', 'و': 'Vâv', 'ي': 'Yâ'}
+
+
+def md_yaz(VT):
+    """Okunur defteri yazar: başta harf fihristi, sonra her harf için bir bâb; kök satırları aynen."""
+    harfler = []
+    for k in VT:
+        if k[0] not in harfler: harfler.append(k[0])
+    sayi = {h: sum(1 for k in VT if k[0] == h) for h in harfler}
+    md = ['# Kur\'ân köklerinin esas manaları', '', f'{len(VT)} kök. Her satır: kök: manaları. Kaynak: İbn Fâris\'in Mekâyîs\'i (asıllar önce), EtymArab, Cebel ve depodaki kök manaları; tercüme tercume/ klasöründedir.', '']
+    md += ['## Harf fihristi', '', ' · '.join(f'[{h} {HARF_ADI.get(h, h)}](#harf-{i}) ({sayi[h]})' for i, h in enumerate(harfler, 1)), '']
+    for i, h in enumerate(harfler, 1):
+        md += [f'<a id="harf-{i}"></a>', f'## {h} · {HARF_ADI.get(h, h)} bâbı ({sayi[h]} kök)', '']
+        for k, v in VT.items():
+            if k[0] == h:
+                md.append(f'**{k}**: ' + ' / '.join(v['esas_manalar']) + '  ')
+        md.append('')
+    (Y.KOK_ESAS / 'KOK_ESAS_MANALARI.md').write_text('\n'.join(md).rstrip('\n') + '\n', encoding='utf-8')
+
+
+if '--yalniz-md' in _s.argv:
+    md_yaz(json.loads((Y.KOK_ESAS / 'KOK_ESAS_MANALARI.json').read_text(encoding='utf-8')))
+    raise SystemExit
 HERE = pathlib.Path(__file__).resolve().parent
 KOK = Y.KELIME_KAYDI / 'kuranda_var/kokler'
 def parca(s):
@@ -55,10 +87,7 @@ for k, v in VT.items():
     v['esas_manalar'] = L
 VT = {k: {'esas_manalar': v['esas_manalar'], **v} for k, v in VT.items()}
 (Y.KOK_ESAS / 'KOK_ESAS_MANALARI.json').write_text(json.dumps(VT, ensure_ascii=False, indent=1), encoding='utf-8')
-md = ['# Kur\'ân köklerinin esas manaları', '', f'{len(VT)} kök. Her satır: kök: manaları. Kaynak: İbn Fâris\'in Mekâyîs\'i (asıllar önce), EtymArab, Cebel ve depodaki kök manaları; tercüme tercume/ klasöründedir.', '']
-for k, v in VT.items():
-    md.append(f'**{k}**: ' + ' / '.join(v['esas_manalar']) + '  ')
-(Y.KOK_ESAS / 'KOK_ESAS_MANALARI.md').write_text('\n'.join(md) + '\n', encoding='utf-8')
+md_yaz(VT)
 import statistics
 print(len(VT), 'esas ort', statistics.mean(len(v['esas_manalar']) for v in VT.values()), 'Türkçe ort', statistics.mean(len(v['turkce']) for v in VT.values()), 'Türkçesiz', sum(not v['turkce'] for v in VT.values()),
       'EtymArab dolu', sum(bool(v['ingilizce_etymarab']) for v in VT.values()), 'Mekâyîs', sum(bool(v['mekayis_asil']) for v in VT.values()))

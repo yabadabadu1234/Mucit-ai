@@ -2,6 +2,13 @@
 
 1661 kök. Her satır: kök: manaları. Kaynak: İbn Fâris'in Mekâyîs'i (asıllar önce), EtymArab, Cebel ve depodaki kök manaları; tercüme tercume/ klasöründedir.
 
+## Harf fihristi
+
+[ء Hemze](#harf-1) (71) · [ب Bâ](#harf-2) (85) · [ت Tâ](#harf-3) (20) · [ث Sâ](#harf-4) (22) · [ج Cîm](#harf-5) (69) · [ح Hâ](#harf-6) (98) · [خ Hı](#harf-7) (71) · [د Dâl](#harf-8) (46) · [ذ Zâl](#harf-9) (22) · [ر Râ](#harf-10) (88) · [ز Zâ](#harf-11) (40) · [س Sîn](#harf-12) (107) · [ش Şîn](#harf-13) (63) · [ص Sâd](#harf-14) (63) · [ض Dâd](#harf-15) (25) · [ط Tı](#harf-16) (36) · [ظ Zı](#harf-17) (7) · [ع Ayn](#harf-18) (104) · [غ Gayn](#harf-19) (50) · [ف Fâ](#harf-20) (72) · [ق Kâf](#harf-21) (81) · [ك Kef](#harf-22) (61) · [ل Lâm](#harf-23) (56) · [م Mîm](#harf-24) (69) · [ن Nûn](#harf-25) (105) · [ه He](#harf-26) (41) · [و Vâv](#harf-27) (78) · [ي Yâ](#harf-28) (11)
+
+<a id="harf-1"></a>
+## ء · Hemze bâbı (71 kök)
+
 **ءبب**: otlak / ot, mera / bir işe hazırlanmak  
 **ءبد**: müddetin uzunluğu, ebediyet / yabanîleşmek, insandan kaçmak / sonsuzluk  
 **ءبق**: kölenin efendisinden kaçması / işte şiddet göstermek / kaçmak / kaçak köle / kaçan  
@@ -73,6 +80,10 @@
 **ءيم**: eşi olmayan kadın, dul / duman / yılan / eksiklik / eşsiz / dul kadın  
 **ءين**: yorgunluk / bir şeyin yakınlaşması, vakti gelmek  
 **ءيي**: âyet, işaret, alâmet / ibret / 'ey' ünlemi  
+
+<a id="harf-2"></a>
+## ب · Bâ bâbı (85 kök)
+
 **بءر**: kuyu / gizlemek, saklamak / su kuyusu  
 **بءس**: şiddet, zorluk / kuvvet, cesaret / sefalet, yoksulluk / azap, korku / üzülmek / belâ  
 **بتر**: tamamlanmadan kesmek / soyu kesik / kopmak  
@@ -158,6 +169,10 @@
 **بيض**: beyazlık / yumurta / beyazlatmak / şeref, yüz akı / ak renk  
 **بيع**: satmak / satın almak / bey'at / satış / ticaret  
 **بين**: bir şeyin uzaklaşması ve açılması / ayrılık / ara, aralık / açık olmak, belirmek / beyan etmek, açıklamak / farklı olmak / ayrılık, kopma, bölünme / boşanmak, irtibatı kesilmek / arada olmak, orta / fesahat, belâgat / arasında / ayrılık ve birleşme  
+
+<a id="harf-3"></a>
+## ت · Tâ bâbı (20 kök)
+
 **تبب**: hüsran, ziyan / helâk etmek / yerleşip düzene girmek / zarar / helak olmuş  
 **تبر**: helâk / altın tozu, maden cevheri / kırıp parçalamak / yok etmek  
 **تبع**: peşinden gitmek, arkasından varmak / uymak, tabi olmak / takip etmek / netice / alacaklı / Himyer meliklerinin unvanı / netice, akıbet / mesuliyet, takibat / ardından gelen, halef / birörneklik / izlemek  
@@ -178,6 +193,10 @@
 **تور**: kez, defa / Tevrat / kap / kâse / başka  
 **تين**: incir  
 **تيه**: şaşkınlık, hayret / yolunu kaybetmek / izsiz çöl / kibirlenmek / şaşırmak  
+
+<a id="harf-4"></a>
+## ث · Sâ bâbı (22 kök)
+
 **ثبت**: bir şeyin devamı, sebat / sağlam durmak / isbat etmek / yerine mıhlamak / kanıtlanmak / kalıcı  
 **ثبر**: kolaylık / helâk / bir işe devam etmek / alıkoymak / yok olma / dayanma / sabır  
 **ثبط**: ağır ve uyuşuk olmak / bir işten alıkoymak, cesaretini kırmak / engellemek  
@@ -200,6 +219,10 @@
 **ثور**: boğa / kalkmak, kabarmak / yerinden oynatmak / toprağı sürmek / isyan etmek, coşmak / kışkırtmak, galeyana getirmek / yükselmek, toz bulutu olup savrulmak / isyan etmek, kudurmak / kovalamak, eşelemek, araştırmak / harekete geçme  
 **ثوي**: bir yerde ikamet etmek / konak, mesken / kalmak / yerleşmek / konaklama yeri  
 **ثيب**: dul kadın  
+
+<a id="harf-5"></a>
+## ج · Cîm bâbı (69 kök)
+
 **جءر**: böğürmek / yalvarıp feryat etmek / yalvarmak  
 **جبب**: kesmek / toplanmak / kuyu / cübbe / kesmek, koparmak / yer kabuğu, sert taşlık yer / kuyu, geniş ağızlı, bol sulu kuyu / uzun elbise / kırpmak  
 **جبت**: put / sihir, kehânet / şeytan / büyü / kâhinlik  
@@ -269,6 +292,10 @@
 **جيء**: gelmek / getirmek / yağmur suyunun biriktiği çukur / suyun birikip durduğu çukur  
 **جيب**: yaka, gömleğin göğüs yarığı / göğüs, kalp / cep / delmek / içi boş yer  
 **جيد**: boyun, uzun güzel boyun / iyi, güzel / iyi cins at  
+
+<a id="harf-6"></a>
+## ح · Hâ bâbı (98 kök)
+
 **حبب**: lüzum ve sebat / tane, tohum / sevmek, sevgi / sevgili, dost / kalbin özü  
 **حبر**: güzel ve parlak iz, eser / âlim / süslü kumaş, Yemen bürdü / sevindirmek / mürekkep / güzelleştirmek, sevindirmek / mürekkep, yazı / âlim, din adamı, haham / din işlerinde söz sahibi kimse / bilgin  
 **حبس**: hapsetmek, alıkoymak / vakfetmek  
@@ -367,6 +394,10 @@
 **حيق**: bir şeyin bir şeye inmesi, kuşatması / yaptığının başına gelmesi / kuşatmak / çevirmek  
 **حين**: zaman, vakit / vakti yaklaşmak / bir süre  
 **حيي**: ölümün zıddı: hayat / diriltmek / haya, utanma / mahalle, kabile / yağmur, bereket / gece uyanık kalmak, ihya etmek / anmak, kutlamak / selâm vermek, tahiyye / hayâ etmek, utangaçlık / engerek yılanı / yaşamak / diri olmak  
+
+<a id="harf-7"></a>
+## خ · Hı bâbı (71 kök)
+
 **خبء**: bir şeyi gizlemek / gizli şey, hazine / yün çadır / gizlemek, saklayıp korumak, define edinmek / gizlenmiş  
 **خبت**: huşû, tevazu / alçak geniş arazi / dinmek, yatışmak / sönmek / durmak  
 **خبث**: temizliğin zıddı: pislik, habislik / kötü, çirkin / kötülük  
@@ -438,6 +469,10 @@
 **خيط**: bir şeyin incelikle uzanması / iplik / dikmek / iplik gibi  
 **خيل**: renk renk hareket etmek / hayal etmek, sanmak / kibir / at, süvari / dayı ve teyze / ben, cilt lekesi / at ve süvari  
 **خيم**: ikamet ve sebat / çadır / otağ  
+
+<a id="harf-8"></a>
+## د · Dâl bâbı (46 kök)
+
 **دءب**: bir işe devamla bağlı kalmak / âdet, alışkanlık / huy  
 **دبب**: yerde yürümekten hafif hareket, kımıldamak / canlı, hayvan / yayılmak / sürünmek / uğraşmak  
 **دبر**: bir şeyin arkası, sonu / arkasını dönmek / ardından gelmek / işi tedbir etmek, düşünmek / arı / düzenlemek / idare etmek / tefekkür etmek  
@@ -484,6 +519,10 @@
 **دوم**: sükûn ve lüzum / devam etmek / girdap / süreklilik / kalıcılık  
 **دون**: yaklaşmak, yakın olmak / aşağı, alçak / başka, gayrı / olmaksızın / divan, defter / zayıflamak / altta  
 **دين**: boyun eğmek, itaat / din / borç / karşılık, ceza / hüküm, hesap / âdet / ibadet etmek, din, inanç / köle, kul olmak / zorlamak / boyun eğmek, itiraf etmek / günah işlemek / hesap ve karşılık / hesap günü  
+
+<a id="harf-9"></a>
+## ذ · Zâl bâbı (22 kök)
+
 **ذءب**: az durmak, yön tutmamak / kurt / kurtlar  
 **ذءم**: ayıplamak, kötülemek / kovmak, aşağılamak / aşağılık  
 **ذبب**: sinek / keskinlik, kılıç ucu / çırpınma ve hareket / savunmak, kovmak / sinek, arı / sinek kovucu  
@@ -506,6 +545,10 @@
 **ذود**: bir şeyi bir şeyden uzaklaştırmak / deve sürüsü / savunmak / savmak / kovmak  
 **ذوق**: bir şeyi tadarak denemek / tatmak / başına gelmek, tatmak (mecazen) / duyumsamak  
 **ذيع**: bir şeyi açığa vurup yaymak / yayılmak / duyulmak / yayılan  
+
+<a id="harf-10"></a>
+## ر · Râ bâbı (88 kök)
+
 **رءس**: toplanmak ve yükselmek / baş / reis, önder / ayın ve yılın başı / başkan  
 **رءف**: incelik ve merhamet, şefkat / şefkatli  
 **رءي**: görmek / görüş, rey / rüya / gösteriş yapmak / ayna / görmek, gözle bakmak, apaçık görünmek / seyirci / gösteriş yapmak, riyakârlık / göstermek, ortaya çıkmak / tasavvur etmek, saymak, rey / rüya, görüntü, dış görünüş / düşünce  
@@ -594,6 +637,10 @@
 **ريش**: hâlin güzelliği, kazanılan hayır / kuş tüyü / güzel elbise, servet  
 **ريع**: yükseklik / geri dönmek / bol verim / tepe / yükselen  
 **رين**: örtmek, kaplamak / pas, kir / kirlilik  
+
+<a id="harf-11"></a>
+## ز · Zâ bâbı (40 kök)
+
 **زبد**: bir şeyden bir şey doğması / köpük / tereyağı  
 **زبر**: bir şeyi sağlamlaştırmak / okumak ve yazmak / kitap, sahife / demir kütlesi / yazı  
 **زبن**: itmek / Zebânî (cehennem bekçileri) / kovmak  
@@ -634,6 +681,10 @@
 **زيغ**: bir şeyin meyletmesi, kaymak / haktan sapmak / eğrilik  
 **زيل**: ayırmak, birbirinden ayrılmak / devam etmek, durmamak / kaldırmak / etek  
 **زين**: bir şeyin güzelliği ve güzelleştirilmesi / süs / güzellik / güzelleştirmek  
+
+<a id="harf-12"></a>
+## س · Sîn bâbı (107 kök)
+
 **سءل**: istemek / sormak / dilenmek / soran  
 **سءم**: bıkmak, usanmak / bıkkınlık  
 **سبء**: Sebe' (ülke ve kavim) / şarap satın almak / bir ülke adı / yolu tutmak  
@@ -741,6 +792,10 @@
 **سيح**: suyun yeryüzünde akması / dolaşmak, seyahat / oruç tutmak / akmak  
 **سير**: geçip akmak, yürümek / yolculuk / siyer, gidiş tarzı / kayış / gitmek / hayat hikâyesi  
 **سيل**: akmak ve uzanmak / sel / eritmek / akış  
+
+<a id="harf-13"></a>
+## ش · Şîn bâbı (63 kök)
+
 **شءم**: sol taraf / uğursuzluk / sol el  
 **شءن**: bir şeyi aramak, talep / iş, hâl / şan / durum / önem  
 **شبه**: bir şeyin renk ve vasıfta benzemesi / benzetmek / şüphe, karışıklık / müteşâbih / benzerlik, benzemek / teşbih etmek  
@@ -804,6 +859,10 @@
 **شيخ**: yaşlı adam, ihtiyarlamak / ulu kişi, reis / bilgin  
 **شيد**: bir şeyi yükseltmek / alçı ile sıvamak / sağlam ve yüksek bina / sağlamca yapmak / sağlam yapı  
 **شيع**: yardımlaşmak ve arka çıkmak / yaymak, duyurmak / taraftar, fırka / peşinden gitmek / sayıca birine yaklaşmak / birinin fikrine uymak / taraftar, fırka, mezhep, tarafgirlik  
+
+<a id="harf-14"></a>
+## ص · Sâd bâbı (63 kök)
+
 **صبء**: bir dinden başka dine çıkmak / Sâbiîler / dinden çıkmak / dönmek  
 **صبب**: bir şeyi dökmek / kalıntı / sevgi duymak / yokuş aşağı / akıtmak / akan  
 **صبح**: sabah / sabaha ermek / güzel yüzlü olmak / kandil / sabaha erişmek  
@@ -867,6 +926,10 @@
 **صير**: varılacak yer ve dönüş / olmak, bir hâlden bir hâle geçmek / akıbet / sonuç / varış yeri  
 **صيص**: boynuz / kale, sığınak / ses / çığlık / ses çıkaran  
 **صيف**: bir zaman: yaz / meyletmek, sapmak / yaz mevsimi  
+
+<a id="harf-15"></a>
+## ض · Dâd bâbı (25 kök)
+
 **ضءن**: koyun / koyun sürüsü  
 **ضبح**: bir ses: atın soluması / ateşin rengi değiştirmesi, kavurmak / nefes almak / hayvanların soluğu  
 **ضجع**: yere yan yatmak / yatak / uzanmak  
@@ -892,6 +955,10 @@
 **ضيع**: bir şeyin elden kaçıp gitmesi ve helâk olması / zayi etmek, ihmal / çiftlik, arazi / kaybetmek  
 **ضيف**: bir şeyin bir şeye meyletmesi / misafir, ağırlamak / eklemek, izafe / güneşin batmaya yönelmesi / misafirlik  
 **ضيق**: genişliğin zıddı: darlık / yoksulluk / sıkılmak / sıkıntı  
+
+<a id="harf-16"></a>
+## ط · Tı bâbı (36 kök)
+
 **طبع**: bir şeyin varıp mühürlendiği son nokta / mühürlemek / yaratılış, tabiat / basmak, iz bırakmak / ensesine avuçla vurmak / çamura şekil basmak, çamurdan, demirden eşya yapmak / huy  
 **طبق**: yayılmış bir şeyi benzerinin üstüne koyup örtmek / kat kat, tabaka / uygun düşmek, mutabakat / derece, hâl  
 **طحو**: yayıp döşemek / yayılmak  
@@ -928,6 +995,10 @@
 **طيب**: habisin zıddı: güzel ve temiz / hoş olmak / güzel koku / helâl / temiz şeyler  
 **طير**: bir şeyin havada hafifçe gitmesi, uçmak / kuş / uğursuzluk sayma / uçan şey, kuş, böcek / uçmak, uçup gitmek / acele etmek / sevinmek / dağılmak, yayılmak / amel / tiyere  
 **طين**: çamur, balçık / yaratılış, tıynet / has tabiat, mizaç / toprak  
+
+<a id="harf-17"></a>
+## ظ · Zı bâbı (7 kök)
+
 **ظعن**: bir yerden bir yere göçmek / erkeklerle birlikte yolculuk eden kadınlar / göç etmek  
 **ظفر**: kahır, zafer ve galebe / bir şeyde kuvvet / tırnak / tırnak, pençe / ele geçirmek / zafer, galip gelmek, muvaffak olmak / başarı  
 **ظلل**: bir şeyin bir şeyi örtmesi, gölge / gölgelemek / durmak, kalmak / bulut, sayeban / koruyucu gölge / gölgeler / kölgelik yerler  
@@ -935,6 +1006,10 @@
 **ظمء**: susuzluk  
 **ظنن**: yakîn ve şek (iki zıt mana) / sanmak, zannetmek / töhmet / şüphe / kötü düşünmek, suizan / itham etmek / tahmin etmek  
 **ظهر**: kuvvet ve ortaya çıkmak / sırt / açığa çıkmak, görünmek / yardım etmek / öğle vakti / galip gelmek / arka çıkan, destek olmak / ihmal etmek, arkaya atmak / zâhir  
+
+<a id="harf-18"></a>
+## ع · Ayn bâbı (104 kök)
+
 **عبء**: ağırlıkta toplanma, yük / hazırlamak / önem vermek / donatmak  
 **عبث**: karıştırmak / boş iş, oyun  
 **عبد**: yumuşaklık ve zillet: kulluk, ibadet / sertlik ve kalınlık / kul, köle / itaat, boyun eğmek / ibadet etmek, tapmak / deve derisini tabaklamak / gemiyi ziftlemek / kulluk etmek  
@@ -1039,6 +1114,10 @@
 **عيل**: yoksul düşmek / aile, çoluk çocuk / yoksulluk / geçimsizlik  
 **عين**: görme uzvu: göz / pınar / bir şeyin kendisi, zatı / altın, nakit / gözetlemek / öz kardeşler  
 **عيي**: yorulmak, âciz kalmak / sözü ifade edememek / bitkinlik / yorgunluk  
+
+<a id="harf-19"></a>
+## غ · Gayn bâbı (50 kök)
+
 **غبر**: kalmak / bir renk: toz rengi / geçip gitmek / toz / gübre / gâbir  
 **غبن**: zayıflık ve haksızlığa uğramak / aldanmak, aldatılmak / zarar  
 **غثو**: selin getirdiği çerçöp, köpük / kusmak istemek / süprüntü / boğmak / örtmek  
@@ -1089,6 +1168,10 @@
 **غير**: salâh, ıslah ve menfaat / iki şeyin farklılığı, başka / değiştirmek / gayret, kıskançlık / öteki / değişmek  
 **غيض**: bir şeyde eksilme ve kapalılık / suyun çekilmesi / sık ağaçlık / azalmak / kuruyup gitmek  
 **غيظ**: başkasından insana gelen sıkıntı, öfke / kızgınlık  
+
+<a id="harf-20"></a>
+## ف · Fâ bâbı (72 kök)
+
 **فءد**: harâret ve şiddetli sıcaklık / kalp, gönül / kızartmak  
 **فءي**: bölük, topluluk / yarmak / dönüş / gölge  
 **فتء**: durmak, vazgeçmek / gevşemek / soğumak  
@@ -1161,6 +1244,10 @@
 **فيء**: dönmek / gölge / savaşsız alınan ganimet / dönüş  
 **فيض**: bir şeyin kolayca akması / taşmak / bolluk / feyyâz  
 **فيل**: gevşeklik ve zayıflık / fil / fil hayvanı  
+
+<a id="harf-21"></a>
+## ق · Kâf bâbı (81 kök)
+
 **قبح**: güzelliğin zıddı: çirkinlik / kovmak, rahmetten uzaklaştırmak  
 **قبر**: bir şeyde kapalılık ve alçalma / kabir / defnetmek / mezar / kubûr  
 **قبس**: ateşin bir vasfı: kor, ateş parçası / ilim almak / ateşten kıvılcım  
@@ -1242,6 +1329,10 @@
 **قوي**: şiddet, zayıflığın zıddı: kuvvet / zayıflık ve hayrın azlığı (zıt mana) / çöl / güç / güçlü / güçlü olmak  
 **قيض**: yumurta kabuğu / takdir etmek, musallat etmek / takas etmek / yazı / sonuç / kıyam  
 **قيل**: öğle uykusu / söz / beylerin beyi / sıkıntıdan kurtarmak / söylenen / öne sürülen  
+
+<a id="harf-22"></a>
+## ك · Kef bâbı (61 kök)
+
 **كءس**: kadeh / bardak  
 **كبب**: toplamak ve toplanmak / yüzüstü yere kapamak / bir işe kapanmak, dalmak / yün yumağı / yüzüstü atmak / düşürmek  
 **كبت**: zelil etmek ve bir şeyden çevirmek / kahretmek / alçaltmak / yıkmak / bastırmak  
@@ -1303,6 +1394,10 @@
 **كيف**: nasıl, keyfiyet  
 **كيل**: ölçek ile ölçmek / ölçü  
 **كين**: boyun eğmek, alçalmak / oluş / var olma / kin / düşmanlık  
+
+<a id="harf-23"></a>
+## ل · Lâm bâbı (56 kök)
+
 **لءلء**: inci / parıldamak  
 **لبب**: bir yerde ikamet etmek / bir şeyin özü, iç kısmı / akıl (lübb) / icabet etmek: lebbeyk / iç, öz, meyvenin içi / hülâsa, cevher / kalp, akıl / yumuşaklığın kaynağı sayılan damarlar / sevimli kimse / gayretli kimse / göğsün üst kısmı / en iyi özü  
 **لبث**: bir yerde durup kalmak, eğlenmek / beklemek / yaşayan  
@@ -1359,6 +1454,10 @@
 **ليس**: değil  
 **ليل**: gündüzün zıddı: gece  
 **لين**: sertliğin zıddı: yumuşaklık / hurma ağacı / nezaket  
+
+<a id="harf-24"></a>
+## م · Mîm bâbı (69 kök)
+
 **مءي**: yüz / sığınak / barınak  
 **متع**: menfaat ve hayırda müddet uzaması / faydalanmak / geçici meta / mal, azık, geçim / ev eşyası / hatıra / kanaatkâr geçim / yararlanma / geçici nimet  
 **متن**: bir şeyde uzunlukla birlikte sertlik / sağlam, metin / sırt, ana metin / sağlam yer  
@@ -1428,6 +1527,10 @@
 **مير**: erzak getirmek / yol azığı  
 **ميز**: bir şeyi bir şeyden ayırmak, temyiz / ayrılıp dağılmak  
 **ميل**: bir şeyin bir yanına sapması, meyletmek / saldırmak / eğilim  
+
+<a id="harf-25"></a>
+## ن · Nûn bâbı (105 kök)
+
 **نءي**: uzaklaşmak / ayrılmak  
 **نبء**: bir yerden bir yere gelmek / haber, nebe' / peygamber / birinden ayrılmak  
 **نبت**: ekilen şeyde büyüme, bitmek / bitki / yavru, yetiştirmek / olgunluk yaşına ermek  
@@ -1533,6 +1636,10 @@
 **نون**: balık / Nûn harfi / hokka  
 **نوي**: yönelmek, niyet / çekirdek / göç yeri / istek / düşünce  
 **نيل**: ulaşmak, elde etmek / bağış / zarar vermek / ırmak  
+
+<a id="harf-26"></a>
+## ه · He bâbı (41 kök)
+
 **هاء**: işte, al (hâ) / he  
 **هات**: getir, ver / gel  
 **هبط**: inmek / bir yere konmak / düşmek, alçalmak / aşağı düşmek  
@@ -1574,6 +1681,10 @@
 **هيج**: bir şeyin kabarması, coşmak / bitkinin kuruması / coşku / çalkalanma  
 **هيل**: ölçülebilir bir şeyi ölçmeden dökmek / akıp giden kum / yığın / dağınık kum  
 **هيم**: şiddetli susuzluk / şaşkınca dolaşmak / aşırı sevgi / susuz çöl / başıboş dolaşmak, şaşkın olmak / aklı başından gitmek / tutkun olmak, kendinden geçmek / susuzluktan deliye dönmek  
+
+<a id="harf-27"></a>
+## و · Vâv bâbı (78 kök)
+
 **وءد**: bir şeyi bir şeyle ağırlaştırmak / kız çocuğunu diri diri gömmek / ağır ayak sesi  
 **وءل**: toplanmak ve sığınmak / sığınak / kurtuluş  
 **وبر**: deve ve tavşan tüyü / çöl ehli / yün / deve tüyü  
@@ -1652,6 +1763,10 @@
 **وهن**: zayıflık / zaman: gecenin bir kısmı / gevşeklik  
 **وهي**: bir şeyde gevşeklik / yırtılıp çökmek / yıkılmak  
 **ويل**: vay hâline, helâk ve azap  
+
+<a id="harf-28"></a>
+## ي · Yâ bâbı (11 kök)
+
 **يءس**: ümidini kesmek / bilmek / umutsuzluk  
 **يبس**: kuruluk / kuru toprak / kuruyup gitmek  
 **يتم**: babasız kalmak, yetim / tek ve emsalsiz olmak / babasız kalmış / yalnızlık  
