@@ -1,7 +1,7 @@
 # Talebe suâlleri görevi
 
 ## İki ajan, iki iş
-1. **Talebe ajanı (alt ajan).** Kitabın (`kuran_hikmetleri/kitap_destek/kok_manalari/apacik_kitap/cilt_N.pdf`) her sayfasını, sıradan halktan, meraklı, aç bir ilim talebesi olarak okur ve **her sayfa için en az 100 suâl** yazar. Suâller sayfanın satır satır okunmasından doğar; sayfayı geçmeden önce sorulur.
+1. **Talebe ajanı (alt ajan).** Kitabın (`kuran_hikmetleri/nesir/apacik_kitap/cilt_N.pdf`) her sayfasını, sıradan halktan, meraklı, aç bir ilim talebesi olarak okur ve **her sayfa için en az 100 suâl** yazar. Suâller sayfanın satır satır okunmasından doğar; sayfayı geçmeden önce sorulur.
 2. **Antigravity (düzenleyici).** Gelen suâllere kitabın cevap vermesini sağlamak için **veriyi** düzenler (kök dosyaları, düzeltme dosyaları, üretici kod). Sualleri kendisi yazmaz.
 
 Kimseye müdahale edilmez; iki ajan kendi işini kendisi yürütür.
@@ -13,7 +13,7 @@ Kimseye müdahale edilmez; iki ajan kendi işini kendisi yürütür.
 
 ## Suâllerin kaydı (unutulmaz)
 Her sayfa bitince **veritabanına kaydedilir ve commit edilir**:
-`kuran_hikmetleri/kitap_destek/talebe_sualleri/veritabani/cilt_<N>/sayfa_<NNNN>.json`
+`kuran_hikmetleri/alet/talebe_sualleri/veritabani/cilt_<N>/sayfa_<NNNN>.json`
 
 Biçim (bir sayfa = bir dosya):
 ```json

@@ -4,7 +4,7 @@ Her sûre bir satırdır; her âyet bir hücredir. Hücrenin rengi, o âyetin ka
 anıldığını gösterir. Hücrenin üzerine gelindiğinde konu adları listelenir.
 Çıktı: konu_haritasi.html (repo kökündeki kitapla birlikte kullanılabilir).
 
-Kullanım (kuran_hikmetleri/ içinden): python3 konu_haritasi.py
+Kullanım (kuran_hikmetleri/ içinden): python3 alet/konu_haritasi.py
 """
 import re
 from collections import defaultdict

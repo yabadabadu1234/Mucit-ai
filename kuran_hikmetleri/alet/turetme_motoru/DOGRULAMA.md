@@ -137,7 +137,7 @@ Bu karşılaştırma bilinen biçimlerledir; tam sarf sicili sınaması değildi
 
 ## Türkçe müştak motoru (F 364) — `turkce.py`, `turkce_dogrula.py`
 
-Veri: `kaynak/lugat/kok_anlamlari.json` (1651 kök, serbest metin).
+Veri: `menba/kaynak/lugat/kok_anlamlari.json` (1651 kök, serbest metin).
 
 **Kök karşılığından fiil sapı çıkarımı (1651 kök):** 695 kökte fiil var (%42) · 159 kökte `-lık` soyut isim, sıfata çevrilip "… ol-" sapı kuruldu (%10) · 797 kökte yalnız isim var (%48; "kontrol" güveniyle işaretlenir) · 0 kök tamamen boş.
 
@@ -163,7 +163,7 @@ Kaynak: kaikki.org İngilizce Vikisözlük'ün Arapça dökümü (233 417 madde;
 
 **Darboğaz:** `kok_anlamlari.json`daki 1651 kökün 956'sında Türkçe fiil yoktu (yalnız isim karşılığı).
 
-**Bulunan çare:** projenin kendi `kaynak/sozluk/` dizininde Kur'ân fiil lemmalarının Türkçe karşılığı vardı (`lemma_karsilik_uretim.json`: 4256 lemma; `kelimeler.json`: kelime·kök·tür·bâb). Bu iki dosya kök üzerinden birleştirilir; "indirdi", "bağışlar", "iman etti" gibi çekimli karşılıklardan fiil sapı çıkarılır (geçmiş ve geniş zaman ekleri, ünsüz yumuşaması d→t, edilgen ve "değil/var/yok" ayıklanır); aday sapların sıralanması kök_anlamlari'ndaki isim karşılığına uyuma, tek kelimeliliğe ve sıklığa göredir. `turkce.py` önce kök_anlamlari fiilini, yoksa bu kaynağı, yoksa isim karşılığını kullanır.
+**Bulunan çare:** projenin kendi `menba/kaynak/sozluk/` dizininde Kur'ân fiil lemmalarının Türkçe karşılığı vardı (`lemma_karsilik_uretim.json`: 4256 lemma; `kelimeler.json`: kelime·kök·tür·bâb). Bu iki dosya kök üzerinden birleştirilir; "indirdi", "bağışlar", "iman etti" gibi çekimli karşılıklardan fiil sapı çıkarılır (geçmiş ve geniş zaman ekleri, ünsüz yumuşaması d→t, edilgen ve "değil/var/yok" ayıklanır); aday sapların sıralanması kök_anlamlari'ndaki isim karşılığına uyuma, tek kelimeliliğe ve sıklığa göredir. `turkce.py` önce kök_anlamlari fiilini, yoksa bu kaynağı, yoksa isim karşılığını kullanır.
 
 **Ölçü:** 541 kök için fiil sapı çıkarıldı; fiilsiz 956 kökten **240**'ı fiil kazandı (fiilli kök 695→935; isim karşılıklı kök 956→716). 31 kök tablosunda güven dağılımı: kontrol 5024→**2275**, orta 8445→11194, kural 135, veri yok 925 (aynı). Elle sınanan: Vezinler Tablosu 37/40 (değişmedi), Arapça doğrulama 83/83.
 

@@ -4,8 +4,8 @@ on:
   push:
     branches: [claude/kuran-hikmetleri]
     paths-ignore:
-      - 'kuran_hikmetleri/kitap_destek/lugat_ajan/kirp/**'
-      - 'kuran_hikmetleri/kitap_destek/lugat_ajan/tercume/**'
+      - 'kuran_hikmetleri/menba/lugat_ajan_ciktisi/kirp/**'
+      - 'kuran_hikmetleri/menba/lugat_ajan_ciktisi/tercume/**'
   workflow_dispatch:
 
 permissions:
@@ -47,6 +47,13 @@ jobs:
           sed -i "s#__SURUM__#${GITHUB_SHA}#g" _site/kuran_hikmetleri_kitap.html
           cp _site/kuran_hikmetleri_kitap.html _site/index.html
           printf '{"sha":"%s"}\n' "${GITHUB_SHA}" > _site/surum.json
+
+      - name: Taşınan üç sayfanın eski adreslerini yeni yerlerine yönlendir
+        run: |
+          mkdir -p _site/kitap_destek/kok_manalari
+          for ad in kok_uzayi kavram_uzayi zihin_haritasi; do
+            printf '<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../../nesir/%s.html"><link rel="canonical" href="../../nesir/%s.html"><title>Taşındı</title></head><body><p>Bu sayfa <a href="../../nesir/%s.html">yeni yerine</a> taşındı.</p></body></html>\n' "$ad" "$ad" "$ad" > "_site/kitap_destek/kok_manalari/$ad.html"
+          done
 
       - name: Kitabı eski adresinde de aç (kuran_hikmetleri/ alt yolu; kök bağlantıları bu yolu kullanır)
         run: |

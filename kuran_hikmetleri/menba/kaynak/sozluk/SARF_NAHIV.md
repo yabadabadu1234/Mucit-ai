@@ -82,6 +82,6 @@ Sözlükte "Bab" sütunu boş olan kelimeler, üç harfli fiil kalıbı taşıma
 
 ## 8. Kaynak ve sınır
 
-- Kök, kalıp, tür ve zaman bilgileri Kur'ân morfoloji verisinden (`veri_harici/eyupipler/quran-morphology.txt`) alınmıştır; veri etiketleri Türkçe karşılıklarına `sozluk_uret.py` içinde çevrilir.
-- Lugat sütunu, sözlük formuna (lem) göre `veri_harici/eyupipler/word-translations-tr.json` dosyasındaki mevcut Türkçe karşılıklardan gelir. Bu dosya hazır bir sözlüktür; karşılıklar tek tek doğrulanmamıştır, kök anlamları ayrıca elle gözden geçirilmelidir. Karşılığı olmayan kelimeler "—" ile işaretlidir (19 017 yüzeyden 6 846'sının karşılığı var).
+- Kök, kalıp, tür ve zaman bilgileri Kur'ân morfoloji verisinden (`menba/veri_harici/eyupipler/quran-morphology.txt`) alınmıştır; veri etiketleri Türkçe karşılıklarına `sozluk_uret.py` içinde çevrilir.
+- Lugat sütunu, sözlük formuna (lem) göre `menba/veri_harici/eyupipler/word-translations-tr.json` dosyasındaki mevcut Türkçe karşılıklardan gelir. Bu dosya hazır bir sözlüktür; karşılıklar tek tek doğrulanmamıştır, kök anlamları ayrıca elle gözden geçirilmelidir. Karşılığı olmayan kelimeler "—" ile işaretlidir (19 017 yüzeyden 6 846'sının karşılığı var).
 - Kök etiketi olmayan kelimeler sözlükte açıkça işaretlenmiştir.

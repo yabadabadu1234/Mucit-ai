@@ -32,7 +32,7 @@ Kayıt: CLAUDE.md § 3-I 323. Sıra, ihtiyaç ağacının kendi bağımlılık s
 
 ## 3. Bulunamayanlar
 
-- Süyûtî'nin Tenâsukü'd-dürer'i ve İbnü'z-Zübeyr'in el-Burhân'ı: aramada ikinci el içerik çıkmadı. Depoda bu iki eserden terim sayımı vardır (`kitap_destek/MUNASEBET_KANIT_OZETI.md`); metinler yerel ortamda alınmıştı.
+- Süyûtî'nin Tenâsukü'd-dürer'i ve İbnü'z-Zübeyr'in el-Burhân'ı: aramada ikinci el içerik çıkmadı. Depoda bu iki eserden terim sayımı vardır (`MUNASEBET_KANIT_OZETI.md`); metinler yerel ortamda alınmıştı.
 - Islâhî'nin "amûd" terimi aramada geçmedi; Ferâhî'nin sûre başına tek ana konu fikri teyitli.
 - Hatâbe–cedel ve ezber bilişi için arama yapılmadı.
 

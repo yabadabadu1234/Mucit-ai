@@ -1,16 +1,16 @@
 # Kök sayfası vazifesi (F 3-I 421, 422)
 
-Depo: Mucit-ai. Çalışma klasörü: `kuran_hikmetleri/kitap_destek/kok_manalari/`.
+Depo: Mucit-ai. Çalışma klasörü: `kuran_hikmetleri/`.
 
-**Vazife:** Verilen kök için bir kök sayfası yazılacak. Sayfa, padişahın emsali olan `suallesmis/دكك.json` ve `suallesmis/فلح.json` sayfalarının aynı yapısındadır. Önce o iki dosyayı baştan sona oku; yazacağın sayfa aynı üslûpta, aynı bölüm sırasında ve aynı derinlikte olacak.
+**Vazife:** Verilen kök için bir kök sayfası yazılacak. Sayfa, padişahın emsali olan `eser/kok_maddeleri/دكك.json` ve `eser/kok_maddeleri/فلح.json` sayfalarının aynı yapısındadır. Önce o iki dosyayı baştan sona oku; yazacağın sayfa aynı üslûpta, aynı bölüm sırasında ve aynı derinlikte olacak.
 
 ## Adımlar
 
-1. `python3 kok_sayfasi_taslak.py <kök>` çalıştır. `suallesmis/taslak/<kök>.json` dosyası oluşur. İçinde kaynaktan **aynen alınmış** bölümler (Mekâyîs, Cebel, lügat maddeleri) ve `YAZILACAK` yazan **senin yazacağın** bölümler vardır.
-2. Kök kaydını (`kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler/<kök>.json`) baştan sona oku. Yazacağın bölümler yalnız bu kaydın içindeki bilgilerden kurulur.
+1. `python3 alet/kok_manalari/kok_sayfasi_taslak.py <kök>` çalıştır. `eser/kok_maddeleri/taslak/<kök>.json` dosyası oluşur. İçinde kaynaktan **aynen alınmış** bölümler (Mekâyîs, Cebel, lügat maddeleri) ve `YAZILACAK` yazan **senin yazacağın** bölümler vardır.
+2. Kök kaydını (`defter/kelime_kaydi/kuranda_var/kokler/<kök>.json`) baştan sona oku. Yazacağın bölümler yalnız bu kaydın içindeki bilgilerden kurulur.
 3. `YAZILACAK` bölümlerini aynı dosyada doldur. Doldurulacak alan `sual`, `cevap`, `kaynak`dır; `baslik_suali` de yazılır. Otomatik bölümlere ve `rol`, `otomatik` alanlarına dokunma.
-4. `python3 kok_sayfasi_denetle.py <kök>` çalıştır. Çıktı `KABUL` olana kadar kusurları gider. `KABUL` olunca sayfa `suallesmis/<kök>.json` ve `.html` olarak kendiliğinden yazılır.
-5. `git add suallesmis/<kök>.json suallesmis/<kök>.html suallesmis/taslak/<kök>.json` ve `git commit` (kendin commit et).
+4. `python3 alet/kok_manalari/kok_sayfasi_denetle.py <kök>` çalıştır. Çıktı `KABUL` olana kadar kusurları gider. `KABUL` olunca sayfa `eser/kok_maddeleri/<kök>.json` ve `.html` olarak kendiliğinden yazılır.
+5. `git add eser/kok_maddeleri/<kök>.json eser/kok_maddeleri/<kök>.html eser/kok_maddeleri/taslak/<kök>.json` ve `git commit` (kendin commit et).
 
 ## Yazacağın bölümler
 

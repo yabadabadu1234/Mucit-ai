@@ -1,12 +1,12 @@
 # Münâsebet usulü · hiperkenar temeli
 
-Kayıt: CLAUDE.md § 3-I 317. Bu belge `zaruret_zinciri/` ve `kitap_destek/USUL_TEKLIFLERI.md` ile birlikte okunur; hiçbiri silinmez.
+Kayıt: CLAUDE.md § 3-I 317. Bu belge `zaruret_zinciri/` ve `kanun/USUL_TEKLIFLERI.md` ile birlikte okunur; hiçbiri silinmez.
 
 ## 1. Mesele
 
 Soru: münâsebet kaydı "ok" ile (∴ → ⊥ ? ⌒) yazılırsa dışarıda kalan bağ çeşidi var mı?
 
-Cevap: var. Ok **ikili ve yönlüdür**; aşağıdaki sekiz durumu kendi başına taşıyamaz. Beş oklu listenin hasrı da yoktur: kaynaklarda sayılan beş kenar tipi (istifham-cevap, illiyet, matla'-maktâ', istitrâd, tezâd; bkz. `kitap_destek/MUNASEBET_KANIT_OZETI.md`) **sayarak** (istikrâî) çıkmıştır. Aynı dosya halka/kiazmus ve "amud" yapısının bu dört metinde terim olarak bulunmadığını söyler; yani sayım kaynağın kullandığı dille sınırlıdır.
+Cevap: var. Ok **ikili ve yönlüdür**; aşağıdaki sekiz durumu kendi başına taşıyamaz. Beş oklu listenin hasrı da yoktur: kaynaklarda sayılan beş kenar tipi (istifham-cevap, illiyet, matla'-maktâ', istitrâd, tezâd; bkz. `MUNASEBET_KANIT_OZETI.md`) **sayarak** (istikrâî) çıkmıştır. Aynı dosya halka/kiazmus ve "amud" yapısının bu dört metinde terim olarak bulunmadığını söyler; yani sayım kaynağın kullandığı dille sınırlıdır.
 
 | # | Ok'un taşıyamadığı durum | Misal (kaynağı) |
 |---|---|---|

@@ -13,7 +13,7 @@ Bu dosya padişahın bu iş için verdiği emirlerin tam hâlidir; ajanlar işe 
 Ajanlar birbirine ve Claude'a müdahale etmez; herkes kendi işini yürütür.
 
 ## 2. Bir sayfanın işleme sırası (atlanmaz, sırası değişmez)
-1. **Sayfayı kendin oku.** `python3 kuran_hikmetleri/kitap_destek/talebe_sualleri/sayfa_hazirla.py <cilt> <sayfa>` sayfanın resmini ve metnini `veritabani/cilt_<N>/_sayfa/` içine koyar; resme bak, metni oku.
+1. **Sayfayı kendin oku.** `python3 kuran_hikmetleri/alet/talebe_sualleri/sayfa_hazirla.py <cilt> <sayfa>` sayfanın resmini ve metnini `veritabani/cilt_<N>/_sayfa/` içine koyar; resme bak, metni oku.
 2. **Öğrenmeyi baltalayan hataları bul ve düzelt:** yanlış kök karşılığı, boş veya kırpık karşılık, eşsesli (homonim) sızıntısı, edat ve zamir karışıklığı, yetim ayraç, yarım cümle, bitişik yazılmış meal, kopuk veya çakışık düzen. **Veri hatalarını kök dosyalarında düzelt.** Kod veya sayfa düzeni hatası varsa `veritabani/cilt_<N>/_kod_icin.md` dosyasına satır satır yaz (Claude giderir); kendin kodu bozma.
 3. **Suâlleri aç:** alt ajan sayfa için suâl üretir (§3). Hata düzelmeden suâl açılmaz.
 4. **Hepsini cevapla** (§4) ve cevabın kitabın kendisinde bulunması için veriyi düzenle.
@@ -67,13 +67,13 @@ Cevabı **zaten sayfada, o kökün kök kaydında veya kitabın başka bir yerin
 - Kök dosyaları (`kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler/<kök>.json`) **düzelir**: yanlış anlam düzeltilir, boş alan doldurulur. `✅…✅` ve `❌…❌` işaretli sözlük metinlerinin **ham metnine dokunulmaz** (işaretler kalkınca ham metin birebir aynı kalmalı); bu alanlar düzeltilmez, düzeltme yeni alanlara yazılır.
 - Yeni cevap bilgisi şu alanlara yazılır:
   - Kök düzeyi: kök dosyasında `serh` listesi: `{"tur": "imge|turetme|kalip|munasebet|gaye|illet|sebeb-i nuzul|hikmet|furuk", "ayet": "2:7", "sual": "<no>", "metin": "…"}`. Kitap bu alanları `tur`'a göre kök sayfasında ayrı kutularda basar.
-  - Âyet düzeyi: `kuran_hikmetleri/kitap_destek/talebe_sualleri/serh/<sûre>_<âyet>.json` (aynı biçim).
-- Kısa anlam ve edat düzeltmeleri hazır dosyalardadır: `kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json` (`duzeltme` alanı) ve `edat_token_anlamlari.json`; yeni düzeltme buraya yazılır, kitap otomatik basar.
+  - Âyet düzeyi: `kuran_hikmetleri/alet/talebe_sualleri/serh/<sûre>_<âyet>.json` (aynı biçim).
+- Kısa anlam ve edat düzeltmeleri hazır dosyalardadır: `kuran_hikmetleri/defter/kok_esas/kisa_anlam_duzeltme.json` (`duzeltme` alanı) ve `edat_token_anlamlari.json`; yeni düzeltme buraya yazılır, kitap otomatik basar.
 - Her düzeltme JSON olarak geçerli kalmalıdır; yazdıktan sonra `python3 -c "import json;json.load(open(dosya))"` ile denenir.
 - Padişahın verdiği **düzeltilmiş nihai veri** (`MEVCUT/cilt_1_sayfa_01_10_nihai_duzeltilmis.pdf`) geçerlidir; Bölüm I tabloları, kök sınıfları (lefîf dâhil yedi), 18 kalıp ve mevzu kümeleri o hâliyle esastır.
 
 ## 6. Veritabanı (unutulmaz)
-`kuran_hikmetleri/kitap_destek/talebe_sualleri/veritabani/cilt_<N>/sayfa_<NNNN>.json`
+`kuran_hikmetleri/alet/talebe_sualleri/veritabani/cilt_<N>/sayfa_<NNNN>.json`
 ```json
 {
   "cilt": 1, "sayfa": 11,
@@ -94,7 +94,7 @@ Cevabı **zaten sayfada, o kökün kök kaydında veya kitabın başka bir yerin
 - Ajan durursa (kota dolduysa) `ILERLEME.json` eskir; bekçi betiği (`bekci.py`) ajanı "devam et" diye uyandırır. Kota dolması beklenen bir hâldir; işin bir haftada bitmesi beklenmez.
 
 ## 8. Commit
-- **Her 50 sayfada bir** commit: `bash kuran_hikmetleri/kitap_destek/talebe_sualleri/commit_ve_it.sh "<ajan> cilt N sayfa A-B"`. Betik yalnız kök dosyalarını, `serh/` ve `veritabani/` yollarını ekler, `git pull --rebase` yapıp iter, çakışmada tekrar dener.
+- **Her 50 sayfada bir** commit: `bash kuran_hikmetleri/alet/talebe_sualleri/commit_ve_it.sh "<ajan> cilt N sayfa A-B"`. Betik yalnız kök dosyalarını, `serh/` ve `veritabani/` yollarını ekler, `git pull --rebase` yapıp iter, çakışmada tekrar dener.
 - Şifre, jeton ve giriş bilgisi hiçbir dosyaya yazılmaz.
 
 ## 9. Bölüşüm

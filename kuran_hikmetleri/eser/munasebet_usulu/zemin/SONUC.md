@@ -1,6 +1,6 @@
 # Zemin: embedding vektörleri üstünde üç makalenin modeli
 
-Zemin: Qwen3.5 (0,8B / 2B / 4B) token vektörleri ve bağlam durumları. Metin: `veri_harici/eyupipler/quran-morphology.txt`ten kelimeler, 114 sûre, 6236 âyet, 77 429 kelime parçası.
+Zemin: Qwen3.5 (0,8B / 2B / 4B) token vektörleri ve bağlam durumları. Metin: `menba/veri_harici/eyupipler/quran-morphology.txt`ten kelimeler, 114 sûre, 6236 âyet, 77 429 kelime parçası.
 
 | Makale | Kod | Zemin üstünde kurulan |
 | :-- | :-- | :-- |

@@ -1,6 +1,6 @@
 # Kök tercüme vazifesi
 
-Dosyalar: `kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler/<kök>.json` (1661 kök).
+Dosyalar: `kuran_hikmetleri/defter/kelime_kaydi/kuranda_var/kokler/<kök>.json` (1661 kök).
 
 Her kök dosyasında `sozlukler` altındaki Arapça ve İngilizce metinler (mekayis, cebel_mihveri, arabic_ontology tanim ve misal, etymarab, kaikki_vikisozluk, osmanlica_lugatler Arapça kısımları, kok_anlamlari vb.) Türkçeye tercüme edilir ve `sozlukler.tercume` altına yazılır. `sozlukler.tercume` alanı olmayan her dosya sıradadır.
 
