@@ -1,5 +1,5 @@
 """Kapak sayfalarını mertebeli atlaslara birleştirir (F 3-I 391: veri inişi). Tek komut: python3 lugat_atlas.py (kavram_uzayi.py kendiliğinden çağırır).
-Kaynak dosyalar (lugat_kapak/*.webp) aynen durur, hiçbiri silinmez; atlaslar ek bir görünümdür.
+Kaynak dosyalar (lugat_kapak_2/*.webp) aynen durur, hiçbiri silinmez; atlaslar ek bir görünümdür.
 Mertebe 0: 112×159 px, atlas başına 256 hücre (16×16) · Mertebe 1: 224×318 px, atlas başına 64 hücre (8×8). Hücrenin atlas sırası = harita sırası (GP dizisinin sırası): görünür kısım birkaç atlastan gelir."""
 import json, hashlib, pathlib
 from concurrent.futures import ProcessPoolExecutor

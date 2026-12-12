@@ -1,5 +1,5 @@
 """Kök başına KAPAK sayfası: yalnız kökün adı ve manası, iri puntoyla (A5); harita ikinci mertebede iken bu sayfa okunur.
-Tek komut: python3 lugat_kapak.py [--isci N]. Çıktı: lugat_kapak/<no>_<sayfa>.webp ve ilk sayfanın önizlemesi <no>_1_k.webp; KAPAK.json kökün kapak sayfası sayısını tutar.
+Tek komut: python3 lugat_kapak.py [--isci N]. Çıktı: lugat_kapak_2/<no>_<sayfa>.webp ve ilk sayfanın önizlemesi <no>_1_k.webp; KAPAK2.json kökün kapak sayfası sayısını tutar.
 Lügat sayfaları (lugat_sayfa.py) aynen durur; galeri önce kapağı, sonra lügat sayfalarını gösterir."""
 import json, sys, tempfile, subprocess, pathlib
 from concurrent.futures import ProcessPoolExecutor

@@ -1,5 +1,7 @@
 # Opencode tercüme işi durumu (2026-11-21)
 
+> **12 Aralık 2026 tarihli şerh.** Aşağıdaki cetvel 21 Kasım'daki hâli anlatır ve bugün yalnız tarihî bir kayıttır. O günden sonra kök kayıtları `turetme_motoru/kok_sadelestir.py` ile sadeleştirildi. Bu sadeleştirmede `sozlukler.tercume` ayrı bir alan olmaktan çıktı; her tercüme, ait olduğu kaynağın alanına (Mekâyîs, Cebel, Arabic Ontology, Vikisözlük, EtymArab) yerleştirildi. Kur'ân'da geçmeyen köklerin sayısı da 6.752'den 7.016'ya çıktı. Bu sebeple "kalan 6.432 dosya" hükmüne bugün itibar edilmez; kalan iş yeni alanlar üzerinden yeniden sayılmalıdır. `TERCUME_TALIMATI.md` de eski alan adını anmaktadır.
+
 | Küme | Dosya | Tercümeli | Kalan |
 | :-- | :-- | :-- | :-- |
 | kuranda_var/kokler | 1661 | 1661 | 0 |
