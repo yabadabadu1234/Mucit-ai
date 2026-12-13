@@ -89,7 +89,7 @@ Bu belge, Kur'ân-ı Kerîm metnini mevzu özetlerine indirmek yerine **kayıps�
 <a id="b2"></a>
 ## Önceki Sürümlerin Girişleri
 
-Bu belge, Kur'ân-ı Kerîm'in metnini mevzu özetlerine indirmek yerine **kayıpsız, geri-açılabilir, tümevarımsal bir biçimsel mantık ve denklem sistemine** dönüştürmek için geliştirilmiş eksiksiz usûl şartnamesidir. Amaç, tek bir âyetin tek bir işlevsel unsurunu dahi dışarıda bırakmadan atomik denklemler kurmak ve bunları cebirsel/mantıksal faktörleme kurallarıyla üst denklemlere yükseltmektir.
+Bu belge, Kur'ân-ı Kerîm'in metnini mevzu özetlerine indirmek yerine **kayıpsız, geri-açılabilir, tümevarımsal bir biçimsel mantık ve denklem sistemine** dönüştürmek için geliştirilmiş eksiksiz usûl şartnamesidir. Amaç, tek bir âyetin tek bir işlevsel unsurunu dahi dışarıda bırakmadan atomik denklemler kurmak ve bunları cebirsel/mantıksal faktörleme kurallarıyla üst denklemlere yükseltmektir; üstten bakan, istediği basamakta durur ve istediği âyete iner.
 
 Bu belge, Sürüm 1.0'da kurulan **Mantık Çekirdeğini (Katman I)** eksiksiz koruyarak, onun üzerine yalnızca **en umumi yapısal senaryolar** için geçerli olan **İleri Matematiksel Modelleme Katmanını (Katman II)** ekler. Belgede tekil örnekler asla kaide yerine konulmaz; her madde, metnin herhangi bir yerinde karşımıza çıkabilecek **genel yapısal koşulu**, **çağrılacak matematiksel mekanizmayı** ve **üst denkleme yükseltme kuralını** tanımlar.
 
@@ -357,7 +357,7 @@ Biriken $L_0$ denklemleri şu 7 kuraldan biri sağlandığında **üst denkleme*
 | **$L_1$** | **Yerel Mantık Bloğu** | 2–8 âyet | İlk faktörleme: $L_0$ denklemlerinin Kural 1–6 ile birleştirilmesi ve geçiş bağları |
 | **$L_2$** | **Makam Denklemi** | Bir argüman, hüküm veya kıssa bütünlüğü | $L_1$ bloklarının nedensel/diyalektik denklemi |
 | **$L_3$** | **Sûre Esas Denklemi** | Tek sûrenin tamamı | Sûrenin tüm $L_2$ makamlarını tek omurgada toplayan kapalı denklem sistemi |
-| **$L_4$** | **Mushaf Denklem Ağı** | Sûreler arası bütün | Çapraz tahsîs (`⤏`), ortak yasa (`□`) ve sûreler arası münâsebet hiperçizgesi |
+| **$L_4$** | **Mushaf Denklem Ağı** | Sûreler arası bütün | Çapraz tahsîs (`⤏`), ortak yasa (`□`), tensör kesitlerinin birleşimi ve sûreler arası münâsebet hiperçizgesi |
 
 ---
 
@@ -594,7 +594,7 @@ Katman II araçları, Bölüm 6.3'teki 5 katmanlı mimariye ($L_0 \to L_4$) şu 
 <a id="b55"></a>
 ## 15. İşlem, Çıkarım ve Çözümleme Kaideleri
 
-Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme kuralıdır**; adlandırma veya etiket yoktur. Tek yönlü yazım oku `⟼` her adımda tersinir bir iz (`⊳ iz`) bırakır.
+Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme kuralıdır**; adlandırma veya etiket yoktur. Bir madde ya iki denklemi bir denkleme indirger, ya bir çıkarım yolunu belirler, ya katlamanın doğruluğunu şarta bağlar. Tek yönlü yazım oku `⟼` her adımda tersinir bir iz (`⊳ iz`) bırakır.
 
 <a id="b56"></a>
 ### 15.1 Beş Çekirdek Kural (Düzeltilmiş)
@@ -610,6 +610,7 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 **Ç3. Halka ve Ayna (Kiazm) Katlaması.** $\sigma$ yapısal eşleme olmak üzere `σ(A) = A′`, `σ(B) = B′` ise:
 * `A · B · B′ · A′ ⟼ Ayna(σ; Eksen(B, B′); A) ⊳ sıra`
 * `A · İç · A′ ⟼ Çerçeve(σ; İç) ⊳ sıra`
+* **Aç:** İz, parçaları ilk sırasıyla geri verir.
 
 **Ç4. Vaz'î Hüküm Dörtlüsü (Rükün – Sebep – Şart – Mâni) ve Varsayılan Geçerlilik (*İstishâb*).**
 * Bir normatif hükmün doğuşu ve geçerliliği dört ayrı bileşene ayrılır:
@@ -633,17 +634,19 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 | :--- | :--- | :--- | :--- |
 | **1** | **Yazım Biçimi** | `L ⟼[ad; şart] R ⊳ iz` | Her indirgeme açık şartlı ve tersinir izlidir. |
 | **2** | **Kesin Sonlanma Ölçüsü** | `μ(E) = (kural_ağırlığı, atom_sayısı, derinlik)` | Her tek yönlü `⟼` adımı iyi sıralı sözlük düzeninde `μ`'yü **kesin olarak azaltır** (`μ(R) < μ(L)`). `μ`'yü azaltmayan biçimsel dönüşümler `⟼` ile değil, yönsüz eşdeğerlik (`≡`) ile yazılır; böylece sonsuz döngü imkânsızdır. |
-| **3** | **İzdüşüm-Kapsamlı Birleşme** | `E ⟼ E₁, E ⟼ E₂ ⇒ proj_U(E₁) ⟼* F, proj_U(E₂) ⟼* F` | Aynı eksen (`proj_U`) içinde birleşmeyen kural çifti reddedilir; farklı eksenlerdeki paralel okumalar korunur. |
-| **4** | **Salt-Okunur Normal Biçim** | `E₁ ≡_NB E₂` | Yalnızca iki denklemin mantıksal eşdeğerliğini veya çatışmasını sınamak için kullanılır; $L_0$'ın üzerine yazılmaz. `F(φ) ≡_NB O(¬φ)`, `P_zayıf(φ) ≡_NB ¬F(φ)`, `P_mübah(φ) ≡_NB ¬O(φ) ∧ ¬F(φ)`. |
+| **3** | **İzdüşüm-Kapsamlı Birleşme** | `E ⟼ E₁, E ⟼ E₂ ⇒ proj_U(E₁) ⟼* F, proj_U(E₂) ⟼* F` | Kritik çiftler taranır; aynı eksen (`proj_U`) içinde birleşmeyen kural çifti reddedilir; farklı eksenlerdeki paralel okumalar korunur. |
+| **4** | **Salt-Okunur Normal Biçim** | `E₁ ≡_NB E₂` | Yalnızca iki denklemin mantıksal eşdeğerliğini veya çatışmasını sınamak için kullanılır; $L_0$'ın üzerine yazılmaz. `F(φ) ≡_NB O(¬φ)`, `P_zayıf(φ) ≡_NB ¬F(φ)`, `P_mübah(φ) ≡_NB ¬O(φ) ∧ ¬F(φ)`. Normal biçim kurulurken olumsuzlama içeri alınır, `∧` ve `∨` sıralanır, niceleyiciler başa çekilir. |
 | **5** | **Tersinir İz Monoidi** | `iz(E ⟼ E′) = r · iz(E)` | İz, uygulanan kural adlarının ve düşülen parametrelerin kelimesidir; ters fonksiyon için yeterli bilgiyi taşır. |
 | **6** | **Enjektif Ters Yazım** | `R ⟻[ad; iz] L` | `Aç(Katla(L), iz) = L` şartı sağlanmıyorsa o yazım kuralı yasaktır. |
 | **7** | **Bağlama Bağlı Yazım** | `L ⟼_θ R` | Kural yalnızca geçerli bağlam kümesi `θ ∈ Θ(kural)` içinde yürür. |
-| **8** | **Bileşke Kuralı** | `(⟼₁ ; ⟼₂)` | İki kesin azalan ve tersinir adımın bileşkesi de kesin azalan ve tersinirdir. |
+| **8** | **Bileşke Kuralı** | `(⟼₁ ; ⟼₂)` | İki adım tek adım sayılır; bileşkenin izi iki izin bitişiğidir. İki kesin azalan ve tersinir adımın bileşkesi de kesin azalan ve tersinirdir. |
 
 <a id="b58"></a>
 ### 15.3 Sekiz Adımlı Zâhirî Çelişki Çözümleme Protokolü (9–16)
 
-İki denklem ($E_1, E_2$) normal biçimde çatışır görünürse (`E₁ ∧ E₂ ⊢_NB ⊥`), çözüm **değişmez şu sırayla** yürür:
+İki denklem ($E_1, E_2$) normal biçimde çatışır görünürse (`E₁ ∧ E₂ ⊢_NB ⊥`), çözüm **değişmez şu sırayla** yürür; her adım ya çatışmayı kaldırır ya sonrakine geçer:
+
+**Çatışma tarifi:** `Çat(E₁, E₂)` := aynı mevzuda ve aynı bağlamda `H₁ ∧ H₂ ⊢ ⊥`. Mevzuları veya bağlamları ayrıysa çatışma zâhirîdir, gerçek değildir.
 
 | # | Adım | Denetim Sorusu | Sonuç |
 | :--- | :--- | :--- | :--- |
@@ -655,6 +658,8 @@ Bu katmandaki her madde bir **çıkarım, indirgeme veya çelişki çözümleme 
 | **14** | **Adım 5 — Zaman / Tedrîc ($\tau$)** | `τ₁ ≠ τ₂` (dünya–ahiret veya tedrîcî aşamalar) mı? | Evetse iki denklem zaman ekseninde ardışıktır (`▷`). |
 | **15** | **Adım 6 — Nesh** | `H₁ ▷ H₂` ($H_1$ önce, $H_2$ sonra) ve açık kaldırma delili var mı? | Evetse `H₁ ⤏[nesh] H₂` kaydı düşülür. |
 | **16** | **Adım 7 — Tevakkuf** | Hiçbir adım çözmedi mi? | `Çat*(E₁, E₂)` işaretlenir; iki denklem de **silinmeden** muhafaza edilir. |
+
+`Çöz(E₁, E₂) ∈ {katman, tahsîs, takyîd, itibar, bağlam, zaman, nesh, tevakkuf}` toplam ve belirlidir; adım sırası değişmez.
 
 <a id="b59"></a>
 ### 15.4 Kesin Katlama Grameri (17–22)
