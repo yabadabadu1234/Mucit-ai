@@ -1,0 +1,77 @@
+***************************************************************************
+*
+* Title:                 ChEBI ontology
+*
+* ChEBI Release:         258
+*
+* Date of last update:   2026-12-17
+*
+***************************************************************************
+
+The data content in ChEBI is licensed under a highly permissive Creative
+Commons license - specifically the "CC Attribution-ShareAlike 4.0 International License.",
+see LICENSE file. The required attribution should contain the url
+of the ChEBI resource, and also the release version, e.g.:
+
+ChEBI data is from http://www.ebi.ac.uk/chebi - the version of ChEBI is
+258.
+
+This should be visible on the entry portal for a web resource in which
+ChEBI is integrated, or contained with the documentation for any further
+distribution.
+
+Contents of this directory:
+---------------------------
+
+README                               This file
+
+LICENSE                              License data is released under:
+                                     Creative Commons Attribution 4.0 International License.
+
+chebi.owl                            ChEBI ontology with all compounds information: ids, name, subsets, definition and
+                                     relationships. Also synonyms, manual curated cross-references, chemical data
+                                     (charge, mass, monoisotopicmass and formula), structure data (smiles, inchi and inchikey),
+                                     secondary ids, and WURCS for carbohydrates.
+
+chebi-core.owl                       A reduced version of the ChEBI Ontology, with all the above information except
+                                     synonyms and cross-references data.
+
+
+chebi-lite.owl                       Lightest version of the ChEBI Ontology. Only ids, name, subsets and relationships
+                                     are available.
+
+chebi-disjoints.owl                  This file adds no new ChEBI classes, but adds disjointness	axioms which have higher expressivity than
+                                     the source ontology thus can increase the time taken to reason over the ontology.
+
+chebi.obo                            Same information than chebi.owl, but using .obo format.
+
+chebi-core.obo                       Same information than chebi-core.owl, but using .obo format.
+
+chebi-lite.obo                       Same information than chebi-lite.owl, but using .obo format.
+
+chebi.json                           Same information than chebi.owl, but using .json format.
+
+chebi-core.json                      Same information than chebi-core.owl, but using .json format.
+
+chebi-lite.json                      Same information than chebi-lite.owl, but using .json format.
+
+chebi-disjoints.owl                  This file adds no new ChEBI classes, but adds disjointness	axioms
+                                     which have higher expressivity and can increase the time taken to reason over the ontology.
+                                     If you want to know more about axiomatization, we highly recommend checking the OBO Academy: https://oboacademy.github.io/obook/explanation/logical-axiomatization
+                                     As well as joining to the OBO community: https://obofoundry.org/docs/participate.html
+
+*.gz                                 All files have zipped version, you only need to look for any of the variants mentioned
+                                     above and download it.
+
+nightly/                             Folder with all the same files mentioned above, the key difference is that all files
+                                     in nightly/ folder are updated every night, whereas files in the current folder are
+                                     generated every month with a new ChEBI release
+
+Final notes:
+
+ChEBI Ontology 2.0 has been generated using robot (https://robot.obolibrary.org), specifically using robot templates. If you
+want to know more about how ChEBI ontology 2.0 is being generated, you can visit our public repository:
+https://gitlab.ebi.ac.uk/chembl/chebi/chebi-2.0/chebi-ontology-generator
+
+Please, take into account the above Gitlab instance is hosted in the EMBL-EBI servers, so you can not open new issues there.
+If you need to open new issues, you can use our Github tracker: https://github.com/ebi-chebi/ChEBI/issues
