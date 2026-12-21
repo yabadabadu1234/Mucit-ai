@@ -14,5 +14,7 @@
 | fizik | INIS ıstılah dizini (iaea.org) | İNMEDİ: HTTP 403 |
 | kimya | ChEBI | indi (obo + lite json) |
 | kimya | IUPAC Gold Book JSON | İNMEDİ: Cloudflare insan doğrulaması (HTTP 403); aşılmadı. Zenodo ve OLS'de sözlüğün kendisi yok. Vekâlet: Wikidata P4912 maddeleri alındı |
-| felsefe | Baldwin, Eisler, Kirchner (archive.org) | ÇIKARILDI: yalnız OCR nüshası vardı, bozuk veri istenmiyor; OCR bir daha alınmayacak. Doğrulamasız sayısal nüsha (zeno.org, textlog.de) bulunamadı |
+| felsefe | Baldwin (psychclassics.yorku.ca) | indi: A'dan O'ya 3241 madde, elle dizilmiş; P'den Z'ye sayfalar sunucuda yok (404). OCR yoktur |
+| felsefe | Eisler 1904 (zeno.org) | indi: 3676 sayfa, elle dizilmiş, Gemeinfrei; 2 adres 404, 1 sayfada metin çıkmadı. textlog.de'de yalnız Kant-Lexikon var |
+| felsefe | Kirchner / Michaëlis 1907 (zeno.org) | indi: 1821 sayfa, elle dizilmiş, Gemeinfrei; 2 sayfada metin çıkmadı. OCR nüshaları bir daha alınmayacak |
 | beş ilim | Wikidata SPARQL | indi (tr, ota, ar, fa, en; Osmanlıca çok az) |
