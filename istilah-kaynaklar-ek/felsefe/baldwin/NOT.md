@@ -1,0 +1,9 @@
+# Baldwin, Dictionary of Philosophy and Psychology (1901) — elle dizilmiş metin
+- Adres: https://psychclassics.yorku.ca/Baldwin/Dictionary/ ("Classics in the History of Psychology", York Üniversitesi, Christopher D. Green). Harf listeleri `Awords.htm` … `Owords.htm`, madde dosyaları `defs/A1defs.htm` … `defs/O3defs.htm` (47 dosya). 21 Aralık 2026'da, her istek arası 3 saniye bekleyerek ve tek bağlantıyla çekildi.
+- robots.txt: sitede yok (`/robots.txt` HTTP 404 verdi); yasak da yoktur. İnsan doğrulaması çıkmadı.
+- Lisans: eserin kendisi 1901 baskısıdır (Baldwin 1934'te öldü), telifi sona ermiştir. Sitenin yazıya koyduğu açık bir lisans beyanı indirilen sayfalarda görülmedi; "Classics" sitesi nakli kamuya açık tutuyor, fakat yazılı bir lisansı yoktur. Bu yüzden lisan "kamu malı eser, nakil sitesinin lisans beyanı yok" diye yazıldı.
+- Metnin hâli: OCR DEĞİL; sitenin elle dizilmiş/düzeltilmiş HTML nüshasıdır (1996 tarihli Word 97 çıktısı). Satır sonları kaynaktaki gibi korundu; HTML etiketleri atıldı, varlıklar (`&eacute;` vb.) çözüldü. Yazar baş harfleri (J.M.B., R.A. …) madde sonunda olduğu gibi durur.
+- Biçim: `baldwin_1901_psychclassics.jsonl`, satır başına bir madde: `madde` (çapa adı), `metin`, `dosya` (kaynak sayfa).
+- Madde sayısı: 3241 satır (3241 benzersiz çapa adı). Liste sayfalarında 3235 bağ vardı; fark çapaların fazla olmasından gelir. Dosya başına madde adedi liste adedine eşit; tek istisna J1defs: listede 41 bağ, dosyada 40 madde.
+- İNMEYEN: P, Q, R, S, T, U, V, W, X, Y, Z harfleri. Sitenin ana sayfası bunları listeler fakat `Pwords.htm` … `Zwords.htm` sunucuda HTTP 404 verir; yani bu kısım sitede yayımlanmamıştır, indirilemez. Dolayısıyla bu dosya sözlüğün A–O kısmıdır. Ayrıca `colls.htm` (katkıcı baş harfleri), `preface.htm`, `abbreviations.htm` alınmadı.
+- Bozukluk: yok bilinen; sitenin kendi yazım yanlışları olabilir (yoklanmadı). B3defs 2 madde, O3defs 4 madde taşır (kısa son dosyalar).
