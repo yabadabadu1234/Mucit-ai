@@ -13,8 +13,6 @@
 | fizik | IUPAP Red Book | İNMEDİ: açık lisans beyanı yok (telif IUPAP'ta, "Copies ... on application") |
 | fizik | INIS ıstılah dizini (iaea.org) | İNMEDİ: HTTP 403 |
 | kimya | ChEBI | indi (obo + lite json) |
-| kimya | IUPAC Gold Book JSON | İNMEDİ: Cloudflare insan doğrulaması (HTTP 403); aşılmadı |
-| felsefe | Baldwin 1901–1905 | indi (archive.org; psychclassics 403) |
-| felsefe | Eisler 1904 | indi (archive.org; zeno.org kesik, textlog.de toplu gezmeye uygun değil) |
-| felsefe | Kirchner/Michaëlis 1907 | indi (archive.org; zeno.org kesik) |
+| kimya | IUPAC Gold Book JSON | İNMEDİ: Cloudflare insan doğrulaması (HTTP 403); aşılmadı. Zenodo ve OLS'de sözlüğün kendisi yok. Vekâlet: Wikidata P4912 maddeleri alındı |
+| felsefe | Baldwin, Eisler, Kirchner (archive.org) | ÇIKARILDI: yalnız OCR nüshası vardı, bozuk veri istenmiyor; OCR bir daha alınmayacak. Doğrulamasız sayısal nüsha (zeno.org, textlog.de) bulunamadı |
 | beş ilim | Wikidata SPARQL | indi (tr, ota, ar, fa, en; Osmanlıca çok az) |
