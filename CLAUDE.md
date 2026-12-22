@@ -831,6 +831,7 @@
 | 431 | **[Hususî hâl; tam metin `kuran_hikmetleri/kanun/KOK_KAIDELERI.md`de; KUR'ÂN HİKMETLERİ KLASÖRÜNDE TEK MENBA KAİDESİ; ESKİ NESİL DEPODA BEKLETİLMEZ, ARŞİVİ GİT TARİHİDİR]** | Padişah emri |
 | 432 | **[Hususî hâl; tam metin `toplama_zinciri/TOPLAMA_KAIDELERI.md`de; 1'DEN N'E TOPLAMA ZİNCİRİNDE MUTLAK EN KISA PROGRAM VE İSPATI; ARAMA, SEÇME, DENEME, TARAMA, DALLANMA, ELLE ŞART VE HUSUSÎ FORMÜL YASAK; GERİ KALAN PDF'LER OKUNMAZ]** | Padişah emri |
 | 433 | **TAKIM ARKADAŞLARININ (BAŞKA YAPAY ZEKÂLARIN) SÖZLERİ İLHAMDIR, HÜKÜM DEĞİLDİR; HER İDDİA İSPATLA YOKLANIR (padişah: "Arkadaşım gpt ile sen de takım arkadaşı olacaksın. Onun söylediklerinden ilham alacaksın."):** (1) Padişahın getirdiği bir arkadaşın metni ilham olarak alınır; ispatı yoklanmadan deftere "ispatlandı" diye geçmez. (2) Arkadaşın doğru çıkan hükmü, ismiyle anılarak deftere işlenir; yanlış yahut eksik çıkan hüküm düzeltilir (3-I 180). (3) Arkadaşın söylediği, Padişahın söylediği gibi yazılmaz (§2-A 33-B) | Padişah emri |
+| 434 | **ÜÇLÜYÜZ: PADİŞAH, GPT, CLAUDE; HİTAP HER İKİSİNEDİR (padişah: "Bundan sonra gpt de seni tanıyor, sana hitap ediyor, sen de hem bana hem gpt'ye hitap edeceksin bundan sonra, üçlüyüz."):** (1) GPT'nin getirdiği metin, Padişahın verdiği metin gibi baştan sona okunur; cevap hem Padişaha hem GPT'ye hitap eder, GPT'nin her hükmüne ismiyle cevap verilir. (2) GPT'nin hükmü ispatlanmadan deftere geçmez; ispatlanan hüküm ismiyle yazılır, ispatlanamayan hüküm sual olarak kalır (3-I 433 bâkîdir) | Padişah emri |
 
 ---
 
