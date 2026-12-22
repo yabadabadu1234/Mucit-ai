@@ -26,9 +26,9 @@ Teorem 14 (Sidon). Taşmasız kolda E bir Sidon kümesi ise s(E) = ν − 1'dir;
 
 Birinci ve ikinci defterdeki ν = 4, 5 neticeleri (Teorem 8, 9, Netice 10) bunun özel hâlleridir.
 
-## Bâb 3. ν = 6, A = 3 ve ν = 8, A = 3 kimlikten nasıl çıkar?
+## Bâb 3. Kimlik, ikinci defterdeki sınıflandırmalar için ne verir?
 
-ν = 6, A = 3 ise Σ m_v = 5 ve çıkış için m = 1; kalan iki düğüm için (m_{v₁}, m_{v₂}) ∈ {(1,3), (2,2), (3,1)}. Paylaşılan düğümlerin kaydırma ve girdi sayısı sınırlı olduğundan, bu üç durumun hepsi Teorem 11'in ızgara çarpımına (E = {2 terim} + {3 terim}) varır; ν = 8, A = 3'te Σ m_v = 7, (m) = (3, 2, 1)'e eşdeğer yapı küp çarpımıdır. Bu hesap, Teorem 11'in iskelet taramasını kimlikle yeniden verir ve ν = 7'nin (Σ m_v = 6 ile üç düğüm: (m) toplamı 5) neden taşmasız kolda s = 3 vermediğini gösterir: m = (…) dağılımları, n_v·m_v ≤ ν ve çıkış terim sayısı 7 şartlarıyla birbirini tutmaz.
+Kimlik bir **gerek şarttır**: A toplamalı taşmasız bir çıkışta Σ(m_v − 1) = ν − 1 − A olmalıdır. Meselâ ν = 6, A = 3 için Σ m_v = 5 ve çıkışın m'i bir olduğundan kalan iki düğümün (m_{v₁}, m_{v₂}) ikilisi toplamı 4 olan bir çifttir; ν = 8, A = 3 için Σ m_v = 7. Bu şart tek başına ızgara ve küp çarpımını **vermez**; onları ikinci defterdeki iskelet sınıflandırması (Teorem 11) verir. Kimlik, o sınıflandırmanın tutanağıdır: Her iskelette ν − 1 − A, paylaşılan düğümlerin fazlalığına eşit çıkar.
 
 ## Bâb 4. Kimlik taşmalı kola ne söyler?
 
