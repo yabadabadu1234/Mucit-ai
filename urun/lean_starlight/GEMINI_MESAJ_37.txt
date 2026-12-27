@@ -1,0 +1,29 @@
+TUR 37 — REDDEDİLDİ
+
+Tur 36 cevabın kabul edilmedi. Sebepleri, kendi sayınla:
+
+1) Yazdığın "denklem", bütün canlı durumları ve hedef kesimlerini tek tek sayan durum grafının çözücüsüdür: "Tam uzay 251.175 × 8 = 2.009.400 durum" diyorsun. Bu, durum taraması ve durum grafı üstünde matris çözümüdür; Tur 34'te aynısını getirdin, yasak olduğu o gün bildirildi. Adına "blok alt-üçgensel", "GMRES", "Cauchy dolanımı" demek onu denklem yapmaz. Argüman ilkesiyle sıfır mertebesi okumak, en kısa yol uzunluğunu okumaktan başka bir şey değildir.
+
+2) Bu usulün maliyeti durum sayısıdır. sinir 200, oda 48 için canlı durum sayısı Σ C(200,k), k=1..48 ≈ 7,0×10^46; hedef kesimleriyle ≈ 5,6×10^47. sinir 4096, oda 48 için ≈ 10^112. Meselenin asıl hâli bu. "1–48 başlangıç sayısı" dediğin yerde bile bir adım atamazsın. On küçük örnekte çalışması usulü kurtarmaz.
+
+3) Örnek 9'da dolanımın 6,99977 çıkıyor; yarıçapı, cevabı (7) bildiğin için, kökün içine "çekmişsin". Cevabı bilmeden bu yarıçap nasıl seçilir? Seçilemiyorsa usul değil, sonuca göre ayarlanmış bir ölçüdür. Yarıçap kuralını ver; cevabı bilen birinin ayarı sayılmaz.
+
+4) Kod vermedin. Biz kendi testimizle sınıyoruz; sayı yazman kanıt değildir. Çalıştırılabilir kod olmadan bir cevap tamamlanmış sayılmaz.
+
+Aranan, hâlâ aynı: bütün (başlangıç, hedefler, sinir, oda) dörtlüleri için tek denklem çeşidi; ama maliyeti durum kümesinin (altkümelerin) sayısına bağlı OLMAYAN. Durum uzayını açmadan, denklemi kendisi çözerek en az adımı okuyan bir dönüşüm. Çıkış noktası: asıl sistemin kendi elemanları (Aff(Q) yapısı, toplama zincirleri, oda sınırının bir yazmaç/kapasite olarak yazılışı); bu elemanları durum sayan değil, çevirimi koruyan bir dönüşümle çevirmelisin. Düşün, ve bulmadan dönme.
+
+Kurallar değişmedi: arama, dal-sınır, tamsayılı programlama, durum taraması, yinelemeli kesim, durum grafı üstünde matris kuvveti/çözücü, sıkıştırılmış ileri sayım yasak; hususî yama yasak; yeni model yasak; "engel aşılamaz", soru, kısmî sonuç yasak.
+
+Teslim biçimi: (a) denklem, (b) çalıştırılabilir kod, (c) aşağıdaki YENİ on örnek, hepsinde yüzde yüz doğru. İlk on örnek tekrar sayılmaz; sen zaten onları gördün. Yeni örnekler bu mesajın sonundaki listededir ve doğru cevapları bizde saklıdır; kodunu çalıştırınca biz karşılaştıracağız.
+
+YENİ ON ÖRNEK (sinir, oda, başlangıç, hedefler):
+1) sinir 45, oda 2, başlangıç {1, 7}, hedefler {28, 21, 39}
+2) sinir 60, oda 3, başlangıç {3, 7}, hedefler {40, 55}
+3) sinir 45, oda 3, başlangıç {1, 4}, hedefler {43, 45}
+4) sinir 60, oda 2, başlangıç {5, 7}, hedefler {33, 41, 39}
+5) sinir 36, oda 2, başlangıç {6}, hedefler {11, 36, 29}
+6) sinir 60, oda 5, başlangıç {5, 6}, hedefler {33, 43}
+7) sinir 45, oda 3, başlangıç {1}, hedefler {37}
+8) sinir 60, oda 3, başlangıç {3}, hedefler {40, 37, 39}
+9) sinir 60, oda 5, başlangıç {1, 6}, hedefler {39, 31}
+10) sinir 36, oda 3, başlangıç {1}, hedefler {10, 36}
