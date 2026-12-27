@@ -55,12 +55,29 @@ jobs:
             printf '<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../../nesir/%s.html"><link rel="canonical" href="../../nesir/%s.html"><title>Taşındı</title></head><body><p>Bu sayfa <a href="../../nesir/%s.html">yeni yerine</a> taşındı.</p></body></html>\n' "$ad" "$ad" "$ad" > "_site/kitap_destek/kok_manalari/$ad.html"
           done
 
-      - name: Kitabı eski adresinde de aç (kuran_hikmetleri/ alt yolu; kök bağlantıları bu yolu kullanır)
+      - name: Sayfaların istemediği ham verileri siteden çıkar (depoda kalır; Pages haddi 1 GB)
         run: |
-          mkdir -p "$RUNNER_TEMP/kuran_kopya"
-          cp -r _site/. "$RUNNER_TEMP/kuran_kopya/"
-          mkdir -p _site/kuran_hikmetleri
-          cp -r "$RUNNER_TEMP/kuran_kopya/." _site/kuran_hikmetleri/
+          mkdir -p "$RUNNER_TEMP/kategori"
+          cp _site/menba/kaynak/lugat/pilot/kategori/kategori.json _site/menba/kaynak/lugat/pilot/kategori/kategori.dot "$RUNNER_TEMP/kategori/"
+          rm -rf _site/defter _site/menba
+          mkdir -p _site/menba/kaynak/lugat/pilot/kategori
+          cp "$RUNNER_TEMP/kategori/"* _site/menba/kaynak/lugat/pilot/kategori/
+
+      - name: Eski kuran_hikmetleri/ sayfa adreslerini köke yönlendir (ikinci kopya yerine)
+        run: |
+          python3 -I - <<'PY'
+          import pathlib, urllib.parse
+          kok = pathlib.Path('_site')
+          for sayfa in list(kok.rglob('*.html')):
+              yol = sayfa.relative_to(kok)
+              hedef = '../' * len(yol.parts) + urllib.parse.quote(yol.as_posix())
+              eski = kok / 'kuran_hikmetleri' / yol
+              eski.parent.mkdir(parents=True, exist_ok=True)
+              eski.write_text('<!doctype html><html lang="tr"><head><meta charset="utf-8">'
+                  f'<script>location.replace("{hedef}"+location.search+location.hash)</script>'
+                  f'<meta http-equiv="refresh" content="1; url={hedef}"><title>Taşındı</title></head>'
+                  f'<body><p><a href="{hedef}">Yeni adres</a></p></body></html>', encoding='utf-8')
+          PY
 
       - name: LoRa ders sitesini /lora-ders/ altına ekle (başarısız olursa kitap yayını etkilenmez)
         continue-on-error: true
@@ -80,6 +97,11 @@ jobs:
 
       - name: Her sayfaya sürüm damgası ve sürüm bekçisi (eski nüsha gösterilmez)
         run: python3 .github/surum_damgala.py _site "${GITHUB_SHA}"
+
+      - name: Sitenin boyunu ölç (1 GB üstünde ikaz)
+        run: |
+          boy=$(du -sb _site | cut -f1); echo "site: $boy bayt"
+          [ "$boy" -le 1000000000 ] || echo "::warning::site 1 GB haddini aşıyor: $boy bayt"
 
       - uses: actions/upload-pages-artifact@v3
         with:
