@@ -1,0 +1,772 @@
+{
+  "kok": "سوع",
+  "tur": "isim",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["fiil-yok"],
+  "lugat_fiil": false,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 49
+  },
+  "fiil": "süre ol",
+  "fiil_kaynak": "ad",
+  "fiil_guven": "kontrol",
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "س",
+    "fasil": "سع",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "anlam": "sevâ': süre, zaman / sevâ': yol, yön ifadesi",
+  "anlam_ihtimal": ["sevâ': süre, zaman", "sevâ': yol, yön ifadesi"],
+  "anlam_varlik": "varlığı meçhul",
+  "esas_manalar": "bir şeyin devam edip geçmesi{saat, vakit}",
+  "lugat": {
+    "Vankulu": [
+      {
+        "madde": "siya",
+        "koken": "❌sînin kesriyle❌",
+        "yazilis": "اَلسِّيَاعُ",
+        "okunus": "es-siyâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Şol samanlı balçıktır ki onunla bir yer sıvarlar.✅"
+          }
+        ],
+        "kelime": ["سِيَاع"]
+      },
+      {
+        "madde": "es-sâât",
+        "yazilis": "اَلسَّاعَةُ",
+        "okunus": "es-sâat",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Vakt-i hâzır.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅سَاعَةٌ [sâat]ten gâh olur kıyâmet murâd olunur.✅"
+          }
+        ],
+        "kelime": ["سَاعَة"]
+      },
+      {
+        "madde": "saat",
+        "metin": "✅اَلسَّاعَةُ [es-sâat] Vakt-i hâzır. Ve سَاعَةٌ [sâat]ten gâh olur kıyâmet murâd olunur.✅",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "SAAT",
+        "tur": "i.",
+        "koken": "✅Ar. sā‘at✅",
+        "yazilis": "ﺳﺎﻋﺖ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gece ile gündüzden meydana gelen bir günün yirmi dörtte birine eşit olan altmış dakîkalık zaman birimi✅",
+            "misaller": [
+              ["Yarım saat bu tahta iskelede şu güvercinliğin içinde beklerim", "Hüseyin R. Gürpınar"],
+              ["Her odanın ziyâreti bir saat sürmüştü", "Ahmet Hâşim"]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅Günün hangi zamânında bulunulduğunu belirtmeye yarayan ve 1’den 24’e kadar rakamlarla gösterilen belli vakitlerinden her biri✅",
+            "misaller": [
+              ["Saat beşte bekliyorum.", ""],
+              ["Saat kaç? –On bir.", ""],
+              ["Palmir’den deniz istikāmetine ilk otomobil saat on bire doğru göründü", "Refik H. Karay"]
+            ]
+          },
+          {
+            "no": 3,
+            "etiket": "teşmil.",
+            "tanim": "✅Vakit, zaman✅",
+            "misaller": [
+              ["Yemek saati.", ""],
+              ["Ders saati.", ""],
+              ["Harb-i hâzırın ilk saatlerinde idik", "Cenap Şahâbeddin"],
+              ["Her saatin bir başka zevki var", "Yâkup K. Karaosmanoğlu"],
+              ["Kucağı mâsumlu kadıncağız bu saatte işe gider mi?", "Aka Gündüz"]
+            ]
+          },
+          {
+            "no": 4,
+            "tanim": "✅Zamânı göstermeye yarayan âlet✅",
+            "misaller": [
+              ["Cep saati.", ""],
+              ["Kol saati.", ""],
+              ["Duvar saati.", ""],
+              ["Durmuş saat gibiydi durup geçmeyen zaman", "Yahyâ Kemal"],
+              ["Benim saat bir türlü bu vapurların saatine uymaz", "Hüseyin R. Gürpınar"],
+              ["Birinin saati işliyor kolunda", "Orhan V. Kanık"]
+            ]
+          },
+          {
+            "no": 5,
+            "tanim": "✅Sayaç✅",
+            "misaller": [
+              ["Su saati.", ""],
+              ["Elektrik saati.", ""]
+            ]
+          },
+          {
+            "no": 6,
+            "etiket": "kısa.",
+            "tanim": "✅Normal yürüyüşle 60 dakîkada gidilen ve yaklaşık 5 km. uzunluğunda olan mesâfe için kullanılır✅",
+            "misaller": [
+              ["Köyünüz şehre kaç saat?", ""]
+            ]
+          },
+          {
+            "no": 7,
+            "etiket": "eski.",
+            "tanim": "✅Dünyânın sonu, kıyâmet✅",
+            "misaller": [
+              [" Eşrât-ı sâat: Kıyâmet alâmetleri.", ""]
+            ]
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Saat başı",
+            "tanim": "1"
+          },
+          {
+            "deyim": "Her saatin ilk sâniyeleri, başlangıç ânı",
+            "tanim": "Guguklu saat, alaturka saat başlarını haykırarak onun gürültüsünü keserdi (Ömer Seyfeddin). 2"
+          },
+          {
+            "deyim": "Çok kısa aralıklarla, sık sık",
+            "tanim": "Her saat başında emsalsiz yeni / Bir güzellik görür tebcil ederim (Ziyâ Gökalp). Takvimin yaprakları sanki yirmi dört saatte bir değil saat başı koparılıyor (Refik H. Karay)"
+          },
+          {
+            "deyim": "Saat başı (gāliba) – Saat başı geldi",
+            "tanim": "Bir toplantıya katılan herkesin sebepsiz yere susuvermesi durumunda sözü başlatmak amacıyle söylenen şaka yollu söz"
+          },
+          {
+            "deyim": "Saat bu saat",
+            "tanim": "Yakalanan fırsattan faydalanmanın tam zamânı"
+          },
+          {
+            "deyim": "Saat dâiresi",
+            "etiket": "astro.",
+            "tanim": "Gökkubbenin kutuplarından geçen ve ekvatora dik olan on iki çemberden her biri"
+          },
+          {
+            "deyim": "Saat dilimi",
+            "etiket": "astro.",
+            "tanim": "Greenwhich şehrinden geçen boylam dâiresi başlangıç olmak üzere dünyâyı birer saatlik yirmi dört eşit zaman aralığına böldüğü kabuledilen on beşer derecelik parçalardan her biri",
+            "misaller": [
+              ["Bitişik saat dilimleri arasında birer saatlik fark vardır.", ""]
+            ]
+          },
+          {
+            "deyim": "Saat farkı",
+            "tanim": "Meridyen farklılığından ve dünyanın dönüşünden meydana gelen zaman aralığı"
+          },
+          {
+            "deyim": "Saat gibi",
+            "tanim": "Hiç aksatmadan, düzenli, intizamlı bir şekilde, dakik",
+            "misaller": [
+              ["Saat gibi adam.", ""],
+              ["Saat gibi muntazaman işler birer muhâsip olmuşlardı", "Cenap Şahâbeddin"]
+            ]
+          },
+          {
+            "deyim": "Saat kulesi",
+            "tanim": "Şehirlerde, üzerinde herkesin rahatça görebileceği büyük bir saat bulunan kule"
+          },
+          {
+            "deyim": "Saat on bir buçuğu çalmak",
+            "etiket": "mec.",
+            "tanim": "Hayâtın son demlerini yaşamak, çok yaşlanmış olmak"
+          },
+          {
+            "deyim": "Saat tamam",
+            "tanim": "“Zamânı geldi, vakit doldu” anlamında kullanılır"
+          },
+          {
+            "deyim": "Saat tutmak",
+            "tanim": "Bir işin ne kadar zamanda yapıldığını saate bakarak belirlemek"
+          },
+          {
+            "deyim": "Saati saatine",
+            "tanim": "Hemen, tam vaktinde, ânında",
+            "misaller": [
+              ["Bir jurnalle saati saatine Mâbeyn’e haber verirdi", "Sâmiha Ayverdi"],
+              [
+                "İbrâhim Efendi’ye gelince selâmlıkta cereyan eden hâdiseleri günü gününe, hatta saati saatine öğrenir",
+                "Sâmiha Ayverdi"
+              ]
+            ]
+          },
+          {
+            "deyim": "Saati saatine uymamak",
+            "tanim": "Bir hâli diğerine benzememek, durumu ve davranışları sık sık değişmek"
+          },
+          {
+            "deyim": "Saatinde",
+            "tanim": "Tam zamânında",
+            "misaller": [
+              ["Saatinde geldi.", ""]
+            ]
+          },
+          {
+            "deyim": "Saat-be-saat",
+            "tanim": "Saatten saate, her saat",
+            "misaller": [
+              ["Saat-be-saat durumdan haberdar oluyorlar.", ""]
+            ]
+          },
+          {
+            "deyim": "Saatler boyunca, uzun müddet",
+            "tanim": "Saatlerce uğraşacağız (Ahmed Midhat Efendi). Saatlerce bekleyenler var (Peyâmi Safâ). Harâbede sırtımı sütunlara verip saatlerce oturuyorum (Refik H. Karay)"
+          }
+        ],
+        "kelime": ["سَاعَة"]
+      },
+      {
+        "madde": "SÂÂT",
+        "tur": "i.",
+        "koken": "✅Ar. sā‘a t ’in çoğul eki - āt almış şekli sā‘āt✅",
+        "yazilis": "ﺳﺎﻋﺎﺕ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Saatler✅",
+            "misaller": [
+              ["Sâât-i tahayyül.", ""]
+            ]
+          }
+        ],
+        "kelime": ["سَاعَات"]
+      },
+      {
+        "madde": "SAAT",
+        "metin": "✅( ﺳﺎﻋﺖ ) i. (Ar. sā‘at ) 1. Gece ile gündüzden meydana gelen bir günün yirmi dörtte birine eşit olan altmış dakîkalık zaman birimi: Yarım saat bu tahta iskelede şu güvercinliğin içinde beklerim (Hüseyin R. Gürpınar). Her odanın ziyâreti bir saat sürmüştü (Ahmet Hâşim). 2. Günün hangi zamânında bulunulduğunu belirtmeye yarayan ve 1’den 24’e kadar rakamlarla gösterilen belli vakitlerinden her biri: “Saat beşte bekliyorum.” “Saat kaç? –On bir.” Palmir’den deniz istikāmetine ilk otomobil saat on bire doğru göründü (Refik H. Karay). 3. teşmil. Vakit, zaman: “Yemek saati.” “Ders saati.” Harb-i hâzırın ilk saatlerinde idik (Cenap Şahâbeddin). Her saatin bir başka zevki var (Yâkup K. Karaosmanoğlu). Kucağı mâsumlu kadıncağız bu saatte işe gider mi? (Aka Gündüz). 4. Zamânı göstermeye yarayan âlet: “Cep saati.” “Kol saati.” “Duvar saati.” Durmuş saat gibiydi durup geçmeyen zaman (Yahyâ Kemal). Benim saat bir türlü bu vapurların saatine uymaz (Hüseyin R. Gürpınar). Birinin saati işliyor kolunda (Orhan V. Kanık). 5. Sayaç: “Su saati.” “Elektrik saati.” 6. kısa. Normal yürüyüşle 60 dakîkada gidilen ve yaklaşık 5 km. uzunluğunda olan mesâfe için kullanılır: “Köyünüz şehre kaç saat?” 7. eski. Dünyânın sonu, kıyâmet: “ Eşrât-ı sâat: Kıyâmet alâmetleri.” ѻ Saat başı: 1. Her saatin ilk sâniyeleri, başlangıç ânı: Guguklu saat, alaturka saat başlarını haykırarak onun gürültüsünü keserdi (Ömer Seyfeddin). 2. Çok kısa aralıklarla, sık sık: Her saat başında emsalsiz yeni / Bir güzellik görür tebcil ederim (Ziyâ Gökalp). Takvimin yaprakları sanki yirmi dört saatte bir değil saat başı koparılıyor (Refik H. Karay). Saat başı (gāliba) – Saat başı geldi: Bir toplantıya katılan herkesin sebepsiz yere susuvermesi durumunda sözü başlatmak amacıyle söylenen şaka yollu söz. Saat bu saat: Yakalanan fırsattan faydalanmanın tam zamânı. Saat dâiresi: astro. Gökkubbenin kutuplarından geçen ve ekvatora dik olan on iki çemberden her biri. Saat dilimi: astro. Greenwhich şehrinden geçen boylam dâiresi başlangıç olmak üzere dünyâyı birer saatlik yirmi dört eşit zaman aralığına böldüğü kabuledilen on beşer derecelik parçalardan her biri: “Bitişik saat dilimleri arasında birer saatlik fark vardır.” Saat farkı: Meridyen farklılığından ve dünyanın dönüşünden meydana gelen zaman aralığı. Saat gibi: Hiç aksatmadan, düzenli, intizamlı bir şekilde, dakik: “Saat gibi adam.” Saat gibi muntazaman işler birer muhâsip olmuşlardı (Cenap Şahâbeddin). Saat kulesi: Şehirlerde, üzerinde herkesin rahatça görebileceği büyük bir saat bulunan kule. Saat on bir buçuğu çalmak: mec. Hayâtın son demlerini yaşamak, çok yaşlanmış olmak. Saat tamam: “Zamânı geldi, vakit doldu” anlamında kullanılır. Saat tutmak: Bir işin ne kadar zamanda yapıldığını saate bakarak belirlemek. Saati saatine: Hemen, tam vaktinde, ânında: Bir jurnalle saati saatine Mâbeyn’e haber verirdi (Sâmiha Ayverdi). İbrâhim Efendi’ye gelince selâmlıkta cereyan eden hâdiseleri günü gününe, hatta saati saatine öğrenir (Sâmiha Ayverdi). Saati saatine uymamak: Bir hâli diğerine benzememek, durumu ve davranışları sık sık değişmek. Saatinde: Tam zamânında: “Saatinde geldi.” Saat-be-saat: Saatten saate, her saat: “Saat-be-saat durumdan haberdar oluyorlar.” ● Saatlerce zf. Saatler boyunca, uzun müddet: Saatlerce uğraşacağız (Ahmed Midhat Efendi). Saatlerce bekleyenler var (Peyâmi Safâ). Harâbede sırtımı sütunlara verip saatlerce oturuyorum (Refik H. Karay).✅",
+        "arapca": ["ساعت"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "SÂÂT",
+        "metin": "✅( ﺳﺎﻋﺎﺕ ) i. (Ar. sā‘a t ’in çoğul eki - āt almış şekli sā‘āt ) Saatler: “Sâât-i tahayyül.”✅",
+        "arapca": ["ساعات"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "SAATÇİYAN",
+        "metin": "❌( ﺳﺎﻋﺘﺠﻴﺎﻥ ) i. ( saatçi ’nin Fars. çoğul eki -ān almış şekli saatçiyān ) [Türkçe’de türetilmiştir] Osmanlı sarayında saatlerin bakımını yapmakla, bozulan saatleri tâmir etmekle görevli olan sanatkârlar, saatçiler.❌",
+        "arapca": ["ساعتجيان"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "es-sâât",
+        "yazilis": "اَلسَّاعَةُ",
+        "okunus": "es-sâat",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅جَدِيدَيْنِ [cedîdeyn]den yanî leyl ve nehâr eczâsından bir cüze denir ki devre-i felek-i azam muktezâsı yirmi dört cüz itibâr olunmakla her cüzüne سَاعَةٌ [sâat] ıtlâk olunmuştur ki altmış dakîkadan ibârettir.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅سَاعَةٌ [sâat] Vakt-i hâzıra ıtlâk olunur; cemi سَاعَاتٌ [sâât] ve سَاعٌ [sâ]dır.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅kıyâmete ıtlâk olunur, sürat-i hisâbı müştemil olduğu için, alâ-kavlin kendide kıyâmet kâim olacak vakte ıtlâk olunur.✅"
+          },
+          {
+            "no": 4,
+            "tanim": "✅سَاعَةٌ [sâat] Hâlikûn manâsına olur, جَاعَةٌ [câat] ve جِيَاعٌ [ciyâ]✅❌ gibi; yukâlu: هُمْ سَاعَةٌ أَيْ هَالِكُونَ❌",
+            "misaller": [
+              ["هُمْ سَاعَةٌ أَيْ هَالِكُونَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["سَاعَة"]
+      },
+      {
+        "madde": "saat",
+        "metin": "✅اَلسَّاعَةُ [es-sâat] جَدِيدَيْنِ [cedîdeyn]den yanî leyl ve nehâr eczâsından bir cüze denir ki devre-i felek-i azam muktezâsı yirmi dört cüz itibâr olunmakla her cüzüne سَاعَةٌ [sâat] ıtlâk olunmuştur ki altmış dakîkadan ibârettir. Ve سَاعَةٌ [sâat] Vakt-i hâzıra ıtlâk olunur; cemi سَاعَاتٌ [sâât] ve سَاعٌ [sâ]dır. Ve kıyâmete ıtlâk olunur, sürat-i hisâbı müştemil olduğu için, alâ-kavlin kendide kıyâmet kâim olacak vakte ıtlâk olunur. Ve سَاعَةٌ [sâat] Hâlikûn manâsına olur, جَاعَةٌ [câat] ve جِيَاعٌ [ciyâ]✅❌ gibi; yukâlu: هُمْ سَاعَةٌ أَيْ هَالِكُونَ❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "سَوَعَ",
+      "metin": "(سَوَعَ) السِّينُ وَالْوَاوُ وَالْعَيْنُ يَدُلُّ عَلَى اسْتِمْرَارِ الشَّيْءِ وَمُضِيِّهِ. مِنْ ذَلِكَ السَّاعَةُ سُمِّيَتْ بِذَلِكَ. يُقَالُ جَاءَنَا بَعْدَ سَوْعٍ مِنَ اللَّيْلِ وَسُوَاعٍ، أَيْ بَعْدَ هَدْءٍ مِنْهُ. وَذَلِكَ أَنَّهُ شَيْءٌ يَمْضِي وَيَسْتَمِرُّ. وَمِنْ ذَلِكَ قَوْلُهُمْ عَامَلْتُهُ مُسَاوَعَةً، كَمَا يُقَالُ مُيَاوَمَةً، وَذَلِكَ مِنَ السَّاعَةِ. وَيُقَالُ أَسَعْتُ الْإِبِلَ إِسَاعَةً، وَذَلِكَ إِذَا أَهْمَلْتَهَا حَتَّى تَمُرَّ عَلَى وَجْهِهَا. وَسَاعَتْ فَهِيَ تَسُوعُ. وَمِنْهُ يُقَالُ هُوَ ضَائِعٌ سَائِعٌ. وَنَاقَةٌ مِسْيَاعٌ، وَهِيَ الَّتِي تَذْهَبُ فِي الْمَرْعَى. وَالسِّيَاعُ: الطِّينُ فِيهِ التِّبْنِ.",
+      "baslik_tr": "✅Seve'a (سَوَعَ)✅",
+      "metin_tr": "✅(سَوَعَ) Sîn, Vâv ve Ayn harfleri bir şeyin istimrarına (devam etmesine) ve mürûruna (geçip gitmesine) delâlet eder. «السَّاعَةُ» (es-sâ‘a) lafzı da bu asıldan tesmiye olunmuştur. Bu cümleden olarak «جَاءَنَا بَعْدَ سَوْعٍ مِنَ اللَّيْلِ وَسُوَاعٍ» (Gecenin bir müddetinden sonra bize geldi) denilir ki, bundan murad «بَعْدَ هَدْءٍ مِنْهُ» yani gecenin bir miktar sükûn ve mürûrundan sonra demektir; zira bu da geçip devam eden bir şeydir. Yine bu asıldan olmak üzere «عَامَلْتُهُ مُسَاوَعَةً» (Onunla saatlik muâmele üzre iş gördüm) tabir olunur; tıpkı «مُيَاوَمَةً» (günlük muâmele) denildiği gibi ki, bu dahi «السَّاعَةُ» lafzından me'hûzdur. Ve «أَسَعْتُ الْإِبِلَ إِسَاعَةً» (Develeri isâ'a ettim) denilir; bu ise develeri kendi hâline terk ve ihmal edip başıboş yürümelerine meydan vermek manasındadır. «سَاعَتْ فَهِيَ تَسُوعُ» (Başıboş gitti / gider) şeklinde istimal olunur. Bu kabilden olarak «هُوَ ضَائِعٌ سَائِعٌ» (O zâyi ve sâi‘dir / başıboş ve sahipsizdir) tabiri kullanılır. «نَاقَةٌ مِسْيَاعٌ» (misyâ‘ deve) ise mer'ada başıboş gezip giden dişi deve demektir. «السِّيَاعُ» (es-siyâ‘) ise içerisinde saman bulunan çamur (sıva harcı) manasınadır.✅"
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "الأيام تأكلها الساع، وساعة سوعاء، كليلة ليلاء. وعاملته مساوعة. وهو ضائع سائع.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "47466",
+      "arapca": ["غَاشِيَةٌ", "قِيَامَةٌ", "قَارِعَةٌ", "سَاعَةٌ", "آخِرَةٌ", "أَبَديَّةٌ"],
+      "ingilizce": [],
+      "tanim": "اليوم الذي يبعث الناس فيه من قبورهم ليحاسبوا وهي تقرع الناس بأهوالها",
+      "misal": "اعبد ربك ولا تنسى أنك ستحاسب على جميع أعمالك يوم _",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İnsanların hesaba çekilmek üzere kabirlerinden ba's olunacakları (diriltilecekleri) ve dehşetleriyle nâsı sarsıp kaplayacak olan gün (kıyamet günü).",
+      "misal_tr": "Rabbine ibadet et ve bilcümle amellerinden _ günü hesaba çekileceğini unutma."
+    },
+    {
+      "id": "50983",
+      "arapca": ["سَاعَةٌ"],
+      "ingilizce": [],
+      "tanim": "فترة زمنية مدتها 60 دقيقة",
+      "misal": "يحتاج الحليب المبستر _ من الزمن مع تعرّضه للحرارة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Müddeti altmış dakikadan ibaret olan zaman fasılası.",
+      "misal_tr": "Pastörize edilmiş süt, hararete maruz bırakılmak suretiyle bir _ müddete muhtaçtır."
+    },
+    {
+      "id": "51528",
+      "arapca": ["سَاعَةٌ"],
+      "ingilizce": [],
+      "tanim": "النقطة الزمنية التي تنتهي فيها الحياة الدنيا وتبدأ القيامة",
+      "misal": "ظهور الشمس من الغرب من العلامات على حدوث ال_",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Dünya hayatının hitam bulup kıyametin bidayet edeceği zaman noktası.",
+      "misal_tr": "Güneşin mağribden (batıdan) tulû etmesi, _in vukuuna delâlet eden alâmetlerdendir."
+    },
+    {
+      "id": "53185",
+      "arapca": ["سَاعَةٌ"],
+      "ingilizce": [],
+      "tanim": "آلةٌ يعرف بها الوقتُ بالساعات والدقائق والثواني",
+      "misal": "نظر الرجل لل_ كي لا يتأخر على موعد الدكتور",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Kendisiyle vaktin saatler, dakikalar ve saniyeler itibarıyla bilindiği âlet.",
+      "misal_tr": "Adam, tabip randevusuna teehhür etmemek (geç kalmamak) için _e baktı."
+    },
+    {
+      "id": "293581",
+      "arapca": ["سَاعَةٌ"],
+      "ingilizce": [],
+      "tanim": "فترة زمنيّة تشكّل جزءاً من أربعة وعشرين جزءاً متساوياً من اليوم",
+      "misal": "استغرقت السيّارة ساعةمن رام الله إلى القدس",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293572", "Interval | Time Interval"]
+      ],
+      "tanim_tr": "Günün yirmi dört müsavi (eşit) cüz'ünden bir cüz'ünü teşkil eden zaman müddeti.",
+      "misal_tr": "Araba, Ramallah'tan Kudüs'e bir saatlik müddet istiğrak etti (sürdü)."
+    },
+    {
+      "id": "293652",
+      "arapca": ["حَالِيٌّ", "الآنَ", "سَاعَةٌ"],
+      "ingilizce": ["persent"],
+      "tanim": "نقطة زمنية موقعها الزمني يُحدده القائل عندما يدركها كحاضر بالنسبة له، ويكون البعد الزمني لبداية ونهاية هذه النقطة معتمداً على السياق بحيث قد يطول مداه او يقصر",
+      "misal": "ًتعتبر وسائل التواصل الإجتماعي الأكثر انتشارا حاليا",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293576", "Moment | Time Point"]
+      ],
+      "tanim_tr": "Zamanî mevkiini kailin (söyleyenin), kendisine nispetle hâl-i hazır olarak idrak ettiği vakitte tayin eylediği bir zaman noktası olup, bu noktanın bidayet ve nihayetine dair zamanî bu'du (mesafesi) siyaka bağlıdır; öyle ki müddeti uzayabilir yahut kısalabilir.",
+      "misal_tr": "İctimaî iletişim vasıtaları hâlihazırda (şu saatte / günümüzde) en ziyade intişar etmiş (yaygın) addolunmaktadır."
+    },
+    {
+      "id": "51683",
+      "arapca": ["ساعةً فَساعة", "مُسأوَعة", "كُل سَاعَة"],
+      "ingilizce": [],
+      "tanim": "تكرار الحدث على رأس كل 60 دقيقة متتالية",
+      "misal": "يرن المنبه _",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "kelime"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "ساعة",
+      "tur": "noun",
+      "baslik": "سَاعَة • (sāʕa) f (plural سَاعَات (sāʕāt) or سَاع (sāʕ))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["m+", "Arabic سَاعَة (sāʕa)"],
+        ["cog", "Ge'ez ሰዓት (säʿat)"],
+        ["bor", "Aramaic שָׁעְתָא"],
+        ["cog", "Hebrew שָׁעָה (šāʿā́)"],
+        ["cog", "Mehri سات"]
+      ],
+      "anlam": ["hour (unit of time)", "short time, a while", "timepiece, clock, watch", "judgement day"],
+      "okunus": ["sāʕa"],
+      "ipa": ["/saː.ʕa/"],
+      "torunlar": [
+        ["mt", "siegħa", ""],
+        ["arz", "ساعة", "sāʕa"],
+        ["ary", "ساعة", "sāʕa"],
+        ["abq", "сахӏат", "saḥat"],
+        ["ab", "асааҭ", "asaat"],
+        ["ady", "сыхьат", "səḥat"],
+        ["av", "сагӏат", "saʻat"],
+        ["ce", "сахьт", "saḥʳt"],
+        ["ha", "sa'a", ""],
+        ["id", "saat", ""],
+        ["kdr", "саат", "saat"],
+        ["lsd", "סאעא", "sāʕa"],
+        ["lt", "sahatas", ""],
+        ["ms", "saat", ""],
+        ["ms", "ساعت", ""],
+        ["axm", "սահաթ", "sahatʻ"],
+        ["os", "сахат", "saxat"],
+        ["fa-cls", "ساعت", "sā'at"],
+        ["so", "saacad", ""],
+        ["sw", "saa", ""],
+        ["alt", "саат", "saat"],
+        ["wo", "saa", ""]
+      ],
+      "dr": ["صَلَاة السَّاعَات الْكَبِيرَة"],
+      "etimoloji": 0,
+      "anlam_tr": [
+        "saat (zaman vahidi / birimi)",
+        "kısa bir müddet, bir an",
+        "saat (vakit ölçer âlet)",
+        "kıyamet günü, yevm-i hisab"
+      ]
+    },
+    {
+      "madde": "ساعات",
+      "tur": "noun",
+      "baslik": "سَاعَات • (sāʕāt) f pl",
+      "anlam": ["plural of سَاعَة (sāʕa)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["سَاعَة"],
+      "okunus": ["sāʕāt"],
+      "ipa": ["/saː.ʕaːt/"],
+      "bag": "asıl madde",
+      "etimoloji": 1,
+      "anlam_tr": ["سَاعَة (sāʕa) kelimesinin cem'i"]
+    },
+    {
+      "madde": "ساع",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "سَاع • (sāʕ) f pl",
+      "anlam": ["plural of سَاعَة (sāʕa)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["سَاعَة"],
+      "okunus": ["sāʕ"],
+      "bag": "asıl madde",
+      "anlam_tr": ["سَاعَة (sāʕa) kelimesinin cem'i"]
+    },
+    {
+      "madde": "سياع",
+      "tur": "noun",
+      "baslik": "سَيَاع or سِيَاع • (sayāʕ or siyāʕ) m",
+      "etim_sablon": [
+        ["bor", "Aramaic שׁיָעָא"]
+      ],
+      "esanlamli": ["طِين"],
+      "anlam": ["mud, clay, limewash"],
+      "okunus": ["sayāʕ", "siyāʕ"],
+      "ipa": ["/sa.jaːʕ/", "/si.jaːʕ/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["çamur, balçık, kireç badana (samanlı sıva harcı)"]
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "According to Nöldeke, Arabic سَاعَة (sāʕa) and Ge'ez ሰዓት (säʿat), ሳዐት (saʿät) are borrowed from Aramaic שָׁעְתָא / ܫܳܥܬܳܐ (šāʿəṯā). Leslau does not dispute this. Compare Hebrew שָׁעָה (šāʿā́) and Mehri سات.",
+      "kognatlar": [
+        ["سَاعَة", "ساعة#Arabic"],
+        ["ሰዓት", "ሰዓት#Ge'ez"],
+        ["ሳዐት", "ሳዐት#Ge'ez"],
+        ["שָׁעְתָא", "שעתא#Aramaic"],
+        ["ܫܳܥܬܳܐ", "ܫܥܬܐ#Classical_Syriac"],
+        ["שָׁעָה", "שעה#Hebrew"],
+        ["سات", "سات#Mehri"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from Aramaic שׁיָעָא / ܫܝܳܥܴܐ (šəyāʿā, “clay”).",
+      "kognatlar": [
+        ["שׁיָעָא", "שיעא#Aramaic"],
+        ["ܫܝܳܥܴܐ", "ܫܝܥܐ#Classical_Syriac"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 49,
+    "ilk": "6:31:10:2",
+    "tur": {
+      "N": 47,
+      "T": 1,
+      "PN": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "سَاعَة": 48,
+      "سُوَاع": 1
+    },
+    "bicimler": {
+      "سَّاعَةُ": 15,
+      "سَّاعَةِ": 13,
+      "سَّاعَةَ": 12,
+      "سَاعَةً": 6,
+      "سَاعَةِ": 1,
+      "سَاعَةٍ": 1,
+      "سُوَاعًا": 1
+    },
+    "morfoloji_gecis": 49
+  },
+  "kelimeler": [
+    {
+      "lemma": "ساعَة",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "ٱلسَّاعَةُ",
+          "ilk": "6:31",
+          "adet": 13,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "سَاعَةً",
+          "ilk": "7:34",
+          "adet": 6,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "ٱلسَّاعَةِ",
+          "ilk": "7:187",
+          "adet": 10,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "سَاعَةِ",
+          "ilk": "9:117",
+          "adet": 1,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "ٱلسَّاعَةَ",
+          "ilk": "15:85",
+          "adet": 12,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "بِٱلسَّاعَةِ",
+          "ilk": "25:11",
+          "adet": 2,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "سَاعَةٍ",
+          "ilk": "30:55",
+          "adet": 1,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "لِّلسَّاعَةِ",
+          "ilk": "43:61",
+          "adet": 1,
+          "tr": "saat, kıyamet anı"
+        },
+        {
+          "kelime": "وَٱلسَّاعَةُ",
+          "ilk": "45:32",
+          "adet": 2,
+          "tr": "saat, kıyamet anı"
+        }
+      ],
+      "tr": "saat, kıyamet anı",
+      "nasil": "kök isim: fiil kalıbıyla türemedi",
+      "adet": 48
+    },
+    {
+      "lemma": "سُواع",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "سُوَاعًا",
+          "ilk": "71:23",
+          "adet": 1,
+          "tr": "Süvâ"
+        }
+      ],
+      "tr": "Süvâ",
+      "nasil": "cem‘-i mükesser (aday) · fa'āl ; cem‘-i mükesser (aday) · fu''āl (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      7,
+      "fi'āl",
+      "semâî aday · ilal",
+      "سِيَاع",
+      "siyāʿ",
+      "Şol samanlı balçıktır ki onunla bir yer sıvarlar",
+      "lugat",
+      "Vankulu"
+    ],
+    [
+      "masdar · bâb III",
+      1,
+      "fi'āl",
+      "kıyâsî · ilal",
+      "سِيَاع",
+      "siyāʿ",
+      "Şol samanlı balçıktır ki onunla bir yer sıvarlar",
+      "lugat",
+      "Vankulu"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      29,
+      "fa'al + müennes",
+      "semâî aday · ilal",
+      "سَاعَة",
+      "sāʿa",
+      "Gece ile gündüzden meydana gelen bir günün yirmi dörtte birine eşit olan altmış…",
+      "lugat",
+      "Vikisözlük: hour (unit of time) · Kubbealtı"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      34,
+      "fa'al + cem‘-i sâlim müennes (-ât)",
+      "semâî aday · ilal",
+      "سَاعَات",
+      "sāʿāt",
+      "Saatler",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      2,
+      "fi'âl",
+      "semâî aday · ilal",
+      "سِيَاع",
+      "siyāʿ",
+      "Şol samanlı balçıktır ki onunla bir yer sıvarlar",
+      "lugat",
+      "Vankulu"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      4,
+      "fa'al + tâ (tekili)",
+      "semâî aday · ilal",
+      "سَاعَة",
+      "sāʿa",
+      "Gece ile gündüzden meydana gelen bir günün yirmi dörtte birine eşit olan altmış…",
+      "lugat",
+      "Vikisözlük: hour (unit of time) · Kubbealtı"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      6,
+      "fi'āl",
+      "semâî aday · ilal",
+      "سِيَاع",
+      "siyāʿ",
+      "Şol samanlı balçıktır ki onunla bir yer sıvarlar",
+      "lugat",
+      "Vankulu"
+    ],
+    [
+      "cem‘u’l-cem‘ (aday)",
+      14,
+      "fa'al + ât",
+      "semâî aday · ilal",
+      "سَاعَات",
+      "sāʿāt",
+      "Saatler",
+      "lugat",
+      "Kubbealtı"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "whole.n.02",
+    "orta": "noun.artifact",
+    "ust": "cisim ve eşya",
+    "dayanak_synset": "timepiece.n.01",
+    "dayanak_tanim": "a measuring instrument or device for keeping time",
+    "synset_sayisi": 5
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 17,
+      "merkez_kok": "حين",
+      "merkez_mana": "Hîn: zaman, bir süre",
+      "boy": 55
+    },
+    "ince": {
+      "kume": 106,
+      "merkez_kok": "حين",
+      "merkez_mana": "Hîn: zaman, bir süre",
+      "boy": 28
+    }
+  },
+  "wordnet": ["artifact.n.01", "hour.n.01", "information.n.02", "time_period.n.01"],
+  "muhassas": {
+    "kitap": "الأنواء",
+    "bab": "الدراري",
+    "kok_gecis": 45.9,
+    "kitapta_gecis": 6.7,
+    "zenginlesme": 8.0
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "tr_ek": {
+    "بالساعة": "saat, kıyamet anı",
+    "والساعة": "saat, kıyamet anı"
+  }
+}

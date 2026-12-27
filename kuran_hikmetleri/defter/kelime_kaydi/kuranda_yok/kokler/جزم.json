@@ -1,0 +1,705 @@
+{
+  "kok": "جزم",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ج",
+    "fasil": "جز",
+    "mahrec": "şeceriyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "جَزْمٌ",
+      "metin": "(جَزْمٌ) الْجِيمُ وَالزَّاءُ وَالْمِيمُ أَصْلٌ وَاحِدٌ، وَهُوَ الْقَطْعُ. يُقَالُ جَزَمْتُ الشَّيْءَ أَجْزِمُهُ جَزْمًا. وَالْجَزْمُ فِي الْإِعْرَابِ يُسَمَّى جَزْمًا لِأَنَّهُ قُطِعَ عَنْهُ الْإِعْرَابُ. وَالْجِزْمَةُ: الْقِطْعَةُ مِنَ الضَّأْنِ. وَمِنْهُ جَزَمْتُ الْقِرْبَةَ إِذَا مَلَأْتَهَا، وَذَلِكَ حِينَ يُقْطَعُ الِاسْتِقَاءُ. قَالَ صَخْرُ الْغَيِّ:\nفَلَمَّا جَزَمْتُ بِهِ قِرْبَتِي ... تَيَمَّمْتُ أَطْرِقَةً أَوْ خَلِيفًا\nوَيَقُولُونَ: إِنَّ الْجَزْمَةَ الْأَكْلَةُ الْوَاحِدَةُ. فَإِنْ كَانَ صَحِيحًا فَهُوَ قِيَاسُ الْبَابِ، لِأَنَّهُ مَرَّةٌ ثُمَّ يُقْطَعُ. وَمِنْ ذَلِكَ قَوْلُهُمْ: جَزَّمَ الْقَوْمُ: عَجَزُوا. قَالَ:\nوَلَكِنِّي مَضَيْتُ وَلَمْ أُجَزِّمْ ... وَكَانَ الصَّبْرُ عَادَةَ أَوَّلِينَا"
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "جزمت ما بيني وبينه: قطعته، وجزم اليمين: قطعها البتة. وجزم على كذا: عزم عليه. وأمرته أمراً جزماً، وحلف يميناً جزماً. وتقول: هذا حكم جزم، وقضاء حتم. وقلم جزم: مستوى القط لا حرف له. و\" التكبير جزم والسلام جزم \" وهو ترك الإفراط في الهمز والمدّ.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "41519",
+      "arapca": ["الجازميّة"],
+      "ingilizce": [],
+      "tanim": "هو جازم بن عاصم وافقوا الشُعَيْبِيّة",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293867", "جَمَاعَةٌ"]
+      ]
+    },
+    {
+      "id": "45917",
+      "arapca": [
+        "اِسْتَأْصَلَ",
+        "أَنْهَجَ",
+        "أَبَارَ",
+        "أَعْطَبَ",
+        "أتْلَفَ",
+        "أَزْهَقَ",
+        "أَزَالَ",
+        "طَلَسَ",
+        "جَبَّ",
+        "جَثَّ",
+        "اِجْتَثَّ",
+        "جَذَّ",
+        "جَزَّ",
+        "جَزَمَ",
+        "جَزَمَ ب",
+        "جَزَمَ على",
+        "جَزَمَ في",
+        "أَجْهَزَ على",
+        "صَرَمَ",
+        "لَاشَى",
+        "اِغْتَالَ",
+        "فَرَّجَ",
+        "أَفْسَدَ",
+        "أَفْنى",
+        "سَتَرَ",
+        "سَحَقَ",
+        "بَتَّ2",
+        "بَتَّ في",
+        "بَتَرَ",
+        "أَبْلَى",
+        "أَبْلَى في",
+        "اِنْتَزَعَ",
+        "أَرْدى",
+        "قَصَّ",
+        "قَلَعَ",
+        "اِقْتَلَعَ",
+        "هَدَّمَ",
+        "أهْلَكَ",
+        "مَحَقَ",
+        "مَحا",
+        "مَحَى",
+        "طَمَسَ2",
+        "طَمَسَ على",
+        "أَخْلَقَ",
+        "أَسْقَطَ",
+        "حَطَّمَ",
+        "مَسَحَ1",
+        "مَسَحَ على",
+        "أَعْدَمَ",
+        "أَوْبَقَ",
+        "نَزَعَ1",
+        "نَزَعَ إلى1",
+        "دَمَّرَ",
+        "دَمَّرَ على",
+        "قَتَلَ",
+        "قَطَعَ",
+        "قَطَعَ ب",
+        "قَدَّ",
+        "أَبَادَ",
+        "أَطَاحَ",
+        "أَطَاحَ بِ",
+        "اِجْتاحَ",
+        "اِكْتَسَحَ",
+        "أَماتَ"
+      ],
+      "ingilizce": [],
+      "tanim": "أخفى الشيءوأنهىبقاءه ووجوده",
+      "misal": "_الاحتلال بعض قرى الشعب الفلسطيني",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46182",
+      "arapca": [
+        "اِسْتَأْصَلَ",
+        "جَبَّ",
+        "جَثَّ",
+        "اِجْتَثَّ",
+        "جَذَّ",
+        "جَذَمَ",
+        "جَزَّ",
+        "جَزَمَ",
+        "جَزَمَ ب",
+        "جَزَمَ على",
+        "جَزَمَ في",
+        "صَرَمَ",
+        "صَلَمَ",
+        "فَصَمَ",
+        "خَلَعَ1",
+        "بَتَّ2",
+        "بَتَّ في",
+        "بَتَرَ",
+        "اِنْتَزَعَ",
+        "قَصَّ",
+        "قَلَعَ",
+        "اِقْتَلَعَ",
+        "نَزَعَ1",
+        "نَزَعَ إلى1",
+        "قَطَعَ",
+        "قَطَعَ ب",
+        "قَدَّ"
+      ],
+      "ingilizce": [],
+      "tanim": "التخلص من الشيء نهائياً بإزالته من منبعه وأصله",
+      "misal": "قام أبو محمد ب_ شجرة الخوخ التالفة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46274",
+      "arapca": [
+        "بَضْعٌ",
+        "قَصٌّ",
+        "جَذٌّ",
+        "جَزْمٌ",
+        "اِنْفِصَالٌ",
+        "فَصْلٌ",
+        "قَطْعٌ",
+        "بَتْرٌ",
+        "بَتٌّ",
+        "فَكٌّ",
+        "فَصْمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "التخلص من شيء ما أو جزء منه بشكل دائم",
+      "misal": "التهبت أصبع قدم أبو خالد فقرر الطبيب_ه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47063",
+      "arapca": [
+        "جَزَمَ",
+        "جَزَمَ ب",
+        "جَزَمَ على",
+        "جَزَمَ في",
+        "صَمَّمَ",
+        "صَمَّمَ على",
+        "صَمَّمَ في",
+        "فَصَلَ2",
+        "فَصَلَ في",
+        "فَرَضَ1",
+        "قَرَّرَ",
+        "قَضَى",
+        "قَضَى إلى",
+        "قَضَى على",
+        "حَكَمَ",
+        "حَكَمَ ب",
+        "حَكَمَ على",
+        "حَكَمَ ل",
+        "أَمَرَ"
+      ],
+      "ingilizce": [],
+      "tanim": "أكد على صحة أمر مختلف فيه دون أي شك أو تغيير فقطع في الأمر وكشف عن الصواب",
+      "misal": "_ بين المتخاصمين فأعطى كل ذي حقٍ حقه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47205",
+      "arapca": [
+        "قَاطِعٌ",
+        "تَأْكِيدِيٌّ",
+        "مُتَأَكِّدٌ",
+        "باتٌّ",
+        "دَامِغٌ",
+        "دَامِغةٌ",
+        "جازِمٌ",
+        "نِهَائِيٌّ",
+        "مُؤَكَّدٌ",
+        "حَاسِمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة الأمر النافذاً النهائيَّالذي لا خلاف عليه",
+      "misal": "اتَّخضّ المديرُ قراراً _اً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47263",
+      "arapca": ["حِذَاءٌ", "نَعْلٌ", "قَبْقَابٌ", "جَزْمَةٌ", "صِرْمٌ", "صَنْدَلٌ2", "خُفٌّ", "مَدَاسٌ", "بَابُوجٌ"],
+      "ingilizce": [],
+      "tanim": "خُفٍّ بنَعْلٍ متين له سُيور من الجلْدِ يثبَّتُ بها في القدمِ",
+      "misal": "اشترى محمدٌ _ جديد ومريح",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47365",
+      "arapca": ["جَزْمٌ", "شَرْحٌ"],
+      "ingilizce": [],
+      "tanim": "قطع الشيء إلى أقسام أصغر منه",
+      "misal": "قامَ بِ_ أغصان الشجر اليابس",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48894",
+      "arapca": [
+        "صَلَّةٌ",
+        "حِذَاءٌ",
+        "نَعْلٌ",
+        "قَبْقَابٌ",
+        "جَزْمَةٌ",
+        "صِرْمٌ",
+        "صَنْدَلٌ2",
+        "خُفٌّ",
+        "مَنْسِمٌ",
+        "مَدَاسٌ",
+        "بَابُوجٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "حذاء طويل الساق ، من جلد أو مطاط ، يلبسه رجال الأمن أو الصيادون بخاصة",
+      "misal": "اشترى عادل _ جديداً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49246",
+      "arapca": ["قَاطِعٌ", "باتٌّ", "دَامِغٌ", "دَامِغةٌ", "جازِمٌ", "مُؤَكَّدٌ", "حَاسِمٌ"],
+      "ingilizce": [],
+      "tanim": "صفة الشيء الواضح والثابت حيث لا جدال فيها ولا يمكن تفنيده",
+      "misal": "كان خبر انهيار الجسر _",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49477",
+      "arapca": ["تَوْكِيدٌ", "جَزْمٌ", "إِثْبَاتٌ"],
+      "ingilizce": [],
+      "tanim": "الإقرار بصحّة الأمر وتوثيقه ليقطع الشك باليقين",
+      "misal": "قامَ بال_ برؤيته لهلال شهر رمضان",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53938",
+      "arapca": ["قَاطِعٌ", "جازِمٌ"],
+      "ingilizce": [],
+      "tanim": "أيْ مُتَأَكِّداً تَأَكُّداً كَامِلاً لاَ رُجُوعَ فِيهِ",
+      "misal": "كانَ قراره _اً لا نقاشَ فيه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303007782",
+      "arapca": ["جَزَمَاتِيٌّ"],
+      "ingilizce": [],
+      "tanim": "بائع الجِزَم",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454412031", "Retail Salesperson"]
+      ],
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "مجزوم",
+      "tur": "adj",
+      "baslik": "مَجْزُوم • (majzūm) (feminine مَجْزُومَة (majzūma), masculine plural مَجْزُومُون (majzūmūn), feminine plural مَجْزُومَات (majzūmāt))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["cut off, cut short, clipped", "decided, settled", "vowelless (of a consonant)", "in the jussive mood"],
+      "okunus": ["majzūm"],
+      "ipa": ["/mad͡ʒ.zuːm/"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "مجزوم",
+      "tur": "noun",
+      "baslik": "مَجْزُوم • (majzūm) m (plural مَجْزُومُون (majzūmūn))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["the jussive mood", "a form in the jussive mood"],
+      "okunus": ["majzūm"],
+      "ipa": ["/mad͡ʒ.zuːm/"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "جزم",
+      "tur": "verb",
+      "baslik": "جَزَمَ • (jazama) I (non-past يَجْزِمُ (yajzimu), verbal noun جَزْم (jazm))",
+      "etim_sablon": [
+        ["cog", "Hebrew גזם (gazám)"]
+      ],
+      "anlam": ["to cut off", "to judge, to decide", "to be positive, to assert"],
+      "okunus": ["jazama"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "جزم",
+      "tur": "noun",
+      "baslik": "جَزْم • (jazm) m",
+      "etim_sablon": [
+        ["cog", "Hebrew גזם (gazám)"]
+      ],
+      "anlam": ["verbal noun of جَزَمَ (jazama) (form I)", "the jussive mood"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["جَزَمَ"],
+      "okunus": ["jazm"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "جزم",
+      "tur": "noun",
+      "baslik": "جَزَم • (jazam) m",
+      "etim_sablon": [
+        ["cog", "Hebrew גזם (gazám)"]
+      ],
+      "esanlamli": ["تُنْجِيّ", "عُصْفُور وَرْدِيّ"],
+      "anlam": ["rosefinch (Carpodacus)"],
+      "okunus": ["jazam"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "جزمت",
+      "tur": "verb",
+      "baslik": "جزمت (form I)\n# جَزَمْتُ (jazamtu) /d͡ʒa.zam.tu/: first-person singular past active of جَزَمَ (jazama)\n# جَزَمْتَ (jazamta) /d͡ʒa.zam.ta/: second-person masculine singular past active of جَزَمَ (jazama)\n# جَزَمْتِ (jazamti) /d͡ʒa.zam.ti/: second-person feminine singular past active of جَزَمَ (jazama)\n# جَزَمَتْ (jazamat) /d͡ʒa.za.mat/: third-person feminine singular past active of جَزَمَ (jazama)\n",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamtu", "jazama", "jazamta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزما",
+      "tur": "verb",
+      "baslik": "جزما (form I)\n# جَزَمَا (jazamā) /d͡ʒa.za.maː/: third-person masculine dual past active of جَزَمَ (jazama)\n# جُزِمَا (juzimā) /d͡ʒu.zi.maː/: third-person masculine dual past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamā", "jazama", "juzimā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمتا",
+      "tur": "verb",
+      "baslik": "جزمتا (form I)\n# جَزَمَتَا (jazamatā) /d͡ʒa.za.ma.taː/: third-person feminine dual past active of جَزَمَ (jazama)\n# جُزِمَتَا (juzimatā) /d͡ʒu.zi.ma.taː/: third-person feminine dual past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamatā", "jazama", "juzimatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمنا",
+      "tur": "verb",
+      "baslik": "جزمنا (form I)\n# جَزَمْنَا (jazamnā) /d͡ʒa.zam.naː/: first-person plural past active of جَزَمَ (jazama)\n# جُزِمْنَا (juzimnā) /d͡ʒu.zim.naː/: first-person plural past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamnā", "jazama", "juzimnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمتما",
+      "tur": "verb",
+      "baslik": "جزمتما (form I)\n# جَزَمْتُمَا (jazamtumā) /d͡ʒa.zam.tu.maː/: second-person dual past active of جَزَمَ (jazama)\n# جُزِمْتُمَا (juzimtumā) /d͡ʒu.zim.tu.maː/: second-person dual past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamtumā", "jazama", "juzimtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمتن",
+      "tur": "verb",
+      "baslik": "جزمتن (form I)\n# جَزَمْتُنَّ (jazamtunna) /d͡ʒa.zam.tun.na/: second-person feminine plural past active of جَزَمَ (jazama)\n# جُزِمْتُنَّ (juzimtunna) /d͡ʒu.zim.tun.na/: second-person feminine plural past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamtunna", "jazama", "juzimtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزموا",
+      "tur": "verb",
+      "baslik": "جزموا (form I)\n# جَزَمُوا (jazamū) /d͡ʒa.za.muː/: third-person masculine plural past active of جَزَمَ (jazama)\n# جُزِمُوا (juzimū) /d͡ʒu.zi.muː/: third-person masculine plural past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamū", "jazama", "juzimū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمتم",
+      "tur": "verb",
+      "baslik": "جزمتم (form I)\n# جَزَمْتُمْ (jazamtum) /d͡ʒa.zam.tum/: second-person masculine plural past active of جَزَمَ (jazama)\n# جُزِمْتُمْ (juzimtum) /d͡ʒu.zim.tum/: second-person masculine plural past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamtum", "jazama", "juzimtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أجزم",
+      "tur": "verb",
+      "baslik": "أجزم (form I)\n# أَجْزِمُ (ʔajzimu) /ʔad͡ʒ.zi.mu/: first-person singular non-past active indicative of جَزَمَ (jazama)\n# أُجْزَمُ (ʔujzamu) /ʔud͡ʒ.za.mu/: first-person singular non-past passive indicative of جَزَمَ (jazama)\n# أَجْزِمَ (ʔajzima) /ʔad͡ʒ.zi.ma/: first-person singular non-past active subjunctive of جَزَمَ (jazama)\n# أُجْزَمَ (ʔujzama) /ʔud͡ʒ.za.ma/: first-person singular non-past passi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔajzimu", "jazama", "ʔujzamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "جزمن",
+      "tur": "verb",
+      "baslik": "جزمن (form I)\n# جَزَمْنَ (jazamna) /d͡ʒa.zam.na/: third-person feminine plural past active of جَزَمَ (jazama)\n# جُزِمْنَ (juzimna) /d͡ʒu.zim.na/: third-person feminine plural past passive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jazamna", "jazama", "juzimna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزمان",
+      "tur": "verb",
+      "baslik": "تجزمان (form I)\n# تَجْزِمَانِ (tajzimāni) /tad͡ʒ.zi.maː.ni/: inflection of جَزَمَ (jazama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُجْزَمَانِ (tujzamāni) /tud͡ʒ.za.maː.ni/: inflection of جَزَمَ (jazama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimāni", "jazama", "tujzamāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزم",
+      "tur": "verb",
+      "baslik": "يجزم (form I)\n# يَجْزِمُ (yajzimu) /jad͡ʒ.zi.mu/: third-person masculine singular non-past active indicative of جَزَمَ (jazama)\n# يُجْزَمُ (yujzamu) /jud͡ʒ.za.mu/: third-person masculine singular non-past passive indicative of جَزَمَ (jazama)\n# يَجْزِمَ (yajzima) /jad͡ʒ.zi.ma/: third-person masculine singular non-past active subjunctive of جَزَمَ (jazama)\n# يُجْزَمَ (yujzama) /jud͡ʒ.za.ma/: third-",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimu", "jazama", "yujzamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزمان",
+      "tur": "verb",
+      "baslik": "يجزمان (form I)\n# يَجْزِمَانِ (yajzimāni) /jad͡ʒ.zi.maː.ni/: third-person masculine dual non-past active indicative of جَزَمَ (jazama)\n# يُجْزَمَانِ (yujzamāni) /jud͡ʒ.za.maː.ni/: third-person masculine dual non-past passive indicative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimāni", "jazama", "yujzamāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نجزم",
+      "tur": "verb",
+      "baslik": "نجزم (form I)\n# نَجْزِمُ (najzimu) /nad͡ʒ.zi.mu/: first-person plural non-past active indicative of جَزَمَ (jazama)\n# نُجْزَمُ (nujzamu) /nud͡ʒ.za.mu/: first-person plural non-past passive indicative of جَزَمَ (jazama)\n# نَجْزِمَ (najzima) /nad͡ʒ.zi.ma/: first-person plural non-past active subjunctive of جَزَمَ (jazama)\n# نُجْزَمَ (nujzama) /nud͡ʒ.za.ma/: first-person plural non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["najzimu", "jazama", "nujzamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزمين",
+      "tur": "verb",
+      "baslik": "تجزمين (form I)\n# تَجْزِمِينَ (tajzimīna) /tad͡ʒ.zi.miː.na/: second-person feminine singular non-past active indicative of جَزَمَ (jazama)\n# تُجْزَمِينَ (tujzamīna) /tud͡ʒ.za.miː.na/: second-person feminine singular non-past passive indicative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimīna", "jazama", "tujzamīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزمون",
+      "tur": "verb",
+      "baslik": "يجزمون (form I)\n# يَجْزِمُونَ (yajzimūna) /jad͡ʒ.zi.muː.na/: third-person masculine plural non-past active indicative of جَزَمَ (jazama)\n# يُجْزَمُونَ (yujzamūna) /jud͡ʒ.za.muː.na/: third-person masculine plural non-past passive indicative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimūna", "jazama", "yujzamūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزمن",
+      "tur": "verb",
+      "baslik": "تجزمن (form I)\n# تَجْزِمْنَ (tajzimna) /tad͡ʒ.zim.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of جَزَمَ (jazama)\n# تُجْزَمْنَ (tujzamna) /tud͡ʒ.zam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimna", "jazama", "tujzamna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزمن",
+      "tur": "verb",
+      "baslik": "يجزمن (form I)\n# يَجْزِمْنَ (yajzimna) /jad͡ʒ.zim.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of جَزَمَ (jazama)\n# يُجْزَمْنَ (yujzamna) /jud͡ʒ.zam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimna", "jazama", "yujzamna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزمون",
+      "tur": "verb",
+      "baslik": "تجزمون (form I)\n# تَجْزِمُونَ (tajzimūna) /tad͡ʒ.zi.muː.na/: second-person masculine plural non-past active indicative of جَزَمَ (jazama)\n# تُجْزَمُونَ (tujzamūna) /tud͡ʒ.za.muː.na/: second-person masculine plural non-past passive indicative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimūna", "jazama", "tujzamūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزم",
+      "tur": "verb",
+      "baslik": "تجزم (form I)\n# تَجْزِمُ (tajzimu) /tad͡ʒ.zi.mu/: inflection of جَزَمَ (jazama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُجْزَمُ (tujzamu) /tud͡ʒ.za.mu/: inflection of جَزَمَ (jazama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimu", "jazama", "tujzamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزمي",
+      "tur": "verb",
+      "baslik": "تجزمي (form I)\n# تَجْزِمِي (tajzimī) /tad͡ʒ.zi.miː/: second-person feminine singular non-past active subjunctive/jussive of جَزَمَ (jazama)\n# تُجْزَمِي (tujzamī) /tud͡ʒ.za.miː/: second-person feminine singular non-past passive subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimī", "jazama", "tujzamī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزما",
+      "tur": "verb",
+      "baslik": "تجزما (form I)\n# تَجْزِمَا (tajzimā) /tad͡ʒ.zi.maː/: inflection of جَزَمَ (jazama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُجْزَمَا (tujzamā) /tud͡ʒ.za.maː/: inflection of جَزَمَ (jazama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimā", "jazama", "tujzamā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزما",
+      "tur": "verb",
+      "baslik": "يجزما (form I)\n# يَجْزِمَا (yajzimā) /jad͡ʒ.zi.maː/: third-person masculine dual non-past active subjunctive/jussive of جَزَمَ (jazama)\n# يُجْزَمَا (yujzamā) /jud͡ʒ.za.maː/: third-person masculine dual non-past passive subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimā", "jazama", "yujzamā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يجزموا",
+      "tur": "verb",
+      "baslik": "يجزموا (form I)\n# يَجْزِمُوا (yajzimū) /jad͡ʒ.zi.muː/: third-person masculine plural non-past active subjunctive/jussive of جَزَمَ (jazama)\n# يُجْزَمُوا (yujzamū) /jud͡ʒ.za.muː/: third-person masculine plural non-past passive subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajzimū", "jazama", "yujzamū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تجزموا",
+      "tur": "verb",
+      "baslik": "تجزموا (form I)\n# تَجْزِمُوا (tajzimū) /tad͡ʒ.zi.muː/: second-person masculine plural non-past active subjunctive/jussive of جَزَمَ (jazama)\n# تُجْزَمُوا (tujzamū) /tud͡ʒ.za.muː/: second-person masculine plural non-past passive subjunctive/jussive of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajzimū", "jazama", "tujzamū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اجزمن",
+      "tur": "verb",
+      "baslik": "اِجْزِمْنَ • (ijzimna) (form I) /id͡ʒ.zim.na/\n# second-person feminine plural imperative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ijzimna", "jazama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اجزم",
+      "tur": "verb",
+      "baslik": "اِجْزِمْ • (ijzim) (form I) /id͡ʒ.zim/\n# second-person masculine singular imperative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ijzim", "jazama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اجزموا",
+      "tur": "verb",
+      "baslik": "اِجْزِمُوا • (ijzimū) (form I) /id͡ʒ.zi.muː/\n# second-person masculine plural imperative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ijzimū", "jazama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اجزما",
+      "tur": "verb",
+      "baslik": "اِجْزِمَا • (ijzimā) (form I) /id͡ʒ.zi.maː/\n# second-person dual imperative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ijzimā", "jazama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اجزمي",
+      "tur": "verb",
+      "baslik": "اِجْزِمِي • (ijzimī) (form I) /id͡ʒ.zi.miː/\n# second-person feminine singular imperative of جَزَمَ (jazama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ijzimī", "jazama"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Derived from the passive participle of جَزَمَ (jazama, “to cut off”).",
+      "kognatlar": [
+        ["جَزَمَ", "جزم#Arabic"]
+      ]
+    },
+    {
+      "metin": "Cognate with Hebrew גזם (gazám).",
+      "kognatlar": [
+        ["גזם", "גזם#Hebrew"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "etymarab": {
+    "latin": "ǦZM",
+    "kok_maddesi": "Back to library EtymArab ǦZM جزم BP – • HDAL • © SG | 18Oct2022 √ǦZM “root” . ▪ … . . . . . Sources ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;",
+    "kelime_maddeleri": [],
+    "yer_tutucu": true
+  },
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "confirm.v.01",
+    "orta": "verb.cognition",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "confirm.v.01",
+    "dayanak_tanim": "establish or strengthen as with new evidence or facts",
+    "synset_sayisi": 7
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 19,
+      "merkez_kok": "جنب",
+      "merkez_mana": "Cenb: yan, yanbaşı; cünüp",
+      "boy": 209
+    },
+    "ince": {
+      "kume": 122,
+      "merkez_kok": "قلع",
+      "merkez_mana": "Kal': sökmek, kökünden koparmak",
+      "boy": 51
+    }
+  },
+  "wordnet": ["affirm.v.02", "affirm.v.03", "assert.v.01", "assert.v.03", "confirm.v.01", "measure.v.04", "statement.n.01"],
+  "muhassas": {
+    "kitap": "الأضداد",
+    "bab": "ما خالفت العامة فيه لغات العرب من الكلام",
+    "kok_gecis": 40.0,
+    "kitapta_gecis": 11.0,
+    "zenginlesme": 5.52
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "umûr",
+        "metin": "اَلْجَزْمُ [el-cezm] (عَزْمٌ [azm] vezninde) Kesmek manâsınadır; yukâlu: جَزَمَهُ جَزْمًا مِنَ الْبَابِ الثَّانِي إِذَا قَطَعَهُ Ve şurût ve istisnâsız hatm ve katî vech üzere yemîn eylemek manâsınadır; yukâlu: جَزَمَ الْيَمِينَ إِذَا أَمْضَاهَا Ve bir işi aslâ ilişik kalmamak üzere kesip biçmek manâsınadır; yukâlu: جَزَمَ الْأَمْرَ إِذَا قَطَعَهُ قَطْعًا لَا عَوْدَةَ فِيهِ Ve nahviyyûn indinde جَزْمٌ [cezm] kelimenin âhirinde olan harfin harekesini iskân eylemekten ibârettir ki harekesini kat eder; لَمْ يَنْصُرْ kelimesi gibi; yukâlu: جَزَمَ الْحَرْفَ إِذَا أَسْكَنَهُ Ve bir nesneden korkup âciz olmak manâsınadır; yukâlu: جَزَمَ عَنْهُ إِذَا جَبُنَ وَعَجَزَ Ve bir husûsta aslâ tınmayıp hamûş ve epsem olmak manâsınadır; yukâlu: جَزَمَ عَلَيْهِ إِذَا سَكَتَ ve Kurân-ı kerîmde hurûfu yerli yerine vaz edip mahreclerinden ihrâcla dânedâr olarak fesâhat ve beyân ve teennî ve sükûnet vechiyle okumak manâsınadır; yukâlu: جَزَمَ الْقِرَاءَةَ إِذَا وَضَعَ الْحُرُوفَ مَوَاضِعَهَا فِي بَيَانٍ وَمَهَلٍ Ve kırbayı doldurmak manâsınadır; yukâlu: جَزَمَ السِّقَاءَ إِذَا مَلَأَهُ Ve hurmâ ağacının üzerinde olan meyveyi tahmîn ve takdîr eylemek manâsınadır; yukâlu: جَزَمَ النَّخْلَ إِذَا خَرَصَهُ Ve def-i tabîî ederken fazlanın yarısını çıkarıp yarısını kesekomak manâsınadır; ve alâ-kavlin neces atmak manâsınadır; yukâlu: جَزَمَ بِسِلْحِهِ إِذَا أَخْرَجَ بَعْضَهُ وَبَقِيَ بَعْضُهُ أَوْ خَذَفَهُ Ve tulum gibi içerisi dolmak derecesinde ekl eylemek, alâ-kavlin yirmi dört sâatte bir öğün taâm eylemek manâsınadır; yukâlu: جَزَمَ الرَّجُلُ إِذَا أَكَلَ أَكْلَةً تَمْلَأُ عَنْهَا أَوْ أَكَلَ فِي كُلِّ يَوْمٍ وَلَيْلَةٍ أَكْلَةً Ve bir nesneyi bir kimse üzere îcâb ve ilzâm kılmak manâsınadır; yukâlu: جَزَمَ عَلَى فُلَانٍ كَذَا وَكَذَا إِذَا أَوْجَبَهُ Ve deve suya kanmak manâsınadır; yukâlu: جَزَمَتِ الْإِبِلُ إِذَا رَوِيَتْ مِنَ الْمَاءِ Ve indel-küttâb جَزْمٌ [cezm] tesviye-i hurûf u kelimâttan ibârettir ki bir çırpı üzere râst ve hemvâr yazmaktır; yukâlu: جَزَمَ الْخَطَّ إِذَا سَوَّى حُرُوفَهُ Ve şol kaleme denir ki ucu muharref kat olunmayıp düz kat olunmuş ola, niteki Arablar ve Hindîler öylece kat ederler. Ve bu fil-asl masdardır; yukâlu: قَلَمٌ جَزْمٌ أَيْ مُسْتَوِي الْقَطِّ لَا حَرْفَ لَهُ Ve Arab işbu hurûf-ı mucemden müellef ve müretteb olan hatt-ı müteârefe جَزْمٌ [cezm] ıtlâk ederler, selefte Himyer tâifesinin hatlarından maktû ve mehûz olduğu için. Şârih der ki o hatta مُسْنَدٌ [musned] derler,hâlen Yemende müteâreftir. Ve جَزْمٌ [cezm] Nâkanın fercine idhâl eyledikleri nesneye denir ve ona دُرْجَةٌ [durcet] dahi derler, niteki “د،ر،ج” mâddesinde beyân olundu. Ve جَزْمُ الْأُمُورِ [cezmul-umûr] Vaktinden mukaddem zuhûr eden emr ve mâddeye denir, niteki وَزْمٌ [vezm] vaktinde zuhûr edene denir, her ne olursa olsun.",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "CÂZİM",
+        "metin": "✅( ﺟﺎﺯﻡ ) sıf. ve i. (Ar. cezm “kesin karar vermek”ten cāzim ) 1. Kesin karar veren, cezmeden (kimse). 2. Anlayan, kavrayan, bilen, idrak eden (kimse): Eyâ sadr-ı sühan-perver ki idrâkin olur câzim / Tekellüm etmeden bir lafzı ma’nâ-yı müfâd üzre (Nef’î). ѻ Câzim olmak: 1. Kesin karar vermek: Ve ümmet-i Muhammed uğrunda cân u gönülden nümâyan olan hidmetleri vücûda getirmeğe câzim olup… (Ferîdun Bey). 2. Anlamak, bilmek.✅",
+        "arapca": ["جازم"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

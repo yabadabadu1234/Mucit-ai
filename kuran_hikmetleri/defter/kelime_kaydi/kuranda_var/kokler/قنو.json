@@ -1,0 +1,783 @@
+{
+  "kok": "قنو",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Hükmetme",
+  "baz_ayrim": "edin",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "edin",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "nâkıs",
+  "ses": {
+    "harf": "ق",
+    "fasil": "قن",
+    "mahrec": "lehaviyye",
+    "bolge": "dil"
+  },
+  "anlam": "Kinv: salkım hurma; kanv: boyun",
+  "esas_manalar": "edinmek, iktisap|hurma salkımı",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "akna",
+        "koken": "❌أَحْمَرُ [ahmer] vezninde❌",
+        "yazilis": "اَلْأَقْنَى",
+        "okunus": "el-aknâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Vasftır, doğan burunlu adama denir; müennesi قَنْوَاءُ [kanvâ]dır;✅❌ yukâlu: رَجُلٌ أَقْنَى وَامْرَأَةٌ قَنْوَاءُ أَيْ بِأَنْفِهِ قَنًى❌",
+            "misaller": [
+              ["رَجُلٌ أَقْنَى وَامْرَأَةٌ قَنْوَاءُ أَيْ بِأَنْفِهِ قَنًى", ""]
+            ]
+          }
+        ],
+        "kelime": ["أَقْنَى"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "akna",
+        "koken": "❌hemzenin fethi ve elifin kasrıyla❌",
+        "yazilis": "اَلْأَقْنَى",
+        "okunus": "el-aknâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Burnu zikr olunan vech üzere olan kimse;✅❌ yukâlu: رَجُلٌ أَقْنَى الْأَنْفِ❌",
+            "misaller": [
+              ["رَجُلٌ أَقْنَى الْأَنْفِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["أَقْنَى"]
+      },
+      {
+        "madde": "kanva",
+        "koken": "❌kâfın fethi ve nûnun sükûnuyla ve elifin meddiyle❌",
+        "yazilis": "اَلْقَنْوَاءُ",
+        "okunus": "el-kanvâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Müennesi, doğan burunlu olan avret manâsına.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅bu at cinsinde ayb add olunur.✅"
+          }
+        ],
+        "kelime": ["قَنْوَاء"]
+      },
+      {
+        "madde": "kanevat",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَلْقَنَوَاتُ",
+        "okunus": "el-kanevât",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Cemi, gönderler manâsına.✅"
+          }
+        ],
+        "kelime": ["قَنَوَات"]
+      },
+      {
+        "madde": "kana",
+        "metin": "✅اَلْقَنَا [el-kanâ]✅❌ (kâfın fethi ve elifin kasrıyla)❌✅ Kezâlik hurmâ salkımı. Ve قَنَا [kanâ] قَنَاةٌ [kanât]ın dahi cemi gelir, gönderler manâsına.✅",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "KANAVAT – KANEVAT",
+        "tur": "i.",
+        "koken": "✅Ar. ḳanā t “kanal”ın çoğul şekli ḳanevāt✅",
+        "yazilis": "ﻗﻨﻮﺍﺕ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Su yolları, kanallar✅",
+            "misaller": [
+              ["Kanavâta tebaan suyun bey’i câizdir", "Cevdet Paşa"]
+            ]
+          }
+        ],
+        "kelime": ["قَنَوَات"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "قَنَا",
+      "metin": "(قَنَا) الْقَافُ وَالنُّونُ وَالْحَرْفُ الْمُعْتَلُّ أَصْلَانِ يَدُلُّ أَحَدُهُمَا عَلَى مُلَازَمَةٍ وَمُخَالَطَةٍ، وَالْآخَرُ عَلَى ارْتِفَاعٍ فِي شَيْءٍ. فَالْأَوَّلُ قَوْلُهُمْ: قَانَاهُ، إِذَا خَالَطَهُ، كَاللَّوْنِ يُقَانِي لَوْنًا آخَرَ غَيْرَهُ. وَقَالَ الْأَصْمَعِيُّ: قَانَيْتُ الشَّيْءَ: خَلَطْتُهُ. قَالَ امْرُؤُ الْقَيْسِ:\nكَبِكْرِ الْمُقَانَاةِ الْبَيَاضَُِ بِصُفْرَةٍ\nغَذَاهَا نَمِيرُ الْمَاءِ غَيْرَ الْمُحَلَّلِ وَمِنْ ذَلِكَ قَوْلُهُمْ: مَا يُعَانِينِي هَذَا، أَيْ مَا يُوَافِقُنِي. وَمَعْنَاهُ أَنَّهُ يَنْبُو عَنْهُ فَلَا يُخَالِطُهُ.\nوَمِنَ الْبَابِ: قَنَى الشَّيْءَ وَاقْتَنَاهُ، إِذَا كَانَ ذَلِكَ مُعَدًّا لَهُ لَا لِلتِّجَارَةِ. وَمَالٌ قُنْيَانٌ: يُتَّخَذُ قُِنْيَةً. وَمِنْهُ: قَنَيْتُ حَيَائِي: لَزِمْتُهُ. وَاشْتِقَاقُهُ مِنَ الْقُِنْيَةِ.\nقَالَ الشَّاعِرُ:\nفَاقْنَيْ حَيَاءَكِ لَا أَبًا لَكِ وَاعْلَمِي ... أَنِّي امْرُؤٌ سَأَمُوتُ إِنْ لَمْ أُقْتَلِ\nوَالْقِنْوُ: الْعِذْقُ بِمَا عَلَيْهِ، لِأَنَّهُ مُلَازِمٌ لِشَجَرَتِهِ. وَمِنَ الْبَابِ الْمَقْنَاةُ مِنَ الظِّلِّ فِيمَنْ لَا يَهْمِزُهَا، وَهُوَ مَكَانٌ لَا تُصِيبُهُ الشَّمْسُ. وَإِنَّمَا سُمِّيَ بِذَلِكَ لِأَنَّ الظِّلَّ مُلَازِمُهُ لَا يَكَادُ يُفَارِقُهُ.\nوَيَقُولُ أَهْلُ الْعِلْمِ بِالْقُرْآنِ: إِنَّ كَهْفَ أَصْحَابِ الْكَهْفِ فِي مَقْنَاةٍ مِنْ جَبَلٍ.\nوَالْأَصْلُ الْآخَرُ: الْقَنَا: احْدِيدَابٌ فِي الْأَنْفِ. وَالْفِعْلُ قَنِيَ قَنًى. وَيُمْكِنُ أَنْ تَكُونَ الْقَنَاةُ مِنْ هَذَا، لِأَنَّهَا تُنْصَبُ وَتُرْفَعُ; وَأَلِفُهَا وَاوٌ لِأَنَّهَا تُجْمَعُ قَنًا وَقَنَوَاتٌ. وَقَنَاةُ الْمَاءِ عِنْدَنَا مُشَبَّهَةٌ بِهَذِهِ الْقَنَاةِ إِنْ كَانَتْ قَنَاةُ الْمَاءِ عَرَبِيَّةً.\nوَالتَّشْبِيهُ بِهَا لَيْسَ مِنْ جِهَةِ ارْتِفَاعٍ، وَلَكِنْ هِيَ كَظَائِمُ وَآبَارٌ فَكَأَنَّهَا هَذِهِ الْقَنَاةُ، لِأَنَّهَا كُعُوبٌ وَأَنَابِيبُ.\nوَإِذَا هُمِزَ خَرَجَ عَنْ هَذَا الْقِيَاسِ، فَيُقَالُ: قَنَأَ، إِذَا اشْتَدَّتْ حُمْرَتُهُ وَهُوَ قَانِئٌ. وَرُبَّمَا هَمَزُوا مَقْنَأَةَ الظِّلِّ، وَالْأَوَّلُ أَشْبَهُ بِالْقِيَاسِ الَّذِي ذَكَرْنَاهُ."
+    }
+  ],
+  "cebel": {
+    "fasil": "القاف والنون",
+    "baslik": "قنو - قنى",
+    "mihveri": "امتساك الشيء في باطن أو حوزة بتجمع وامتداد حِسّيّ أو زَمَني: كالماء في القناة. وعِذْقُ النخلة يمتد إلى أسفل ويَعْلَق التمرَ، أي يمسكه، أي يحوزه. {وَمِنَ النَّخْلِ مِنْ طَلْعِهَا قِنْوَانٌ دَانِيَةٌ} [الأنعام: 99]، هي العذوق [ينظر قر 7/ 48]. والاقتناء أخذ في الحوزة دائم. {وَأَنَّهُ هُوَ أَغْنَى وَأَقْنَى} أعطاه ما يدخره بعد الكفاية/ ما يقتنيه [قر 7/ 48]. ومنه \"قَنَيْت حيائي: لَزِمتُه وأَمسكتُه \". والقناة: القصبة فيها شَبه واضح بقناة الماء، وأطلقت على ما كان من الرماح أجوف كالقَصَبة، وعُمِّمَتْ في الرماح. ومن الأصل: \"الأَقْنَى من الأنوف: الذي في أعلاه ارتفاعٌ بين القصبة والمارن \" (فالأنف مجوّف كالقناة والانحناء يُشعر بطوله). ومن الأصل: المخالطة الدائمة؛ إذ هي تلازم وتداخل بين شيئين (كأنهما في حيز واحد): \"قانيتُ الشيءَ: خَلَطْته. والمقاناة في النَسْج: خيط أبيض وخيط أسود، وخَلْط الصوف بالوبر وبالشعر من الغزْل يؤلَّفُ بين ذلك ثم يُبْرَم \" (4/1847) (يدخل كلٌّ في أثناء آخر ويلزمه). ومن مجازه: \"قانى لك عيش ناعم: دام \". ومن مادي الأصل: \"غَلَّفَ لحيتَه بالحِنَّاء والكَتَم حَتَّى قَنَا لونُها: أي احمرّ، وهو أحمرُ قانٍ (وذلك من دوام اللون وثباته أي من رسوخه وتغلغله).",
+    "tam_metin": "{وَأَنَّهُ هُوَ أَغْنَى وَأَقْنَى} [النجم: 48]\n\"القناة: كَظِيمة تُحفَر تَحْت الأرض/ آبارٌ تُحْفَر متباعدةً يُخْرَق ما بينها فتجتمع مياهها جاريةً ثم تَخْرُج عند منتهاها فتسيحُ على وجه الأرض \". والقِنْو - بالكسر وكرِبًا وفَتًى: الكِباسة/ العِذْق بما فيه من الرُطَب. وله غنم قِنْوة وقِنْية - بالكسر والضم فيهما: ثابتةٌ له خالصةٌ عليه مُتَّخَذَة للحلب والولَد. والقَنِيّ - كغني وبتاء: ما اقْتُنِىَ من شَاةٍ أو ناقةٍ للدَّرّ والولد - لا للتجارة. ومنه - قَنَيْتُ العَنْزَ وقَنَوْتُها: اتّخذتُها للحَلَب. واقتنى الشيءَ: اتخذه لنفسه لا للبيع \".\n° المعنى المحوري\nامتساك الشيء في باطن أو حوزة بتجمع وامتداد حِسّيّ أو زَمَني: كالماء في القناة. وعِذْقُ النخلة يمتد إلى أسفل ويَعْلَق التمرَ، أي يمسكه، أي يحوزه. {وَمِنَ النَّخْلِ مِنْ طَلْعِهَا قِنْوَانٌ دَانِيَةٌ} [الأنعام: 99]، هي العذوق [ينظر قر 7/ 48]. والاقتناء أخذ في الحوزة دائم. {وَأَنَّهُ هُوَ أَغْنَى وَأَقْنَى} أعطاه ما يدخره بعد الكفاية/ ما يقتنيه [قر 7/ 48]. ومنه \"قَنَيْت حيائي: لَزِمتُه وأَمسكتُه \". والقناة: القصبة فيها شَبه واضح بقناة الماء، وأطلقت على ما كان من الرماح أجوف كالقَصَبة، وعُمِّمَتْ في الرماح.\nومن الأصل: \"الأَقْنَى من الأنوف: الذي في أعلاه ارتفاعٌ بين القصبة والمارن \" (فالأنف مجوّف كالقناة والانحناء يُشعر بطوله).\nومن الأصل: المخالطة الدائمة؛ إذ هي تلازم وتداخل بين شيئين (كأنهما في حيز واحد): \"قانيتُ الشيءَ: خَلَطْته. والمقاناة في النَسْج: خيط أبيض وخيط أسود، وخَلْط الصوف بالوبر وبالشعر من الغزْل يؤلَّفُ بين ذلك ثم يُبْرَم \"\n(4/1847)\n(يدخل كلٌّ في أثناء آخر ويلزمه). ومن مجازه: \"قانى لك عيش ناعم: دام \".\nومن مادي الأصل: \"غَلَّفَ لحيتَه بالحِنَّاء والكَتَم حَتَّى قَنَا لونُها: أي احمرّ، وهو أحمرُ قانٍ (وذلك من دوام اللون وثباته أي من رسوخه وتغلغله).",
+    "fasil_ozeti": "° معنى الفصل المعجمي (قن): هو النفاذ في الباطن أو الأخذ إليه بعمق أو امتداد - كوجود العبد القِنّ هو وأبويه من قَبْله في حوزة مواليه أي زمنًا طويلًا وكذا القوة من قُوَى الحبل تكون في حِضن الأخرى بامتداد الحبل - في (قنن)، وكالقناة الممتدة في باطن الأرض يجري فيها الماء، والاقتناء في الحوزة - في (قنو/ قنى)، وكاستقرار العلم ورسوخه في القلب - في (يقن)، وكضبط السقاء الماءَ في جوفه - في (قنت)، وكامتلاء النفس بالجفاف - في (قنط) وكما في نفاذ القنطرة النهر أي اختراقها إياه من شاطئ لشاطئ في (قنطر)، وكما في كون الشيء مشتمَلًا عليه من أعلى في (قنع).",
+    "mihveri_tr": "✅Bir şeyin, hissî veya zamânî bir toplanma ve uzanma ile bir batında yahut bir havza ve mülkte tutulup zaptedilmesi: Suyun ark (قناة) içinde tutulması gibi. Hurma salkımı (عِذْقُ النخلة) da aşağıya doğru uzanır ve hurmayı kendisine bağlar; yani onu tutar, kendi bünyesinde toplar. {وَمِنَ النَّخْلِ مِنْ طَلْعِهَا قِنْوَانٌ دَانِيَةٌ} (Hurma ağacından, onun tomurcuğundan sarkmış salkımlar vardır) [En'âm: 99] âyetindeki «kınvân» (قِنْوَانٌ), hurma salkımlarıdır [bk. Kurtubî 7/48]. «İktinâ» (الاقتناء) ise bir şeyi dâimî sûrette mülk ve havzaya almaktır. {وَأَنَّهُ هُوَ أَغْنَى وَأَقْنَى} (Şüphesiz zengin eden de, mal mülk veren de O'dur) âyeti, kifâyet miktarından sonra biriktirilecek, mülk edinilecek mal verdi demektir [Kurtubî 7/48]. «Hayâmı muhâfaza ettim (قَنَيْت حيائي); ona sıkıca sarıldım ve onu tuttum» sözü de buradandır. «Kanât» (القناة): Su arkına açıkça benzeyen kamıştır; kamış gibi içi boş olan mızraklara da bu isim verilmiş, sonradan bütün mızraklara teşmil edilmiştir. Yine bu kökten: «Burunların kemerlisi (الأَقْنَى); burun kemiği ile yumuşak ucu arasında, üst kısmında yükseklik bulunanıdır» (Zira burun tıpkı bir ark ve kamış gibi içi boştur, kavisli oluşu da uzunluğunu hissettirir). Aynı kökten: Dâimî karışma ve ülfet (المخالطة الدائمة); çünkü bu, iki şeyin (sanki tek bir mekân ve havzada imiş gibi) birbirinden ayrılmaması ve iç içe girmesidir: «Bir şeyi karıştırdım (قانيتُ الشيءَ). Dokumada mukânât (المقاناة): Beyaz bir iplikle siyah bir ipliğin, yahut eğrilmiş yün, tiftik ve kılın birbirine karıştırılıp bir araya getirildikten sonra bükülmesidir» (4/1847) (Her biri diğerinin kıvrımları arasına girer ve ona yapışır). Mecazlarından: «Hoş bir hayat senin için dâim oldu (قانى لك عيش ناعم)». Kökün maddî mânâlarından: «Sakalını kına ve ketem (كَتَم) otu ile kapladı, tâ ki rengi koyulaştı (قَنَا لونُها), yani kıpkırmızı oldu; o artık koyu bir kırmızıdır (أحمرُ قانٍ)» (Bu da rengin devamlılığından ve sâbitliğinden, yani iyice yerleşip nüfuz etmesindendir).✅"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "ontoloji": [
+    {
+      "id": "47394",
+      "arapca": ["حَرْبَةٌ", "أَسْمَرُ", "سِنَانٌ", "رُدَيْنِيٌّ1", "قَنَاةٌ", "رُمْحٌ", "نَيْزَكٌ"],
+      "ingilizce": [],
+      "tanim": "نصل الرمح",
+      "misal": "استخدم العرب قديماً ال_ في معاركهم",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Mızrağın temreni.",
+      "misal_tr": "Araplar eski zamanlarda muhârebelerinde _ kullanırlardı."
+    },
+    {
+      "id": "48210",
+      "arapca": ["مَسْلَكٌ", "قَنَاةٌ", "مَجْرَىً", "مَسْرَبٌ"],
+      "ingilizce": [],
+      "tanim": "المنطقة من الأرض يجري أو يمر فيها السائل أو نحوِهِ",
+      "misal": "شربنا الماء من _ـه الرئيسيّ",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Yeryüzünde sıvının veya benzeri bir şeyin aktığı yahut geçtiği yer.",
+      "misal_tr": "Suyu onun ana _ından içtik."
+    },
+    {
+      "id": "48823",
+      "arapca": ["شِعْبٌ", "مَسْلَكٌ", "فَجٌّ", "مَسِيلٌ", "قَنَاةٌ", "مَجْرَىً", "أُخْدُودٌ", "مَسْرَبٌ"],
+      "ingilizce": [],
+      "tanim": "منطقة من الأرض على شكل ممر يسيل فيه الماء ويجري في اتجاه معين سواء كان صغيرا كان ام كبيرا.",
+      "misal": "انقطع الماء حتى شرب أهل القرية ال_ الموجود في نهاية الجبل",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İster küçük ister büyük olsun, içinde suyun belli bir cihete doğru akıp gittiği geçit şeklindeki yer parçası.",
+      "misal_tr": "Su kesildi, hattâ köy ahâlisi dağın eteğinde bulunan _dan su içti."
+    },
+    {
+      "id": "51342",
+      "arapca": ["قَنَاةٌ", "مَجْرَىً"],
+      "ingilizce": ["stream"],
+      "tanim": "مسيل من الماء العذب يجري في اتجاه معين صغيرا كان ام كبيرا.",
+      "misal": "جلس الأطفال بجانب _ لمراقبة حركة المياه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İster küçük ister büyük olsun, belli bir cihete doğru akan tatlı su mecrası.",
+      "misal_tr": "Çocuklar suyun akışını seyretmek için bir _ın kenarına oturdular."
+    },
+    {
+      "id": "53413",
+      "arapca": ["مِزْرَاقٌ", "حَرْبَةٌ", "أَسْمَرُ", "سِنَانٌ", "رُدَيْنِيٌّ1", "قَنَاةٌ", "رُمْحٌ", "نَيْزَكٌ"],
+      "ingilizce": [],
+      "tanim": "قناة في رَأسِهَا سِنَانٌ يُطْعَنُ به",
+      "misal": "استخدمَ عنترة ال_ لمواجهة الضّربات التي كانت تنهال عليه في المعركة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Ucunda kendisiyle dürtülen bir temren bulunan mızrak sopası (قناة).",
+      "misal_tr": "Antere, muhârebede üzerine yağmakta olan darbelere karşı koymak için _ kullandı."
+    },
+    {
+      "id": "293512",
+      "arapca": ["مَضِيقٌ", "قَنَاةٌ"],
+      "ingilizce": [],
+      "tanim": "مجرى مائي يربط بين مسطحات أو مجاري مائية",
+      "misal": "تربط قناة السويس ما بين البحر الأحمر والبحر الأبيض المتوسط",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293505", "مجرى مائي"]
+      ],
+      "tanim_tr": "Su havzalarını veya su mecralarını birbirine bağlayan su yolu.",
+      "misal_tr": "Süveyş Kanalı, Kızıldeniz ile Akdeniz'i birbirine bağlar."
+    },
+    {
+      "id": "293719",
+      "arapca": ["قَنَالٌ", "قَنَاةٌ"],
+      "ingilizce": [],
+      "tanim": "مجرى مائي يستخدم لنقل وتوصيل مياه الشرب للاستهلاك البشري",
+      "misal": "عمل الفلاح على شق قناة في الأرض لتجري بها مياه الأمطار",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293505", "مجرى مائي"]
+      ],
+      "tanim_tr": "İnsanların istihlâki için içme suyunu nakletmekte ve ulaştırmakta kullanılan su yolu.",
+      "misal_tr": "Çiftçi, yağmur sularının akması için toprakta bir ark (قناة) açmaya çalıştı."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "قناة",
+      "tur": "noun",
+      "baslik": "قَنَاة • (qanāh) f (plural قَنَوَات (qanawāt))",
+      "etim_sablon": [
+        ["bor", "Aramaic קַנְיָא"],
+        ["der", "Akkadian 𒂵𒉡𒌑𒌝 (qanûm)"],
+        ["senseno", "Sense 2"],
+        ["sl", "semantic loan from English channel"]
+      ],
+      "esanlamli": ["رُمْح"],
+      "anlam": ["channel, canal", "TV/YouTube, etc channel", "spear, lance"],
+      "okunus": ["qanāh"],
+      "ipa": ["/qa.naːh/"],
+      "torunlar": [
+        ["afb", "قناة", "qanāt"],
+        ["ary", "قناة", "qanāt"],
+        ["fa-cls", "قنات", "qanāt"]
+      ],
+      "dr": ["قَنَّاء", "قَنَاة هَضْمِيَّة"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["mecra, kanal", "televizyon, YouTube vs. kanalı", "mızrak, kargı"]
+    },
+    {
+      "madde": "قنوات",
+      "tur": "noun",
+      "baslik": "قَنَوَات • (qanawāt) f pl",
+      "anlam": ["plural of قَنَاة (qanāh)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["قَنَاة"],
+      "okunus": ["qanawāt"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["قَنَاة (qanāh) kelimesinin cem'i (kanallar; mızraklar)"]
+    },
+    {
+      "madde": "مقتنيات",
+      "tur": "noun",
+      "baslik": "مُقْتَنَيَات • (muqtanayāt) pl",
+      "anlam": ["things acquired, acquisitions, purchases"],
+      "okunus": ["muqtanayāt"],
+      "bag": "müştak",
+      "anlam_tr": ["edinilen şeyler, müktesebat, iştira olunan mallar"]
+    },
+    {
+      "madde": "قنا",
+      "tur": "name",
+      "etim_no": "1",
+      "baslik": "قِنَا • (qinā) m",
+      "etim_sablon": [
+        ["wp", ""],
+        ["wp", ""],
+        ["lang", "مَوْقِعُ مُحَافَظَةِ قِنَا فِي مِصْر"],
+        ["bor+", "borrowed from Ancient Greek Καινή (Kainḗ)"]
+      ],
+      "anlam": ["Qena (a city, the capital city of Qena governorate, Egypt)", "Qena (a governorate of Egypt)"],
+      "okunus": ["qinā"],
+      "ipa": ["/qi.naː/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["Kına (Mısır'da bir şehir, Kına vilâyetinin merkezi)", "Kına (Mısır'ın bir vilâyeti)"]
+    },
+    {
+      "madde": "تقنى",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَقَنَّى • (taqannā) V (non-past يَتَقَنَّى (yataqannā), verbal noun تَقَنٍّ (taqannin))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to acquire, gain, obtain, appropriate, seize", "to possess, have, own, get"],
+      "okunus": ["taqannā"],
+      "ipa": ["/ta.qan.naː/"],
+      "anlam_tr": [
+        "edinmek, kazanmak, elde etmek, temellük etmek, zabtetmek",
+        "mâlik olmak, sahip olmak, elinde bulundurmak, edinmek"
+      ]
+    },
+    {
+      "madde": "أقنى",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "أَقْنَى • (ʔaqnā) (feminine قَنْوَاء (qanwāʔ))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["ar-color/defect adjective", "Color or defect adjective"],
+        ["ar-root", "ق ن و (q n w)"]
+      ],
+      "anlam": ["hooked, crooked, curved, aquiline, falcate"],
+      "okunus": ["ʔaqnā"],
+      "ipa": ["/ʔaq.naː/"],
+      "etimoloji": 4,
+      "anlam_tr": ["çengelli, eğri, kavisli, kemerli (kartal gagası gibi), orak biçiminde"]
+    },
+    {
+      "madde": "أتقن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أتقن (form V)\n# أَتَقَنَّ (ʔataqanna) /ʔa.ta.qan.na/: first-person singular non-past active jussive of تَقَنَّى (taqannā)\n# أُتَقَنَّ (ʔutaqanna) /ʔu.ta.qan.na/: first-person singular non-past passive jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataqanna", "taqannā", "ʔutaqanna"]
+    },
+    {
+      "madde": "يتقن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يتقن (form V)\n# يَتَقَنَّ (yataqanna) /ja.ta.qan.na/: third-person masculine singular non-past active jussive of تَقَنَّى (taqannā)\n# يُتَقَنَّ (yutaqanna) /ju.ta.qan.na/: third-person masculine singular non-past passive jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqanna", "taqannā", "yutaqanna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تتقن (form V)\n# تَتَقَنَّ (tataqanna) /ta.ta.qan.na/: inflection of تَقَنَّى (taqannā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُتَقَنَّ (tutaqanna) /tu.ta.qan.na/: inflection of تَقَنَّى (taqannā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqanna", "taqannā", "tutaqanna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتقنين (form V)\n# تَتَقَنَّيْنَ (tataqannayna) /ta.ta.qan.naj.na/: inflection of تَقَنَّى (taqannā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُتَقَنَّيْنَ (tutaqannayna) /tu.ta.qan.naj.na/: inflection of تَقَنَّى (taqannā):\n## second-person feminine singular/plural non-past passive indicative\n## sec",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannayna", "taqannā", "tutaqannayna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقني",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتقني (form V)\n# تَتَقَنَّيْ (tataqannay) /ta.ta.qan.naj/: second-person feminine singular non-past active subjunctive/jussive of تَقَنَّى (taqannā)\n# تُتَقَنَّيْ (tutaqannay) /tu.ta.qan.naj/: second-person feminine singular non-past passive subjunctive/jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannay", "taqannā", "tutaqannay"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نتقن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نتقن (form V)\n# نَتَقَنَّ (nataqanna) /na.ta.qan.na/: first-person plural non-past active jussive of تَقَنَّى (taqannā)\n# نُتَقَنَّ (nutaqanna) /nu.ta.qan.na/: first-person plural non-past passive jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataqanna", "taqannā", "nutaqanna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتقنون (form V)\n# تَتَقَنَّوْنَ (tataqannawna) /ta.ta.qan.naw.na/: second-person masculine plural non-past active indicative of تَقَنَّى (taqannā)\n# تُتَقَنَّوْنَ (tutaqannawna) /tu.ta.qan.naw.na/: second-person masculine plural non-past passive indicative of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannawna", "taqannā", "tutaqannawna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتقنوا (form V)\n# تَتَقَنَّوْا (tataqannaw) /ta.ta.qan.naw/: second-person masculine plural non-past active subjunctive/jussive of تَقَنَّى (taqannā)\n# تُتَقَنَّوْا (tutaqannaw) /tu.ta.qan.naw/: second-person masculine plural non-past passive subjunctive/jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannaw", "taqannā", "tutaqannaw"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يتقنون (form V)\n# يَتَقَنَّوْنَ (yataqannawna) /ja.ta.qan.naw.na/: third-person masculine plural non-past active indicative of تَقَنَّى (taqannā)\n# يُتَقَنَّوْنَ (yutaqannawna) /ju.ta.qan.naw.na/: third-person masculine plural non-past passive indicative of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannawna", "taqannā", "yutaqannawna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يتقنوا (form V)\n# يَتَقَنَّوْا (yataqannaw) /ja.ta.qan.naw/: third-person masculine plural non-past active subjunctive/jussive of تَقَنَّى (taqannā)\n# يُتَقَنَّوْا (yutaqannaw) /ju.ta.qan.naw/: third-person masculine plural non-past passive subjunctive/jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannaw", "taqannā", "yutaqannaw"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقني",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقني (form V)\n# تُقُنِّيَ (tuqunniya) /tu.qun.ni.ja/: third-person masculine singular past passive of تَقَنَّى (taqannā)\n# تَقَنَّيْ (taqannay) /ta.qan.naj/: second-person feminine singular imperative of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tuqunniya", "taqannā", "taqannay"]
+    },
+    {
+      "madde": "تقن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تَقَنَّ • (taqanna) (form V) /ta.qan.na/\n# second-person masculine singular imperative of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqanna", "taqannā"]
+    },
+    {
+      "madde": "تقنين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقنين (form V)\n# تَقَنَّيْنَ (taqannayna) /ta.qan.naj.na/: inflection of تَقَنَّى (taqannā):\n## third-person feminine plural past active\n## second-person feminine plural imperative\n# تُقُنِّينَ (tuqunnīna) /tu.qun.niː.na/: third-person feminine plural past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannayna", "taqannā", "tuqunnīna"]
+    },
+    {
+      "madde": "تقنيت",
+      "tur": "verb",
+      "baslik": "تقنيت (form V)\n# تَقَنَّيْتُ (taqannaytu) /ta.qan.naj.tu/: first-person singular past active of تَقَنَّى (taqannā)\n# تَقَنَّيْتَ (taqannayta) /ta.qan.naj.ta/: second-person masculine singular past active of تَقَنَّى (taqannā)\n# تَقَنَّيْتِ (taqannayti) /ta.qan.naj.ti/: second-person feminine singular past active of تَقَنَّى (taqannā)\n# تُقُنِّيتُ (tuqunnītu) /tu.qun.niː.tu/: first-person singular ",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaytu", "taqannā", "taqannayta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنيتما",
+      "tur": "verb",
+      "baslik": "تقنيتما (form V)\n# تَقَنَّيْتُمَا (taqannaytumā) /ta.qan.naj.tu.maː/: second-person dual past active of تَقَنَّى (taqannā)\n# تُقُنِّيتُمَا (tuqunnītumā) /tu.qun.niː.tu.maː/: second-person dual past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaytumā", "taqannā", "tuqunnītumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَقَنَّتْ • (taqannat) (form V) /ta.qan.nat/\n# third-person feminine singular past active of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannat", "taqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنيا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تقنيا (form V)\n# تَقَنَّيَا (taqannayā) /ta.qan.na.jaː/: inflection of تَقَنَّى (taqannā):\n## third-person masculine dual past active\n## second-person dual imperative\n# تُقُنِّيَا (tuqunniyā) /tu.qun.ni.jaː/: third-person masculine dual past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannayā", "taqannā", "tuqunniyā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَقَنَّتَا • (taqannatā) (form V) /ta.qan.na.taː/\n# third-person feminine dual past active of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannatā", "taqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنيتم",
+      "tur": "verb",
+      "baslik": "تقنيتم (form V)\n# تَقَنَّيْتُمْ (taqannaytum) /ta.qan.naj.tum/: second-person masculine plural past active of تَقَنَّى (taqannā)\n# تُقُنِّيتُمْ (tuqunnītum) /tu.qun.niː.tum/: second-person masculine plural past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaytum", "taqannā", "tuqunnītum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنينا",
+      "tur": "verb",
+      "baslik": "تقنينا (form V)\n# تَقَنَّيْنَا (taqannaynā) /ta.qan.naj.naː/: first-person plural past active of تَقَنَّى (taqannā)\n# تُقُنِّينَا (tuqunnīnā) /tu.qun.niː.naː/: first-person plural past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaynā", "taqannā", "tuqunnīnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنيتن",
+      "tur": "verb",
+      "baslik": "تقنيتن (form V)\n# تَقَنَّيْتُنَّ (taqannaytunna) /ta.qan.naj.tun.na/: second-person feminine plural past active of تَقَنَّى (taqannā)\n# تُقُنِّيتُنَّ (tuqunnītunna) /tu.qun.niː.tun.na/: second-person feminine plural past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaytunna", "taqannā", "tuqunnītunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تقنوا (form V)\n# تَقَنَّوْا (taqannaw) /ta.qan.naw/: inflection of تَقَنَّى (taqannā):\n## third-person masculine plural past active\n## second-person masculine plural imperative\n# تُقُنُّوا (tuqunnū) /tu.qun.nuː/: third-person masculine plural past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taqannaw", "taqannā", "tuqunnū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنى",
+      "tur": "verb",
+      "baslik": "يتقنى (form V)\n# يَتَقَنَّى (yataqannā) /ja.ta.qan.naː/: third-person masculine singular non-past active indicative/subjunctive of تَقَنَّى (taqannā)\n# يُتَقَنَّى (yutaqannā) /ju.ta.qan.naː/: third-person masculine singular non-past passive indicative/subjunctive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannā", "taqannā", "yutaqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنى",
+      "tur": "verb",
+      "baslik": "تتقنى (form V)\n# تَتَقَنَّى (tataqannā) /ta.ta.qan.naː/: inflection of تَقَنَّى (taqannā):\n## second-person masculine singular non-past active indicative/subjunctive\n## third-person feminine singular non-past active indicative/subjunctive\n# تُتَقَنَّى (tutaqannā) /tu.ta.qan.naː/: inflection of تَقَنَّى (taqannā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannā", "taqannā", "tutaqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أتقنى",
+      "tur": "verb",
+      "baslik": "أتقنى (form V)\n# أَتَقَنَّى (ʔataqannā) /ʔa.ta.qan.naː/: first-person singular non-past active indicative/subjunctive of تَقَنَّى (taqannā)\n# أُتَقَنَّى (ʔutaqannā) /ʔu.ta.qan.naː/: first-person singular non-past passive indicative/subjunctive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataqannā", "taqannā", "ʔutaqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقنيتا",
+      "tur": "verb",
+      "baslik": "تُقُنِّيَتَا • (tuqunniyatā) (form V) /tu.qun.ni.ja.taː/\n# third-person feminine dual past passive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tuqunniyatā", "taqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنيان",
+      "tur": "verb",
+      "baslik": "تتقنيان (form V)\n# تَتَقَنَّيَانِ (tataqannayāni) /ta.ta.qan.na.jaː.ni/: inflection of تَقَنَّى (taqannā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُتَقَنَّيَانِ (tutaqannayāni) /tu.ta.qan.na.jaː.ni/: inflection of تَقَنَّى (taqannā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannayāni", "taqannā", "tutaqannayāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنيان",
+      "tur": "verb",
+      "baslik": "يتقنيان (form V)\n# يَتَقَنَّيَانِ (yataqannayāni) /ja.ta.qan.na.jaː.ni/: third-person masculine dual non-past active indicative of تَقَنَّى (taqannā)\n# يُتَقَنَّيَانِ (yutaqannayāni) /ju.ta.qan.na.jaː.ni/: third-person masculine dual non-past passive indicative of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannayāni", "taqannā", "yutaqannayāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نتقنى",
+      "tur": "verb",
+      "baslik": "نتقنى (form V)\n# نَتَقَنَّى (nataqannā) /na.ta.qan.naː/: first-person plural non-past active indicative/subjunctive of تَقَنَّى (taqannā)\n# نُتَقَنَّى (nutaqannā) /nu.ta.qan.naː/: first-person plural non-past passive indicative/subjunctive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataqannā", "taqannā", "nutaqannā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تتقنيا",
+      "tur": "verb",
+      "baslik": "تتقنيا (form V)\n# تَتَقَنَّيَا (tataqannayā) /ta.ta.qan.na.jaː/: inflection of تَقَنَّى (taqannā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُتَقَنَّيَا (tutaqannayā) /tu.ta.qan.na.jaː/: inflection of تَقَنَّى (taqannā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-p",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataqannayā", "taqannā", "tutaqannayā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنين",
+      "tur": "verb",
+      "baslik": "يتقنين (form V)\n# يَتَقَنَّيْنَ (yataqannayna) /ja.ta.qan.naj.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of تَقَنَّى (taqannā)\n# يُتَقَنَّيْنَ (yutaqannayna) /ju.ta.qan.naj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannayna", "taqannā", "yutaqannayna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يتقنيا",
+      "tur": "verb",
+      "baslik": "يتقنيا (form V)\n# يَتَقَنَّيَا (yataqannayā) /ja.ta.qan.na.jaː/: third-person masculine dual non-past active subjunctive/jussive of تَقَنَّى (taqannā)\n# يُتَقَنَّيَا (yutaqannayā) /ju.ta.qan.na.jaː/: third-person masculine dual non-past passive subjunctive/jussive of تَقَنَّى (taqannā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataqannayā", "taqannā", "yutaqannayā"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From Aramaic קַנְיָא / ܩܢܝܐ (qanyā, “reed, cane, tube”), from Akkadian 𒂵𒉡𒌑𒌝 (qanûm).\nSense 2 is a semantic loan from English channel.",
+      "kognatlar": [
+        ["קַנְיָא", "קניא#Aramaic"],
+        ["ܩܢܝܐ", "ܩܢܝܐ#Classical_Syriac"],
+        ["𒂵𒉡𒌑𒌝", "qanûm#Akkadian"],
+        ["channel", "channel#English"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Possibly borrowed from Ancient Greek Καινή (Kainḗ).",
+      "kognatlar": [
+        ["مَوْقِعُ", "موقع#Arabic"],
+        ["Καινή", "Καινή#Ancient_Greek"]
+      ]
+    },
+    {
+      "metin": "Color or defect adjective from the root ق ن و (q n w).",
+      "kognatlar": [
+        ["ق ن و", "Appendix:Arabic roots/ق ن و"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "QNW",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye dön EtymArab QNW (قنو) BP – • HDAL • © SG | 15 Şubat 2021 √QNW “kök” ❌✅▪ QNW_1 ‘mızrak, kargı; sap, gönder; boru, kamış; kanal; mecra’ ↗ qanāẗ ▪ QNW_2 ‘edinmek, iktisap etmek, temellük etmek’ ↗ qanā (varyantı qanà, √QNY) ▪ QNW_3 ‘hurma salkımı’ ↗ qunw, varyantı qinw ▪ QNW_4 ‘koyu (kırmızı), kan (kırmızısı)’ ↗ qān(in) (√QāN, QNY), qāniʔ (√QNʔ) ▪ QNW_5 ‘teknik, usûl’ ↗ tiqn (√TQN) Krş. BAH2008#QNW/Y: ‘bilhassa üreme maksadıyla hayvan edinmek, mâlik olmak; servet edinmeye vesile olmak, kanaat etmek; küçük dere; mızrak gönderi, dal, üzerinde hurması olan yahut olmayan hurma salkımı sapları’ ▪ QNW_1 maddesinin menşei, büyük bir ihtimalle, Ana Sâmîce *qanaw‑ ‘kamış’ kökünden gelen (Huehnergard2011) Akadca qanû ‘kamış’ kelimesidir. ▪ QNW_2 ‘edinmek, temellük etmek’ ile QNW_3 ‘hurma salkımı’ maddelerinin her ikisi de QNW_1 köküne bağlı görünmektedir: Hurma salkımı, kamış saplarına olan benzerliğinden ötürü; ‘edinmek, temellük etmek’ fiili ise ismin ‘ölçü çubuğu’ ve dolayısıyla ‘terazi’ mânâsından alınmış olması hasebiyle bu köke dayanır. ▪ QNW_4: Türkçe kan ‘kan?’ kelimesinden ▪ QNW_5: √QNW köküyle alâkasızdır. ▪ Mukabili olan Sâmî kelimelerle aynı menbadan alınan İngilizce cane (kamış, baston), can (teneke kutu), canister (kutu, mahfaza), canal (kanal), channel (mecra, kanal), canyon (kanyon), canon (kanun, kaide), cannon (top) gibi pek çok Avrupa kelimesi, bu kökten türeyen Arapça kelimelerle dolaylı olarak alâkalıdır, krş. ↗ qanāẗ ve ↗ qānūn. – ▪ QNW_1: Akadca qanû ‘kamış; (hoş kokulu bir kamış); ok; boru, künk; ölçü çubuğu; (bir uzunluk ölçüsü); arazi parçası’, İbrânîce qānêʰ ‘boru; terazi’, Arapça qanāẗ ‘mızrak, kargı; sap, gönder; boru, künk; kanal; mecra’ ▪ QNW_2: Akadca qanû, İbrânîce qānāʰ, Ârâmîce qənā, Arapça qanā, Güney Arapçası qny, Ge'ez (Habeşçe) qanaya ‘satın almak, edinmek’. ▪ QNW_3: muhtemelen QNW_1 gibidir. ▪ QNW_4: ↗ qān(in) (√QāN, QNY), qāniʔ (√QNʔ) ▪ QNW_5: ↗ tiqn (√TQN) ▪ QNW_1: Zimmern1914, İbrânîce, Ârâmîce ve Arapça şekillerin tamamının, (CAD’a göre) temel mânâsı 1 ‘kamış’ ve bundan hareketle 2 bir nevi hoş kokulu kamış (krş. Arapça ↗ qinnaẗ), 3 ok, 4 boru veya künk, 5 ölçü çubuğu, dolayısıyla 6 bir uzunluk ölçüsü ve 7 arazi parçası olan Akadca qanû ismine dayandığı kanaatindedir. Akadca tâbirin bizzat kendisi Sümerce gi kelimesinden bir iktibas olabilir, lâkin diğer araştırmacılar Sâmîce *qanaw‑ ‘kamış’ kökünü yeniden kurmaktadırlar. — Akadca qanû kelimesinin İbrânîceye sadece ‘kamış’ mânâsıyla değil, aynı zamanda yine hususi bir hoş kokulu kamış nev'i, ‘boru’, 6 arşınlık bir uzunluk ölçüsü, ‘terazi kolu’ ve dolayısıyla ‘terazi’ mânâlarıyla qānêʰ olarak iktibas edildiği, Zimmern’e göre kat'îdir. — Aynı Akadca qanû (yahut İbrânîce kelime) muhtemelen Yunancaya da geçmiş, oradan Latince yoluyla pek çok Avrupa diline intikal etmiştir, aşağıda WESTLANG (Batı dilleri) kısmına bakınız. ▪ QNW_2: Zimmern1914, ‘satın almak, edinmek’ fiilinin (isimden türeme bir teşkil olarak) QNW_1 maddesinin hususileşmiş ‘terazi’ mânâsına dayandığını muhakkak addeder. Onun nazarında vâzıh olmayan yegâne husus, Akadca dışındaki fiillerin doğrudan doğruya Akadca isimden mi, yoksa sadece Akadcada bulunan isimden iktibas edilmiş isimler vasıtasıyla mı türediğidir. Müellife göre, Akadca qanû kelimesinin İbrânîce qānêʰ kelimesinin aksine ekseriyetle ‘terazi’ değil de sadece ‘ölçü çubuğu’ mânâsına gelmesi vakıası, bu doğrudan iktibas ihtimalinin aleyhindedir. Bununla birlikte Akadcada qanû ‘satın almak, edinmek’ fiili de mevcuttur. Ancak bu fiil Yeni Asurcadan daha erken bir devirde tevsik edilmemiştir ve bu sebeple bizzat kendisi Batı Sâmîceden bir (tekrar) iktibas olabilir. ▪ QNW_3: Muhtemelen Arapça qanāẗ kelimesine bağlıdır: ‘sap, dal’ > ‘hurmalı dal’ > ‘hurma salkımı’. 1. İbrânîce qānê haṭ-ṭôb ‘hoş kokulu eğir otu’ tâbiri, muhtemelen doğrudan doğruya Akadca qan ṭuppi (qanṭuppu, qarṭuppu) ‘kamış kalem’ tâbirinin tesiri altında kalmıştır. ▪ Avrupa dillerindeki bir dizi kelime (meselâ İngilizce cane, can, canister, canal, channel, canyon, canon, cannon), Sâmîcedeki ‘kamış; (ve dolayısıyla:) boru, künk’ (QNW_1) kelimesine dayanır. Tafsilât için krş. ↗ qanāẗ ve ↗ qānūn. – ✅❌Kaynaklar ; üst veri ; gramer ; İngilizce ; mefhum ; tarihçe ; kökteşler ; münakaşa ; Batı dilleri ; türevler ;❌",
+    "temiz": "✅▪ QNW_1 ‘spear, lance; shaft; tube, pipe; canal; channel’ ↗ qanāẗ ▪ QNW_2 ‘to acquire, appropriate’ ↗ qanā (var. qanà , √QNY) ▪ QNW_3 ‘bunch of dates’ ↗ qunw , var. qinw ▪ QNW_4 ‘deep(-red), blood(-red)’ ↗ qān (in) (√QāN, QNY), qāniʔ (√QNʔ) ▪ QNW_5 ‘technique’ ↗ tiqn (√TQN) Cf. BAH2008#QNW/Y: ‘to acquire livestock primarily for breeding, to possess; to cause to acquire wealth, to be content; rivulet; a spear shaft, branch, stalks of dates with or without the dates’ ▪ The origin of QNW_1 is, with all probability, the Akk qanû ‘reed’, from protSem * qanaw‑ ‘reed’ (Huehnergard2011). ▪ QNW_2 ‘to acquire, appropriate’ and QNW_3 ‘bunch of dates’ both seem to depend on QNW_1: the bunch of dates because of its similarity with stalks of reed, the vb. ‘to acquire, appropriate’ being taken from the meaning of ‘measuring rod’, and hence also ‘scales’, of the n. ▪ QNW_4 : from Tu kan ‘blood?’ ▪ QNW_5 : unrelated to √QNW. ▪ Taken from the same source as corresponding Sem items, many European words, like Engl cane , can , canister , canal , channel , canyon , canon , cannon , are indirectly related to Ar words from this root, cf. ↗ qanāẗ and ↗ qānūn . – ▪ QNW_1 : Akk qanû ‘reed; (a fragrant reed); arrow; tube, pipe; measuring rod; (a measure of length); plot of land’, Hbr qānêʰ ‘tube, pipe; scales’, Ar qanāẗ ‘spear, lance; shaft; tube, pipe; canal; channel’ ▪ QNW_2 : Akk qanû , Hbr qānāʰ , Aram qənā , Ar qanā , SAr qny , Gz qanaya ‘to buy, acquire’. ▪ QNW_3 : probably as QNW_1. ▪ QNW_4 : ↗ qān (in) (√QāN, QNY), qāniʔ (√QNʔ) ▪ QNW_5 : ↗ tiqn (√TQN) ▪ QNW_1 : Zimmern1914 thinks that the Hbr, Aram, and Ar forms all go back to the Akk n. qanû with the basic meaning (accord. to CAD) of 1 ‘reed’, and hence also 2 a type of fragrant reed (cf. Ar ↗ qinnaẗ ), 1 3 an arrow, 4 a tube or pipe, 5 a measuring rod, hence also 6 a measure of length, and 7 a plot of land. The Akk term may itself be a borrowing from Sum gi , but others reconstruct Sem * qanaw‑ ‘reed’. — The borrowing of Akk qanû into Hbr as qānêʰ , meaning not only ‘reed’ but again also a specific type of aromatic reed, ‘tube, pipe’, a measure of length of 6 cubits, a ‘beam of scales’, and hence ‘scales’, is, accord. to Zimmern, secured. — The same Akk qanû (or the Hbr word) was probably also loaned into Grk, from where it passed, via Lat, into many European languages, see WESTLANG below. ▪ QNW_2 : Zimmern1914 takes a dependence (as denominative formation) of ‘to buy, acquire’ on QNW_1 in the specialised sense of ‘scales’ for granted. The only thing that is not clear to him is whether the non-Akk vb.s are directly from the Akk n. or only via the n.s that are borrowed from the Akk one. Against this direct borrowing speaks the fact that, accord. to the author, Akk qanû , unlike Hbr qānêʰ , usually does not mean ‘scales’, but only ‘measuring rod’. There is, however, also the Akk vb. qanû ‘to buy, acquire’. But this is attested not earlier than in nAss and thus may itself be a (re-)borrowing from WSem. ▪ QNW_3 : Probably dependent on Ar qanāẗ : ‘shaft’ > ‘shaft with dates’ > ‘bunch of dates’. 1 . Hbr qānê haṭ-ṭôb ‘fragrant calamus’ is probably directly influenced by Akk qan ṭuppi ( qanṭuppu , qarṭuppu ) ‘reed stylus’. ▪ A number of words in European languages (e.g., Engl cane , can , canister , canal , channel , canyon , canon , cannon ) go back to the Sem word for ‘reed; ( and hence also: ) tube, pipe’ (QNW_1). For details cf. ↗ qanāẗ and ↗ qānūn .✅"
+  },
+  "kuran": {
+    "gecis": 1,
+    "ilk": "6:99:23:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "قِنْوَان": 1
+    },
+    "bicimler": {
+      "قِنْوَانٌ": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "قِنْوان",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "قِنْوَانٌ",
+          "ilk": "6:99",
+          "adet": 1,
+          "tr": "salkımlar"
+        }
+      ],
+      "tr": "salkımlar",
+      "nasil": "masdar · sülâsî mücerred · fa'alān ; masdar · sülâsî mücerred · fi'lān ; masdar · sülâsî mücerred · fu'lān (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "tafdîl · sülâsî",
+      0,
+      "af'al",
+      "kıyâsî · ilal",
+      "أَقْنَى",
+      "ʾaqnā",
+      "Vasftır, doğan burunlu adama denir",
+      "lugat",
+      "Vikisözlük: hooked, crooked, curved, aquiline, falcate · Kamus"
+    ],
+    [
+      "tafdîl (müennes) · sülâsî",
+      2,
+      "fa'lâ'",
+      "kıyâsî",
+      "قَنْوَاء",
+      "qanwāʾ",
+      "Müennesi, doğan burunlu olan avret",
+      "lugat",
+      "Vankulu"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      30,
+      "fa'al + cem‘-i sâlim müennes (-ât)",
+      "semâî aday · ilal",
+      "قَنَوَات",
+      "qanawāt",
+      "Su yolları, kanallar",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "cem‘u’l-cem‘ (aday)",
+      13,
+      "fa'al + ât",
+      "semâî aday · ilal",
+      "قَنَوَات",
+      "qanawāt",
+      "Su yolları, kanallar",
+      "lugat",
+      "Kubbealtı"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb II", "taf'īl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb II", "mufa''al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb III", "mufā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IV", "muf'al + müennes", "r3"],
+    ["ism-i merre · bâb V", "tafa''ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb V", "mutafa''al + müennes", "r3"],
+    ["ism-i merre · bâb VI", "tafā'ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb VI", "mutafā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VII", "munfa'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb X", "mustaf'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["sıfat-ı müşebbehe", "fa'al + müennes", "r3"],
+    ["sıfat-ı müşebbehe", "fa'al + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["sıfat-ı müşebbehe", "fa'al + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["mensûb", "fa'al + iyy", "r3"],
+    ["masdar-ı sınâî", "fa'al + iyye", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'al + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fi'al + tâ (tekili)", "r3"],
+    ["cem‘-i mükesser (aday)", "fu'alā'", "r5"],
+    ["cem‘-i mükesser (aday)", "fe'âil", "r5"]
+  ],
+  "mana": {
+    "ince": "event.n.01",
+    "orta": "noun.communication",
+    "ust": "söz ve haber",
+    "dayanak_synset": "channel.n.05",
+    "dayanak_tanim": "(often plural) a means of communication or access",
+    "synset_sayisi": 12
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 40,
+      "merkez_kok": "سكب",
+      "merkez_mana": "Sakb: dökmek, boşaltmak",
+      "boy": 106
+    },
+    "ince": {
+      "kume": 268,
+      "merkez_kok": "قطر",
+      "merkez_mana": "Katr: damla; kıtar: boru, katran",
+      "boy": 38
+    }
+  },
+  "wordnet": [
+    "abridge.v.01",
+    "act.n.02",
+    "artifact.n.01",
+    "body_part.n.01",
+    "channel.n.04",
+    "chase.v.01",
+    "cut.v.01",
+    "ignore.v.01",
+    "reduce.v.01",
+    "transferred_property.n.01"
+  ],
+  "muhassas": {
+    "kitap": "السلاح",
+    "kok_gecis": 132.1,
+    "kitapta_gecis": 19.1,
+    "zenginlesme": 2.95
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

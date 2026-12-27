@@ -1,0 +1,902 @@
+{
+  "kok": "لجج",
+  "tur": "fiil",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["kuran-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Yönelim",
+  "baz_ayrim": "ısrar et",
+  "tur_kuran": {
+    "fiil": 2,
+    "isim": 2
+  },
+  "fiil": "ısrar et",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "orta",
+  "sinif": "muzâ‘af",
+  "ses": {
+    "harf": "ل",
+    "fasil": "لج",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Lecce: ısrar etmek, azgınlaşmak; lücce: derin deniz",
+  "esas_manalar": "bir şeyin tekrar tekrar gelip gitmesi{ısrar etmek{azgınlaşmak};engin deniz, dalga}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "lecac",
+        "yazilis": "اَللَّجَاجُ",
+        "okunus": "el-lecâc",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَللَّجَاجَةُ [el-lecâcet]✅❌ (lâmların fethiyle)❌✅ Husûmet manâsınadır. Murâd, husûmette inâd eylemektir, zîrâ müellifin Basâirde beyânına göre mezcûr ve memnû olduğu husûsta temâdî ve inâd manâsına mevzûdur. Türkîde bundan önegülük ile tabîr olunur;✅❌ yukâlu: لَجِجْتَ يَا فُلاَنُ تَلَجُّ لَجَاجًا وَلَجَاجَةً مِنَ الْبَابِ الرَّابِعِ ve yukâlu: لَجَجْتَ تَلِجُّ مِنَ الْبَابِ الثَّانِي أَيْ تَمَادَيْتَ وَعَنِدْتَ فِي الْخُصُومَةِ ❌✅Ve لَجَاجَةٌ [lecâcet] Açlığın şiddetinden yürek oynamağa denir;✅❌ yukâlu: فِي فُؤَادِهِ لَجَاجَةٌ أَيْ خَفَقَانٌ مِنَ الْجُوعِ❌",
+            "misaller": [
+              ["لَجِجْتَ يَا فُلاَنُ تَلَجُّ لَجَاجًا وَلَجَاجَةً مِنَ الْبَابِ الرَّابِعِ", ""],
+              ["لَجَجْتَ تَلِجُّ مِنَ الْبَابِ الثَّانِي أَيْ تَمَادَيْتَ وَعَنِدْتَ فِي الْخُصُومَةِ", ""],
+              ["فِي فُؤَادِهِ لَجَاجَةٌ أَيْ خَفَقَانٌ مِنَ الْجُوعِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَجَاج"]
+      },
+      {
+        "madde": "el-leclecet",
+        "koken": "❌زَلْزَلَةٌ [zelzelet] vezninde❌",
+        "yazilis": "اَللَّجْلَجَةُ",
+        "okunus": "el-leclecet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلتَّلَجْلُجُ [et-telecluc]✅❌ (تَزَلْزُلٌ [tezelzul] vezninde)❌✅ Kelâmı selâset ve talâkatle edâ eylemeyip ağızında lokma çiğner gibi terdîd ederek sarmaşık söylemek manâsınadır, müttehem adamın dilini çiğnereyerek töhmetini söylediği✅❌ gibi; yukâlu: لَجْلَجَ فِي الْكَلاَمِ وَتَلَجْلَجَ إِذَا تَرَدَّدَ فِيهِ❌",
+            "misaller": [
+              ["لَجْلَجَ فِي الْكَلاَمِ وَتَلَجْلَجَ إِذَا تَرَدَّدَ فِيهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَجْلَجَة"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "lecac",
+        "yazilis": "اَللَّجَاجُ",
+        "okunus": "el-lecâc",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَللَّجَاجَةُ [el-lecâcet]✅❌ (ikisinde dahi lâmın fethiyle)❌✅ İnâd etmek;✅❌ yukâlu: لَجِجْتَ تَلَجُّ لَجَاجًا وَلَجَاجَةً مِنَ الْبَابِ الرَّابِعِ❌",
+            "misaller": [
+              ["لَجِجْتَ تَلَجُّ لَجَاجًا وَلَجَاجَةً مِنَ الْبَابِ الرَّابِعِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَجَاج"]
+      },
+      {
+        "madde": "el-leclecet",
+        "koken": "❌alâ-vezni اَلزَّلْزَلَة [ez-zelzelet]❌",
+        "yazilis": "اَللَّجْلَجَةُ",
+        "okunus": "el-leclecet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesneyi ağızda gezdirmek;✅❌ yukâlu: يُلَجْلِجُ الْمُضْغَةَ فِي فَمِهِ أَيْ يَرُدُّهَا لِلْمَضْغِ ❌✅Yanî “Lokmayı ağzında çiğnemek için gezdirir.” Ve لَجْلَجَةٌ [leclecet] Kelâmda tereddüde dahi derler.✅",
+            "misaller": [
+              ["يُلَجْلِجُ الْمُضْغَةَ فِي فَمِهِ أَيْ يَرُدُّهَا لِلْمَضْغِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَجْلَجَة"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "LECAC – LECÂCET",
+        "tur": "i.",
+        "koken": "✅Ar. lecāc – lecācet✅",
+        "yazilis": "ﻟﺠﺎﺟﺖ – ﻟﺠﺎﺝ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Düşmanlıkta inat etme, ayak direme, çekişme✅",
+            "misaller": [
+              ["Geldi hüdhüd ara yere bî-lecâc / Hüllesi eğninde vü başında tâc", "Gülşehrî"],
+              ["Lecâc u gayz u taassubla canlanır zâhid / Misâl-i mâr-ı siyeh pîç ü tâbsız yaşamaz", "Hersekli Ârif Hikmet"],
+              ["Pâyan ver elverir bu inâd u lecâcete / Celb eyledim unutma seni bâb-ı hâcete", "Abdülhak Hâmit"]
+            ]
+          }
+        ],
+        "kelime": ["لَجَاج"]
+      },
+      {
+        "madde": "LÜCCE",
+        "tur": "i.",
+        "koken": "✅Ar. lucce✅",
+        "yazilis": "ﻟﺠّﻪ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Engin deniz, umman✅",
+            "misaller": [
+              ["Aceb mi lücce-i bahr-ı safâya âşinâ olsam", "Zâtî"],
+              ["Serâb lücce olup lücceler serâb olmuş", "Nâilî"],
+              ["Miyân-ı lücce-i gamda kalır mı keştî-i dil / Aceb müsâade-i rûzıgâr olmaz mı", "Sâmi’den"]
+            ]
+          },
+          {
+            "no": 2,
+            "etiket": "mec.",
+            "tanim": "✅Kalabalık, güruh, cemmigafir✅",
+            "misaller": [
+              [
+                "Onun yanında uruc ettiğin sâir guzât-ı müslimin gördükleri sâat lücce-i cem’iyyetler hurûşa gelip…",
+                "Râşid Târihi’nden"
+              ]
+            ]
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Lücce lücce",
+            "tanim": "Dalga dalga",
+            "misaller": [
+              [
+                "Kulak verin de neler söylüyor bakın idrâk / Bu lücce lücce tekâsüf, bu sa’y-i dehşet-nâk",
+                "Mehmet Âkif’ten"
+              ]
+            ]
+          }
+        ],
+        "kelime": ["لُجَّة"]
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "lecâcet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅İnat✅"
+          }
+        ],
+        "kelime": ["لَجَاجَة"]
+      },
+      {
+        "madde": "lücce",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kalabalık. Gümüş. Deniz, engin su✅"
+          }
+        ],
+        "kelime": ["لُجَّة"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "لَجَّ",
+      "metin": "(لَجَّ) اللَّامُ وَالْجِيمُ أَصْلٌ صَحِيحٌ يَدُلُّ عَلَى تَرَدُّدِ الشَّيْءِ بَعْضِهِ عَلَى بَعْضٍ، وَتَرْدِيدُ الشَّيْءِ. مِنْ ذَلِكَ اللَّجَاجُ، يُقَالُ لَجَّ يَلَجُّ، وَقَدْ لَجِجْتُ عَلَى فَعِلْتُ لَجَجًا وَلَجَاجًا. وَمِنَ الْبَابِ لُجُّ الْبَحْرِ، وَهُوَ قَامُوسُهُ، وَكَذَلِكَ لُجَّتُهُ، لِأَنَّهُ يَتَرَدَّدُ بَعْضُهُ عَلَى بَعْضٍ. يُقَالُ الْتَجَّ الْبَحْرُ الْتِجَاجًا. وَفِي الْحَدِيثِ: «مَنْ رَكِبَ الْبَحْرَ إِذَا الْتَجَّ فَقَدْ بَرِئَتْ مِنْهُ الذِّمَّةُ &quot;.» وَالسَّيْفُ يُسَمَّى لُجًّا، وَإِنَّمَا هَذَا عَلَى التَّشْبِيهِ، كَأَنَّهُ فُخِّمَ أَمْرُهُ فَشُبِّهَ بِلُجِّ الْبَحْرِ، وَمِنْ ذَلِكَ حَدِيثُ طَلْحَةَ: «فَقَدَّمُوا فَوَضَعُوا اللُّجَّ عَلَى قَفَيَّ &quot;.» وَيُقَالُ: لَجْلَجَ الرَّجُلُ الْمُضْغَةَ فِي فِيهِ، إِذَا رَدَّدَهَا وَلَمْ يُسِغْهَا. قَالَ زُهَيْرٌ:\nيُلَجْلِجُ مُضْغَةً فِيهَا أَنِيضُ ... أَصَلَّتْ فَهِيَ تَحْتَ الْكَشْحِ دَاءُ\nوَاللَّجْلَاجُ: الَّذِي يُلَجْلِجُ فِي كَلَامِهِ لَا يُعْرِبُ. وَاللَّجَّةُ: الْجَلَبَةُ. قَالَ أَبُو النَّجْمِ:\nفِي لَجَّةٍ أَمْسِكْ فُلَانًا عَنْ فُلِ\nوَيَقُولُونَ: فِي فُؤَادِ فُلَانٍ لَجَاجَةٌ، وَهُوَ أَنْ يَخْفُِقَ لَا يَسْكُنُ مِنَ الْجُوعِ. وَهُوَ مِنَ اللَّجَاجِ، وَاللَّجَاجُ الظَّلَامُ: اخْتِلَاطُهُ، وَهُوَ مُشَبَّهٌ بِالْتِجَاجِ الْبَحْرِ. وَيُسْتَعَارُ هَذَا فَيُقَالُ عَيْنٌ مُلْتَجَّةٌ: شَدِيدَةُ السَّوَادِ.",
+      "baslik_tr": "✅Lecce (لَجَّ)✅",
+      "metin_tr": "✅(Lecce) Lâm ve cîm, bir şeyin bir kısmının diğeri üzerine gidip gelmesine ve şeyin tekrarlanmasına delâlet eden sahih bir asıldır. Bundan ‘lecâc’: ‘lecce yelicü’ denir; ‘lecictü’✅❌ de ‘fe‘iltü’ vezninde❌✅ ‘lececen ve lecâcen’ diye gelir. Bu bâbdan ‘lüccü’l-bahr’: denizin enginidir, ‘lüccetühû’ da öyle; çünkü bir kısmı diğerine gidip gelir. ‘İltecce’l-bahr iltîcâcen’ denir. Hadîste: «Deniz çalkalanırken ona binenden zimmet berî olmuştur.» Kılıca ‘lücc’ denir; bu ancak teşbih yoluyladır, sanki işi azamet kazanıp deniz enginine benzetilmiştir; bundan Talha hadîsi: «Öne geçirdiler de lüccü ensemin üzerine koydular.» ‘Lelcele’r-racülü’l-mud‘ate fî fîhi’: ağzında lokmayı çevirip yutmadığında denir. ✅❌Züheyr dedi:\nİçinde hâlâ pişmemiş et bulunan lokmayı çevirir ... öyle bir hastalık ki böğrün altında dert oldu\n‘Lelcâc’: sözünde kekeleyen, açık konuşmayandır. ‘Lecce’: gürültüdür. Ebû’n-Necm dedi:\nGürültü içinde, filânı filândan alıkoy\nDerler ki: ‘Fî fü’âdi fülânin lecâcetün’: yani açlıktan çarpıp durmaz. Bu ‘lecâc’dan; ‘lecâc’: karanlık, karanlığın karışmasıdır; denizin çalkalanmasına benzetilmiştir. Bu istiâre edilir ve ‘aynün mültecce’ denir: siyahlığı şiddetli.❌"
+    }
+  ],
+  "cebel": {
+    "fasil": "اللام والجيم",
+    "baslik": "لجج - لجلج",
+    "mihveri": "تراكُم بكثافة بالغة للشيء (الرخو) في مقره (1): نحو الماء الموصوف في البحر، والنبات الموصوف في الأرض، ونحو الظلام الكثيف. ومنه \"بحر، لجُاج- كغُراب ولجى كدُريّ: واسع اللُجّ {فِي بَحْرٍ لُجِّيٍّ يَغْشَاهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ} [النور: 40]، {فَلَمَّا رَأَتْهُ حَسِبَتْهُ لُجَّةً} [النمل: 44] ومنه \"لجَّ في الأمر (كفرّ وكظَل): تمادى عليه وأبي أن ينصرف عنه (أكْثَرَ وكثف وراكَم منه) {بَلْ لَجُّوا فِي عُتُوٍّ وَنُفُورٍ} [الملك: 21]، {لَلَجُّوا فِي طُغْيَانِهِمْ يَعْمَهُونَ} [المؤمنون: 75]. ومن التراكم عُبِّر به عن عدم الانصراف لأن التراكم تكدس في نفس المكان: \"لجْلَجَ اللُقمةَ في فيه: أدارها من غير مَضْغ ولا إساغة، واللَجْلاج في الكلام- بالفتح: الذي يجول لسانُه في شِدقه يثقُل عليه الكللامُ من غير إبانة (يتراكَمُ الكلامُ في فيه لا يخرج) و \"الباطل لجلَج: يرَدَّد من غير أن ينفُذ \".",
+    "tam_metin": "{أَمَّنْ هَذَا الَّذِي يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ بَلْ لَجُّوا فِي عُتُوٍّ وَنُفُورٍ (21)} [الملك: 21]\n\"لجة البحر - بالضم: حيث لا يُدرَك قعرُه. لُجُّ البحر - بالضم: الماء الكثير الذي لا يُرى طرفاه. التَجَّ الموجُ: عظُم، والأرضُ: اجتمع نبتُها وطال وكثُر،\n(4/1955)\nوالظلامُ: التَبس واختَلط \".\n° المعنى المحوري\nتراكُم بكثافة بالغة للشيء (الرخو) في مقره (1): نحو الماء الموصوف في البحر، والنبات الموصوف في الأرض، ونحو الظلام الكثيف. ومنه \"بحر، لجُاج- كغُراب ولجى كدُريّ: واسع اللُجّ {فِي بَحْرٍ لُجِّيٍّ يَغْشَاهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ} [النور: 40]، {فَلَمَّا رَأَتْهُ حَسِبَتْهُ لُجَّةً} [النمل: 44] ومنه \"لجَّ في الأمر (كفرّ وكظَل): تمادى عليه وأبي أن ينصرف عنه (أكْثَرَ وكثف وراكَم منه) {بَلْ لَجُّوا فِي عُتُوٍّ وَنُفُورٍ} [الملك: 21]، {لَلَجُّوا فِي طُغْيَانِهِمْ يَعْمَهُونَ} [المؤمنون: 75].\nومن التراكم عُبِّر به عن عدم الانصراف لأن التراكم تكدس في نفس المكان: \"لجْلَجَ اللُقمةَ في فيه: أدارها من غير مَضْغ ولا إساغة، واللَجْلاج في الكلام- بالفتح: الذي يجول لسانُه في شِدقه يثقُل عليه الكللامُ من غير إبانة (يتراكَمُ الكلامُ في فيه لا يخرج) و \"الباطل لجلَج: يرَدَّد من غير أن ينفُذ \".",
+    "fasil_ozeti": "° معنى الفصل المعجمي (لج): التراكم ثم ما قد يلزمه من كثافة وشدة مادية -كما يتمثل في تراكم لجة الماء- في (لجج) وفي كثافة الشيء المحيط بمعنى الحماية النسبية التي توفرها كُنُس الوحش والكهوف، والولُج الأزقة - في (ولج)، وحصانة اللجأ (المعقل- في (لجأ).",
+    "mihveri_tr": "✅(Gevşek) bir şeyin kendi yerinde aşırı yoğunlukla birikmesidir (1): denizde tarif edilen su, yeryüzünde tarif edilen bitki ve yoğun karanlık gibi. Bundan: ‘bahr lecâc –✅❌ gurâb vezninde❌✅ ve lüccî –✅❌ düreyy vezninde: ❌✅engini geniş’ {Dalga üstüne dalga örten derin bir denizde} [Nûr: 40], {Onu görünce bir derin su sandı} [Neml: 44]; bundan ‘lecce fi’l-emr✅❌ (ferre ve zalle vezninde): ❌✅ona ısrar etti ve ondan dönmekten kaçındı (çoğalttı, yoğunlaştırdı ve yığdı)’ {Hayır, azgınlık ve nefret içinde ısrar ettiler} [Mülk: 21], {Taşkınlıklarında körü körüne ısrar ederlerdi} [Mü’minûn: 75]. Birikmeden, dönmemeyi ifade etmiştir; çünkü birikme aynı yerde yığılmadır: ‘Lelcele’l-lukmete fî fîhi: lokmayı çiğnemeden ve yutmadan çevirdi; ‘el-lelcâc fi’l-kelâm – fetha ile: dili yanağında dönüp sözü ağır gelen, açıkça söyleyemeyen’ (söz ağzında birikir, çıkmaz) ve ‘el-bâtılü lelcele: tekrar edilir ama içe işlemez’.✅"
+  },
+  "zemahseri": {
+    "hakikat": "رجل لجوج ولجوجة ولججة وملجاج، وفيه لجاج ولجج. والتجّ البحر: عظمت لجته وتموج، ولجّج القوم: دخلوا في اللجج، ولجّجت السفينة، وبحر لجّيّ. ولجلج المضغة في فيه: أدارها. ولجلج لسانه بكلام غير بيّن، وتلجلج لسانه به. ورجل لجلاج. واستجمر بالييلنجوج. قال الشماخ:\nيثقّب نارها والليل داجٍ ... بعيدان اليلنجوج الذكيّ",
+    "mecaz": "لجّ به الهمّ والنزاع. واستلجّ بيمينه إذا لم يكفّرها. والتجّ الظلام. والظعن تسبح في لج السراب. وأرض ملتجّة: شديدة الخضرة. وفي حديث طلحة: فوضعوا اللجّ على قفيّ: يريد السيف شبّهه باللج في كثرة مائه، وقيل: هو سيف الأشتر وكان يسميه: اليم واللجّ. وقال فيه:\nما خانني اليمّ في مأقطٍ ... ولا مشهد مذ شددت الإزارا\nوكأنه ينظر بمثل اللجتين أي المرآتين، كما يقال: عيناهخ كالماويّتين.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46312",
+      "arapca": [
+        "غِطَمٌّ",
+        "مُحِيطٌ",
+        "غَمْرٌ1",
+        "قَامُوسٌ",
+        "كَافِرٌ",
+        "طُوفَانٌ",
+        "لُجَّةٌ",
+        "لَجَّةٌ",
+        "بَحْرٌ",
+        "مَاءٌ",
+        "خِضَمٌّ",
+        "عُبَابٌ",
+        "نُوفَلٌ",
+        "يَمٌّ1"
+      ],
+      "ingilizce": [],
+      "tanim": "منطقة مائية واسعة محاطة باليابس أصغر من المحيط",
+      "misal": "سَارَتِ السَّفِينَةُ بِهِمْ تَشُقُّ ال_ شَقّاً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46706",
+      "arapca": [
+        "سَاجَلَ",
+        "طارَحَ",
+        "جَادَلَ",
+        "لَاجَّ",
+        "فَاصَلَ",
+        "فاوَضَ",
+        "فَاوَهَ",
+        "فَاوَهَ ب",
+        "خَاطَبَ",
+        "بَاحَثَ",
+        "شَافَهَ",
+        "قَادَحَ",
+        "حَاوَرَ",
+        "مَارَى",
+        "عَارَضَ",
+        "عَارَضَ في",
+        "ناقَشَ",
+        "ناقَشَ في",
+        "سَاوَمَ",
+        "سَاوَمَ بِ",
+        "سَاوَمَ عَلَى",
+        "سَاوَمَ فِي",
+        "حَدَّثَ",
+        "تَحَدَّثَ",
+        "تَحَدَّثَ ب",
+        "تَحَدَّثَ عن",
+        "حاجَّ",
+        "كَلَّمَ",
+        "كالَمَ",
+        "ناظَرَ",
+        "حَادَثَ"
+      ],
+      "ingilizce": [],
+      "tanim": "حادث شخص شخصاً آخر فيه للوصول إلى اتفاق",
+      "misal": "أوقفنا الجندي ومنعنا من السير لأن أخي نسي بطاقة هويته في المنزل ف_ أبي وأقنعه بأن أخي لا يمتلك بطاقة هوية حتى الآن",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47191",
+      "arapca": [
+        "سَاجَلَ",
+        "طارَحَ",
+        "جَادَلَ",
+        "لَاجَّ",
+        "فاوَضَ",
+        "خَاطَبَ",
+        "بَاحَثَ",
+        "شَافَهَ",
+        "نازَعَ",
+        "قَادَحَ",
+        "تَحَاوَرَ",
+        "حَاوَرَ",
+        "مَارَى",
+        "عَارَضَ",
+        "عَارَضَ في",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في",
+        "ناقَشَ",
+        "ناقَشَ في",
+        "حَدَّثَ",
+        "حاجَّ",
+        "كَلَّمَ",
+        "كالَمَ",
+        "كابَرَ",
+        "كابَرَ على",
+        "كابَرَ في",
+        "تَجَادَلَ",
+        "ناظَرَ",
+        "حَادَثَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل التكلم مع شخص و الرد على رأيه وكلامه",
+      "misal": "_ أخي الشرطي ليلغي المخالفة التي حررها له من غير سبب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47220",
+      "arapca": ["لَجَّ", "لَجَّ في", "أَلَحَّ على", "أَلَحَّ في", "أَلْحَفَ", "أَلْحَفَ ب", "أَحْفَى", "أَصَرَّ على"],
+      "ingilizce": [],
+      "tanim": "عملية الطلب المتكرر والمستمر لأمر ما مع التأكيد والشدّة",
+      "misal": "_ كاظم على إكمال دراسته في الخارج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48515",
+      "arapca": ["لُجَّةٌ", "لَجَّةٌ", "تَيَّارٌ", "مَوْجٌ", "عُبَابٌ"],
+      "ingilizce": [],
+      "tanim": "الماء الكثير الهائج",
+      "misal": "احذر من ال_ من أن يجرفك معه فيغرقك",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51161",
+      "arapca": ["بَلْبَلَةٌ", "لَجْلَجَةٌ", "تَرَدُّدٌ", "قَلَقٌ", "اِضْطِرَابٌ"],
+      "ingilizce": [],
+      "tanim": "حالة من لارْتِباكَ وَالتَّشْوِيشَ والفَوْضَى ناتجة عن الفتن وضياع الحق",
+      "misal": "الحادث المفاجئ كان سبب _ أبو خليل في إعطاء موافقته لاجراء عملية ولده",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52982",
+      "arapca": ["لَجُوجٌ", "مُلِجّ"],
+      "ingilizce": [],
+      "tanim": "صفة الشخص الذي يطلب ويكرر طلبه بكثرة حتى الحصول عليه",
+      "misal": "كان الولد _اً حتى اشترى له والده الدراجة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54483",
+      "arapca": ["لَجَّ", "لَجَّ في", "أَلَحَّ على", "أَلَحَّ في", "أَلْحَفَ", "أَلْحَفَ ب", "أَحْفَى", "أَصَرَّ على"],
+      "ingilizce": [],
+      "tanim": "فعل طلب الشيء أكثر من مرة",
+      "misal": "_ الطفل على ركوب الدراجة",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Kuru karalarla çevrili, okyanustan küçük geniş sulak bölge",
+      "misal": "Gemi, onlarla birlikte denizi yara yara yürüdü."
+    },
+    {
+      "tanim": "Bir kimse, bir başkasıyla bir uzlaşmaya varmak için onunla konuştu.",
+      "misal": "Asker bizi durdurup yürümemize mâni oldu; zira kardeşim nüfus kâğıdını evde unutmuştu. Babam onunla konuştu ve kardeşimin henüz nüfus kâğıdı bulunmadığına onu ikna etti."
+    },
+    {
+      "tanim": "Bir kimseyle konuşup onun re’yine ve sözüne cevap verme fiili",
+      "misal": "Kardeşim, sebepsiz yere yazdığı cezayı kaldırsın diye polis memuruyla konuştu."
+    },
+    {
+      "tanim": "Bir şeyi te’kîd ve şiddetle tekrar tekrar ve sürekli talep etme işlemi",
+      "misal": "Kâzım, tahsilini yurt dışında tamamlamakta ısrar etti."
+    },
+    {
+      "tanim": "Çok ve coşkun su",
+      "misal": "Seni sürükleyip boğmasın diye engin sudan sakın."
+    },
+    {
+      "tanim": "Fitnelerden ve hakkın yitirilmesinden doğan şaşkınlık, karışıklık ve kargaşa hâli",
+      "misal": "Ânî hâdise, Ebû Halîl’in oğlunun ameliyatına rızâ göstermesine sebep oldu."
+    },
+    {
+      "tanim": "İsteğini ele geçirinceye kadar çok isteyen ve talebini tekrarlayan şahsın sıfatı",
+      "misal": "Babası bisikleti alıncaya kadar çocuk ısrarcıydı."
+    },
+    {
+      "tanim": "Doğada başka madenlerle karışık bulunan, takı yapılan, beyaz, parlak, yumuşak, değerli madenin adı",
+      "misal": "Leylâ, arkadaşına gümüşten bir bilezik hediye etti."
+    },
+    {
+      "tanim": "Bir şeyi birden fazla talep etme fiili",
+      "misal": "Çocuk bisiklete binmekte ısrar etti."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "لج",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "لَجَّ • (lajja) I (first-person singular past لَجِجْتُ (lajijtu), non-past يَلَجُّ (yalajju), verbal noun لَجَج (lajaj) or لَجَاج (lajāj) or لَجَاجَة (lajāja))",
+      "anlam": [
+        "to be stubborn, to be obstinate",
+        "to insist, to be pertinacious, to be dogged",
+        "to persist, to continue",
+        "to bother, to pester",
+        "to weaken, to exhaust, to harass"
+      ],
+      "okunus": ["lajja", "lajja"],
+      "ipa": ["/lad͡ʒ.d͡ʒa/"],
+      "bag": "müştak",
+      "anlam_tr": [
+        "inatçı olmak, ısrarcı olmak",
+        "ısrar etmek, direnmek, peşini bırakmamak",
+        "sürdürmek, devam etmek",
+        "rahatsız etmek, sıkıştırmak",
+        "zayıflatmak, tüketmek, yıpratmak"
+      ]
+    },
+    {
+      "madde": "لج",
+      "tur": "noun",
+      "etim_no": "1.2",
+      "baslik": "لُجّ • (lujj) m (plural لُجَج (lujaj) or لِجَاج (lijāj))",
+      "anlam": ["chasm, gulf; gap", "abyss, depth of the sea"],
+      "okunus": ["lujj"],
+      "ipa": ["/lud͡ʒd͡ʒ/"],
+      "bag": "müştak",
+      "anlam_tr": ["uçurum, körfez; boşluk", "ucu bucağı olmayan derinlik, denizin dibi"]
+    },
+    {
+      "madde": "لاج",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لَاجَ • (lāja) I (non-past يَلُوجُ (yalūju), verbal noun لَوْج (lawj))",
+      "anlam": ["to turn and move around in the mouth, to circumvert orally"],
+      "etiket": ["obsolete"],
+      "okunus": ["lāja"],
+      "ipa": ["/laː.d͡ʒa/"],
+      "bag": "müştak",
+      "anlam_tr": ["ağızda çevirip döndürmek, ağızla dolaştırmak"]
+    },
+    {
+      "madde": "لاج",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "لَاج • (lāj) m",
+      "anlam": ["alose, shad"],
+      "etiket": ["obsolete"],
+      "okunus": ["lāj"],
+      "ipa": ["/laːd͡ʒ/"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["gümüş balığı (alose, tirsi)"]
+    },
+    {
+      "madde": "لجين",
+      "tur": "noun",
+      "baslik": "لُجَيْن • (lujayn) m",
+      "etim_sablon": [
+        ["unc", "Uncertain"],
+        ["bor", "Aramaic לְגִינָא (ləgīnā, “flask, jug”)"]
+      ],
+      "anlam": ["refined silver"],
+      "okunus": ["lujayn"],
+      "ipa": ["/lu.d͡ʒajn/"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["saf gümüş"]
+    },
+    {
+      "madde": "لجين",
+      "tur": "name",
+      "baslik": "لُجَيْن • (lujayn) f",
+      "etim_sablon": [
+        ["unc", "Uncertain"],
+        ["bor", "Aramaic לְגִינָא (ləgīnā, “flask, jug”)"]
+      ],
+      "anlam": ["a female given name, Lujayn, Lojayn, and Lojain"],
+      "okunus": ["lujayn"],
+      "ipa": ["/lu.d͡ʒajn/"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["kadın ismi, Lücceyn, Lojayn ve Lojain"]
+    },
+    {
+      "madde": "لجي",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "لُجِّيّ • (lujjiyy) (feminine لُجِّيَّة (lujjiyya), masculine plural لُجِّيُّون (lujjiyyūn), feminine plural لُجِّيَّات (lujjiyyāt))",
+      "anlam": ["deep, fathomless"],
+      "okunus": ["lujjiyy"],
+      "ipa": ["/lud͡ʒ.d͡ʒijj/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["derin, dibi görünmez"]
+    },
+    {
+      "madde": "لجي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لجي (form I)\n# لَجِّي (lajjī) /lad͡ʒ.d͡ʒiː/: second-person feminine singular imperative of لَجَّ (lajja)\n# لِجِّي (lijjī) /lid͡ʒ.d͡ʒiː/: second-person feminine singular imperative of لَجَّ (lajja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lajjī", "lajja", "lijjī"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "لجلج",
+      "tur": "verb",
+      "baslik": "لَجْلَجَ • (lajlaja) Iq (non-past يُلَجْلِجُ (yulajliju), verbal noun لَجْلَجَة (lajlaja))",
+      "etim_sablon": [
+        ["reduplication", "Reduplication"],
+        ["ar-root", "ل ج ج (l j j)"]
+      ],
+      "anlam": ["to stammer, to stutter", "to chew, to turn about in the mouth"],
+      "okunus": ["lajlaja"],
+      "ipa": ["/lad͡ʒ.la.d͡ʒa/"],
+      "etimoloji": 4,
+      "anlam_tr": ["kekelemek, kekeme olmak", "çiğnemek, ağızda çevirmek"]
+    },
+    {
+      "madde": "ألج",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ألج (form I)\n# أَلَجُّ (ʔalajju) /ʔa.lad͡ʒ.d͡ʒu/: first-person singular non-past active indicative of لَجَّ (lajja)\n# أَلَجَّ (ʔalajja) /ʔa.lad͡ʒ.d͡ʒa/: first-person singular non-past active subjunctive/jussive of لَجَّ (lajja)\n# أَلَجِّ (ʔalajji) /ʔa.lad͡ʒ.d͡ʒi/: first-person singular non-past active jussive of لَجَّ (lajja)\n# أَلِجُّ (ʔalijju) /ʔa.lid͡ʒ.d͡ʒu/: first-person singular non-past acti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔalajju", "lajja", "ʔalajja"],
+      "bag": "müştak",
+      "etimoloji": 5
+    },
+    {
+      "madde": "تلجج",
+      "tur": "verb",
+      "baslik": "تلجج (form I)\n# تَلْجَجْ (taljaj) /tal.d͡ʒad͡ʒ/: inflection of لَجَّ (lajja):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تَلْجِجْ (taljij) /tal.d͡ʒid͡ʒ/: inflection of لَجَّ (lajja):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُلْجَجْ (tuljaj) /t",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taljaj", "lajja", "taljij"],
+      "bag": "müştak",
+      "etimoloji": 5
+    },
+    {
+      "madde": "لجا",
+      "tur": "verb",
+      "baslik": "لجا (form I)\n# لَجَّا (lajjā) /lad͡ʒ.d͡ʒaː/: inflection of لَجَّ (lajja):\n## third-person masculine dual past active\n## second-person dual imperative\n# لُجَّا (lujjā) /lud͡ʒ.d͡ʒaː/: third-person masculine dual past passive of لَجَّ (lajja)\n# لِجَّا (lijjā) /lid͡ʒ.d͡ʒaː/: second-person dual imperative of لَجَّ (lajja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lajjā", "lajja", "lujjā"],
+      "etimoloji": 5,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "لججنا",
+      "tur": "verb",
+      "baslik": "لججنا (form I)\n# لَجِجْنَا (lajijnā) /la.d͡ʒid͡ʒ.naː/: first-person plural past active of لَجَّ (lajja)\n# لَجَجْنَا (lajajnā) /la.d͡ʒad͡ʒ.naː/: first-person plural past active of لَجَّ (lajja)\n# لُجِجْنَا (lujijnā) /lu.d͡ʒid͡ʒ.naː/: first-person plural past passive of لَجَّ (lajja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lajijnā", "lajja", "lajajnā"],
+      "etimoloji": 5,
+      "bag": "ek"
+    },
+    {
+      "madde": "لجوا",
+      "tur": "verb",
+      "baslik": "لجوا (form I)\n# لَجُّوا (lajjū) /lad͡ʒ.d͡ʒuː/: inflection of لَجَّ (lajja):\n## third-person masculine plural past active\n## second-person masculine plural imperative\n# لُجُّوا (lujjū) /lud͡ʒ.d͡ʒuː/: third-person masculine plural past passive of لَجَّ (lajja)\n# لِجُّوا (lijjū) /lid͡ʒ.d͡ʒuː/: second-person masculine plural imperative of لَجَّ (lajja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lajjū", "lajja", "lujjū"],
+      "etimoloji": 5,
+      "bag": "kelime"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from Italian laccia.",
+      "kognatlar": [
+        ["laccia", "laccia#Italian"]
+      ]
+    },
+    {
+      "metin": "Uncertain, it may be Aramaic לְגִינָא (ləgīnā, “flask, jug”) applied to a piece of silverware.",
+      "kognatlar": [
+        ["לְגִינָא", "לגינא#Aramaic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic لُجَّة (lujja)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic لجي\nFrom لُجَّة (lujja, “depth of the sea, expanse of water”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["لُجَّة", "لجة#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["لُجَّة", "لجة#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Reduplication from the root ل ج ج (l j j).",
+      "kognatlar": [
+        ["ل ج ج", "Appendix:Arabic roots/ل ج ج"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "etymarab": {
+    "latin": "LǦː (LǦǦ)",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye dön EtymArab LǦː (LǦǦ) لجّ/لجج BP – • HDAL • © SG | 7 Mayıs 2023 √ LǦː (LǦǦ) “kök” ▪ LǦː (LǦǦ)_1 ‘...’ ↗ ... ▪ LǦː (LǦǦ)_2 ‘...’ ↗ ... ▪ LǦː (LǦǦ)_3 ‘...’ ↗ ... ❌✅♦ ClassAr’da mânâ yelpazesi (BAH2008’e göre): ‘denizin derinlikleri, uçurum; gürültü; kükremek; inatla münâkaşa veya mücâdeleye devam etmek; kekemelik; sık, dolaşık ot’✅❌ ▪ … – . . – – Kaynaklar; meta; gram; engl; conc; hist; cogn; disc; west; deriv;❌",
+    "temiz": "❌Back to library EtymArab LǦː (LǦǦ) لجّ/لجج BP – • HDAL • © SG | 7May2023 √ LǦː (LǦǦ) “root” ▪ LǦː (LǦǦ)_1 ‘...’ ↗ ... ▪ LǦː (LǦǦ)_2 ‘...’ ↗ ... ▪ LǦː (LǦǦ)_3 ‘...’ ↗ ... ❌✅♦ Semantic value spectrum in ClassAr (acc. to BAH2008): ‘depths of the sea, abyss; noise; to roar; to continue to argue or dispute obstinately; stammering; convoluted thick herbage’ –✅",
+    "anlam_tayfi_en": "depths of the sea, abyss; noise; to roar; to continue to argue or dispute obstinately; stammering; convoluted thick herbage"
+  },
+  "kuran": {
+    "gecis": 4,
+    "ilk": "23:75:8:2",
+    "tur": {
+      "V": 2,
+      "ADJ": 1,
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {
+      "PERF": 2
+    },
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "لَّجُّ": 2,
+      "لُّجِّىّ": 1,
+      "لُجَّة": 1
+    },
+    "bicimler": {
+      "لَجُّ": 1,
+      "لُّجِّىٍّ": 1,
+      "لُجَّةً": 1,
+      "لَّجُّ": 1
+    },
+    "morfoloji_gecis": 4
+  },
+  "kelimeler": [
+    {
+      "lemma": "لَجُّ",
+      "hal": "fiil",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "لَّلَجُّوا۟",
+          "zaman": "Mâzî",
+          "ilk": "23:75",
+          "adet": 1,
+          "tr": "azgınlık"
+        },
+        {
+          "kelime": "لَّجُّوا۟",
+          "zaman": "Mâzî",
+          "ilk": "67:21",
+          "adet": 1,
+          "tr": "azgınlık"
+        }
+      ],
+      "tr": "azgınlık",
+      "bab_no": "I",
+      "nasil": "bâb I (fe'ale): sülâsî mücerred: baz fiilin kendisi",
+      "adet": 2
+    },
+    {
+      "lemma": "لُجِّيّ",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "لُّجِّىٍّ",
+          "ilk": "24:40",
+          "adet": 1,
+          "tr": "derin deniz"
+        }
+      ],
+      "tr": "derin deniz",
+      "nasil": "mensûb · fa'al + iyy ; mensûb · fa'l + iyy ; mensûb · fi'l + iyy",
+      "adet": 1
+    },
+    {
+      "lemma": "لُجَّة",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "لُجَّةً",
+          "ilk": "27:44",
+          "adet": 1,
+          "tr": "derin su"
+        }
+      ],
+      "tr": "derin su",
+      "nasil": "cem‘-i mükesser (aday) · fa'ale ; cem‘-i mükesser (aday) · fi'ale ; ism-i cins · cem‘î ve tekili (+tâ) · fa'al + tâ (tekili) (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      9,
+      "fa'āl",
+      "semâî aday",
+      "لَجَاج",
+      "lacāc",
+      "Düşmanlıkta inat etme, ayak direme, çekişme",
+      "lugat",
+      "Kubbealtı"
+    ],
+    ["masdar · sülâsî mücerred", 10, "fa'āle", "semâî aday", "لَجَاجَة", "lacāca", "İnat", "lugat", "Luggat"],
+    [
+      "masdar · Rubâ‘î mücerred",
+      0,
+      "fa'lale",
+      "kıyâsî (kök ikilendi)",
+      "لَجْلَجَة",
+      "laclaca",
+      "Kelâmı selâset ve talâkatle edâ eylemeyip ağızında lokma çiğner gibi terdîd…",
+      "lugat",
+      "Vikisözlük: masdar (bâb Iq): to stammer, to stutter · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      43,
+      "fu'ul + müennes",
+      "semâî aday",
+      "لُجَّة",
+      "lucca",
+      "Kalabalık",
+      "lugat",
+      "Kur'ân · Luggat"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      63,
+      "fa'āl",
+      "semâî aday",
+      "لَجَاج",
+      "lacāc",
+      "Düşmanlıkta inat etme, ayak direme, çekişme",
+      "lugat",
+      "Kubbealtı"
+    ],
+    ["sıfat-ı müşebbehe", 64, "fa'āl + müennes", "semâî aday", "لَجَاجَة", "lacāca", "İnat", "lugat", "Luggat"],
+    ["mensûb", 3, "fu'l + iyy", "kıyâsî", "لُجِّيّ", "lucciyy", "derin deniz", "kuran", "Kur'ân"],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      0,
+      "fa'âl (kelâm, selâm)",
+      "semâî aday",
+      "لَجَاج",
+      "lacāc",
+      "Düşmanlıkta inat etme, ayak direme, çekişme",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      4,
+      "fa'âle (belâğa)",
+      "semâî aday",
+      "لَجَاجَة",
+      "lacāca",
+      "İnat",
+      "lugat",
+      "Luggat"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      2,
+      "fu'ala",
+      "semâî aday",
+      "لُجَّة",
+      "lucca",
+      "Kalabalık",
+      "lugat",
+      "Kur'ân · Luggat"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      13,
+      "fa'âl",
+      "semâî aday",
+      "لَجَاج",
+      "lacāc",
+      "Düşmanlıkta inat etme, ayak direme, çekişme",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      6,
+      "fu'l + tâ (tekili)",
+      "semâî aday",
+      "لُجَّة",
+      "lucca",
+      "Kalabalık",
+      "lugat",
+      "Kur'ân · Luggat"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      9,
+      "fu'ul + tâ (tekili)",
+      "semâî aday",
+      "لُجَّة",
+      "lucca",
+      "Kalabalık",
+      "lugat",
+      "Kur'ân · Luggat"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      10,
+      "fa'âl + tâ (tekili)",
+      "semâî aday",
+      "لَجَاجَة",
+      "lacāca",
+      "İnat",
+      "lugat",
+      "Luggat"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      13,
+      "fa'āl",
+      "semâî aday",
+      "لَجَاج",
+      "lacāc",
+      "Düşmanlıkta inat etme, ayak direme, çekişme",
+      "lugat",
+      "Kubbealtı"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "trait.n.01",
+    "orta": "noun.attribute",
+    "ust": "hâl ve vasıf",
+    "dayanak_synset": "intractability.n.01",
+    "dayanak_tanim": "the trait of being hard to influence or control",
+    "synset_sayisi": 1
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 29,
+      "merkez_kok": "فرث",
+      "merkez_mana": "Ferth: dış kirli barsak",
+      "boy": 76
+    },
+    "ince": {
+      "kume": 173,
+      "merkez_kok": "رطط",
+      "merkez_mana": "",
+      "boy": 29
+    }
+  },
+  "wordnet": ["intractability.n.01"],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "أخاديد الماء وفرضه باب البحر",
+    "kok_gecis": 65.2,
+    "kitapta_gecis": 15.8,
+    "zenginlesme": 1.96
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "لجّ به الهمّ والنزاع. واستلجّ بيمينه إذا لم يكفّرها. والتجّ الظلام. والظعن تسبح في لج السراب. وأرض ملتجّة: شديدة الخضرة. وفي حديث طلحة: فوضعوا اللجّ على قفيّ: يريد السيف شبّهه باللج في كثرة مائه، وقيل: هو سيف الأشتر وكان يسميه: اليم واللجّ. وقال فيه:",
+        "prototipe_benzerlik": 0.855,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ما خانني اليمّ في مأقطٍ ... ولا مشهد مذ شددت الإزارا",
+        "prototipe_benzerlik": 0.485,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وكأنه ينظر بمثل اللجتين أي المرآتين، كما يقال: عيناهخ كالماويّتين.",
+        "prototipe_benzerlik": 0.293,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.544
+  },
+  "tr_ek": {
+    "لجوا": "azgınlık",
+    "للجوا": "azgınlık"
+  }
+}

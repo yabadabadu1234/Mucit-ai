@@ -1,0 +1,715 @@
+{
+  "kok": "حنء",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "mehmûz",
+  "ses": {
+    "harf": "ح",
+    "fasil": "حن",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "zemahseri": {
+    "hakikat": "حنأ رأسه: خضبه بالحناء.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "47642",
+      "arapca": ["لَوْنٌ", "حِنّاءٌ", "طِلَاءٌ", "صِبَاغٌ", "صِبْغٌ", "دِهَانٌ", "مِلَاطٌ", "بُويَةٌ", "خِضَابٌ"],
+      "ingilizce": [],
+      "tanim": "مادة ذات لون معيّن توضع على موجود مادي لإكسابه هذا اللون",
+      "misal": "اشترت أمي _ جديداً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303012810",
+      "arapca": ["حَنَّ", "حَنَّ إلى", "حَنَّ ل"],
+      "ingilizce": [],
+      "tanim": "حنَّ الشَّيءُ:- سجع وصوَّت حنَّ العُودُ - حنَّتِ الريحُ - حنَّتِ الناقةُ : مدَّت صوتَها شوقًا إلى ولدها\".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000510", "amusement"]
+      ],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "303012811",
+      "arapca": ["حَنَّ", "حَنَّ إلى", "حَنَّ ل"],
+      "ingilizce": [],
+      "tanim": "حنَّ إلى فلانٍ / حنَّ إلى الشَّيء/ حنَّ لفلان/ حنَّ للشَّيء:- اشتاقَ وتاقت نفسُه إليه حنَّ إلى وطنِه/ رفيق الصِّبا - حنَّ لرؤية أخيه المسافر \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000315", "libido"]
+      ],
+      "bag": "belirsiz"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "حنأ",
+      "tur": "verb",
+      "baslik": "حَنَّأَ • (ḥannaʔa) II (non-past يُحَنِّئُ (yuḥanniʔu), verbal noun تَحْنِيء (taḥnīʔ) or تَحْنِئَة (taḥniʔa))",
+      "anlam": ["to become green", "to dye with henna"],
+      "okunus": ["ḥannaʔa"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "تحنيء",
+      "tur": "noun",
+      "baslik": "تَحْنِيء • (taḥnīʔ) m",
+      "anlam": ["verbal noun of حَنَّأَ (ḥannaʔa) (form II)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["حَنَّأَ"],
+      "okunus": ["taḥnīʔ"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "يحنئ",
+      "tur": "verb",
+      "baslik": "يحنئ (form II)\n# يُحَنِّئُ (yuḥanniʔu) /ju.ħan.ni.ʔu/: third-person masculine singular non-past active indicative of حَنَّأَ (ḥannaʔa)\n# يُحَنِّئَ (yuḥanniʔa) /ju.ħan.ni.ʔa/: third-person masculine singular non-past active subjunctive of حَنَّأَ (ḥannaʔa)\n# يُحَنِّئْ (yuḥanniʔ) /ju.ħan.niʔ/: third-person masculine singular non-past active jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔu", "ḥannaʔa", "yuḥanniʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنأ",
+      "tur": "verb",
+      "baslik": "يحنأ (form II)\n# يُحَنَّأُ (yuḥannaʔu) /ju.ħan.na.ʔu/: third-person masculine singular non-past passive indicative of حَنَّأَ (ḥannaʔa)\n# يُحَنَّأَ (yuḥannaʔa) /ju.ħan.na.ʔa/: third-person masculine singular non-past passive subjunctive of حَنَّأَ (ḥannaʔa)\n# يُحَنَّأْ (yuḥannaʔ) /ju.ħan.naʔ/: third-person masculine singular non-past passive jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔu", "ḥannaʔa", "yuḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حناء",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "حِنَّاء • (ḥinnāʔ) m (plural حُنْآن (ḥunʔān))",
+      "etim_sablon": [
+        ["unknown", "Unknown"],
+        ["noncog", "Aramaic"],
+        ["der", "Middle Persian hndwtn' (/⁠handūdan⁠/)"],
+        ["noncog", "Arabic كَافُور (kāfūr, “Lawsonia inermis; alternatively identified as camphor”)"],
+        ["noncog", "Arabic كَفَرَ (kafara, “to cover over”)"],
+        ["noncog", "Akkadian 𒇒𒌓𒀀 (kupru, “bitumen, pitch”)"],
+        ["noncog", "Akkadian 𒅗𒉺𒊒 (kapāru, “to smear, to daub on”)"],
+        ["noncog", "Hebrew כֹּפֶר / כּוֺפֶר (kōp̱er, “pitch, tar; henna”)"],
+        ["noncog", "Aramaic כּוּפְרָא"],
+        ["noncog", "Classical Syriac ܟܘܦܪܐ (kūp̄rā, “pitch, tar; henna”)"],
+        ["noncog", "Ugaritic 𐎋𐎔𐎗 (kpr, “henna”)"],
+        ["noncog", "Iranian"],
+        ["cog", "Manichaean Middle Persian ʾnwdg (annōdag, “the anointed one, Messiah”)"],
+        ["cog", "Persian اندودن (andudan, “to besmear, to coat”)"]
+      ],
+      "anlam": ["henna; the plant (Lawsonia inermis)", "henna; dye prepared from (Lawsonia inermis)"],
+      "okunus": ["ḥinnāʔ"],
+      "torunlar": [
+        ["afb", "حنة", "ḥinna"],
+        ["ary", "حنة", "ḥanna"],
+        ["aa", "cinna", ""],
+        ["am", "ሒና", "ḥina"],
+        ["am", "ሂና", "hina"],
+        ["ca", "alquena", ""],
+        ["ca", "henna", ""],
+        ["fa-cls", "حِنَّا", "hinnā"],
+        ["en", "henna", ""],
+        ["de", "Henna", ""],
+        ["fr", "henné", ""],
+        ["har", "ሒና", "ḥinna"],
+        ["he", "חִינָה", "ḥī́nā"],
+        ["kk", "қына", "qına"],
+        ["la-med", "alcanna", ""],
+        ["la-med", "alcenna", ""],
+        ["la-med", "alhenna", ""],
+        ["ms", "inai", ""],
+        ["pt", "hena", ""],
+        ["ru", "хна", "xna"],
+        ["xcl", "դհունաղհունար", "dhunałhunar"],
+        ["xcl", "հունաղհունար", "hunałhunar"],
+        ["osp", "alhenna", ""],
+        ["ota", "قنا", "kına"],
+        ["tig", "ሕና", "ḥənna"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "حنآن",
+      "tur": "noun",
+      "baslik": "حُنْآن • (ḥunʔān) m pl",
+      "anlam": ["plural of حِنَّاء (ḥinnāʔ)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["حِنَّاء"],
+      "okunus": ["ḥunʔān"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئ",
+      "tur": "verb",
+      "baslik": "حنئ (form II)\n# حُنِّئَ (ḥunniʔa) /ħun.ni.ʔa/: third-person masculine singular past passive of حَنَّأَ (ḥannaʔa)\n# حَنِّئْ (ḥanniʔ) /ħan.niʔ/: second-person masculine singular imperative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔa", "ḥannaʔa", "ḥanniʔ"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأت",
+      "tur": "verb",
+      "baslik": "حنأت (form II)\n# حَنَّأْتُ (ḥannaʔtu) /ħan.naʔ.tu/: first-person singular past active of حَنَّأَ (ḥannaʔa)\n# حَنَّأْتَ (ḥannaʔta) /ħan.naʔ.ta/: second-person masculine singular past active of حَنَّأَ (ḥannaʔa)\n# حَنَّأْتِ (ḥannaʔti) /ħan.naʔ.ti/: second-person feminine singular past active of حَنَّأَ (ḥannaʔa)\n# حَنَّأَتْ (ḥannaʔat) /ħan.na.ʔat/: third-person feminine singular past active of حَنَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔtu", "ḥannaʔa", "ḥannaʔta"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئ",
+      "tur": "verb",
+      "baslik": "تحنئ (form II)\n# تُحَنِّئُ (tuḥanniʔu) /tu.ħan.ni.ʔu/: inflection of حَنَّأَ (ḥannaʔa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُحَنِّئَ (tuḥanniʔa) /tu.ħan.ni.ʔa/: inflection of حَنَّأَ (ḥannaʔa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active s",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔu", "ḥannaʔa", "tuḥanniʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئت",
+      "tur": "verb",
+      "baslik": "حنئت (form II)\n# حُنِّئْتُ (ḥunniʔtu) /ħun.niʔ.tu/: first-person singular past passive of حَنَّأَ (ḥannaʔa)\n# حُنِّئْتَ (ḥunniʔta) /ħun.niʔ.ta/: second-person masculine singular past passive of حَنَّأَ (ḥannaʔa)\n# حُنِّئْتِ (ḥunniʔti) /ħun.niʔ.ti/: second-person feminine singular past passive of حَنَّأَ (ḥannaʔa)\n# حُنِّئَتْ (ḥunniʔat) /ħun.ni.ʔat/: third-person feminine singular past passive of ح",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔtu", "ḥannaʔa", "ḥunniʔta"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنأ",
+      "tur": "verb",
+      "baslik": "تحنأ (form II)\n# تُحَنَّأُ (tuḥannaʔu) /tu.ħan.na.ʔu/: inflection of حَنَّأَ (ḥannaʔa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تُحَنَّأَ (tuḥannaʔa) /tu.ħan.na.ʔa/: inflection of حَنَّأَ (ḥannaʔa):\n## second-person masculine singular non-past passive subjunctive\n## third-person feminine singular non-past passi",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔu", "ḥannaʔa", "tuḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئين",
+      "tur": "verb",
+      "baslik": "تحنئين (form II)\n# تُحَنِّئِينَ (tuḥanniʔīna) /tu.ħan.ni.ʔiː.na/: second-person feminine singular non-past active indicative of حَنَّأَ (ḥannaʔa)\n# تُحَنَّئِينَ (tuḥannaʔīna) /tu.ħan.na.ʔiː.na/: second-person feminine singular non-past passive indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔīna", "ḥannaʔa", "tuḥannaʔīna"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئي",
+      "tur": "verb",
+      "baslik": "تحنئي (form II)\n# تُحَنِّئِي (tuḥanniʔī) /tu.ħan.ni.ʔiː/: second-person feminine singular non-past active subjunctive/jussive of حَنَّأَ (ḥannaʔa)\n# تُحَنَّئِي (tuḥannaʔī) /tu.ħan.na.ʔiː/: second-person feminine singular non-past passive subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔī", "ḥannaʔa", "tuḥannaʔī"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئي",
+      "tur": "verb",
+      "baslik": "حَنِّئِي • (ḥanniʔī) (form II) /ħan.ni.ʔiː/\n# second-person feminine singular imperative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥanniʔī", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أحنئ",
+      "tur": "verb",
+      "baslik": "أحنئ (form II)\n# أُحَنِّئُ (ʔuḥanniʔu) /ʔu.ħan.ni.ʔu/: first-person singular non-past active indicative of حَنَّأَ (ḥannaʔa)\n# أُحَنِّئَ (ʔuḥanniʔa) /ʔu.ħan.ni.ʔa/: first-person singular non-past active subjunctive of حَنَّأَ (ḥannaʔa)\n# أُحَنِّئْ (ʔuḥanniʔ) /ʔu.ħan.niʔ/: first-person singular non-past active jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuḥanniʔu", "ḥannaʔa", "ʔuḥanniʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أحنأ",
+      "tur": "verb",
+      "baslik": "أحنأ (form II)\n# أُحَنَّأُ (ʔuḥannaʔu) /ʔu.ħan.na.ʔu/: first-person singular non-past passive indicative of حَنَّأَ (ḥannaʔa)\n# أُحَنَّأَ (ʔuḥannaʔa) /ʔu.ħan.na.ʔa/: first-person singular non-past passive subjunctive of حَنَّأَ (ḥannaʔa)\n# أُحَنَّأْ (ʔuḥannaʔ) /ʔu.ħan.naʔ/: first-person singular non-past passive jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuḥannaʔu", "ḥannaʔa", "ʔuḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأنا",
+      "tur": "verb",
+      "baslik": "حَنَّأْنَا • (ḥannaʔnā) (form II) /ħan.naʔ.naː/\n# first-person plural past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔnā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "نحنئ",
+      "tur": "verb",
+      "baslik": "نحنئ (form II)\n# نُحَنِّئُ (nuḥanniʔu) /nu.ħan.ni.ʔu/: first-person plural non-past active indicative of حَنَّأَ (ḥannaʔa)\n# نُحَنِّئَ (nuḥanniʔa) /nu.ħan.ni.ʔa/: first-person plural non-past active subjunctive of حَنَّأَ (ḥannaʔa)\n# نُحَنِّئْ (nuḥanniʔ) /nu.ħan.niʔ/: first-person plural non-past active jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuḥanniʔu", "ḥannaʔa", "nuḥanniʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئنا",
+      "tur": "verb",
+      "baslik": "حُنِّئْنَا • (ḥunniʔnā) (form II) /ħun.niʔ.naː/\n# first-person plural past passive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔnā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "نحنأ",
+      "tur": "verb",
+      "baslik": "نحنأ (form II)\n# نُحَنَّأُ (nuḥannaʔu) /nu.ħan.na.ʔu/: first-person plural non-past passive indicative of حَنَّأَ (ḥannaʔa)\n# نُحَنَّأَ (nuḥannaʔa) /nu.ħan.na.ʔa/: first-person plural non-past passive subjunctive of حَنَّأَ (ḥannaʔa)\n# نُحَنَّأْ (nuḥannaʔ) /nu.ħan.naʔ/: first-person plural non-past passive jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuḥannaʔu", "ḥannaʔa", "nuḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأتم",
+      "tur": "verb",
+      "baslik": "حَنَّأْتُمْ • (ḥannaʔtum) (form II) /ħan.naʔ.tum/\n# second-person masculine plural past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔtum", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئون",
+      "tur": "verb",
+      "baslik": "تُحَنِّئُونَ • (tuḥanniʔūna) (form II) /tu.ħan.ni.ʔuː.na/\n# second-person masculine plural non-past active indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔūna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئوا",
+      "tur": "verb",
+      "baslik": "تُحَنِّئُوا • (tuḥanniʔū) (form II) /tu.ħan.ni.ʔuː/\n# second-person masculine plural non-past active subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔū", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئتم",
+      "tur": "verb",
+      "baslik": "حُنِّئْتُمْ • (ḥunniʔtum) (form II) /ħun.niʔ.tum/\n# second-person masculine plural past passive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔtum", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنؤون",
+      "tur": "verb",
+      "baslik": "تُحَنَّؤُونَ • (tuḥannaʔūna) (form II) /tu.ħan.na.ʔuː.na/\n# second-person masculine plural non-past passive indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔūna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنؤوا",
+      "tur": "verb",
+      "baslik": "تُحَنَّؤُوا • (tuḥannaʔū) (form II) /tu.ħan.na.ʔuː/\n# second-person masculine plural non-past passive subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔū", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنؤوا",
+      "tur": "verb",
+      "baslik": "حَنَّؤُوا • (ḥannaʔū) (form II) /ħan.na.ʔuː/\n# third-person masculine plural past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔū", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنئون",
+      "tur": "verb",
+      "baslik": "يُحَنِّئُونَ • (yuḥanniʔūna) (form II) /ju.ħan.ni.ʔuː.na/\n# third-person masculine plural non-past active indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔūna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنئوا",
+      "tur": "verb",
+      "baslik": "يُحَنِّئُوا • (yuḥanniʔū) (form II) /ju.ħan.ni.ʔuː/\n# third-person masculine plural non-past active subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔū", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئوا",
+      "tur": "verb",
+      "baslik": "حنئوا (form II)\n# حُنِّئُوا (ḥunniʔū) /ħun.ni.ʔuː/: third-person masculine plural past passive of حَنَّأَ (ḥannaʔa)\n# حَنِّئُوا (ḥanniʔū) /ħan.ni.ʔuː/: second-person masculine plural imperative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔū", "ḥannaʔa", "ḥanniʔū"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنؤون",
+      "tur": "verb",
+      "baslik": "يُحَنَّؤُونَ • (yuḥannaʔūna) (form II) /ju.ħan.na.ʔuː.na/\n# third-person masculine plural non-past passive indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔūna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنؤوا",
+      "tur": "verb",
+      "baslik": "يُحَنَّؤُوا • (yuḥannaʔū) (form II) /ju.ħan.na.ʔuː/\n# third-person masculine plural non-past passive subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔū", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأتن",
+      "tur": "verb",
+      "baslik": "حَنَّأْتُنَّ • (ḥannaʔtunna) (form II) /ħan.naʔ.tun.na/\n# second-person feminine plural past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔtunna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئن",
+      "tur": "verb",
+      "baslik": "تُحَنِّئْنَ • (tuḥanniʔna) (form II) /tu.ħan.niʔ.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئن",
+      "tur": "verb",
+      "baslik": "حنئن (form II)\n# حُنِّئْنَ (ḥunniʔna) /ħun.niʔ.na/: third-person feminine plural past passive of حَنَّأَ (ḥannaʔa)\n# حَنِّئْنَ (ḥanniʔna) /ħan.niʔ.na/: second-person feminine plural imperative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔna", "ḥannaʔa", "ḥanniʔna"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئتن",
+      "tur": "verb",
+      "baslik": "حُنِّئْتُنَّ • (ḥunniʔtunna) (form II) /ħun.niʔ.tun.na/\n# second-person feminine plural past passive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔtunna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنأن",
+      "tur": "verb",
+      "baslik": "تُحَنَّأْنَ • (tuḥannaʔna) (form II) /tu.ħan.naʔ.na/\n# second-person feminine plural non-past passive indicative/subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأن",
+      "tur": "verb",
+      "baslik": "حَنَّأْنَ • (ḥannaʔna) (form II) /ħan.naʔ.na/\n# third-person feminine plural past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنئن",
+      "tur": "verb",
+      "baslik": "يُحَنِّئْنَ • (yuḥanniʔna) (form II) /ju.ħan.niʔ.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنأن",
+      "tur": "verb",
+      "baslik": "يُحَنَّأْنَ • (yuḥannaʔna) (form II) /ju.ħan.naʔ.na/\n# third-person feminine plural non-past passive indicative/subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔna", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأتما",
+      "tur": "verb",
+      "baslik": "حَنَّأْتُمَا • (ḥannaʔtumā) (form II) /ħan.naʔ.tu.maː/\n# second-person dual past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔtumā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنآ",
+      "tur": "verb",
+      "baslik": "حَنَّآ • (ḥannaʔā) (form II) /ħan.na.ʔaː/\n# third-person masculine dual past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئا",
+      "tur": "verb",
+      "baslik": "حنئا (form II)\n# حُنِّئَا (ḥunniʔā) /ħun.ni.ʔaː/: third-person masculine dual past passive of حَنَّأَ (ḥannaʔa)\n# حَنِّئَا (ḥanniʔā) /ħan.ni.ʔaː/: second-person dual imperative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔā", "ḥannaʔa", "ḥanniʔā"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئتما",
+      "tur": "verb",
+      "baslik": "حُنِّئْتُمَا • (ḥunniʔtumā) (form II) /ħun.niʔ.tu.maː/\n# second-person dual past passive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔtumā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنئتا",
+      "tur": "verb",
+      "baslik": "حُنِّئَتَا • (ḥunniʔatā) (form II) /ħun.ni.ʔa.taː/\n# third-person feminine dual past passive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥunniʔatā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حنأتا",
+      "tur": "verb",
+      "baslik": "حَنَّأَتَا • (ḥannaʔatā) (form II) /ħan.na.ʔa.taː/\n# third-person feminine dual past active of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥannaʔatā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئان",
+      "tur": "verb",
+      "baslik": "تُحَنِّئَانِ • (tuḥanniʔāni) (form II) /tu.ħan.ni.ʔaː.ni/\n# inflection of حَنَّأَ (ḥannaʔa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔāni", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنئان",
+      "tur": "verb",
+      "baslik": "يُحَنِّئَانِ • (yuḥanniʔāni) (form II) /ju.ħan.ni.ʔaː.ni/\n# third-person masculine dual non-past active indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔāni", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنآن",
+      "tur": "verb",
+      "baslik": "تُحَنَّآنِ • (tuḥannaʔāni) (form II) /tu.ħan.na.ʔaː.ni/\n# inflection of حَنَّأَ (ḥannaʔa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔāni", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنئا",
+      "tur": "verb",
+      "baslik": "تُحَنِّئَا • (tuḥanniʔā) (form II) /tu.ħan.ni.ʔaː/\n# inflection of حَنَّأَ (ḥannaʔa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥanniʔā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنآ",
+      "tur": "verb",
+      "baslik": "تُحَنَّآ • (tuḥannaʔā) (form II) /tu.ħan.na.ʔaː/\n# inflection of حَنَّأَ (ḥannaʔa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥannaʔā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنآن",
+      "tur": "verb",
+      "baslik": "يُحَنَّآنِ • (yuḥannaʔāni) (form II) /ju.ħan.na.ʔaː.ni/\n# third-person masculine dual non-past passive indicative of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔāni", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنئا",
+      "tur": "verb",
+      "baslik": "يُحَنِّئَا • (yuḥanniʔā) (form II) /ju.ħan.ni.ʔaː/\n# third-person masculine dual non-past active subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥanniʔā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يحنآ",
+      "tur": "verb",
+      "baslik": "يُحَنَّآ • (yuḥannaʔā) (form II) /ju.ħan.na.ʔaː/\n# third-person masculine dual non-past passive subjunctive/jussive of حَنَّأَ (ḥannaʔa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥannaʔā", "ḥannaʔa"],
+      "kok_yazilis": "حنأ",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحنوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تحنوا (form I)\n# تَحِنُّوا (taḥinnū) /ta.ħin.nuː/: second-person masculine plural non-past active subjunctive/jussive of حَنَّ (ḥanna)\n# تُحَنُّوا (tuḥannū) /tu.ħan.nuː/: second-person masculine plural non-past passive subjunctive/jussive of حَنَّ (ḥanna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥinnū", "ḥanna", "tuḥannū"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "حننا",
+      "tur": "verb",
+      "baslik": "حننا (form I)\n# حَنَنَّا (ḥanannā) /ħa.nan.naː/: first-person plural past active of حَنَّ (ḥanna)\n# حُنِنَّا (ḥuninnā) /ħu.nin.naː/: first-person plural past passive of حَنَّ (ḥanna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥanannā", "ḥanna", "ḥuninnā"],
+      "etimoloji": 1,
+      "bag": "belirsiz"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Unknown chain of etymology, but based on the era of Aramaic equivalents which are taken to be Arabisms and its absence from earlier Semitic languages, the dating seems to suggest the Abbasid Era, a period with great Iranian court influence. Ultimately being derived from Middle Persian hndwtn' (/⁠handūdan⁠/), its stem hndʾd (/⁠*handāy-, *hannāy-⁠/, “to smear, to plaster, to anoint”); a semantic cognate or calque translation with its Semitic equivalent the Qur'anic Arabic كَافُور (kāfūr, “Lawsonia inermis; alternatively identified as camphor”), from Arabic كَفَرَ (kafara, “to cover over”), a root connection found all across Semitic languages.\nCompare Akkadian 𒇒𒌓𒀀 (kupru, “bitumen, pitch”), from Akkadian 𒅗𒉺𒊒 (kapāru, “to smear, to daub on”), Hebrew כֹּפֶר / כּוֺפֶר (kōp̱er, “pitch, tar; henna”), Aramaic כּוּפְרָא, Classical Syriac ܟܘܦܪܐ (kūp̄rā, “pitch, tar; henna”), Ugaritic 𐎋𐎔𐎗 (kpr, “henna”). For the Iranian compare Manichaean Middle Persian ʾnwdg (annōdag, “the anointed one, Messiah”), and Persian اندودن (andudan, “to besmear, to coat”).",
+      "kognatlar": [
+        ["hndwtn'", "hndwtn'#Middle_Persian"],
+        ["hndʾd", "hndʾd#Middle_Persian"],
+        ["كَافُور", "كافور#Arabic"],
+        ["Lawsonia inermis", "Lawsonia inermis"],
+        ["camphor", "camphor"],
+        ["كَفَرَ", "كفر#Arabic"],
+        ["𒇒𒌓𒀀", "𒇒𒌓𒀀#Akkadian"],
+        ["𒅗𒉺𒊒", "𒅗𒉺𒊒#Akkadian"],
+        ["כֹּפֶר", "כפר#Hebrew"],
+        ["כּוֺפֶר", "כופר#Hebrew"],
+        ["כּוּפְרָא", "כופרא#Aramaic"],
+        ["ܟܘܦܪܐ", "ܟܘܦܪܐ#Classical_Syriac"],
+        ["𐎋𐎔𐎗", "𐎋𐎔𐎗#Ugaritic"],
+        ["ʾnwdg", "ʾnwdg#Middle_Persian"],
+        ["اندودن", "اندودن#Persian"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "ḤNʔ",
+    "kok_maddesi": "Back to library EtymArab ḤNʔ حنأ BP – • HDAL • © SG | 15Feb2021 √ḤNʔ “root” ▪ ḤNʔ_1 ‘henna (cosmetic)’ ↗ ḥinnāʔ ▪ ḤNʔ_2 ‘…’ ↗ … ▪ … – ▪ DRS 9 (2010) #ḤNʔ- 1 Ar ḥanaʔa ‘être verdoyant’. - 2 ḥinnāʔ , ḥinnāʔaẗ , Syr ḥenā , Soq ḥénne , Mhr ḥaynēʔ , Jib ḥinɛ́ʔ ‘henné’, Ar ḥannaʔa , Mhr ḥōni , Jib oḥúni , Soq ḥóni ‘teindre au henné’. - 3 Ar ḥanaʔa ‘copuler avec’. ▪ … ▪ … ▪ … ▪ … ▪ Engl henna ↗ ḥinnāʔ . – Sources ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;",
+    "kelime_maddeleri": []
+  },
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "green.v.01",
+    "orta": "verb.change",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "green.v.01",
+    "dayanak_tanim": "turn or become green",
+    "dayanak_karsilik": "become green"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 8,
+      "merkez_kok": "عبء",
+      "merkez_mana": "Ta'bi'e: hazırlamak, donatmak; ibâ': yük",
+      "boy": 121
+    },
+    "ince": {
+      "kume": 39,
+      "merkez_kok": "عصب",
+      "merkez_mana": "Asab: sinir, yakınlık; asabe: topluluk",
+      "boy": 22
+    }
+  },
+  "muhassas": {
+    "kitap": "النخل",
+    "bab": "الريح الطيبة",
+    "kok_gecis": 13.9,
+    "kitapta_gecis": 6.6,
+    "zenginlesme": 2.68
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "umûr",
+        "metin": "اَلْأَحْنَاءُ [el-ahnâ] (hemzenin fethiyle) حِنْوٌ [hinv] lafzının cemidir, eğri büğrü olan nesnelere denir. Ve أَحْنَاءُ الْأُمُورِ [ahnâul-umûr] Çepreşik ve çaparız umûrdan ibârettir; yukâlu: هُوَ يُصْلِحُ أَحْنَاءَ الْأُمُورِ أَيْ مُتَشَابِهَهَا",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "hani",
+        "metin": "اَلْحَانِئُ [el-hâni] Sîga-i mezbûreden neseb üzere ism-i fâildir, أَخْضَرُ [ahdar] lafzını tekîd için îrâd olunur, niteki أَبْيَضُ [ebyad] نَاصِعٌ [nâsi] ve أَحْمَرُ [ahmer] قَانِئٌ [kâni] ile tekîd olunur; yukâlu: أَخْضَرُ حَانِئٌ",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

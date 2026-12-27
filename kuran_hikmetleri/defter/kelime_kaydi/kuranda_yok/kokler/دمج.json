@@ -1,0 +1,856 @@
+{
+  "kok": "دمج",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "د",
+    "fasil": "دم",
+    "mahrec": "nit‘iyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "دَمَجَ",
+      "metin": "(دَمَجَ) الدَّالُ وَالْمِيمُ وَالْجِيمُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى الِانْطِوَاءِ وَالسَّتْرِ. يُقَالُ أَدْمَجْتُ الْحَبْلَ، إِذَا أَدْرَجْتَهُ وَأَحْكَمْتَ فَتْلَهُ. وَقَالَ الْأَصْمَعِيُّ فِي قَوْلِ أَوْسٍ:\nبَكَيْتُمْ عَلَى الصُّلْحِ الدُِّمَاجِ وَمِنْكُمُ ... بِذِي الرِّمْثِ مِنْ وَادِي هُبَالَةَ مِقْنَبُ\nقَالَ: هُوَ مِنْ دَامَجَهُ دِمَاجًا، إِذَا وَافَقَهُ عَلَى الصُّلْحِ. يُقَالُ تَدَامَجُوا. وَيُقَالُ فُلَانٌ عَلَى دَمَجِ فُلَانٍ، أَيْ عَلَى طَرِيقَتِهِ. وَكُلُّ هَذَا الَّذِي قَالَهُ فَلَيْسَ يَبْعُدُ عَمَّا ذَكَرْنَاهُ مِنَ الْخَفَاءِ وَالسَّتْرِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "دمج الوحشي في الكناس واندمج: دخل. قال الراعي:\nغداة تراءت لابن ستين حجة ... سقية غيل في الحجال دموج\nودمج الشيء دموجاً واندمج اندماجاً إذا استحكم والتأم. قال يصف فرساً طويلاً:\nشرجب سلهب كأن رماحاً ... حلمته وفي السراة دموج\nيقال: اندمج الثعلب في الجبة والسيلان في النصاب. وأدمجت الماشطة ضفائر المرأة: أدرجتها وملستها. وله أعضاء مدمجة. وأدرج هذا الطومار وأدمجه أي شدّ أدراجه.",
+    "mecaz": "دمج أمرهم: صلح والتأم. وصلح دِماج ودُماج: محكم. وقال ذو الرمة:\nوإذا نحن أسباب المودة بيننا ... دماج قواها لم يخنها وصولها\nأي مدمجة. ودامجتك على هذا الأمر: وافقتك عليه. وتدامجوا عليه: توافقوا. وتدامج القوم عليّ: تألبوا. ووجد البرد فتدمج في ثيابه: تلفف. وليل دامج دامس: ملتفّ الظلام، قد دمج بعضه في بعض. وأدمج كلامه: أتى به متراصف النظم. واندمج الفرس: انطوى بطنه وضمر. قال النابغة يصف إبل الحاجّ:\nقود براها قياد الشعث فاندمجت ... تنكي دوابرها محذوة خدما",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41026",
+      "arapca": ["إِدْمَاجٌ"],
+      "ingilizce": [],
+      "tanim": "في اللغة اللفّ",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293215", "process"]
+      ]
+    },
+    {
+      "id": "41027",
+      "arapca": ["إِدْمَاجٌ"],
+      "ingilizce": [],
+      "tanim": "في الاصطلاح أن يتضمّن كلام سيق لمعنى مدحاً كان أو غيره معنىً آخر وهو أعمّ من الاستتباع لشموله المدح وغيره واختصاص الاستتباع بالمدح",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293283", "description"]
+      ]
+    },
+    {
+      "id": "41028",
+      "arapca": ["إِدْمَاجٌ"],
+      "ingilizce": [],
+      "tanim": "في اللغة ادخال الشيء في الشيء يقال أدمج الشيء في الثواب إذا لفّه فيه به",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293253", "action"]
+      ]
+    },
+    {
+      "id": "45955",
+      "arapca": [
+        "اِسْتِتْمَامٌ",
+        "إِلْحَاقٌ",
+        "إِكْمَالٌ",
+        "اتِّباعٌ",
+        "إِتْمامٌ",
+        "تَكْمِيلٌ",
+        "إِتْباعٌ",
+        "تَكْمِلةٌ",
+        "تَتْمِيمٌ",
+        "تَتِمَّةٌ",
+        "تَذْيِيِلٌ",
+        "ضَمٌّ",
+        "إِضَافَةٌ",
+        "جَمْعٌ",
+        "إِرْدافٌ",
+        "دَمْجٌ",
+        "اِسْتِكْمَالٌ",
+        "مُلْحَقٌ2"
+      ],
+      "ingilizce": [],
+      "tanim": "مصدر لفعل عملية إضافة شيء مهم لعمل معين أو لإنجاز ما لجعلة مكتملاً",
+      "misal": "قبل افتتاح المهرجان، قمنا ب_ إجراءات تسجيل الضيوف الذين قدموا بعد انتهاء التسجيل للمهرجان.",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46223",
+      "arapca": [
+        "تَعَاهُدٌ",
+        "تَآلُفٌ",
+        "جَمْعِيَّةٌ",
+        "اِتِّفَاقٌ",
+        "اِئْتِلَافٌ",
+        "جَامِعَةٌ1",
+        "تَآلَفَ",
+        "وِفَاقٌ",
+        "هَيْئَةٌ",
+        "اِنْدِمَاجٌ",
+        "تَكَتُّلٌ",
+        "تَوَافُقٌ",
+        "مُنَظَّمَةٌ",
+        "تَجَمُّعٌ",
+        "تَحَالُفٌ",
+        "اِنْضِمَامٌ",
+        "تَنْظِيمٌ",
+        "اِجْتِمَاعٌ",
+        "رَابِطَةٌ",
+        "اتِّحَادٌ",
+        "كونفدراليَّة"
+      ],
+      "ingilizce": [],
+      "tanim": "تشكيلة من الأفراد يناصرون أو يؤيِّدون فكرة واحدة ، وتجمعهم نفس المبادئ والأهداف",
+      "misal": "كوَّنَ المحامون _اً فيما بينهم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46234",
+      "arapca": [
+        "احْتِشَادٌ",
+        "اِزْدِحَامٌ",
+        "مُرَكَّزٌ",
+        "جَمْعِيَّةٌ",
+        "مَحْشَرٌ",
+        "مَحْشِرٌ",
+        "نَدِيٌّ",
+        "مُرَكَّبٌ",
+        "اِلْتِقَاءٌ",
+        "تَلَاقٍ",
+        "تَلَاقِي",
+        "مُجَمَّعٌ",
+        "مَجْمَعٌ",
+        "اِلْتِئَامٌ",
+        "مُلْتَقًى",
+        "اِئْتِلَافٌ",
+        "مُجْتَمَعٌ",
+        "حَلْقَةٌ",
+        "حَلَقَةٌ",
+        "جَلْسَةٌ",
+        "مَحْفَلٌ",
+        "مَحْفِلٌ",
+        "أَكَادِيمِيَّةٌ",
+        "مَشْهَدٌ",
+        "مَرْكَزٌ",
+        "هَيْئَةٌ",
+        "شَرِكَةٌ",
+        "شِرْكَةٌ",
+        "نَدْوَةٌ",
+        "اِنْدِمَاجٌ",
+        "لِقَاءٌ",
+        "تَكَتُّلٌ",
+        "نَادٍ",
+        "مُنْتَدَىً",
+        "مُقَابَلَةٌ",
+        "تَجَمَّعَ",
+        "تَجَمُّعٌ",
+        "مُؤْتَمَرٌ",
+        "اِنْضِمَامٌ",
+        "حَشْدٌ",
+        "مَجْلِسٌ",
+        "اِحْتِفَالٌ",
+        "جَمْعٌ",
+        "اِجْتِمَاعٌ",
+        "اتِّحَادٌ",
+        "حَفْلٌ",
+        "مَوْعِدٌ",
+        "مِنْبَرٌ",
+        "تَجَمْهُرٌ",
+        "مَوْسِمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "اجتماع مجموعة من الأشخاص لهدف معين في مكان ما",
+      "misal": "قررت الجمعية الخيرية عقد _ لمناقشة الأوضاع الإقتصادية السيئة للبلدة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46454",
+      "arapca": ["اِمْتِزاجٌ", "اخْتِلَاطٌ", "اِنْخِرَاطٌ", "اِنْدِمَاجٌ", "اِجْتِمَاعٌ", "اتِّحَادٌ"],
+      "ingilizce": [],
+      "tanim": "عملية تصبيح فيها الأجزاء المتفرقة جزءا واحد",
+      "misal": "في كل تجربة كان ينتج مركب جديد ناتج عن _ مركبين آخرين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46737",
+      "arapca": [
+        "دَمَّجَ",
+        "أَدْخَلَ",
+        "دَمَجَ2",
+        "اِنْدَمَجَ في",
+        "رَصَّ",
+        "اِتَّحَدَ",
+        "اِتَّحَدَ ب",
+        "أَكْمَلَ",
+        "اِنْضَمَّ",
+        "اِنْضَمَّ إلى",
+        "اِنْضَمَّ على",
+        "قَرَنَ1",
+        "وَحَّدَ",
+        "ضَمَّ",
+        "أَلَّفَ",
+        "جَمَعَ",
+        "أَضَافَ",
+        "اِحْتَوَى",
+        "اِحْتَوَى على",
+        "أَدْغَمَ"
+      ],
+      "ingilizce": [],
+      "tanim": "وَضَعَ الأشياء مع بعضها البعض",
+      "misal": "_ الفلاحُ الزبدةَ فوق بعضها البعض ليبيعها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47454",
+      "arapca": ["تَجْمِيعٌ", "ضَمٌّ", "إِضَافَةٌ", "إِدْخَالٌ", "جَمْعٌ", "تَوْحِيدٌ", "إِدْمَاجٌ", "إِدْغَامٌ"],
+      "ingilizce": [],
+      "tanim": "عملية إضافة شيء إلى مجموعة وجعله من ضمن أعضائها لوجود صفات مشتركة بينهما",
+      "misal": "قامت السلطات ب_ قريتنا للمحافظة الأخرى",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47455",
+      "arapca": [
+        "ضَغَثَ",
+        "اِخْتَلَطَ",
+        "اِخْتَلَطَ ب",
+        "اِخْتَلَطَ على",
+        "أَدْمَجَ",
+        "دَمَجَ2",
+        "شَابَ1",
+        "رَكَّبَ",
+        "مَرَجَ",
+        "اِمْتَزَجَ",
+        "اِمْتَزَجَ ب",
+        "مَزَجَ",
+        "مَشَجَ",
+        "خَلَطَ",
+        "خَلَطَ في",
+        "ضَمَّ",
+        "مَشِجٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "خلط مادتين معا أو مادة صلبة بسائل بحيث يصبح الخليط واحداً ومتجانساً",
+      "misal": "_ الرسَّام الألوان فنَتَجَ لوحةً متناسِقة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48254",
+      "arapca": [
+        "اِخْتَلَطَ",
+        "اِخْتَلَطَ ب",
+        "اِخْتَلَطَ على",
+        "خالَطَ",
+        "تَخَالَطَ",
+        "أَدْمَجَ",
+        "اِنْدَمَجَ في",
+        "شَابَ1",
+        "مَرَجَ",
+        "اِمْتَزَجَ",
+        "اِمْتَزَجَ ب",
+        "مَزَجَ",
+        "مَازَجَ",
+        "خَلَطَ",
+        "خَلَطَ في"
+      ],
+      "ingilizce": [],
+      "tanim": "خلطِ المواد مع بعضها البعض فتصبح شيئاً واحداً",
+      "misal": "_ العصيرَ المركَّز بالماء ليقدّمه للضيوف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48317",
+      "arapca": [
+        "ضَغَثَ",
+        "اِخْتَلَطَ",
+        "اِخْتَلَطَ ب",
+        "اِخْتَلَطَ على",
+        "أَدْمَجَ",
+        "دَمَجَ2",
+        "شَابَ1",
+        "رَكَّبَ",
+        "مَرَجَ",
+        "اِمْتَزَجَ",
+        "اِمْتَزَجَ ب",
+        "مَزَجَ",
+        "مَشَجَ",
+        "خَلَطَ",
+        "خَلَطَ في",
+        "ضَمَّ",
+        "مَشِجٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "خلط مادتين معا أو مادة صلبة بسائل بحيث يصبح الخليط واحداً ومتجانساً",
+      "misal": "_ الرسَّام الألوان فنَتَجَ لوحةً متناسِقة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48619",
+      "arapca": ["تَوَحُّدٌ", "اِنْدِمَاجٌ", "اِنْضِمَامٌ", "اتِّحَادٌ"],
+      "ingilizce": [],
+      "tanim": "عملية التصاق أجسام مختلفة مع بعضها البعض لتكون جسم واحد",
+      "misal": "يتم _ الخلايا لتكوين نسيج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48820",
+      "arapca": ["دَمَّجَ", "اِلْتَبَدَ", "رَصَّ"],
+      "ingilizce": [],
+      "tanim": "أَلصقه به إِلصاقًا شديدً أي الَصَقَ بَعْضُهُ بِبَعْضِهِ الآخَرِ حَتَّى صارَ كَاللَّبِدِ",
+      "misal": "_ التراب بفعل المطرُ والنَّدَى",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49174",
+      "arapca": [
+        "اِمْتِزاجٌ",
+        "تَوَحُّدٌ",
+        "اِنْخِرَاطٌ",
+        "اِلْتِقَاءٌ",
+        "تَلَاقٍ",
+        "تَلَاقِي",
+        "اِلْتِحامٌ",
+        "اِلْتِصَاقٌ",
+        "اِقْتِرانٌ",
+        "اِئْتِلَافٌ",
+        "تَرَابُطٌ",
+        "اِنْدِمَاجٌ",
+        "تَجَمُّعٌ",
+        "اِنْضِمَامٌ",
+        "اِجْتِمَاعٌ",
+        "اِرْتِباطٌ",
+        "اتِّحَادٌ",
+        "اِتِّصَالٌ",
+        "إِدْمَاجٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "الدخول إلى والالتحاق بفرع أو منظمة ما وامتلاك عضوية فيها",
+      "misal": "قام المالك بعمل _ للمدرستين لتصبح مدرسة ً كبيرة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50633",
+      "arapca": ["دَمَجَ2", "اِنْدَمَجَ في"],
+      "ingilizce": [],
+      "tanim": "التصق الشيئان وأصبحا شيئا واحداً بعد ا أن كانا مفترقين",
+      "misal": "_ت الخليتان واصبحتا خلية واحدة ذات جينوم مضاعف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51170",
+      "arapca": ["أَدْمَجَ", "دَمَجَ2", "اِنْضَمَّ", "اِنْضَمَّ إلى", "اِنْضَمَّ على"],
+      "ingilizce": [],
+      "tanim": "اجتمع الشيئان فدخل البعض في الآخر واستحكم فيه",
+      "misal": "_ الثِّياب على بعضها البعض",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52282",
+      "arapca": ["مُدْمَجٌ"],
+      "ingilizce": [],
+      "tanim": "صفة الموجود المادي المجتمع الاجزاء أو الأعضاء سوياً",
+      "misal": "جَعلت رُبى شَعرَها _اً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52363",
+      "arapca": [
+        "ضَغَثَ",
+        "أَدْمَجَ",
+        "دَمَجَ2",
+        "شَابَ1",
+        "رَكَّبَ",
+        "مَرَجَ",
+        "مَزَجَ",
+        "مَشَجَ",
+        "خَلَطَ",
+        "خَلَطَ في",
+        "ضَمَّ",
+        "مَشِجٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "مزج الأشياء وتحريكها مع بعضها البعض لتصبح متجانسة",
+      "misal": "_ صبري اللون البني بالابيض ليخفف لونه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52442",
+      "arapca": ["مَدْمُوجٌ", "مَدْفُونٌ", "مَغْمُورٌ"],
+      "ingilizce": [],
+      "tanim": "حالة الشيء اذا ما كانَ مُغَطَّى تحت التراب",
+      "misal": "وُجِدَ الكنزُ _اً تحتَ الشجرة المجاورة لبيته",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52997",
+      "arapca": ["مُكَدَّسٌ", "مَرْصُوصٌ", "مُدَمَّجٌ"],
+      "ingilizce": [],
+      "tanim": "حالة الأشياء إذا تجمعت وتراكمت فوق بعضها البعض",
+      "misal": "كان كيس الحبوب _اً كثيراً فتمزق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54116",
+      "arapca": [
+        "تَشَابُكٌ",
+        "تَشَابَكَ",
+        "تَرَاكَبَ",
+        "اِنْدِمَاجٌ",
+        "تَداخَلَ",
+        "تَداخَلَ في",
+        "تَدَاخُلٌ",
+        "إِدْخَالٌ",
+        "تَرَاكُبٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "اختفاءُ الخطِّ الفاصلِ بين شيئين بحيث يصبحا في جسم واحد",
+      "misal": "لا بد من _ الأسلاك كي يستمر التيار الكهربائي دون انقطاع في الدّارة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54402",
+      "arapca": ["إِكْمَالٌ", "تَكْمِيلٌ", "اِنْدِمَاجٌ"],
+      "ingilizce": [],
+      "tanim": "عملية إلحاق الأشياء بغيرها لتصبح مع بعضها البعض مجموعة مكتملة",
+      "misal": "انتهت المديرة من _ فرعي الصف التاسع في غرفة واحدة",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "دمج",
+      "tur": "verb",
+      "baslik": "دَمَجَ • (damaja) I (non-past يَدْمُجُ (yadmuju), verbal noun دَمْج (damj) or دُمُوج (dumūj))",
+      "esanlamli": ["ضَفَرَ"],
+      "anlam": ["to merge", "to become darker, to darken", "to braid"],
+      "etiket": ["intransitive", "transitive"],
+      "okunus": ["damaja"],
+      "ipa": ["/da.ma.d͡ʒa/"]
+    },
+    {
+      "madde": "دمجانة",
+      "tur": "noun",
+      "baslik": "دَمَجَانَة • (damajāna) f (plural دَمَجَانَات (damajānāt))",
+      "anlam": ["demijohn"],
+      "okunus": ["damajāna"],
+      "ipa": ["/da.ma.d͡ʒaː.na/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اندمج",
+      "tur": "verb",
+      "baslik": "اِنْدَمَجَ • (indamaja) VII (non-past يَنْدَمِجُ (yandamiju), verbal noun اِنْدِمَاج (indimāj))",
+      "anlam": ["to merge", "to fuse", "to be joined, to be united"],
+      "okunus": ["indamaja"],
+      "ipa": ["/in.da.ma.d͡ʒa/"]
+    },
+    {
+      "madde": "اندماج",
+      "tur": "noun",
+      "baslik": "اِنْدِمَاج • (indimāj) m",
+      "etim_sablon": [
+        ["ar-verbal noun", "Verbal noun"]
+      ],
+      "esanlamli": ["اِتِّحَاد"],
+      "anlam": ["verbal noun of اِنْدَمَجَ (indamaja) (form VII)", "merger, merging, fusion, coalescence"],
+      "etiket": ["form-of", "noun-from-verb", "uncountable"],
+      "form_of": ["اِنْدَمَجَ"],
+      "okunus": ["indimāj"],
+      "ipa": ["/in.di.maːd͡ʒ/"],
+      "torunlar": [
+        ["ota", "اندماج", "indimâc"]
+      ],
+      "bag": "asıl madde",
+      "etimoloji": 2
+    },
+    {
+      "madde": "دمجت",
+      "tur": "verb",
+      "baslik": "دمجت (form I)\n# دَمَجْتُ (damajtu) /da.mad͡ʒ.tu/: first-person singular past active of دَمَجَ (damaja)\n# دَمَجْتَ (damajta) /da.mad͡ʒ.ta/: second-person masculine singular past active of دَمَجَ (damaja)\n# دَمَجْتِ (damajti) /da.mad͡ʒ.ti/: second-person feminine singular past active of دَمَجَ (damaja)\n# دَمَجَتْ (damajat) /da.ma.d͡ʒat/: third-person feminine singular past active of دَمَجَ (damaja)\n",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajtu", "damaja", "damajta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجتما",
+      "tur": "verb",
+      "baslik": "دمجتما (form I)\n# دَمَجْتُمَا (damajtumā) /da.mad͡ʒ.tu.maː/: second-person dual past active of دَمَجَ (damaja)\n# دُمِجْتُمَا (dumijtumā) /du.mid͡ʒ.tu.maː/: second-person dual past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajtumā", "damaja", "dumijtumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجا",
+      "tur": "verb",
+      "baslik": "دمجا (form I)\n# دَمَجَا (damajā) /da.ma.d͡ʒaː/: third-person masculine dual past active of دَمَجَ (damaja)\n# دُمِجَا (dumijā) /du.mi.d͡ʒaː/: third-person masculine dual past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajā", "damaja", "dumijā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجتا",
+      "tur": "verb",
+      "baslik": "دمجتا (form I)\n# دَمَجَتَا (damajatā) /da.ma.d͡ʒa.taː/: third-person feminine dual past active of دَمَجَ (damaja)\n# دُمِجَتَا (dumijatā) /du.mi.d͡ʒa.taː/: third-person feminine dual past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajatā", "damaja", "dumijatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجنا",
+      "tur": "verb",
+      "baslik": "دمجنا (form I)\n# دَمَجْنَا (damajnā) /da.mad͡ʒ.naː/: first-person plural past active of دَمَجَ (damaja)\n# دُمِجْنَا (dumijnā) /du.mid͡ʒ.naː/: first-person plural past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajnā", "damaja", "dumijnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجتم",
+      "tur": "verb",
+      "baslik": "دمجتم (form I)\n# دَمَجْتُمْ (damajtum) /da.mad͡ʒ.tum/: second-person masculine plural past active of دَمَجَ (damaja)\n# دُمِجْتُمْ (dumijtum) /du.mid͡ʒ.tum/: second-person masculine plural past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajtum", "damaja", "dumijtum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجتن",
+      "tur": "verb",
+      "baslik": "دمجتن (form I)\n# دَمَجْتُنَّ (damajtunna) /da.mad͡ʒ.tun.na/: second-person feminine plural past active of دَمَجَ (damaja)\n# دُمِجْتُنَّ (dumijtunna) /du.mid͡ʒ.tun.na/: second-person feminine plural past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajtunna", "damaja", "dumijtunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجوا",
+      "tur": "verb",
+      "baslik": "دمجوا (form I)\n# دَمَجُوا (damajū) /da.ma.d͡ʒuː/: third-person masculine plural past active of دَمَجَ (damaja)\n# دُمِجُوا (dumijū) /du.mi.d͡ʒuː/: third-person masculine plural past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajū", "damaja", "dumijū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجين",
+      "tur": "verb",
+      "baslik": "تدمجين (form I)\n# تَدْمُجِينَ (tadmujīna) /tad.mu.d͡ʒiː.na/: second-person feminine singular non-past active indicative of دَمَجَ (damaja)\n# تُدْمَجِينَ (tudmajīna) /tud.ma.d͡ʒiː.na/: second-person feminine singular non-past passive indicative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujīna", "damaja", "tudmajīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دمجن",
+      "tur": "verb",
+      "baslik": "دمجن (form I)\n# دَمَجْنَ (damajna) /da.mad͡ʒ.na/: third-person feminine plural past active of دَمَجَ (damaja)\n# دُمِجْنَ (dumijna) /du.mid͡ʒ.na/: third-person feminine plural past passive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["damajna", "damaja", "dumijna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أدمج",
+      "tur": "verb",
+      "baslik": "أدمج (form I)\n# أَدْمُجُ (ʔadmuju) /ʔad.mu.d͡ʒu/: first-person singular non-past active indicative of دَمَجَ (damaja)\n# أُدْمَجُ (ʔudmaju) /ʔud.ma.d͡ʒu/: first-person singular non-past passive indicative of دَمَجَ (damaja)\n# أَدْمُجَ (ʔadmuja) /ʔad.mu.d͡ʒa/: first-person singular non-past active subjunctive of دَمَجَ (damaja)\n# أُدْمَجَ (ʔudmaja) /ʔud.ma.d͡ʒa/: first-person singular non-past passi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔadmuju", "damaja", "ʔudmaju"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمج",
+      "tur": "verb",
+      "baslik": "تدمج (form I)\n# تَدْمُجُ (tadmuju) /tad.mu.d͡ʒu/: inflection of دَمَجَ (damaja):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُدْمَجُ (tudmaju) /tud.ma.d͡ʒu/: inflection of دَمَجَ (damaja):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmuju", "damaja", "tudmaju"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمج",
+      "tur": "verb",
+      "baslik": "يدمج (form I)\n# يَدْمُجُ (yadmuju) /jad.mu.d͡ʒu/: third-person masculine singular non-past active indicative of دَمَجَ (damaja)\n# يُدْمَجُ (yudmaju) /jud.ma.d͡ʒu/: third-person masculine singular non-past passive indicative of دَمَجَ (damaja)\n# يَدْمُجَ (yadmuja) /jad.mu.d͡ʒa/: third-person masculine singular non-past active subjunctive of دَمَجَ (damaja)\n# يُدْمَجَ (yudmaja) /jud.ma.d͡ʒa/: third-",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmuju", "damaja", "yudmaju"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجان",
+      "tur": "verb",
+      "baslik": "تدمجان (form I)\n# تَدْمُجَانِ (tadmujāni) /tad.mu.d͡ʒaː.ni/: inflection of دَمَجَ (damaja):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُدْمَجَانِ (tudmajāni) /tud.ma.d͡ʒaː.ni/: inflection of دَمَجَ (damaja):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujāni", "damaja", "tudmajāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمجان",
+      "tur": "verb",
+      "baslik": "يدمجان (form I)\n# يَدْمُجَانِ (yadmujāni) /jad.mu.d͡ʒaː.ni/: third-person masculine dual non-past active indicative of دَمَجَ (damaja)\n# يُدْمَجَانِ (yudmajāni) /jud.ma.d͡ʒaː.ni/: third-person masculine dual non-past passive indicative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmujāni", "damaja", "yudmajāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ندمج",
+      "tur": "verb",
+      "baslik": "ندمج (form I)\n# نَدْمُجُ (nadmuju) /nad.mu.d͡ʒu/: first-person plural non-past active indicative of دَمَجَ (damaja)\n# نُدْمَجُ (nudmaju) /nud.ma.d͡ʒu/: first-person plural non-past passive indicative of دَمَجَ (damaja)\n# نَدْمُجَ (nadmuja) /nad.mu.d͡ʒa/: first-person plural non-past active subjunctive of دَمَجَ (damaja)\n# نُدْمَجَ (nudmaja) /nud.ma.d͡ʒa/: first-person plural non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nadmuju", "damaja", "nudmaju"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجون",
+      "tur": "verb",
+      "baslik": "تدمجون (form I)\n# تَدْمُجُونَ (tadmujūna) /tad.mu.d͡ʒuː.na/: second-person masculine plural non-past active indicative of دَمَجَ (damaja)\n# تُدْمَجُونَ (tudmajūna) /tud.ma.d͡ʒuː.na/: second-person masculine plural non-past passive indicative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujūna", "damaja", "tudmajūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجن",
+      "tur": "verb",
+      "baslik": "تدمجن (form I)\n# تَدْمُجْنَ (tadmujna) /tad.mud͡ʒ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of دَمَجَ (damaja)\n# تُدْمَجْنَ (tudmajna) /tud.mad͡ʒ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujna", "damaja", "tudmajna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمجن",
+      "tur": "verb",
+      "baslik": "يدمجن (form I)\n# يَدْمُجْنَ (yadmujna) /jad.mud͡ʒ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of دَمَجَ (damaja)\n# يُدْمَجْنَ (yudmajna) /jud.mad͡ʒ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmujna", "damaja", "yudmajna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمجون",
+      "tur": "verb",
+      "baslik": "يدمجون (form I)\n# يَدْمُجُونَ (yadmujūna) /jad.mu.d͡ʒuː.na/: third-person masculine plural non-past active indicative of دَمَجَ (damaja)\n# يُدْمَجُونَ (yudmajūna) /jud.ma.d͡ʒuː.na/: third-person masculine plural non-past passive indicative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmujūna", "damaja", "yudmajūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمجا",
+      "tur": "verb",
+      "baslik": "يدمجا (form I)\n# يَدْمُجَا (yadmujā) /jad.mu.d͡ʒaː/: third-person masculine dual non-past active subjunctive/jussive of دَمَجَ (damaja)\n# يُدْمَجَا (yudmajā) /jud.ma.d͡ʒaː/: third-person masculine dual non-past passive subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmujā", "damaja", "yudmajā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجا",
+      "tur": "verb",
+      "baslik": "تدمجا (form I)\n# تَدْمُجَا (tadmujā) /tad.mu.d͡ʒaː/: inflection of دَمَجَ (damaja):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُدْمَجَا (tudmajā) /tud.ma.d͡ʒaː/: inflection of دَمَجَ (damaja):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujā", "damaja", "tudmajā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجوا",
+      "tur": "verb",
+      "baslik": "تدمجوا (form I)\n# تَدْمُجُوا (tadmujū) /tad.mu.d͡ʒuː/: second-person masculine plural non-past active subjunctive/jussive of دَمَجَ (damaja)\n# تُدْمَجُوا (tudmajū) /tud.ma.d͡ʒuː/: second-person masculine plural non-past passive subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujū", "damaja", "tudmajū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادمج",
+      "tur": "verb",
+      "baslik": "اُدْمُجْ • (udmuj) (form I) /ud.mud͡ʒ/\n# second-person masculine singular imperative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udmuj", "damaja"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادمجوا",
+      "tur": "verb",
+      "baslik": "اُدْمُجُوا • (udmujū) (form I) /ud.mu.d͡ʒuː/\n# second-person masculine plural imperative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udmujū", "damaja"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادمجي",
+      "tur": "verb",
+      "baslik": "اُدْمُجِي • (udmujī) (form I) /ud.mu.d͡ʒiː/\n# second-person feminine singular imperative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udmujī", "damaja"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادمجا",
+      "tur": "verb",
+      "baslik": "اُدْمُجَا • (udmujā) (form I) /ud.mu.d͡ʒaː/\n# second-person dual imperative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udmujā", "damaja"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدمجوا",
+      "tur": "verb",
+      "baslik": "يدمجوا (form I)\n# يَدْمُجُوا (yadmujū) /jad.mu.d͡ʒuː/: third-person masculine plural non-past active subjunctive/jussive of دَمَجَ (damaja)\n# يُدْمَجُوا (yudmajū) /jud.ma.d͡ʒuː/: third-person masculine plural non-past passive subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadmujū", "damaja", "yudmajū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادمجن",
+      "tur": "verb",
+      "baslik": "اُدْمُجْنَ • (udmujna) (form I) /ud.mud͡ʒ.na/\n# second-person feminine plural imperative of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udmujna", "damaja"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدمجي",
+      "tur": "verb",
+      "baslik": "تدمجي (form I)\n# تَدْمُجِي (tadmujī) /tad.mu.d͡ʒiː/: second-person feminine singular non-past active subjunctive/jussive of دَمَجَ (damaja)\n# تُدْمَجِي (tudmajī) /tud.ma.d͡ʒiː/: second-person feminine singular non-past passive subjunctive/jussive of دَمَجَ (damaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadmujī", "damaja", "tudmajī"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from French dame-jeanne.",
+      "kognatlar": [
+        ["dame-jeanne", "dame-jeanne#French"]
+      ]
+    },
+    {
+      "metin": "Verbal noun of اِنْدِمَاج (indimāj).",
+      "kognatlar": [
+        ["اِنْدِمَاج", "اندماج#Arabic"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "event.n.01",
+    "orta": "noun.act",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "merging.n.01",
+    "dayanak_tanim": "the act of joining together as one",
+    "synset_sayisi": 15
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 2,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 452
+    },
+    "orta": {
+      "kume": 4,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 393
+    },
+    "ince": {
+      "kume": 20,
+      "merkez_kok": "خرت",
+      "merkez_mana": "to pierce, to bore, to perforate",
+      "boy": 21
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "blend.v.03",
+    "combinative.a.01",
+    "compound.v.02",
+    "group_action.n.01",
+    "mix.v.05",
+    "socialize.v.01",
+    "union.n.04"
+  ],
+  "muhassas": {
+    "kitap": "الأنواء",
+    "bab": "الدراري",
+    "kok_gecis": 16.0,
+    "kitapta_gecis": 2.0,
+    "zenginlesme": 6.88
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "دمج أمرهم: صلح والتأم. وصلح دِماج ودُماج: محكم. وقال ذو الرمة:",
+        "prototipe_benzerlik": 0.374,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وإذا نحن أسباب المودة بيننا ... دماج قواها لم يخنها وصولها",
+        "prototipe_benzerlik": 0.225,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أي مدمجة. ودامجتك على هذا الأمر: وافقتك عليه. وتدامجوا عليه: توافقوا. وتدامج القوم عليّ: تألبوا. ووجد البرد فتدمج في ثيابه: تلفف. وليل دامج دامس: ملتفّ الظلام، قد دمج بعضه في بعض. وأدمج كلامه: أتى به متراصف النظم. واندمج الفرس: انطوى بطنه وضمر. قال النابغة يصف إبل الحاجّ:",
+        "prototipe_benzerlik": 0.761,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "قود براها قياد الشعث فاندمجت ... تنكي دوابرها محذوة خدما",
+        "prototipe_benzerlik": 0.421,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.445
+  }
+}

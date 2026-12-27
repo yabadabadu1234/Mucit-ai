@@ -1,0 +1,904 @@
+{
+  "kok": "ءري",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "nâkıs",
+  "ses": {
+    "harf": "ء",
+    "fasil": "رر",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "zemahseri": {
+    "hakikat": "تقول: أعطش إليك فما أروى، وأنت كبارح الأروى. وتقول: تدنيها روية الشعف، وكأنها أروية الشعف. وتقول: خيره كالأرى، وشره كالشرى؛ وهو عمل النحل العسل. يقال: أرت النحل تأرى أرياً، فسمي به العسل كما سمي المكسوب كسباً.",
+    "mecaz": "تسمية المطر أرى الجنوب في قول زهير:\nيشمن بروقه ويرش أرى ال ... جنوب على حواجبها العماء\nوقولهم: إن بينهم أرى عداوة وهو ما يتولد منها من الشر.",
+    "mecaz_var": true
+  },
+  "vikisozluk": [
+    {
+      "madde": "آر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "آرَ • (ʔāra) (form I) /ʔaː.ra/\n# first-person singular non-past active jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔāra", "ʔariya"],
+      "kok_yazilis": "أري"
+    },
+    {
+      "madde": "أري",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "أَرْي • (ʔary) m",
+      "anlam": ["honey"],
+      "etiket": ["obsolete"],
+      "okunus": ["ʔary"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أري",
+      "tur": "noun",
+      "etim_no": "3",
+      "baslik": "أَرِيّ • (ʔariyy) m (plural أَوَارٍ (ʔawārin, construct state أَوَارِي (ʔawārī)) or أَوَرِيّ (ʔawariyy))",
+      "etim_sablon": [
+        ["bor", "Aramaic"],
+        ["dercat", ""]
+      ],
+      "anlam": [
+        "a place of confinement of a beast, a manger, trough, or cot, sty, stable, or the rope or post, attachment by which it is tied"
+      ],
+      "etiket": ["obsolete"],
+      "okunus": ["ʔariyy", "ʔawariyy"],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "أري",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "أَرِيَ • (ʔariya) I (non-past يَأْرَى (yaʔrā), verbal noun أَرْي (ʔary) or أَرِيّ (ʔariyy))",
+      "etim_sablon": [
+        ["bor", "Aramaic איאר"]
+      ],
+      "anlam": ["to burnt or sootened at the bottom, to be inflamed (also figuratively)"],
+      "etiket": ["obsolete", "rare"],
+      "okunus": ["ʔariya"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "أريت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أريت (form I)\n# أَرِيتُ (ʔarītu) /ʔa.riː.tu/: first-person singular past active of أَرِيَ (ʔariya)\n# أَرِيتَ (ʔarīta) /ʔa.riː.ta/: second-person masculine singular past active of أَرِيَ (ʔariya)\n# أَرِيتِ (ʔarīti) /ʔa.riː.ti/: second-person feminine singular past active of أَرِيَ (ʔariya)\n# أَرِيَتْ (ʔariyat) /ʔa.ri.jat/: third-person feminine singular past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarītu", "ʔariya", "ʔarīta"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "أَرِينَ • (ʔarīna) (form I) /ʔa.riː.na/\n# third-person feminine plural past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarīna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرينا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِينَا • (ʔarīnā) (form I) /ʔa.riː.naː/\n# first-person plural past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarīnā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِيتُمْ • (ʔarītum) (form I) /ʔa.riː.tum/\n# second-person masculine plural past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarītum", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرُوا • (ʔarū) (form I) /ʔa.ruː/\n# third-person masculine plural past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarū", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِيتُنَّ • (ʔarītunna) (form I) /ʔa.riː.tun.na/\n# second-person feminine plural past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarītunna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريانة",
+      "tur": "name",
+      "baslik": "أَرْيَانَة • (ʔaryāna) f",
+      "anlam": ["Ariana (a city in Ariana governorate, Tunisia)", "Ariana (a governorate in northern Tunisia)"],
+      "etiket": ["error-lua-exec"],
+      "okunus": ["ʔaryāna"],
+      "ipa": ["/ʔar.jaː.na/"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "متري",
+      "tur": "adj",
+      "baslik": "مِتْرِيّ • (mitriyy) (feminine مِتْرِيَّة (mitriyya))",
+      "anlam": ["metric, relating to the metric system"],
+      "okunus": ["mitriyy"],
+      "ipa": ["/mit.rijj/"],
+      "bag": "müştak",
+      "etimoloji": 5
+    },
+    {
+      "madde": "مترية",
+      "tur": "adj",
+      "baslik": "مِتْرِيّة • (mitriyya) f",
+      "anlam": ["feminine of مِتْرِيّ m (mitriyy, “metric”)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["مِتْرِيّ m"],
+      "okunus": ["mitriyya"],
+      "ipa": ["/mit.rij.ja/"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "إيري",
+      "tur": "verb",
+      "baslik": "إِيرِي • (ʔīrī) (form I) /ʔiː.riː/\n# second-person feminine singular imperative of آرَ (ʔāra)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔīrī", "ʔāra"],
+      "bag": "müştak",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِيتُمَا • (ʔarītumā) (form I) /ʔa.riː.tu.maː/\n# second-person dual past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarītumā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِيَا • (ʔariyā) (form I) /ʔa.ri.jaː/\n# third-person masculine dual past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔariyā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرِيَتَا • (ʔariyatā) (form I) /ʔa.ri.ja.taː/\n# third-person feminine dual past active of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔariyatā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "آرى",
+      "tur": "verb",
+      "baslik": "آرَى • (ʔārā) (form I) /ʔaː.raː/\n# first-person singular non-past active indicative/subjunctive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔārā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأريان",
+      "tur": "verb",
+      "baslik": "تَأْرَيَانِ • (taʔrayāni) (form I) /taʔ.ra.jaː.ni/\n# inflection of أَرِيَ (ʔariya):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔrayāni", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأرى",
+      "tur": "verb",
+      "baslik": "تَأْرَى • (taʔrā) (form I) /taʔ.raː/\n# inflection of أَرِيَ (ʔariya):\n## second-person masculine singular non-past active indicative/subjunctive\n## third-person feminine singular non-past active indicative/subjunctive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔrā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأرى",
+      "tur": "verb",
+      "baslik": "يَأْرَى • (yaʔrā) (form I) /jaʔ.raː/\n# third-person masculine singular non-past active indicative/subjunctive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔrā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأرون",
+      "tur": "verb",
+      "baslik": "تَأْرَوْنَ • (taʔrawna) (form I) /taʔ.raw.na/\n# second-person masculine plural non-past active indicative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔrawna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "نأرى",
+      "tur": "verb",
+      "baslik": "نَأْرَى • (naʔrā) (form I) /naʔ.raː/\n# first-person plural non-past active indicative/subjunctive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naʔrā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأرون",
+      "tur": "verb",
+      "baslik": "يَأْرَوْنَ • (yaʔrawna) (form I) /jaʔ.raw.na/\n# third-person masculine plural non-past active indicative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔrawna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأريان",
+      "tur": "verb",
+      "baslik": "يَأْرَيَانِ • (yaʔrayāni) (form I) /jaʔ.ra.jaː.ni/\n# third-person masculine dual non-past active indicative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔrayāni", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأري",
+      "tur": "verb",
+      "baslik": "تَأْرَيْ • (taʔray) (form I) /taʔ.raj/\n# second-person feminine singular non-past active subjunctive/jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔray", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأريا",
+      "tur": "verb",
+      "baslik": "يَأْرَيَا • (yaʔrayā) (form I) /jaʔ.ra.jaː/\n# third-person masculine dual non-past active subjunctive/jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔrayā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأريا",
+      "tur": "verb",
+      "baslik": "تَأْرَيَا • (taʔrayā) (form I) /taʔ.ra.jaː/\n# inflection of أَرِيَ (ʔariya):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔrayā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأرين",
+      "tur": "verb",
+      "baslik": "يَأْرَيْنَ • (yaʔrayna) (form I) /jaʔ.raj.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔrayna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "نأر",
+      "tur": "verb",
+      "baslik": "نَأْرَ • (naʔra) (form I) /naʔ.ra/\n# first-person plural non-past active jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naʔra", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأر",
+      "tur": "verb",
+      "baslik": "يَأْرَ • (yaʔra) (form I) /jaʔ.ra/\n# third-person masculine singular non-past active jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔra", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يأروا",
+      "tur": "verb",
+      "baslik": "يَأْرَوْا • (yaʔraw) (form I) /jaʔ.raw/\n# third-person masculine plural non-past active subjunctive/jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaʔraw", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأروا",
+      "tur": "verb",
+      "baslik": "تَأْرَوْا • (taʔraw) (form I) /taʔ.raw/\n# second-person masculine plural non-past active subjunctive/jussive of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔraw", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأر",
+      "tur": "verb",
+      "baslik": "تَأْرَ • (taʔra) (form I) /taʔ.ra/\n# inflection of أَرِيَ (ʔariya):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔra", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ائري",
+      "tur": "verb",
+      "baslik": "اِئْرَيْ • (iʔray) (form I) /iʔ.raj/\n# second-person feminine singular imperative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iʔray", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ائر",
+      "tur": "verb",
+      "baslik": "اِئْرَ • (iʔra) (form I) /iʔ.ra/\n# second-person masculine singular imperative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iʔra", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ائريا",
+      "tur": "verb",
+      "baslik": "اِئْرَيَا • (iʔrayā) (form I) /iʔ.ra.jaː/\n# second-person dual imperative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iʔrayā", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ائرين",
+      "tur": "verb",
+      "baslik": "اِئْرَيْنَ • (iʔrayna) (form I) /iʔ.raj.na/\n# second-person feminine plural imperative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iʔrayna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ائروا",
+      "tur": "verb",
+      "baslik": "اِئْرَوْا • (iʔraw) (form I) /iʔ.raw/\n# second-person masculine plural imperative of أَرِيَ (ʔariya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iʔraw", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تأرين",
+      "tur": "verb",
+      "baslik": "تَأْرَيْنَ • (taʔrayna) (form I) /taʔ.raj.na/\n# inflection of أَرِيَ (ʔariya):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔrayna", "ʔariya"],
+      "kok_yazilis": "أري",
+      "etimoloji": 4
+    },
+    {
+      "madde": "آرا",
+      "tur": "verb",
+      "baslik": "آرَا • (ʔārā) (form I) /ʔaː.raː/\n# third-person masculine dual past active of آرَ (ʔāra)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔārā", "ʔāra"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أتراء",
+      "tur": "verb",
+      "baslik": "أتراء (form VI)\n# أَتَرَاءَ (ʔatarāʔa) /ʔa.ta.raː.ʔa/: first-person singular non-past active jussive of تَرَاءَى (tarāʔā)\n# أُتَرَاءَ (ʔutarāʔa) /ʔu.ta.raː.ʔa/: first-person singular non-past passive jussive of تَرَاءَى (tarāʔā)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["ʔatarāʔa", "tarāʔā", "ʔutarāʔa"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أتراءى",
+      "tur": "verb",
+      "baslik": "أتراءى (form VI)\n# أَتَرَاءَى (ʔatarāʔā) /ʔa.ta.raː.ʔaː/: first-person singular non-past active indicative/subjunctive of تَرَاءَى (tarāʔā)\n# أُتَرَاءَى (ʔutarāʔā) /ʔu.ta.raː.ʔaː/: first-person singular non-past passive indicative/subjunctive of تَرَاءَى (tarāʔā)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["ʔatarāʔā", "tarāʔā", "ʔutarāʔā"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أتراكم",
+      "tur": "verb",
+      "baslik": "أتراكم (form VI)\n# أَتَرَاكَمُ (ʔatarākamu) /ʔa.ta.raː.ka.mu/: first-person singular non-past active indicative of تَرَاكَمَ (tarākama)\n# أَتَرَاكَمَ (ʔatarākama) /ʔa.ta.raː.ka.ma/: first-person singular non-past active subjunctive of تَرَاكَمَ (tarākama)\n# أَتَرَاكَمْ (ʔatarākam) /ʔa.ta.raː.kam/: first-person singular non-past active jussive of تَرَاكَمَ (tarākama)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["ʔatarākamu", "tarākama", "ʔatarākama"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "إيروا",
+      "tur": "verb",
+      "baslik": "إِيرُوا • (ʔīrū) (form I) /ʔiː.ruː/\n# inflection of آرَ (ʔāra):\n## third-person masculine plural past passive\n## second-person masculine plural imperative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔīrū", "ʔāra"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "تر",
+      "tur": "verb",
+      "etim_no": "2.2",
+      "baslik": "تر (form IV)\n# تُرِ (turi) /tu.ri/: inflection of أَرَى (ʔarā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُرَ (tura) /tu.ra/: inflection of أَرَى (ʔarā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turi", "ʔarā", "tura"],
+      "kok_yazilis": "أرى"
+    },
+    {
+      "madde": "نر",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "نر (form IV)\n# نُرِ (nuri) /nu.ri/: first-person plural non-past active jussive of أَرَى (ʔarā)\n# نُرَ (nura) /nu.ra/: first-person plural non-past passive jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nuri", "ʔarā", "nura"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تري",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تري (form IV)\n# تُرِي (turī) /tu.riː/: inflection of أَرَى (ʔarā):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n## second-person feminine singular non-past active subjunctive/jussive\n# تُرِيَ (turiya) /tu.ri.ja/: inflection of أَرَى (ʔarā):\n## second-person masculine singular non-past active subjunctive\n## third-person ",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turī", "ʔarā", "turiya"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ترين",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "ترين (form IV)\n# تُرِينَ (turīna) /tu.riː.na/: inflection of أَرَى (ʔarā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُرَيْنَ (turayna) /tu.raj.na/: inflection of أَرَى (ʔarā):\n## second-person feminine singular/plural non-past passive indicative\n## second-person feminine plural non-past passive subju",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turīna", "ʔarā", "turayna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يري (form IV)\n# يُرِي (yurī) /ju.riː/: third-person masculine singular non-past active indicative of أَرَى (ʔarā)\n# يُرِيَ (yuriya) /ju.ri.ja/: third-person masculine singular non-past active subjunctive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurī", "ʔarā", "yuriya"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يرى",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يُرَى • (yurā) (form IV) /ju.raː/\n# third-person masculine singular non-past passive indicative/subjunctive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurā", "ʔarā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يرين",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يرين (form IV)\n# يُرِينَ (yurīna) /ju.riː.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَرَى (ʔarā)\n# يُرَيْنَ (yurayna) /ju.raj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurīna", "ʔarā", "yurayna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ير",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "ير (form IV)\n# يُرِ (yuri) /ju.ri/: third-person masculine singular non-past active jussive of أَرَى (ʔarā)\n# يُرَ (yura) /ju.ra/: third-person masculine singular non-past passive jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuri", "ʔarā", "yura"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أري (form IV)\n# أُرِيَ (ʔuriya) /ʔu.ri.ja/: inflection of أَرَى (ʔarā):\n## third-person masculine singular past passive\n## first-person singular non-past active subjunctive\n# أُرِي (ʔurī) /ʔu.riː/: first-person singular non-past active indicative of أَرَى (ʔarā)\n# أَرِي (ʔarī) /ʔa.riː/: second-person feminine singular imperative of أَرَى (ʔarā)",
+      "etim_sablon": [
+        ["nonlemma", "See the etymology of the corresponding lemma form."]
+      ],
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuriya", "ʔarā", "ʔurī"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرت",
+      "tur": "verb",
+      "baslik": "أَرَتْ • (ʔarat) (form IV) /ʔa.rat/\n# third-person feminine singular past active of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔarat", "ʔarā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أريت (form IV)\n# أَرَيْتُ (ʔaraytu) /ʔa.raj.tu/: first-person singular past active of أَرَى (ʔarā)\n# أَرَيْتَ (ʔarayta) /ʔa.raj.ta/: second-person masculine singular past active of أَرَى (ʔarā)\n# أَرَيْتِ (ʔarayti) /ʔa.raj.ti/: second-person feminine singular past active of أَرَى (ʔarā)\n# أُرِيتُ (ʔurītu) /ʔu.riː.tu/: first-person singular past passive of أَرَى (ʔarā)\n# أُرِيتَ (ʔurīta) /ʔu.riː.ta",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraytu", "ʔarā", "ʔarayta"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ترى",
+      "tur": "verb",
+      "etim_no": "1.3",
+      "baslik": "تُرَى • (turā) (form IV) /tu.raː/\n# inflection of أَرَى (ʔarā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past passive indicative/subjunctive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turā", "ʔarā"],
+      "kok_yazilis": "أرى"
+    },
+    {
+      "madde": "أر",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "أر (form IV)\n# أُرِ (ʔuri) /ʔu.ri/: first-person singular non-past active jussive of أَرَى (ʔarā)\n# أُرَ (ʔura) /ʔu.ra/: first-person singular non-past passive jussive of أَرَى (ʔarā)\n# أَرِ (ʔari) /ʔa.ri/: second-person masculine singular imperative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuri", "ʔarā", "ʔura"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أرين (form IV)\n# أَرَيْنَ (ʔarayna) /ʔa.raj.na/: third-person feminine plural past active of أَرَى (ʔarā)\n# أُرِينَ (ʔurīna) /ʔu.riː.na/: third-person feminine plural past passive of أَرَى (ʔarā)\n# أَرِينَ (ʔarīna) /ʔa.riː.na/: second-person feminine plural imperative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔarayna", "ʔarā", "ʔurīna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرينا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أرينا (form IV)\n# أَرَيْنَا (ʔaraynā) /ʔa.raj.naː/: first-person plural past active of أَرَى (ʔarā)\n# أُرِينَا (ʔurīnā) /ʔu.riː.naː/: first-person plural past passive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraynā", "ʔarā", "ʔurīnā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "نري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نري (form IV)\n# نُرِي (nurī) /nu.riː/: first-person plural non-past active indicative of أَرَى (ʔarā)\n# نُرِيَ (nuriya) /nu.ri.ja/: first-person plural non-past active subjunctive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nurī", "ʔarā", "nuriya"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "نرى",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "نُرَى • (nurā) (form IV) /nu.raː/\n# first-person plural non-past passive indicative/subjunctive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nurā", "ʔarā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أريتم (form IV)\n# أَرَيْتُمْ (ʔaraytum) /ʔa.raj.tum/: second-person masculine plural past active of أَرَى (ʔarā)\n# أُرِيتُمْ (ʔurītum) /ʔu.riː.tum/: second-person masculine plural past passive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraytum", "ʔarā", "ʔurītum"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "ترون",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "ترون (form IV)\n# تُرُونَ (turūna) /tu.ruː.na/: second-person masculine plural non-past active indicative of أَرَى (ʔarā)\n# تُرَوْنَ (turawna) /tu.raw.na/: second-person masculine plural non-past passive indicative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turūna", "ʔarā", "turawna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تروا",
+      "tur": "verb",
+      "etim_no": "2.2",
+      "baslik": "تروا (form IV)\n# تُرُوا (turū) /tu.ruː/: second-person masculine plural non-past active subjunctive/jussive of أَرَى (ʔarā)\n# تُرَوْا (turaw) /tu.raw/: second-person masculine plural non-past passive subjunctive/jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turū", "ʔarā", "turaw"],
+      "kok_yazilis": "أرى"
+    },
+    {
+      "madde": "أروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أروا (form IV)\n# أَرَوْا (ʔaraw) /ʔa.raw/: third-person masculine plural past active of أَرَى (ʔarā)\n# أُرُوا (ʔurū) /ʔu.ruː/: third-person masculine plural past passive of أَرَى (ʔarā)\n# أَرُوا (ʔarū) /ʔa.ruː/: second-person masculine plural imperative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraw", "ʔarā", "ʔurū"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يرون",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يرون (form IV)\n# يُرُونَ (yurūna) /ju.ruː.na/: third-person masculine plural non-past active indicative of أَرَى (ʔarā)\n# يُرَوْنَ (yurawna) /ju.raw.na/: third-person masculine plural non-past passive indicative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurūna", "ʔarā", "yurawna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يروا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يروا (form IV)\n# يُرُوا (yurū) /ju.ruː/: third-person masculine plural non-past active subjunctive/jussive of أَرَى (ʔarā)\n# يُرَوْا (yuraw) /ju.raw/: third-person masculine plural non-past passive subjunctive/jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurū", "ʔarā", "yuraw"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أريتن (form IV)\n# أَرَيْتُنَّ (ʔaraytunna) /ʔa.raj.tun.na/: second-person feminine plural past active of أَرَى (ʔarā)\n# أُرِيتُنَّ (ʔurītunna) /ʔu.riː.tun.na/: second-person feminine plural past passive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraytunna", "ʔarā", "ʔurītunna"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أريتما (form IV)\n# أَرَيْتُمَا (ʔaraytumā) /ʔa.raj.tu.maː/: second-person dual past active of أَرَى (ʔarā)\n# أُرِيتُمَا (ʔurītumā) /ʔu.riː.tu.maː/: second-person dual past passive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaraytumā", "ʔarā", "ʔurītumā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أريا (form IV)\n# أَرَيَا (ʔarayā) /ʔa.ra.jaː/: third-person masculine dual past active of أَرَى (ʔarā)\n# أُرِيَا (ʔuriyā) /ʔu.ri.jaː/: third-person masculine dual past passive of أَرَى (ʔarā)\n# أَرِيَا (ʔariyā) /ʔa.ri.jaː/: second-person dual imperative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔarayā", "ʔarā", "ʔuriyā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أرتا",
+      "tur": "verb",
+      "baslik": "أَرَتَا • (ʔaratā) (form IV) /ʔa.ra.taː/\n# third-person feminine dual past active of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaratā", "ʔarā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "أريتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أُرِيَتَا • (ʔuriyatā) (form IV) /ʔu.ri.ja.taː/\n# third-person feminine dual past passive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuriyatā", "ʔarā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يريان",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يريان (form IV)\n# يُرِيَانِ (yuriyāni) /ju.ri.jaː.ni/: third-person masculine dual non-past active indicative of أَرَى (ʔarā)\n# يُرَيَانِ (yurayāni) /ju.ra.jaː.ni/: third-person masculine dual non-past passive indicative of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuriyāni", "ʔarā", "yurayāni"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تريان",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تريان (form IV)\n# تُرِيَانِ (turiyāni) /tu.ri.jaː.ni/: inflection of أَرَى (ʔarā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُرَيَانِ (turayāni) /tu.ra.jaː.ni/: inflection of أَرَى (ʔarā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turiyāni", "ʔarā", "turayāni"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "يريا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يريا (form IV)\n# يُرِيَا (yuriyā) /ju.ri.jaː/: third-person masculine dual non-past active subjunctive/jussive of أَرَى (ʔarā)\n# يُرَيَا (yurayā) /ju.ra.jaː/: third-person masculine dual non-past passive subjunctive/jussive of أَرَى (ʔarā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuriyā", "ʔarā", "yurayā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    },
+    {
+      "madde": "تريا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تريا (form IV)\n# تُرِيَا (turiyā) /tu.ri.jaː/: inflection of أَرَى (ʔarā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُرَيَا (turayā) /tu.ra.jaː/: inflection of أَرَى (ʔarā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turiyā", "ʔarā", "turayā"],
+      "kok_yazilis": "أرى",
+      "etimoloji": 4
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Compare أَرِيج (ʔarīj).",
+      "kognatlar": [
+        ["أَرِيج", "أريج#Arabic"]
+      ]
+    },
+    {
+      "metin": "Given the distinction between desert-dwellers and stationary animal husbandmen, and the original form claimed *آرُويٌ (*ʔārūyun), probably a borrowing from Aramaic attested as אוריא / ܐܘܪܝܐ (ʾoryā).",
+      "kognatlar": [
+        ["אוריא", "אוריא#Aramaic"],
+        ["ܐܘܪܝܐ", "ܐܘܪܝܐ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "In view of the suspicious sound plural of إِرَة (ʔira, “fire; place of fire; roast-meat”) إِرُون (ʔirūn), probably from that and it from Aramaic איאר / איירא / איירה / ܐܝܪܐ (ʾīrā, “pot, cauldron”), even though أُوَار (ʔuwār, “blaze”) be considered unborrowed.",
+      "kognatlar": [
+        ["إِرَة", "إرة#Arabic"],
+        ["إِرُون", "إرون#Arabic"],
+        ["איאר", "איאר#Aramaic"],
+        ["איירא", "איירא#Aramaic"],
+        ["איירה", "איירה#Aramaic"],
+        ["ܐܝܪܐ", "ܐܝܪܐ#Classical_Syriac"],
+        ["أُوَار", "أوار#Arabic"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Etymology tree\nArabic مِتْر (mitr)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic متري\nFrom مِتْر (mitr, “metre”) + ـِيّ (-iyy). First attested in 1834.",
+      "kognatlar": [
+        ["مِتْر", "متر#Arabic:_metre"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["metre", "metre"],
+        ["مِتْر", "متر#Arabic:_metre"],
+        ["metre", "metre"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i merre · bâb II", "taf'īl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb II", "mufa''al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb III", "mufā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IV", "muf'al + müennes", "r3"],
+    ["ism-i merre · bâb V", "tafa''ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb V", "mutafa''al + müennes", "r3"],
+    ["ism-i merre · bâb VI", "tafā'ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb VI", "mutafā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VII", "munfa'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII (hemze idgamlı)", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb X", "mustaf'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["sıfat-ı müşebbehe", "fa'al + müennes", "r3"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'al + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fi'al + tâ (tekili)", "r3"],
+    ["cem‘-i mükesser (aday)", "fu'alā'", "r5"],
+    ["cem‘-i mükesser (aday)", "fe'âil", "r5"]
+  ],
+  "mana": {
+    "ince": "bottom.v.01",
+    "orta": "verb.possession",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "bottom.v.01",
+    "dayanak_tanim": "provide with a bottom or a seat",
+    "dayanak_karsilik": "burnt or sootened at the bottom"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 44,
+      "merkez_kok": "خبز",
+      "merkez_mana": "Habz: ekmek yapmak, ekmek",
+      "boy": 22
+    },
+    "ince": {
+      "kume": 293,
+      "merkez_kok": "تنر",
+      "merkez_mana": "tandoor",
+      "boy": 6
+    }
+  },
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "النقي",
+    "kok_gecis": 67.2,
+    "kitapta_gecis": 8.0,
+    "zenginlesme": 2.29
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "rîh",
+        "metin": "اَلْأَرْيُ [el-ery] (جَرْيٌ [cery] vezninde) Tencerede tabh olunan taâmın susuzluktan dibi yanıp siyâh deri şeklinde yapışıp kalmak manâsınadır; yukâlu: أَرَتِ الْقِدْرُ أَرْيًا مِنَ الْبَابِ الثَّانِي إِذَا لَزِقَ بِأَسْفَلِهَا شِبْهُ الْجِلْدَةِ السَّوْدَاءِ مِنَ الْإِحْتِرَاقِ كَمَا يُقَالُ أَرِيَتِ الْقِدْرُ أَرْيًا مِنَ الْبَابِ الرَّابِعِ Ve davar kendi ahırlarına mülâzemet eylemek manâsınadır; yukâlu: أَرَتِ الدَّابَّةُ مَرْبَطَهَا إِذَا لَزِمَتْهُ Ve yel esip çarpmakla suyu ve yağmuru serpip savurup dökmek manâsınadır; yukâlu: أَرَتِ الرِّيحُ الْمَاءَ إِذَا صَبَّتْهُ Ve arı bal yapmak manâsınadır; yukâlu: أَرَتِ النَّحْلُ إِذَا عَمِلَتِ الْعَسَلَ Mütercim der ki Türkîde arıya arı ıtlâkı zâhiren bu manâca Arabîden mehûz gibi bir manâ olmak mülâyimdir ki ism-i fâil olur. Ve bir adama derûnda kîne ve adâvet bağlamak manâsınadır; tekûlu: أَرَى صَدْرُهُ عَلَيَّ أَيِ اغْتَاظَ ve yukâlu: أَرِيَ صَدْرُهُ مِنَ الْبَابِ الرَّابِعِ Ve davarlar birine alışmakla birden çokuşup bir ahırda alef yemek manâsınadır; yukâlu: أَرَتَ الدَّابَّةُ إِلَى الدَّابَّةِ إِذَا انْضَمَّتْ وَأَلِفَتْ مَعَهَا مَعْلَفًا وَاحِدًا Ve أَرْيٌ [ery] Çömlek dibine yapışmış taâma denir ki çömlek yanığı tabîr olunur; tekûlu: أَطْعَمَنَا أَرْيًا وَهُوَ مَا لَزِقَ بِأَسْفَلِ الْقِدْرِ Ve bala denir, عَسَلٌ [asel] manâsına yâhûd arı kısmının çiçeklerden alıp cevflerinde getirip kovana vaz eyledikleri bal mâddesine denir yâhûd gömeç etrâfına yapışan bal bulaşığına denir. Kâle fil-Esâs خَيْرُهُ كَالْأَرْيِ وَشَرُّهُ كَالشَّرْيِ أَيْ كَالْعَسَلِ وَالْحَنْظَلِ Ve أَرْيُ السَّحَابَةِ [eryus-sehâbet] Bulutun yağmur dökmesine denir. Ve أَرْيُ الرِّيحِ [eryur-rîh] Rüzgârın bulut ihdâs ve sevk eylemesinden ibârettir. Ve أَرْيٌ [ery] Çiğ ve şebnem tabîr olunan rutûbete denir ki nebât ve eşcâr üzere düşer. Ve ekl olunan taâm bulaşığına denir.",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

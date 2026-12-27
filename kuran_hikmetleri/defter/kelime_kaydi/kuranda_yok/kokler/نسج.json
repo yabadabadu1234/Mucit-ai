@@ -1,0 +1,658 @@
+{
+  "kok": "نسج",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ن",
+    "fasil": "نس",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "نَسَجَ",
+      "metin": "(نَسَجَ) النُّونُ وَالسِّينُ وَالْجِيمُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى وَصْلِ شَيْءٍ بِشَيْءٍ فِي أَدْنَى عَرْضٍ. وَنَسَجَ الثَّوْبَ يَنْسُِجُهُ. وَضَرَبَتِ الرِّيحُ الْمَاءَ فَانْتَسَجَتْ لَهُ الطَّرَائِقَ. وَالشَّاعِرُ يَنْسُِجُ الشِّعْرَ. وَقَالَ قَوْمٌ: بَلْ قِيَاسُ الْبَابِ الِاضْطِرَابُ دُونَ مَا ذَكَرْنَاهُ. وَالنَّاقَةُ النَّسُوجُ: [الَّتِي] يَضْطَرِبُ حِمْلُهَا عَلَيْهَا. وَكَذَلِكَ اشْتُقَّ مَِنْسِجُ الْفَرَسِ، لِأَنَّهُ يَتَحَرَّكُ أَبَدًا. وَالْمَِنْسِجُ: كَاثِبَةُ الْفَرَسِ.\nوَمِنَ الْبَابِ: هُوَ نَسِيجُ وَحْدِهِ، لِانْفِرَادِهِ بِخِصَالِهِ. قَالَ ابْنُ قُتَيْبَةَ: وَذَلِكَ أَنَّ الثَّوْبَ الرَّفِيعَ النَّفِيسَ لَا يُنْسَجُ عَلَى مِنْوَالِهِ غَيْرُهُ، وَإِذَا لَمْ يَكُنْ رَفِيعًا عُمِلَ عَلَى مِنْوَالِهِ سَدَى عِدَّةِ أَثْوَابٍ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "ثوب منسوج بالذّهب. ووضع رمحه على منسج الفرس وهو منتهى المعرفة.",
+    "mecaz": "الريح تنسج رسم الدار والتراب والرمل والماء إذا ضربته فانتسجت له طرائق كالحبك. والرّيحان تنتسجان الرسم. قال الطرماح:\nتعاوره ريحان تنتسجانه ... كما اختلفت كفّا مفيضٍ بأقدح\nوانتسجت العنكبوت نسجها. قال ذو الرمة:\nوجاءت بنسجٍ من صناعٍ ضعيفةٍ ... تنوس كأخلاق الشفوف ذعالبه\nهي انتسجته وحدها أو تعاونت ... على نسجه بين المثاب عناكبه\nوالشّاعر ينسج الشعر: يحوكه. والكذّاب ينسج الزور. وناقة وسوجٌ نسوج، وهي\nتنسج في سيرها إذا أسرعت نقل قوائمها. وهو نسيج وحده.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "48297",
+      "arapca": ["بِنْيَةٌ", "تَكْوِينٌ", "نَسْجٌ"],
+      "ingilizce": [],
+      "tanim": "الَّبِنة الأساسية التي يتكون منها الشيء",
+      "misal": "يعتبر البروتين ال_ الأساسي في الجسم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48643",
+      "arapca": ["حَبَكَ", "حَاكَ1", "حَاكَ1 في", "حاكَ2", "نَسَجَ"],
+      "ingilizce": [],
+      "tanim": "وَصل خيوط الثوب مع بعضها البعض بأداة مخصصة لذلك",
+      "misal": "_ الخيّاطُ الثوبَ في يومين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48813",
+      "arapca": ["حَاكَ1", "حَاكَ1 في", "حاكَ2", "نَظَمَ", "نَسَجَ"],
+      "ingilizce": [],
+      "tanim": "صنع القماش من الخيوط الطبيعية أو الصناعية باستخدام آلة خاصة بذلك",
+      "misal": "_ت أمي شالاً جميلاً من الصوف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49017",
+      "arapca": ["كَالَ", "قَبَّنَ", "قَاسَ2", "قَاسَ1", "قَرَضَ", "وَزَنَ", "ضَبَطَ", "نَظَمَ", "نَسَجَ"],
+      "ingilizce": [],
+      "tanim": "حدد كمية ومقدار الشيء باستخدام آلة مخصصة لذلك",
+      "misal": "_ هشام كمية صغيرة من القمح بالميزان",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51325",
+      "arapca": ["نَوْلٌ", "مِنْسَجٌ"],
+      "ingilizce": [],
+      "tanim": "أداة مصنوعة من الخشب يستخدمها الحائك فَيَمُدّ عليها الثَّوب ليُنسَج ويلُّفه",
+      "misal": "انكسرَ _ الحائك أثناء عمله",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52293",
+      "arapca": ["تَكْوِينِيٌّ", "إِنْشَائِيٌّ", "بِنَائِيٌّ", "نَسِيجِيٌّ"],
+      "ingilizce": [],
+      "tanim": "صفة الموجود المادي الذي يدخل في تكوين وبناء غيره من الموجودات",
+      "misal": "الأنسجة الضامة هي النسيج ال_ للأوعية الدموية والعضلات",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53299",
+      "arapca": ["حَائِكٌ", "نَسَّاجٌ", "خَيَّاطٌ"],
+      "ingilizce": [],
+      "tanim": "دور يقوم به شخص بصنع الثياب من وصل قطع الأقمشة مع بعضها البعض بخيوط ملائمة",
+      "misal": "كان جدّي _ ثياب ماهر",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54380",
+      "arapca": ["حِيَاكَةٌ", "نَسْجٌ", "خِيَاطَةٌ"],
+      "ingilizce": [],
+      "tanim": "عملية صناعة الأنسجة والأقمشة و صنع الملابس منها",
+      "misal": "انتهت أمي من _ الكنزة الصوفية",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303054109",
+      "arapca": ["نَسَّاجٌ"],
+      "ingilizce": [],
+      "tanim": "ترْزيّ، حائك الثِّيابِ ونحوها يعمل نسَّاجًا في مصنع \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454516052", "Tailor, Dressmaker, and Custom Sewer"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "نسجن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نسجن (form I)\n# نَسَجْنَ (nasajna) /na.sad͡ʒ.na/: third-person feminine plural past active of نَسَجَ (nasaja)\n# نُسِجْنَ (nusijna) /nu.sid͡ʒ.na/: third-person feminine plural past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajna", "nasaja", "nusijna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسج",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نَسَجَ • (nasaja) I (non-past يَنْسُجُ (yansuju) or يَنْسِجُ (yansiju), verbal noun نَسْج (nasj))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to gather, to collect, to draw together", "to weave"],
+      "okunus": ["nasaja"]
+    },
+    {
+      "madde": "نسج",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "نَسْج • (nasj) m (plural نِسَاج (nisāj))",
+      "esanlamli": ["نَسِيج"],
+      "anlam": ["verbal noun of نَسَجَ (nasaja) (form I)", "web, tissue"],
+      "etiket": ["form-of", "noun-from-verb", "rare"],
+      "form_of": ["نَسَجَ"],
+      "okunus": ["nasj"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "نسيج",
+      "tur": "noun",
+      "baslik": "نَسِيج • (nasīj) m (plural أَنْسِجَة (ʔansija) or نُسُج (nusuj) or أَنْسَاج (ʔansāj))",
+      "esanlamli": ["شَبَكَة"],
+      "anlam": ["textile, fabric, material", "structure, texture", "web, cobweb", "tissue"],
+      "okunus": ["nasīj"],
+      "ipa": ["/na.siːd͡ʒ/"],
+      "dr": ["نَسِيج عَنْكَبُوتِي عَالَمِي"]
+    },
+    {
+      "madde": "منسج",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "مِنْسَج • (minsaj) m (plural مَنَاسِج (manāsij))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-tool noun", "Tool noun"],
+        ["ar-root", "ن س ج (n s j)"]
+      ],
+      "anlam": ["loom, instrument wherewith weaving is accomplished", "diaphragm", "epiploon", "offal, intestines, giblets"],
+      "okunus": ["minsaj"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نساج",
+      "tur": "noun",
+      "baslik": "نَسَّاج • (nassāj) m (plural نَسَّاجُون (nassājūn), feminine نَسَّاجَة (nassāja))",
+      "etim_sablon": [
+        ["ar-occupational noun", "Occupational noun"],
+        ["ar-root", "ن س ج (n s j)"]
+      ],
+      "anlam": ["weaver"],
+      "okunus": ["nassāj"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نساجة",
+      "tur": "noun",
+      "baslik": "نِسَاجَة • (nisāja) f",
+      "anlam": ["the art of weaving"],
+      "okunus": ["nisāja"]
+    },
+    {
+      "madde": "انسجن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "انسجن (form I)\n# اُنْسُجْنَ (unsujna) /un.sud͡ʒ.na/: second-person feminine plural imperative of نَسَجَ (nasaja)\n# اِنْسِجْنَ (insijna) /in.sid͡ʒ.na/: second-person feminine plural imperative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unsujna", "nasaja", "insijna"]
+    },
+    {
+      "madde": "أنسجة",
+      "tur": "noun",
+      "baslik": "أَنْسِجَة • (ʔansija) pl",
+      "anlam": ["plural of نَسِيج (nasīj)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["نَسِيج"],
+      "okunus": ["ʔansija"],
+      "ipa": ["/ʔan.si.d͡ʒa/"],
+      "bag": "asıl madde",
+      "etimoloji": 0
+    },
+    {
+      "madde": "منسوج",
+      "tur": "adj",
+      "baslik": "مَنْسُوج • (mansūj) (feminine مَنْسُوجَة (mansūja), masculine plural مَنْسُوجُون (mansūjūn), feminine plural مَنْسُوجَات (mansūjāt))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["passive participle of نَسَجَ (nasaja)", "woven, braided, interlaced, interwoven"],
+      "etiket": ["form-of", "participle", "passive"],
+      "form_of": ["نَسَجَ"],
+      "okunus": ["mansūj"],
+      "ipa": ["/man.suːd͡ʒ/"],
+      "bag": "asıl madde",
+      "etimoloji": 4
+    },
+    {
+      "madde": "منسوج",
+      "tur": "noun",
+      "baslik": "مَنْسُوج • (mansūj) m (plural مَنْسُوجَات (mansūjāt))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["textile"],
+      "okunus": ["mansūj"],
+      "ipa": ["/man.suːd͡ʒ/"],
+      "torunlar": [
+        ["ota", "منسوج", "mensüc"],
+        ["ota", "منسوجات", "mensucat"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 4
+    },
+    {
+      "madde": "منسوجات",
+      "tur": "noun",
+      "baslik": "مَنْسُوجَات • (mansūjāt) pl",
+      "anlam": ["plural of مَنْسُوج (mansūj)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مَنْسُوج"],
+      "okunus": ["mansūjāt"],
+      "ipa": ["/man.suː.d͡ʒaːt/"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنسجن (form I)\n# تَنْسُجْنَ (tansujna) /tan.sud͡ʒ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَسَجَ (nasaja)\n# تَنْسِجْنَ (tansijna) /tan.sid͡ʒ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَسَجَ (nasaja)\n# تُنْسَجْنَ (tunsajna) /tun.sad͡ʒ.na/: second-person feminine plural non-past passive indicative/subjunctive/jus",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujna", "nasaja", "tansijna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسجن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينسجن (form I)\n# يَنْسُجْنَ (yansujna) /jan.sud͡ʒ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَسَجَ (nasaja)\n# يَنْسِجْنَ (yansijna) /jan.sid͡ʒ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَسَجَ (nasaja)\n# يُنْسَجْنَ (yunsajna) /jun.sad͡ʒ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussiv",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansujna", "nasaja", "yansijna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجتما",
+      "tur": "verb",
+      "baslik": "نسجتما (form I)\n# نَسَجْتُمَا (nasajtumā) /na.sad͡ʒ.tu.maː/: second-person dual past active of نَسَجَ (nasaja)\n# نُسِجْتُمَا (nusijtumā) /nu.sid͡ʒ.tu.maː/: second-person dual past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajtumā", "nasaja", "nusijtumā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجا",
+      "tur": "verb",
+      "baslik": "نسجا (form I)\n# نَسَجَا (nasajā) /na.sa.d͡ʒaː/: third-person masculine dual past active of نَسَجَ (nasaja)\n# نُسِجَا (nusijā) /nu.si.d͡ʒaː/: third-person masculine dual past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajā", "nasaja", "nusijā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجتم",
+      "tur": "verb",
+      "baslik": "نسجتم (form I)\n# نَسَجْتُمْ (nasajtum) /na.sad͡ʒ.tum/: second-person masculine plural past active of نَسَجَ (nasaja)\n# نُسِجْتُمْ (nusijtum) /nu.sid͡ʒ.tum/: second-person masculine plural past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajtum", "nasaja", "nusijtum"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجنا",
+      "tur": "verb",
+      "baslik": "نسجنا (form I)\n# نَسَجْنَا (nasajnā) /na.sad͡ʒ.naː/: first-person plural past active of نَسَجَ (nasaja)\n# نُسِجْنَا (nusijnā) /nu.sid͡ʒ.naː/: first-person plural past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajnā", "nasaja", "nusijnā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجتن",
+      "tur": "verb",
+      "baslik": "نسجتن (form I)\n# نَسَجْتُنَّ (nasajtunna) /na.sad͡ʒ.tun.na/: second-person feminine plural past active of نَسَجَ (nasaja)\n# نُسِجْتُنَّ (nusijtunna) /nu.sid͡ʒ.tun.na/: second-person feminine plural past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajtunna", "nasaja", "nusijtunna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجوا",
+      "tur": "verb",
+      "baslik": "نسجوا (form I)\n# نَسَجُوا (nasajū) /na.sa.d͡ʒuː/: third-person masculine plural past active of نَسَجَ (nasaja)\n# نُسِجُوا (nusijū) /nu.si.d͡ʒuː/: third-person masculine plural past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajū", "nasaja", "nusijū"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسج",
+      "tur": "verb",
+      "baslik": "تنسج (form I)\n# تَنْسُجُ (tansuju) /tan.su.d͡ʒu/: inflection of نَسَجَ (nasaja):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَنْسِجُ (tansiju) /tan.si.d͡ʒu/: inflection of نَسَجَ (nasaja):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansuju", "nasaja", "tansiju"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجت",
+      "tur": "verb",
+      "baslik": "نسجت (form I)\n# نَسَجْتُ (nasajtu) /na.sad͡ʒ.tu/: first-person singular past active of نَسَجَ (nasaja)\n# نَسَجْتَ (nasajta) /na.sad͡ʒ.ta/: second-person masculine singular past active of نَسَجَ (nasaja)\n# نَسَجْتِ (nasajti) /na.sad͡ʒ.ti/: second-person feminine singular past active of نَسَجَ (nasaja)\n# نَسَجَتْ (nasajat) /na.sa.d͡ʒat/: third-person feminine singular past active of نَسَجَ (nasaja)\n",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajtu", "nasaja", "nasajta"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجين",
+      "tur": "verb",
+      "baslik": "تنسجين (form I)\n# تَنْسُجِينَ (tansujīna) /tan.su.d͡ʒiː.na/: second-person feminine singular non-past active indicative of نَسَجَ (nasaja)\n# تَنْسِجِينَ (tansijīna) /tan.si.d͡ʒiː.na/: second-person feminine singular non-past active indicative of نَسَجَ (nasaja)\n# تُنْسَجِينَ (tunsajīna) /tun.sa.d͡ʒiː.na/: second-person feminine singular non-past passive indicative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujīna", "nasaja", "tansijīna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسج",
+      "tur": "verb",
+      "baslik": "ينسج (form I)\n# يَنْسُجُ (yansuju) /jan.su.d͡ʒu/: third-person masculine singular non-past active indicative of نَسَجَ (nasaja)\n# يَنْسِجُ (yansiju) /jan.si.d͡ʒu/: third-person masculine singular non-past active indicative of نَسَجَ (nasaja)\n# يُنْسَجُ (yunsaju) /jun.sa.d͡ʒu/: third-person masculine singular non-past passive indicative of نَسَجَ (nasaja)\n# يَنْسُجَ (yansuja) /jan.su.d͡ʒa/: third-p",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansuju", "nasaja", "yansiju"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "أنسج",
+      "tur": "verb",
+      "baslik": "أنسج (form I)\n# أَنْسُجُ (ʔansuju) /ʔan.su.d͡ʒu/: first-person singular non-past active indicative of نَسَجَ (nasaja)\n# أَنْسِجُ (ʔansiju) /ʔan.si.d͡ʒu/: first-person singular non-past active indicative of نَسَجَ (nasaja)\n# أُنْسَجُ (ʔunsaju) /ʔun.sa.d͡ʒu/: first-person singular non-past passive indicative of نَسَجَ (nasaja)\n# أَنْسُجَ (ʔansuja) /ʔan.su.d͡ʒa/: first-person singular non-past active",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔansuju", "nasaja", "ʔansiju"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ننسج",
+      "tur": "verb",
+      "baslik": "ننسج (form I)\n# نَنْسُجُ (nansuju) /nan.su.d͡ʒu/: first-person plural non-past active indicative of نَسَجَ (nasaja)\n# نَنْسِجُ (nansiju) /nan.si.d͡ʒu/: first-person plural non-past active indicative of نَسَجَ (nasaja)\n# نُنْسَجُ (nunsaju) /nun.sa.d͡ʒu/: first-person plural non-past passive indicative of نَسَجَ (nasaja)\n# نَنْسُجَ (nansuja) /nan.su.d͡ʒa/: first-person plural non-past active subjunc",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nansuju", "nasaja", "nansiju"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نسجتا",
+      "tur": "verb",
+      "baslik": "نسجتا (form I)\n# نَسَجَتَا (nasajatā) /na.sa.d͡ʒa.taː/: third-person feminine dual past active of نَسَجَ (nasaja)\n# نُسِجَتَا (nusijatā) /nu.si.d͡ʒa.taː/: third-person feminine dual past passive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasajatā", "nasaja", "nusijatā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجان",
+      "tur": "verb",
+      "baslik": "تنسجان (form I)\n# تَنْسُجَانِ (tansujāni) /tan.su.d͡ʒaː.ni/: inflection of نَسَجَ (nasaja):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَنْسِجَانِ (tansijāni) /tan.si.d͡ʒaː.ni/: inflection of نَسَجَ (nasaja):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنْسَجَانِ (tunsa",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujāni", "nasaja", "tansijāni"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجون",
+      "tur": "verb",
+      "baslik": "تنسجون (form I)\n# تَنْسُجُونَ (tansujūna) /tan.su.d͡ʒuː.na/: second-person masculine plural non-past active indicative of نَسَجَ (nasaja)\n# تَنْسِجُونَ (tansijūna) /tan.si.d͡ʒuː.na/: second-person masculine plural non-past active indicative of نَسَجَ (nasaja)\n# تُنْسَجُونَ (tunsajūna) /tun.sa.d͡ʒuː.na/: second-person masculine plural non-past passive indicative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujūna", "nasaja", "tansijūna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسجان",
+      "tur": "verb",
+      "baslik": "ينسجان (form I)\n# يَنْسُجَانِ (yansujāni) /jan.su.d͡ʒaː.ni/: third-person masculine dual non-past active indicative of نَسَجَ (nasaja)\n# يَنْسِجَانِ (yansijāni) /jan.si.d͡ʒaː.ni/: third-person masculine dual non-past active indicative of نَسَجَ (nasaja)\n# يُنْسَجَانِ (yunsajāni) /jun.sa.d͡ʒaː.ni/: third-person masculine dual non-past passive indicative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansujāni", "nasaja", "yansijāni"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسجون",
+      "tur": "verb",
+      "baslik": "ينسجون (form I)\n# يَنْسُجُونَ (yansujūna) /jan.su.d͡ʒuː.na/: third-person masculine plural non-past active indicative of نَسَجَ (nasaja)\n# يَنْسِجُونَ (yansijūna) /jan.si.d͡ʒuː.na/: third-person masculine plural non-past active indicative of نَسَجَ (nasaja)\n# يُنْسَجُونَ (yunsajūna) /jun.sa.d͡ʒuː.na/: third-person masculine plural non-past passive indicative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansujūna", "nasaja", "yansijūna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجي",
+      "tur": "verb",
+      "baslik": "تنسجي (form I)\n# تَنْسُجِي (tansujī) /tan.su.d͡ʒiː/: second-person feminine singular non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# تَنْسِجِي (tansijī) /tan.si.d͡ʒiː/: second-person feminine singular non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# تُنْسَجِي (tunsajī) /tun.sa.d͡ʒiː/: second-person feminine singular non-past passive subjunctive/jussive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujī", "nasaja", "tansijī"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسجوا",
+      "tur": "verb",
+      "baslik": "ينسجوا (form I)\n# يَنْسُجُوا (yansujū) /jan.su.d͡ʒuː/: third-person masculine plural non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# يَنْسِجُوا (yansijū) /jan.si.d͡ʒuː/: third-person masculine plural non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# يُنْسَجُوا (yunsajū) /jun.sa.d͡ʒuː/: third-person masculine plural non-past passive subjunctive/jussive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansujū", "nasaja", "yansijū"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجا",
+      "tur": "verb",
+      "baslik": "تنسجا (form I)\n# تَنْسُجَا (tansujā) /tan.su.d͡ʒaː/: inflection of نَسَجَ (nasaja):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَنْسِجَا (tansijā) /tan.si.d͡ʒaː/: inflection of نَسَجَ (nasaja):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujā", "nasaja", "tansijā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنسجوا",
+      "tur": "verb",
+      "baslik": "تنسجوا (form I)\n# تَنْسُجُوا (tansujū) /tan.su.d͡ʒuː/: second-person masculine plural non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# تَنْسِجُوا (tansijū) /tan.si.d͡ʒuː/: second-person masculine plural non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# تُنْسَجُوا (tunsajū) /tun.sa.d͡ʒuː/: second-person masculine plural non-past passive subjunctive/jussive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tansujū", "nasaja", "tansijū"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ينسجا",
+      "tur": "verb",
+      "baslik": "ينسجا (form I)\n# يَنْسُجَا (yansujā) /jan.su.d͡ʒaː/: third-person masculine dual non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# يَنْسِجَا (yansijā) /jan.si.d͡ʒaː/: third-person masculine dual non-past active subjunctive/jussive of نَسَجَ (nasaja)\n# يُنْسَجَا (yunsajā) /jun.sa.d͡ʒaː/: third-person masculine dual non-past passive subjunctive/jussive of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yansujā", "nasaja", "yansijā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "انسج",
+      "tur": "verb",
+      "baslik": "انسج (form I)\n# اُنْسُجْ (unsuj) /un.sud͡ʒ/: second-person masculine singular imperative of نَسَجَ (nasaja)\n# اِنْسِجْ (insij) /in.sid͡ʒ/: second-person masculine singular imperative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unsuj", "nasaja", "insij"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "انسجوا",
+      "tur": "verb",
+      "baslik": "انسجوا (form I)\n# اُنْسُجُوا (unsujū) /un.su.d͡ʒuː/: second-person masculine plural imperative of نَسَجَ (nasaja)\n# اِنْسِجُوا (insijū) /in.si.d͡ʒuː/: second-person masculine plural imperative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unsujū", "nasaja", "insijū"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "انسجي",
+      "tur": "verb",
+      "baslik": "انسجي (form I)\n# اُنْسُجِي (unsujī) /un.su.d͡ʒiː/: second-person feminine singular imperative of نَسَجَ (nasaja)\n# اِنْسِجِي (insijī) /in.si.d͡ʒiː/: second-person feminine singular imperative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unsujī", "nasaja", "insijī"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "انسجا",
+      "tur": "verb",
+      "baslik": "انسجا (form I)\n# اُنْسُجَا (unsujā) /un.su.d͡ʒaː/: second-person dual imperative of نَسَجَ (nasaja)\n# اِنْسِجَا (insijā) /in.si.d͡ʒaː/: second-person dual imperative of نَسَجَ (nasaja)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unsujā", "nasaja", "insijā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "انسجنا",
+      "tur": "verb",
+      "baslik": "انسجنا (form VII)\n# اِنْسَجَنَا (insajanā) /in.sa.d͡ʒa.naː/: third-person masculine dual past active of اِنْسَجَنَ (insajana)\n# اِنْسَجَنَّا (insajannā) /in.sa.d͡ʒan.naː/: first-person plural past active of اِنْسَجَنَ (insajana)\n# اِنْسَجِنَا (insajinā) /in.sa.d͡ʒi.naː/: second-person dual imperative of اِنْسَجَنَ (insajana)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["insajanā", "insajana", "insajannā"],
+      "etimoloji": 0,
+      "bag": "ek"
+    },
+    {
+      "madde": "انسجني",
+      "tur": "verb",
+      "baslik": "اِنْسَجِنِي • (insajinī) (form VII) /in.sa.d͡ʒi.niː/\n# second-person feminine singular imperative of اِنْسَجَنَ (insajana)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["insajinī", "insajana"],
+      "etimoloji": 0,
+      "bag": "ek"
+    },
+    {
+      "madde": "تنسجنا",
+      "tur": "verb",
+      "baslik": "تَنْسَجِنَا • (tansajinā) (form VII) /tan.sa.d͡ʒi.naː/\n# inflection of اِنْسَجَنَ (insajana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["tansajinā", "insajana"],
+      "etimoloji": 0,
+      "bag": "ek"
+    },
+    {
+      "madde": "تنسجني",
+      "tur": "verb",
+      "baslik": "تَنْسَجِنِي • (tansajinī) (form VII) /tan.sa.d͡ʒi.niː/\n# second-person feminine singular non-past active subjunctive/jussive of اِنْسَجَنَ (insajana)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["tansajinī", "insajana"],
+      "etimoloji": 0,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Tool noun from the root ن س ج (n s j).",
+      "kognatlar": [
+        ["ن س ج", "Appendix:Arabic roots/ن س ج"]
+      ]
+    },
+    {
+      "metin": "Occupational noun from the root ن س ج (n s j).",
+      "kognatlar": [
+        ["ن س ج", "Appendix:Arabic roots/ن س ج"]
+      ]
+    },
+    {
+      "metin": "Derived from the passive participle of the verb نَسَجَ (nasaja, “to weave”).",
+      "kognatlar": [
+        ["نَسَجَ", "نسج#Arabic"],
+        ["weave", "weave"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "whole.n.02",
+    "orta": "noun.artifact",
+    "ust": "cisim ve eşya",
+    "dayanak_synset": "drygoods.n.01",
+    "dayanak_tanim": "textiles or clothing and related merchandise",
+    "synset_sayisi": 6
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 43,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 77
+    },
+    "ince": {
+      "kume": 283,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 16
+    }
+  },
+  "wordnet": ["artifact.n.01", "body_part.n.01", "substance.n.01", "textile.a.01", "weave.v.04"],
+  "muhassas": {
+    "kitap": "اللباس",
+    "bab": "المخطط من الثياب",
+    "kok_gecis": 94.5,
+    "kitapta_gecis": 23.0,
+    "zenginlesme": 16.11
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "الريح تنسج رسم الدار والتراب والرمل والماء إذا ضربته فانتسجت له طرائق كالحبك. والرّيحان تنتسجان الرسم. قال الطرماح:",
+        "prototipe_benzerlik": 0.434,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تعاوره ريحان تنتسجانه ... كما اختلفت كفّا مفيضٍ بأقدح",
+        "prototipe_benzerlik": 0.574,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وانتسجت العنكبوت نسجها. قال ذو الرمة:",
+        "prototipe_benzerlik": 0.426,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وجاءت بنسجٍ من صناعٍ ضعيفةٍ ... تنوس كأخلاق الشفوف ذعالبه",
+        "prototipe_benzerlik": 0.461,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "هي انتسجته وحدها أو تعاونت ... على نسجه بين المثاب عناكبه",
+        "prototipe_benzerlik": 0.433,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "والشّاعر ينسج الشعر: يحوكه. والكذّاب ينسج الزور. وناقة وسوجٌ نسوج، وهي",
+        "prototipe_benzerlik": 0.5,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تنسج في سيرها إذا أسرعت نقل قوائمها. وهو نسيج وحده.",
+        "prototipe_benzerlik": 0.425,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.465
+  },
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "NİSÂCET",
+        "metin": "✅( ﻧﺴﺎﺟﺖ ) i. (Ar. nisācet ) Dokumacılık, çulhalık.✅",
+        "arapca": ["نساجت"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

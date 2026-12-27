@@ -1,0 +1,727 @@
+{
+  "kok": "صءل",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "mehmûz",
+  "ses": {
+    "harf": "ص",
+    "fasil": "صل",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "vikisozluk": [
+    {
+      "madde": "صؤل",
+      "tur": "verb",
+      "baslik": "صَؤُلَ • (ṣaʔula) I (non-past يَصْؤُلُ (yaṣʔulu), verbal noun صَآلَة (ṣaʔāla) or صَالَة (ṣāla))",
+      "anlam": ["to be furious, enraged (about a camel)"],
+      "etiket": ["Classical"],
+      "okunus": ["ṣaʔula"],
+      "ipa": ["/sˤa.ʔu.la/"]
+    },
+    {
+      "madde": "صأل",
+      "tur": "verb",
+      "baslik": "صَأَلَ • (ṣaʔala) I (non-past يَصْئِلُ (yaṣʔilu), verbal noun صَئِيل (ṣaʔīl))",
+      "anlam": ["alternative form of صَهَلَ (ṣahala, “to neigh, to whinny”)"],
+      "etiket": ["Classical", "alt-of", "alternative"],
+      "okunus": ["ṣaʔala"],
+      "ipa": ["/sˤa.ʔa.la/"]
+    },
+    {
+      "madde": "صؤول",
+      "tur": "adj",
+      "baslik": "صَؤُول • (ṣaʔūl)",
+      "anlam": ["furious, enraged (of a camel)"],
+      "etiket": ["Classical"],
+      "okunus": ["ṣaʔūl"],
+      "ipa": ["/sˤa.ʔuːl/"]
+    },
+    {
+      "madde": "صألت",
+      "tur": "verb",
+      "baslik": "صألت (form I)\n# صَأَلْتُ (ṣaʔaltu) /sˤa.ʔal.tu/: first-person singular past active of صَأَلَ (ṣaʔala)\n# صَأَلْتَ (ṣaʔalta) /sˤa.ʔal.ta/: second-person masculine singular past active of صَأَلَ (ṣaʔala)\n# صَأَلْتِ (ṣaʔalti) /sˤa.ʔal.ti/: second-person feminine singular past active of صَأَلَ (ṣaʔala)\n# صَأَلَتْ (ṣaʔalat) /sˤa.ʔa.lat/: third-person feminine singular past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔaltu", "ṣaʔala", "ṣaʔalta"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألتما",
+      "tur": "verb",
+      "baslik": "صَأَلْتُمَا • (ṣaʔaltumā) (form I) /sˤa.ʔal.tu.maː/\n# second-person dual past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔaltumā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألتم",
+      "tur": "verb",
+      "baslik": "صَأَلْتُمْ • (ṣaʔaltum) (form I) /sˤa.ʔal.tum/\n# second-person masculine plural past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔaltum", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألا",
+      "tur": "verb",
+      "baslik": "صَأَلَا • (ṣaʔalā) (form I) /sˤa.ʔa.laː/\n# third-person masculine dual past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔalā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألنا",
+      "tur": "verb",
+      "baslik": "صَأَلْنَا • (ṣaʔalnā) (form I) /sˤa.ʔal.naː/\n# first-person plural past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔalnā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألتا",
+      "tur": "verb",
+      "baslik": "صَأَلَتَا • (ṣaʔalatā) (form I) /sˤa.ʔa.la.taː/\n# third-person feminine dual past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔalatā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألتن",
+      "tur": "verb",
+      "baslik": "صَأَلْتُنَّ • (ṣaʔaltunna) (form I) /sˤa.ʔal.tun.na/\n# second-person feminine plural past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔaltunna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألوا",
+      "tur": "verb",
+      "baslik": "صَأَلُوا • (ṣaʔalū) (form I) /sˤa.ʔa.luː/\n# third-person masculine plural past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔalū", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صألن",
+      "tur": "verb",
+      "baslik": "صَأَلْنَ • (ṣaʔalna) (form I) /sˤa.ʔal.na/\n# third-person feminine plural past active of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔalna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئل",
+      "tur": "verb",
+      "baslik": "تصئل (form I)\n# تَصْئِلُ (taṣʔilu) /tasˤ.ʔi.lu/: inflection of صَأَلَ (ṣaʔala):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَصْئِلَ (taṣʔila) /tasˤ.ʔi.la/: inflection of صَأَلَ (ṣaʔala):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilu", "ṣaʔala", "taṣʔila"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلين",
+      "tur": "verb",
+      "baslik": "تَصْئِلِينَ • (taṣʔilīna) (form I) /tasˤ.ʔi.liː.na/\n# second-person feminine singular non-past active indicative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilīna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلان",
+      "tur": "verb",
+      "baslik": "تَصْئِلَانِ • (taṣʔilāni) (form I) /tasˤ.ʔi.laː.ni/\n# inflection of صَأَلَ (ṣaʔala):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilāni", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئلان",
+      "tur": "verb",
+      "baslik": "يَصْئِلَانِ • (yaṣʔilāni) (form I) /jasˤ.ʔi.laː.ni/\n# third-person masculine dual non-past active indicative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilāni", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أصئل",
+      "tur": "verb",
+      "baslik": "أصئل (form I)\n# أَصْئِلُ (ʔaṣʔilu) /ʔasˤ.ʔi.lu/: first-person singular non-past active indicative of صَأَلَ (ṣaʔala)\n# أَصْئِلَ (ʔaṣʔila) /ʔasˤ.ʔi.la/: first-person singular non-past active subjunctive of صَأَلَ (ṣaʔala)\n# أَصْئِلْ (ʔaṣʔil) /ʔasˤ.ʔil/: first-person singular non-past active jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaṣʔilu", "ṣaʔala", "ʔaṣʔila"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئل",
+      "tur": "verb",
+      "baslik": "يصئل (form I)\n# يَصْئِلُ (yaṣʔilu) /jasˤ.ʔi.lu/: third-person masculine singular non-past active indicative of صَأَلَ (ṣaʔala)\n# يَصْئِلَ (yaṣʔila) /jasˤ.ʔi.la/: third-person masculine singular non-past active subjunctive of صَأَلَ (ṣaʔala)\n# يَصْئِلْ (yaṣʔil) /jasˤ.ʔil/: third-person masculine singular non-past active jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilu", "ṣaʔala", "yaṣʔila"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلون",
+      "tur": "verb",
+      "baslik": "تَصْئِلُونَ • (taṣʔilūna) (form I) /tasˤ.ʔi.luː.na/\n# second-person masculine plural non-past active indicative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilūna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "نصئل",
+      "tur": "verb",
+      "baslik": "نصئل (form I)\n# نَصْئِلُ (naṣʔilu) /nasˤ.ʔi.lu/: first-person plural non-past active indicative of صَأَلَ (ṣaʔala)\n# نَصْئِلَ (naṣʔila) /nasˤ.ʔi.la/: first-person plural non-past active subjunctive of صَأَلَ (ṣaʔala)\n# نَصْئِلْ (naṣʔil) /nasˤ.ʔil/: first-person plural non-past active jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naṣʔilu", "ṣaʔala", "naṣʔila"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلن",
+      "tur": "verb",
+      "baslik": "تَصْئِلْنَ • (taṣʔilna) (form I) /tasˤ.ʔil.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئلن",
+      "tur": "verb",
+      "baslik": "يَصْئِلْنَ • (yaṣʔilna) (form I) /jasˤ.ʔil.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلي",
+      "tur": "verb",
+      "baslik": "تَصْئِلِي • (taṣʔilī) (form I) /tasˤ.ʔi.liː/\n# second-person feminine singular non-past active subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilī", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئلون",
+      "tur": "verb",
+      "baslik": "يَصْئِلُونَ • (yaṣʔilūna) (form I) /jasˤ.ʔi.luː.na/\n# third-person masculine plural non-past active indicative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilūna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلا",
+      "tur": "verb",
+      "baslik": "تَصْئِلَا • (taṣʔilā) (form I) /tasˤ.ʔi.laː/\n# inflection of صَأَلَ (ṣaʔala):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئلا",
+      "tur": "verb",
+      "baslik": "يَصْئِلَا • (yaṣʔilā) (form I) /jasˤ.ʔi.laː/\n# third-person masculine dual non-past active subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصئلوا",
+      "tur": "verb",
+      "baslik": "يَصْئِلُوا • (yaṣʔilū) (form I) /jasˤ.ʔi.luː/\n# third-person masculine plural non-past active subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔilū", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصئلوا",
+      "tur": "verb",
+      "baslik": "تَصْئِلُوا • (taṣʔilū) (form I) /tasˤ.ʔi.luː/\n# second-person masculine plural non-past active subjunctive/jussive of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔilū", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصئل",
+      "tur": "verb",
+      "baslik": "اِصْئِلْ • (iṣʔil) (form I) /isˤ.ʔil/\n# second-person masculine singular imperative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iṣʔil", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصئلي",
+      "tur": "verb",
+      "baslik": "اِصْئِلِي • (iṣʔilī) (form I) /isˤ.ʔi.liː/\n# second-person feminine singular imperative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iṣʔilī", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصئلا",
+      "tur": "verb",
+      "baslik": "اِصْئِلَا • (iṣʔilā) (form I) /isˤ.ʔi.laː/\n# second-person dual imperative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iṣʔilā", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصئلوا",
+      "tur": "verb",
+      "baslik": "اِصْئِلُوا • (iṣʔilū) (form I) /isˤ.ʔi.luː/\n# second-person masculine plural imperative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iṣʔilū", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصئلن",
+      "tur": "verb",
+      "baslik": "اِصْئِلْنَ • (iṣʔilna) (form I) /isˤ.ʔil.na/\n# second-person feminine plural imperative of صَأَلَ (ṣaʔala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iṣʔilna", "ṣaʔala"],
+      "kok_yazilis": "صأل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلتما",
+      "tur": "verb",
+      "baslik": "صَؤُلْتُمَا • (ṣaʔultumā) (form I) /sˤa.ʔul.tu.maː/\n# second-person dual past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔultumā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلا",
+      "tur": "verb",
+      "baslik": "صَؤُلَا • (ṣaʔulā) (form I) /sˤa.ʔu.laː/\n# third-person masculine dual past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔulā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلت",
+      "tur": "verb",
+      "baslik": "صؤلت (form I)\n# صَؤُلْتُ (ṣaʔultu) /sˤa.ʔul.tu/: first-person singular past active of صَؤُلَ (ṣaʔula)\n# صَؤُلْتَ (ṣaʔulta) /sˤa.ʔul.ta/: second-person masculine singular past active of صَؤُلَ (ṣaʔula)\n# صَؤُلْتِ (ṣaʔulti) /sˤa.ʔul.ti/: second-person feminine singular past active of صَؤُلَ (ṣaʔula)\n# صَؤُلَتْ (ṣaʔulat) /sˤa.ʔu.lat/: third-person feminine singular past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔultu", "ṣaʔula", "ṣaʔulta"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلتم",
+      "tur": "verb",
+      "baslik": "صَؤُلْتُمْ • (ṣaʔultum) (form I) /sˤa.ʔul.tum/\n# second-person masculine plural past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔultum", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلتا",
+      "tur": "verb",
+      "baslik": "صَؤُلَتَا • (ṣaʔulatā) (form I) /sˤa.ʔu.la.taː/\n# third-person feminine dual past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔulatā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلنا",
+      "tur": "verb",
+      "baslik": "صَؤُلْنَا • (ṣaʔulnā) (form I) /sˤa.ʔul.naː/\n# first-person plural past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔulnā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلن",
+      "tur": "verb",
+      "baslik": "صَؤُلْنَ • (ṣaʔulna) (form I) /sˤa.ʔul.na/\n# third-person feminine plural past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔulna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلتن",
+      "tur": "verb",
+      "baslik": "صَؤُلْتُنَّ • (ṣaʔultunna) (form I) /sˤa.ʔul.tun.na/\n# second-person feminine plural past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔultunna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "صؤلوا",
+      "tur": "verb",
+      "baslik": "صَؤُلُوا • (ṣaʔulū) (form I) /sˤa.ʔu.luː/\n# third-person masculine plural past active of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṣaʔulū", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤل",
+      "tur": "verb",
+      "baslik": "تصؤل (form I)\n# تَصْؤُلُ (taṣʔulu) /tasˤ.ʔu.lu/: inflection of صَؤُلَ (ṣaʔula):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَصْؤُلَ (taṣʔula) /tasˤ.ʔu.la/: inflection of صَؤُلَ (ṣaʔula):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulu", "ṣaʔula", "taṣʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أصؤل",
+      "tur": "verb",
+      "baslik": "أصؤل (form I)\n# أَصْؤُلُ (ʔaṣʔulu) /ʔasˤ.ʔu.lu/: first-person singular non-past active indicative of صَؤُلَ (ṣaʔula)\n# أَصْؤُلَ (ʔaṣʔula) /ʔasˤ.ʔu.la/: first-person singular non-past active subjunctive of صَؤُلَ (ṣaʔula)\n# أَصْؤُلْ (ʔaṣʔul) /ʔasˤ.ʔul/: first-person singular non-past active jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaṣʔulu", "ṣaʔula", "ʔaṣʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلين",
+      "tur": "verb",
+      "baslik": "تَصْؤُلِينَ • (taṣʔulīna) (form I) /tasˤ.ʔu.liː.na/\n# second-person feminine singular non-past active indicative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulīna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤل",
+      "tur": "verb",
+      "baslik": "يصؤل (form I)\n# يَصْؤُلُ (yaṣʔulu) /jasˤ.ʔu.lu/: third-person masculine singular non-past active indicative of صَؤُلَ (ṣaʔula)\n# يَصْؤُلَ (yaṣʔula) /jasˤ.ʔu.la/: third-person masculine singular non-past active subjunctive of صَؤُلَ (ṣaʔula)\n# يَصْؤُلْ (yaṣʔul) /jasˤ.ʔul/: third-person masculine singular non-past active jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulu", "ṣaʔula", "yaṣʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤلان",
+      "tur": "verb",
+      "baslik": "يَصْؤُلَانِ • (yaṣʔulāni) (form I) /jasˤ.ʔu.laː.ni/\n# third-person masculine dual non-past active indicative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulāni", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "نصؤل",
+      "tur": "verb",
+      "baslik": "نصؤل (form I)\n# نَصْؤُلُ (naṣʔulu) /nasˤ.ʔu.lu/: first-person plural non-past active indicative of صَؤُلَ (ṣaʔula)\n# نَصْؤُلَ (naṣʔula) /nasˤ.ʔu.la/: first-person plural non-past active subjunctive of صَؤُلَ (ṣaʔula)\n# نَصْؤُلْ (naṣʔul) /nasˤ.ʔul/: first-person plural non-past active jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naṣʔulu", "ṣaʔula", "naṣʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلون",
+      "tur": "verb",
+      "baslik": "تَصْؤُلُونَ • (taṣʔulūna) (form I) /tasˤ.ʔu.luː.na/\n# second-person masculine plural non-past active indicative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulūna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلن",
+      "tur": "verb",
+      "baslik": "تَصْؤُلْنَ • (taṣʔulna) (form I) /tasˤ.ʔul.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلان",
+      "tur": "verb",
+      "baslik": "تَصْؤُلَانِ • (taṣʔulāni) (form I) /tasˤ.ʔu.laː.ni/\n# inflection of صَؤُلَ (ṣaʔula):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulāni", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤلون",
+      "tur": "verb",
+      "baslik": "يَصْؤُلُونَ • (yaṣʔulūna) (form I) /jasˤ.ʔu.luː.na/\n# third-person masculine plural non-past active indicative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulūna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلي",
+      "tur": "verb",
+      "baslik": "تَصْؤُلِي • (taṣʔulī) (form I) /tasˤ.ʔu.liː/\n# second-person feminine singular non-past active subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulī", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤلن",
+      "tur": "verb",
+      "baslik": "يَصْؤُلْنَ • (yaṣʔulna) (form I) /jasˤ.ʔul.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلا",
+      "tur": "verb",
+      "baslik": "تَصْؤُلَا • (taṣʔulā) (form I) /tasˤ.ʔu.laː/\n# inflection of صَؤُلَ (ṣaʔula):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤلا",
+      "tur": "verb",
+      "baslik": "يَصْؤُلَا • (yaṣʔulā) (form I) /jasˤ.ʔu.laː/\n# third-person masculine dual non-past active subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يصؤلوا",
+      "tur": "verb",
+      "baslik": "يَصْؤُلُوا • (yaṣʔulū) (form I) /jasˤ.ʔu.luː/\n# third-person masculine plural non-past active subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṣʔulū", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصؤل",
+      "tur": "verb",
+      "baslik": "اُصْؤُلْ • (uṣʔul) (form I) /usˤ.ʔul/\n# second-person masculine singular imperative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṣʔul", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تصؤلوا",
+      "tur": "verb",
+      "baslik": "تَصْؤُلُوا • (taṣʔulū) (form I) /tasˤ.ʔu.luː/\n# second-person masculine plural non-past active subjunctive/jussive of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṣʔulū", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصؤلي",
+      "tur": "verb",
+      "baslik": "اُصْؤُلِي • (uṣʔulī) (form I) /usˤ.ʔu.liː/\n# second-person feminine singular imperative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṣʔulī", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصؤلا",
+      "tur": "verb",
+      "baslik": "اُصْؤُلَا • (uṣʔulā) (form I) /usˤ.ʔu.laː/\n# second-person dual imperative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṣʔulā", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصؤلوا",
+      "tur": "verb",
+      "baslik": "اُصْؤُلُوا • (uṣʔulū) (form I) /usˤ.ʔu.luː/\n# second-person masculine plural imperative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṣʔulū", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "اصؤلن",
+      "tur": "verb",
+      "baslik": "اُصْؤُلْنَ • (uṣʔulna) (form I) /usˤ.ʔul.na/\n# second-person feminine plural imperative of صَؤُلَ (ṣaʔula)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṣʔulna", "ṣaʔula"],
+      "kok_yazilis": "صؤل",
+      "etimoloji": 1
+    },
+    {
+      "madde": "فصولياء",
+      "tur": "noun",
+      "baslik": "فَصُولِيَاء • (faṣūliyāʔ) f",
+      "anlam": ["misspelling of فَاصُولِيَاء (fāṣūliyāʔ)"],
+      "etiket": ["alt-of", "misspelling"],
+      "okunus": ["faṣūliyāʔ"],
+      "ipa": ["/fa.sˤuː.li.jaːʔ/"],
+      "etimoloji": 2,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "وصولي",
+      "tur": "adj",
+      "baslik": "وُصُولِيّ • (wuṣūliyy) (feminine وُصُولِيَّة (wuṣūliyya))",
+      "anlam": ["careerist, opportunist"],
+      "etiket": ["derogatory"],
+      "okunus": ["wuṣūliyy"],
+      "ipa": ["/wu.sˤuː.lijj/"],
+      "etimoloji": 3,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "وصولية",
+      "tur": "noun",
+      "baslik": "وُصُولِيَّة • (wuṣūliyya) f",
+      "etim_sablon": [
+        ["suffix", "وُصُول (wuṣūl) + ـِيَّة (-iyya)"],
+        ["ar-etym-iyya", "Relative noun (nisba) composed of وُصُول (wuṣūl) + ـِيَّة (-iyya)"]
+      ],
+      "anlam": ["careerism, opportunism"],
+      "okunus": ["wuṣūliyya"],
+      "ipa": ["/wu.sˤuː.lij.ja/"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "The long ā of فَاصُولِيَاء (fāṣūliyāʔ), being unstressed and pre-tonic, has been contracted in dialects. This feeds back into Modern Standard Arabic and causes the vowel not to be written plene. On the other hand, Ottoman Turkish orthography varied here too.",
+      "kognatlar": [
+        ["فَاصُولِيَاء", "فاصولياء#Arabic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic وُصُول (wuṣūl)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic وصولي\nFrom وُصُول (wuṣūl) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["وُصُول", "وصول#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["وُصُول", "وصول#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Relative noun (nisba) composed of وُصُول (wuṣūl) + ـِيَّة (-iyya).",
+      "kognatlar": [
+        ["وُصُول", "وصول#Arabic"],
+        ["ـِيَّة", "ية#Arabic"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "ferocious.s.01",
+    "orta": "adj.all",
+    "ust": "hâl ve vasıf",
+    "dayanak_synset": "ferocious.s.01",
+    "dayanak_tanim": "marked by extreme and violent energy",
+    "dayanak_karsilik": "furious"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 5,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 566
+    },
+    "orta": {
+      "kume": 15,
+      "merkez_kok": "قدح",
+      "merkez_mana": "Kadh: çakmak; kadh: suçlamak",
+      "boy": 97
+    },
+    "ince": {
+      "kume": 89,
+      "merkez_kok": "سخط",
+      "merkez_mana": "Sohat: öfke, kızgınlık",
+      "boy": 19
+    }
+  },
+  "muhassas": {
+    "kitap": "الإبل",
+    "kok_gecis": 7.5,
+    "kitapta_gecis": 5.5,
+    "zenginlesme": 11.26
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "sail",
+        "metin": "اَلصَّئِيلُ [es-saîl] (أَمِيرٌ [emîr] vezninde) Atın kişnemesine denir; صَهِيلٌ [sahîl] manâsına; tekûlu: أَعْجَبَنِي صَئِيلُ الْفَرَسِ أَيْ صَهِيلُهُ",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "sail",
+        "metin": "اَلصَّئِيلُ [es-saîl] (أَمِيرٌ [emîr] vezninde) Atın kişnemesine denir; صَهِيلٌ [sahîl] manâsına; tekûlu: أَعْجَبَنِي صَئِيلُ الْفَرَسِ أَيْ صَهِيلُهُ",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

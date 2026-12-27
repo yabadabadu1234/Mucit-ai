@@ -1,0 +1,658 @@
+{
+  "kok": "هصر",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ه",
+    "fasil": "هص",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "mekayis": [
+    {
+      "baslik": "هَصَرَ",
+      "metin": "(هَصَرَ) الْهَاءُ وَالصَّادُ وَالرَّاءُ: يَدُلُّ عَلَى قَبْضٍ عَلَى شَيْءٍ وَإِمَالَتِهِ. وَهَصَرْتُ الْعُودَ، إِذَا أَخَذْتَهُ بِرَأْسِهِ فَأَمَلْتَهُ إِلَيْكَ. قَالَ:\nهَصَرْتُ بِغُصْنٍ ذِي شَمَارِيخَ مَيَّالِ\nوَبِذَلِكَ سُمِّيَ الْأَسَدُ هَصُورًا وَهَيْصَرًا وَهَصَّارًا.\n[بَابُ الْهَاءِ وَالضَّادِ وَمَا يَثْلِثُهُمَا]"
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "هصر الغصن: أماله إليه.",
+    "mecaz": "هصر الأسد الفريسة. وأسد هصور وهصار وهصير. وهصرت رأسها وبرأسها. قال امرؤ القيس:\nهصرت بفودى رأسها فتمايلت",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "52969",
+      "arapca": ["هَصْرٌ", "سَحْقٌ"],
+      "ingilizce": [],
+      "tanim": "تحطيم الشيء الصلب وتحويله إلى فتات ناعم",
+      "misal": "انتهى الرجل من _ الحطب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54307",
+      "arapca": ["فَصَمَ", "هَصَرَ", "هَصَرَ ب"],
+      "ingilizce": [],
+      "tanim": "كسر الشيء دون أن يفصل أجزاؤه عن بعضها البعض",
+      "misal": "_ الولد غصن الشجرة عندما تسلقها ليحضر الكرة العالقة",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "هصر",
+      "tur": "verb",
+      "baslik": "هَصَرَ • (haṣara) I (non-past يَهْصِرُ (yahṣiru), verbal noun هَصْر (haṣr))",
+      "anlam": ["to bend, to make inclined"],
+      "okunus": ["haṣara"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "هصر",
+      "tur": "verb",
+      "baslik": "هَصَّرَ • (haṣṣara) II (non-past يُهَصِّرُ (yuhaṣṣiru), verbal noun تَهْصِير (tahṣīr))",
+      "anlam": ["to bend, to make inclined"],
+      "okunus": ["haṣṣara"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "هصر",
+      "tur": "noun",
+      "baslik": "هَصْر • (haṣr) m",
+      "anlam": ["verbal noun of هَصَرَ (haṣara) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["هَصَرَ"],
+      "okunus": ["haṣr"]
+    },
+    {
+      "madde": "هصرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرا (form I)\n# هَصَرَا (haṣarā) /ha.sˤa.raː/: third-person masculine dual past active of هَصَرَ (haṣara)\n# هُصِرَا (huṣirā) /hu.sˤi.raː/: third-person masculine dual past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣarā", "haṣara", "huṣirā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرا (form II)\n# هَصَّرَا (haṣṣarā) /hasˤ.sˤa.raː/: third-person masculine dual past active of هَصَّرَ (haṣṣara)\n# هُصِّرَا (huṣṣirā) /husˤ.sˤi.raː/: third-person masculine dual past passive of هَصَّرَ (haṣṣara)\n# هَصِّرَا (haṣṣirā) /hasˤ.sˤi.raː/: second-person dual imperative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣarā", "haṣṣara", "huṣṣirā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرتما (form I)\n# هَصَرْتُمَا (haṣartumā) /ha.sˤar.tu.maː/: second-person dual past active of هَصَرَ (haṣara)\n# هُصِرْتُمَا (huṣirtumā) /hu.sˤir.tu.maː/: second-person dual past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣartumā", "haṣara", "huṣirtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرتما (form II)\n# هَصَّرْتُمَا (haṣṣartumā) /hasˤ.sˤar.tu.maː/: second-person dual past active of هَصَّرَ (haṣṣara)\n# هُصِّرْتُمَا (huṣṣirtumā) /husˤ.sˤir.tu.maː/: second-person dual past passive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣartumā", "haṣṣara", "huṣṣirtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرتا (form I)\n# هَصَرَتَا (haṣaratā) /ha.sˤa.ra.taː/: third-person feminine dual past active of هَصَرَ (haṣara)\n# هُصِرَتَا (huṣiratā) /hu.sˤi.ra.taː/: third-person feminine dual past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣaratā", "haṣara", "huṣiratā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرتا (form II)\n# هَصَّرَتَا (haṣṣaratā) /hasˤ.sˤa.ra.taː/: third-person feminine dual past active of هَصَّرَ (haṣṣara)\n# هُصِّرَتَا (huṣṣiratā) /husˤ.sˤi.ra.taː/: third-person feminine dual past passive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣaratā", "haṣṣara", "huṣṣiratā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرتن (form I)\n# هَصَرْتُنَّ (haṣartunna) /ha.sˤar.tun.na/: second-person feminine plural past active of هَصَرَ (haṣara)\n# هُصِرْتُنَّ (huṣirtunna) /hu.sˤir.tun.na/: second-person feminine plural past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣartunna", "haṣara", "huṣirtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرتن (form II)\n# هَصَّرْتُنَّ (haṣṣartunna) /hasˤ.sˤar.tun.na/: second-person feminine plural past active of هَصَّرَ (haṣṣara)\n# هُصِّرْتُنَّ (huṣṣirtunna) /husˤ.sˤir.tun.na/: second-person feminine plural past passive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣartunna", "haṣṣara", "huṣṣirtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرن (form I)\n# هَصَرْنَ (haṣarna) /ha.sˤar.na/: third-person feminine plural past active of هَصَرَ (haṣara)\n# هُصِرْنَ (huṣirna) /hu.sˤir.na/: third-person feminine plural past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣarna", "haṣara", "huṣirna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرن (form II)\n# هَصَّرْنَ (haṣṣarna) /hasˤ.sˤar.na/: third-person feminine plural past active of هَصَّرَ (haṣṣara)\n# هُصِّرْنَ (huṣṣirna) /husˤ.sˤir.na/: third-person feminine plural past passive of هَصَّرَ (haṣṣara)\n# هَصِّرْنَ (haṣṣirna) /hasˤ.sˤir.na/: second-person feminine plural imperative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣarna", "haṣṣara", "huṣṣirna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرت (form I)\n# هَصَرْتُ (haṣartu) /ha.sˤar.tu/: first-person singular past active of هَصَرَ (haṣara)\n# هَصَرْتَ (haṣarta) /ha.sˤar.ta/: second-person masculine singular past active of هَصَرَ (haṣara)\n# هَصَرْتِ (haṣarti) /ha.sˤar.ti/: second-person feminine singular past active of هَصَرَ (haṣara)\n# هَصَرَتْ (haṣarat) /ha.sˤa.rat/: third-person feminine singular past active of هَصَرَ (haṣara)\n# هُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣartu", "haṣara", "haṣarta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرت (form II)\n# هَصَّرْتُ (haṣṣartu) /hasˤ.sˤar.tu/: first-person singular past active of هَصَّرَ (haṣṣara)\n# هَصَّرْتَ (haṣṣarta) /hasˤ.sˤar.ta/: second-person masculine singular past active of هَصَّرَ (haṣṣara)\n# هَصَّرْتِ (haṣṣarti) /hasˤ.sˤar.ti/: second-person feminine singular past active of هَصَّرَ (haṣṣara)\n# هَصَّرَتْ (haṣṣarat) /hasˤ.sˤa.rat/: third-person feminine singular past active ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣartu", "haṣṣara", "haṣṣarta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرنا (form I)\n# هَصَرْنَا (haṣarnā) /ha.sˤar.naː/: first-person plural past active of هَصَرَ (haṣara)\n# هُصِرْنَا (huṣirnā) /hu.sˤir.naː/: first-person plural past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣarnā", "haṣara", "huṣirnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرنا (form II)\n# هَصَّرْنَا (haṣṣarnā) /hasˤ.sˤar.naː/: first-person plural past active of هَصَّرَ (haṣṣara)\n# هُصِّرْنَا (huṣṣirnā) /husˤ.sˤir.naː/: first-person plural past passive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣarnā", "haṣṣara", "huṣṣirnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أهصر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أهصر (form I)\n# أَهْصِرُ (ʔahṣiru) /ʔah.sˤi.ru/: first-person singular non-past active indicative of هَصَرَ (haṣara)\n# أُهْصَرُ (ʔuhṣaru) /ʔuh.sˤa.ru/: first-person singular non-past passive indicative of هَصَرَ (haṣara)\n# أَهْصِرَ (ʔahṣira) /ʔah.sˤi.ra/: first-person singular non-past active subjunctive of هَصَرَ (haṣara)\n# أُهْصَرَ (ʔuhṣara) /ʔuh.sˤa.ra/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔahṣiru", "haṣara", "ʔuhṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أهصر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أهصر (form II)\n# أُهَصِّرُ (ʔuhaṣṣiru) /ʔu.hasˤ.sˤi.ru/: first-person singular non-past active indicative of هَصَّرَ (haṣṣara)\n# أُهَصَّرُ (ʔuhaṣṣaru) /ʔu.hasˤ.sˤa.ru/: first-person singular non-past passive indicative of هَصَّرَ (haṣṣara)\n# أُهَصِّرَ (ʔuhaṣṣira) /ʔu.hasˤ.sˤi.ra/: first-person singular non-past active subjunctive of هَصَّرَ (haṣṣara)\n# أُهَصَّرَ (ʔuhaṣṣara) /ʔu.hasˤ.sˤa.ra/: first",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuhaṣṣiru", "haṣṣara", "ʔuhaṣṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصروا (form I)\n# هَصَرُوا (haṣarū) /ha.sˤa.ruː/: third-person masculine plural past active of هَصَرَ (haṣara)\n# هُصِرُوا (huṣirū) /hu.sˤi.ruː/: third-person masculine plural past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣarū", "haṣara", "huṣirū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصروا (form II)\n# هَصَّرُوا (haṣṣarū) /hasˤ.sˤa.ruː/: third-person masculine plural past active of هَصَّرَ (haṣṣara)\n# هُصِّرُوا (huṣṣirū) /husˤ.sˤi.ruː/: third-person masculine plural past passive of هَصَّرَ (haṣṣara)\n# هَصِّرُوا (haṣṣirū) /hasˤ.sˤi.ruː/: second-person masculine plural imperative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣarū", "haṣṣara", "huṣṣirū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصر (form I)\n# يَهْصِرُ (yahṣiru) /jah.sˤi.ru/: third-person masculine singular non-past active indicative of هَصَرَ (haṣara)\n# يُهْصَرُ (yuhṣaru) /juh.sˤa.ru/: third-person masculine singular non-past passive indicative of هَصَرَ (haṣara)\n# يَهْصِرَ (yahṣira) /jah.sˤi.ra/: third-person masculine singular non-past active subjunctive of هَصَرَ (haṣara)\n# يُهْصَرَ (yuhṣara) /juh.sˤa.ra/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣiru", "haṣara", "yuhṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصر (form II)\n# يُهَصِّرُ (yuhaṣṣiru) /ju.hasˤ.sˤi.ru/: third-person masculine singular non-past active indicative of هَصَّرَ (haṣṣara)\n# يُهَصَّرُ (yuhaṣṣaru) /ju.hasˤ.sˤa.ru/: third-person masculine singular non-past passive indicative of هَصَّرَ (haṣṣara)\n# يُهَصِّرَ (yuhaṣṣira) /ju.hasˤ.sˤi.ra/: third-person masculine singular non-past active subjunctive of هَصَّرَ (haṣṣara)\n# يُهَصَّرَ (yuha",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣiru", "haṣṣara", "yuhaṣṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصرين (form I)\n# تَهْصِرِينَ (tahṣirīna) /tah.sˤi.riː.na/: second-person feminine singular non-past active indicative of هَصَرَ (haṣara)\n# تُهْصَرِينَ (tuhṣarīna) /tuh.sˤa.riː.na/: second-person feminine singular non-past passive indicative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirīna", "haṣara", "tuhṣarīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصرين (form II)\n# تُهَصِّرِينَ (tuhaṣṣirīna) /tu.hasˤ.sˤi.riː.na/: second-person feminine singular non-past active indicative of هَصَّرَ (haṣṣara)\n# تُهَصَّرِينَ (tuhaṣṣarīna) /tu.hasˤ.sˤa.riː.na/: second-person feminine singular non-past passive indicative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirīna", "haṣṣara", "tuhaṣṣarīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصر (form I)\n# تَهْصِرُ (tahṣiru) /tah.sˤi.ru/: inflection of هَصَرَ (haṣara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهْصَرُ (tuhṣaru) /tuh.sˤa.ru/: inflection of هَصَرَ (haṣara):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣiru", "haṣara", "tuhṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصر (form II)\n# تُهَصِّرُ (tuhaṣṣiru) /tu.hasˤ.sˤi.ru/: inflection of هَصَّرَ (haṣṣara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهَصَّرُ (tuhaṣṣaru) /tu.hasˤ.sˤa.ru/: inflection of هَصَّرَ (haṣṣara):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past pass",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣiru", "haṣṣara", "tuhaṣṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نهصر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نهصر (form I)\n# نَهْصِرُ (nahṣiru) /nah.sˤi.ru/: first-person plural non-past active indicative of هَصَرَ (haṣara)\n# نُهْصَرُ (nuhṣaru) /nuh.sˤa.ru/: first-person plural non-past passive indicative of هَصَرَ (haṣara)\n# نَهْصِرَ (nahṣira) /nah.sˤi.ra/: first-person plural non-past active subjunctive of هَصَرَ (haṣara)\n# نُهْصَرَ (nuhṣara) /nuh.sˤa.ra/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahṣiru", "haṣara", "nuhṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نهصر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نهصر (form II)\n# نُهَصِّرُ (nuhaṣṣiru) /nu.hasˤ.sˤi.ru/: first-person plural non-past active indicative of هَصَّرَ (haṣṣara)\n# نُهَصَّرُ (nuhaṣṣaru) /nu.hasˤ.sˤa.ru/: first-person plural non-past passive indicative of هَصَّرَ (haṣṣara)\n# نُهَصِّرَ (nuhaṣṣira) /nu.hasˤ.sˤi.ra/: first-person plural non-past active subjunctive of هَصَّرَ (haṣṣara)\n# نُهَصَّرَ (nuhaṣṣara) /nu.hasˤ.sˤa.ra/: first-perso",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuhaṣṣiru", "haṣṣara", "nuhaṣṣaru"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصران (form I)\n# تَهْصِرَانِ (tahṣirāni) /tah.sˤi.raː.ni/: inflection of هَصَرَ (haṣara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهْصَرَانِ (tuhṣarāni) /tuh.sˤa.raː.ni/: inflection of هَصَرَ (haṣara):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirāni", "haṣara", "tuhṣarāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصران (form II)\n# تُهَصِّرَانِ (tuhaṣṣirāni) /tu.hasˤ.sˤi.raː.ni/: inflection of هَصَّرَ (haṣṣara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهَصَّرَانِ (tuhaṣṣarāni) /tu.hasˤ.sˤa.raː.ni/: inflection of هَصَّرَ (haṣṣara):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirāni", "haṣṣara", "tuhaṣṣarāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هصرتم (form I)\n# هَصَرْتُمْ (haṣartum) /ha.sˤar.tum/: second-person masculine plural past active of هَصَرَ (haṣara)\n# هُصِرْتُمْ (huṣirtum) /hu.sˤir.tum/: second-person masculine plural past passive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haṣartum", "haṣara", "huṣirtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصرتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هصرتم (form II)\n# هَصَّرْتُمْ (haṣṣartum) /hasˤ.sˤar.tum/: second-person masculine plural past active of هَصَّرَ (haṣṣara)\n# هُصِّرْتُمْ (huṣṣirtum) /husˤ.sˤir.tum/: second-person masculine plural past passive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣartum", "haṣṣara", "huṣṣirtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصران (form I)\n# يَهْصِرَانِ (yahṣirāni) /jah.sˤi.raː.ni/: third-person masculine dual non-past active indicative of هَصَرَ (haṣara)\n# يُهْصَرَانِ (yuhṣarāni) /juh.sˤa.raː.ni/: third-person masculine dual non-past passive indicative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣirāni", "haṣara", "yuhṣarāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصران (form II)\n# يُهَصِّرَانِ (yuhaṣṣirāni) /ju.hasˤ.sˤi.raː.ni/: third-person masculine dual non-past active indicative of هَصَّرَ (haṣṣara)\n# يُهَصَّرَانِ (yuhaṣṣarāni) /ju.hasˤ.sˤa.raː.ni/: third-person masculine dual non-past passive indicative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣirāni", "haṣṣara", "yuhaṣṣarāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصرون (form I)\n# تَهْصِرُونَ (tahṣirūna) /tah.sˤi.ruː.na/: second-person masculine plural non-past active indicative of هَصَرَ (haṣara)\n# تُهْصَرُونَ (tuhṣarūna) /tuh.sˤa.ruː.na/: second-person masculine plural non-past passive indicative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirūna", "haṣara", "tuhṣarūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصرون (form II)\n# تُهَصِّرُونَ (tuhaṣṣirūna) /tu.hasˤ.sˤi.ruː.na/: second-person masculine plural non-past active indicative of هَصَّرَ (haṣṣara)\n# تُهَصَّرُونَ (tuhaṣṣarūna) /tu.hasˤ.sˤa.ruː.na/: second-person masculine plural non-past passive indicative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirūna", "haṣṣara", "tuhaṣṣarūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصرا (form I)\n# تَهْصِرَا (tahṣirā) /tah.sˤi.raː/: inflection of هَصَرَ (haṣara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهْصَرَا (tuhṣarā) /tuh.sˤa.raː/: inflection of هَصَرَ (haṣara):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirā", "haṣara", "tuhṣarā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصرا (form II)\n# تُهَصِّرَا (tuhaṣṣirā) /tu.hasˤ.sˤi.raː/: inflection of هَصَّرَ (haṣṣara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهَصَّرَا (tuhaṣṣarā) /tu.hasˤ.sˤa.raː/: inflection of هَصَّرَ (haṣṣara):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirā", "haṣṣara", "tuhaṣṣarā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصروا (form I)\n# تَهْصِرُوا (tahṣirū) /tah.sˤi.ruː/: second-person masculine plural non-past active subjunctive/jussive of هَصَرَ (haṣara)\n# تُهْصَرُوا (tuhṣarū) /tuh.sˤa.ruː/: second-person masculine plural non-past passive subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirū", "haṣara", "tuhṣarū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصروا (form II)\n# تُهَصِّرُوا (tuhaṣṣirū) /tu.hasˤ.sˤi.ruː/: second-person masculine plural non-past active subjunctive/jussive of هَصَّرَ (haṣṣara)\n# تُهَصَّرُوا (tuhaṣṣarū) /tu.hasˤ.sˤa.ruː/: second-person masculine plural non-past passive subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirū", "haṣṣara", "tuhaṣṣarū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصرا (form I)\n# يَهْصِرَا (yahṣirā) /jah.sˤi.raː/: third-person masculine dual non-past active subjunctive/jussive of هَصَرَ (haṣara)\n# يُهْصَرَا (yuhṣarā) /juh.sˤa.raː/: third-person masculine dual non-past passive subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣirā", "haṣara", "yuhṣarā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصرا (form II)\n# يُهَصِّرَا (yuhaṣṣirā) /ju.hasˤ.sˤi.raː/: third-person masculine dual non-past active subjunctive/jussive of هَصَّرَ (haṣṣara)\n# يُهَصَّرَا (yuhaṣṣarā) /ju.hasˤ.sˤa.raː/: third-person masculine dual non-past passive subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣirā", "haṣṣara", "yuhaṣṣarā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصرن (form I)\n# تَهْصِرْنَ (tahṣirna) /tah.sˤir.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of هَصَرَ (haṣara)\n# تُهْصَرْنَ (tuhṣarna) /tuh.sˤar.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirna", "haṣara", "tuhṣarna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصرن (form II)\n# تُهَصِّرْنَ (tuhaṣṣirna) /tu.hasˤ.sˤir.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of هَصَّرَ (haṣṣara)\n# تُهَصَّرْنَ (tuhaṣṣarna) /tu.hasˤ.sˤar.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirna", "haṣṣara", "tuhaṣṣarna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصرن (form I)\n# يَهْصِرْنَ (yahṣirna) /jah.sˤir.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of هَصَرَ (haṣara)\n# يُهْصَرْنَ (yuhṣarna) /juh.sˤar.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣirna", "haṣara", "yuhṣarna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصرن (form II)\n# يُهَصِّرْنَ (yuhaṣṣirna) /ju.hasˤ.sˤir.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of هَصَّرَ (haṣṣara)\n# يُهَصَّرْنَ (yuhaṣṣarna) /ju.hasˤ.sˤar.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣirna", "haṣṣara", "yuhaṣṣarna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اهصري",
+      "tur": "verb",
+      "baslik": "اِهْصِرِي • (ihṣirī) (form I) /ih.sˤi.riː/\n# second-person feminine singular imperative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihṣirī", "haṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصروا (form I)\n# يَهْصِرُوا (yahṣirū) /jah.sˤi.ruː/: third-person masculine plural non-past active subjunctive/jussive of هَصَرَ (haṣara)\n# يُهْصَرُوا (yuhṣarū) /juh.sˤa.ruː/: third-person masculine plural non-past passive subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣirū", "haṣara", "yuhṣarū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصروا (form II)\n# يُهَصِّرُوا (yuhaṣṣirū) /ju.hasˤ.sˤi.ruː/: third-person masculine plural non-past active subjunctive/jussive of هَصَّرَ (haṣṣara)\n# يُهَصَّرُوا (yuhaṣṣarū) /ju.hasˤ.sˤa.ruː/: third-person masculine plural non-past passive subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣirū", "haṣṣara", "yuhaṣṣarū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اهصر",
+      "tur": "verb",
+      "baslik": "اِهْصِرْ • (ihṣir) (form I) /ih.sˤir/\n# second-person masculine singular imperative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihṣir", "haṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اهصرا",
+      "tur": "verb",
+      "baslik": "اِهْصِرَا • (ihṣirā) (form I) /ih.sˤi.raː/\n# second-person dual imperative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihṣirā", "haṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اهصرن",
+      "tur": "verb",
+      "baslik": "اِهْصِرْنَ • (ihṣirna) (form I) /ih.sˤir.na/\n# second-person feminine plural imperative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihṣirna", "haṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اهصروا",
+      "tur": "verb",
+      "baslik": "اِهْصِرُوا • (ihṣirū) (form I) /ih.sˤi.ruː/\n# second-person masculine plural imperative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihṣirū", "haṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "هصري",
+      "tur": "verb",
+      "baslik": "هَصِّرِي • (haṣṣirī) (form II) /hasˤ.sˤi.riː/\n# second-person feminine singular imperative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["haṣṣirī", "haṣṣara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهصري (form I)\n# تَهْصِرِي (tahṣirī) /tah.sˤi.riː/: second-person feminine singular non-past active subjunctive/jussive of هَصَرَ (haṣara)\n# تُهْصَرِي (tuhṣarī) /tuh.sˤa.riː/: second-person feminine singular non-past passive subjunctive/jussive of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahṣirī", "haṣara", "tuhṣarī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تهصري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهصري (form II)\n# تُهَصِّرِي (tuhaṣṣirī) /tu.hasˤ.sˤi.riː/: second-person feminine singular non-past active subjunctive/jussive of هَصَّرَ (haṣṣara)\n# تُهَصَّرِي (tuhaṣṣarī) /tu.hasˤ.sˤa.riː/: second-person feminine singular non-past passive subjunctive/jussive of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhaṣṣirī", "haṣṣara", "tuhaṣṣarī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهصرون (form I)\n# يَهْصِرُونَ (yahṣirūna) /jah.sˤi.ruː.na/: third-person masculine plural non-past active indicative of هَصَرَ (haṣara)\n# يُهْصَرُونَ (yuhṣarūna) /juh.sˤa.ruː.na/: third-person masculine plural non-past passive indicative of هَصَرَ (haṣara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahṣirūna", "haṣara", "yuhṣarūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يهصرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهصرون (form II)\n# يُهَصِّرُونَ (yuhaṣṣirūna) /ju.hasˤ.sˤi.ruː.na/: third-person masculine plural non-past active indicative of هَصَّرَ (haṣṣara)\n# يُهَصَّرُونَ (yuhaṣṣarūna) /ju.hasˤ.sˤa.ruː.na/: third-person masculine plural non-past passive indicative of هَصَّرَ (haṣṣara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhaṣṣirūna", "haṣṣara", "yuhaṣṣarūna"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "bend.v.01",
+    "orta": "verb.motion",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "bend.v.01",
+    "dayanak_tanim": "form a curve",
+    "dayanak_karsilik": "bend"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 22,
+      "merkez_kok": "نقر",
+      "merkez_mana": "Nakr: vurmak, çalmak; nakîr: çukur",
+      "boy": 129
+    },
+    "ince": {
+      "kume": 134,
+      "merkez_kok": "صدع",
+      "merkez_mana": "Sed': çatlamak, bölünmek; sed'a: yarık",
+      "boy": 36
+    }
+  },
+  "muhassas": {
+    "kitap": "السباع",
+    "kok_gecis": 13.0,
+    "kitapta_gecis": 6.0,
+    "zenginlesme": 53.53
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "hasir",
+        "metin": "اَلْهَصُورُ [el-hesûr] (صَبُورٌ [sabûr] vezninde) ve اَلْهَيْصَرُ [el-heysar] (حَيْدَرٌ [hayder] vezninde) ve اَلْهَيْصَارُ [el-heysâr] (بَيْطَارٌ [beytâr] vezninde) ve اَلْهَصَّارُ [el-hessâr] (شَدَّادٌ [şeddâd] vezninde) ve اَلْمِهْصَرُ [el-mihsar] (مِنْبَرٌ [minber] vezninde) ve اَلْهُصَرَةُ [el-husaret] (هُمَزَةٌ [humezet] vezninde) ve اَلْهَاصِرُ [el-hâsir] ve اَلْهَصْوَرَةُ [el-hasveret] (قَسْوَرَةٌ [kasveret] vezninde) ve اَلْهَصْوَرُ [el-hasver] (جَعْفَرٌ [cafer] vezninde) ve اَلْمِهْصَارُ [el-mihsâr] ve اَلْمِهْصِيرُ [el-mihsîr] (مِكْثِيرٌ [miksamp;îr] vezninde) ve اَلْهَصِرُ [el-hesir] (كَتِفٌ [ketif] vezninde) ve اَلْهُصَرُ [el-husar] (صُرَدٌ [surad] vezninde) ve اَلْمُهْتَصِرُ [el-muhtesir] (مُقْتَصِرٌ [muktasir] vezninde) Cümlesi arslana denir; kesr manâsındandır.",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "hasir",
+        "metin": "اَلْهَصُورُ [el-hesûr] (صَبُورٌ [sabûr] vezninde) ve اَلْهَيْصَرُ [el-heysar] (حَيْدَرٌ [hayder] vezninde) ve اَلْهَيْصَارُ [el-heysâr] (بَيْطَارٌ [beytâr] vezninde) ve اَلْهَصَّارُ [el-hessâr] (شَدَّادٌ [şeddâd] vezninde) ve اَلْمِهْصَرُ [el-mihsar] (مِنْبَرٌ [minber] vezninde) ve اَلْهُصَرَةُ [el-husaret] (هُمَزَةٌ [humezet] vezninde) ve اَلْهَاصِرُ [el-hâsir] ve اَلْهَصْوَرَةُ [el-hasveret] (قَسْوَرَةٌ [kasveret] vezninde) ve اَلْهَصْوَرُ [el-hasver] (جَعْفَرٌ [cafer] vezninde) ve اَلْمِهْصَارُ [el-mihsâr] ve اَلْمِهْصِيرُ [el-mihsîr] (مِكْثِيرٌ [miksamp;îr] vezninde) ve اَلْهَصِرُ [el-hesir] (كَتِفٌ [ketif] vezninde) ve اَلْهُصَرُ [el-husar] (صُرَدٌ [surad] vezninde) ve اَلْمُهْتَصِرُ [el-muhtesir] (مُقْتَصِرٌ [muktasir] vezninde) Cümlesi arslana denir; kesr manâsındandır.",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      },
+      {
+        "madde": "hasir",
+        "metin": "اَلْهَصُورُ [el-hesûr] (صَبُورٌ [sabûr] vezninde) ve اَلْهَيْصَرُ [el-heysar] (حَيْدَرٌ [hayder] vezninde) ve اَلْهَيْصَارُ [el-heysâr] (بَيْطَارٌ [beytâr] vezninde) ve اَلْهَصَّارُ [el-hessâr] (شَدَّادٌ [şeddâd] vezninde) ve اَلْمِهْصَرُ [el-mihsar] (مِنْبَرٌ [minber] vezninde) ve اَلْهُصَرَةُ [el-husaret] (هُمَزَةٌ [humezet] vezninde) ve اَلْهَاصِرُ [el-hâsir] ve اَلْهَصْوَرَةُ [el-hasveret] (قَسْوَرَةٌ [kasveret] vezninde) ve اَلْهَصْوَرُ [el-hasver] (جَعْفَرٌ [cafer] vezninde) ve اَلْمِهْصَارُ [el-mihsâr] ve اَلْمِهْصِيرُ [el-mihsîr] (مِكْثِيرٌ [miksamp;îr] vezninde) ve اَلْهَصِرُ [el-hesir] (كَتِفٌ [ketif] vezninde) ve اَلْهُصَرُ [el-husar] (صُرَدٌ [surad] vezninde) ve اَلْمُهْتَصِرُ [el-muhtesir] (مُقْتَصِرٌ [muktasir] vezninde) Cümlesi arslana denir; kesr manâsındandır.",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

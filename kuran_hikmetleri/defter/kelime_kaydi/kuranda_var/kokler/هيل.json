@@ -1,0 +1,988 @@
+{
+  "kok": "هيل",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Kapı",
+  "baz_ayrim": "yığ",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "yığ",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "ه",
+    "fasil": "هل",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Heyl: yığın, dağınık kum",
+  "esas_manalar": "ölçülebilir bir şeyi ölçmeden dökmek{akıp giden kum, yığın}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "heyl",
+        "koken": "❌سَيْلٌ [seyl] vezninde❌",
+        "yazilis": "اَلْهَيْلُ",
+        "okunus": "el-heyl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesneyi boşaltıp dökmek manâsınadır;✅❌ yukâlu: هَالَ عَلَيْهِ التُّرَابَ يَهِيلُ هَيْلًا إِذَا صَبَّهُ ❌✅Ve هَيْلٌ [heyl] Tepeden dökülen kuma denir.✅",
+            "misaller": [
+              ["هَالَ عَلَيْهِ التُّرَابَ يَهِيلُ هَيْلًا إِذَا صَبَّهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["هَيْل"]
+      },
+      {
+        "madde": "el-heylemân",
+        "koken": "❌سَيْلٌ [seyl] vezninde❌",
+        "yazilis": "اَلْهَيْلُ",
+        "okunus": "el-heyl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْهَيْلَمَانُ [el-heylemân]✅❌ (hânın fethi ve lâmın fethi ve zammıyla)❌✅ İki kelimedir ki mâl-ı kesîr manâsına istimâl olunur, alâ-kavlin kum ile rüzgâr demektir ki onların adedince demektir yâhûd boş ve havâ ile geldi demektir;✅❌ yukâlu: جَاءَ بِالْهَيْلِ وَالْهَيْلَمَانِ أَيْ بِالْمَالِ الْكَثِيرِ أَوِ الرَّمْلِ وَالرِّيحِ❌",
+            "misaller": [
+              ["جَاءَ بِالْهَيْلِ وَالْهَيْلَمَانِ أَيْ بِالْمَالِ الْكَثِيرِ أَوِ الرَّمْلِ وَالرِّيحِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["هَيْل"]
+      },
+      {
+        "madde": "heyul",
+        "koken": "❌صَبُورٌ [sabûr] vezninde❌",
+        "yazilis": "اَلْهَيُولُ",
+        "okunus": "el-heyûl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Zerre tabîr olunan hurde gubâra denir ki güneşin şuâı bacadan oda içre nüfûz eyledikte karınca ayağı gibi zâhir olur. Şârihin beyânına göre İbrânîden muarrebdir.✅"
+          }
+        ],
+        "kelime": ["هَيُول"]
+      },
+      {
+        "madde": "inhiyal",
+        "yazilis": "اَلْإِنْهِيَالُ",
+        "okunus": "el-inhiyâl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesne sapır sapır dökülmek manâsınadır;✅❌ yukâlu: أَهَالَ التُّرَابَ فَانْهَالَ أَيْ صَبَّهُ فَانْصَبَّ ❌✅Ve nâs bir kimse üzere şetm ve darb ile üşüntü eylemek manâsınadır;✅❌ yukâlu: إِنْهَالُوا عَلَيْهِ إِذَا تَتَابَعُوا عَلَيْهِ وَعَلَوْهُ بِالشَّتْمِ وَالضَّرْبِ❌",
+            "misaller": [
+              ["أَهَالَ التُّرَابَ فَانْهَالَ أَيْ صَبَّهُ فَانْصَبَّ", ""],
+              ["إِنْهَالُوا عَلَيْهِ إِذَا تَتَابَعُوا عَلَيْهِ وَعَلَوْهُ بِالشَّتْمِ وَالضَّرْبِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِنْهِيَال"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "heyl",
+        "koken": "❌hânın fethi ve yânın sükûnuyla❌",
+        "yazilis": "اَلْهَيْلُ",
+        "okunus": "el-heyl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesneyi bir zarfa ölçüsüz dökmek;✅❌ tekûlu: هِلْتُ الدَّقِيقِ فِي الْجِرَابِ إِذَا صَبَبْتَهُ مِنْ غَيْرِ كَيْلٍ ❌✅Ve her nesne ki onu keyfe-mâ ittefak döksen gerek kum olsun gerek toprak olsun gerek taâm olsun, هِلْتُهُ أَهِيلُهُ هَيْلًا dersin.✅"
+          }
+        ],
+        "kelime": ["هَيْل"]
+      },
+      {
+        "madde": "el-heylumân",
+        "yazilis": "اَلْهَيْلُ",
+        "okunus": "el-heyl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْهَيْلُمَانُ [el-heylumân]✅❌ (hânın fethi ve yânın sükûnuyla evvelde ve hânın fethi ve yânın sükûnu ve lâmın zammı ile sânîde)❌✅ İki kelimedir ki mâl-ı kesîr makâmında istimâl olunur;✅❌ yukâlu: جَاءَ بِالْهَيْلِ وَالْهَيْلُمَانِ أَيْ بِالْمَالِ الْكَثِيرِ ❌✅Ve Ebû Ubeyd eyitti: Bunun manâsı “Kum sağışı ve yel mikdârı mâlıyla geldi” demek olur.✅",
+            "misaller": [
+              ["جَاءَ بِالْهَيْلِ وَالْهَيْلُمَانِ أَيْ بِالْمَالِ الْكَثِيرِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["هَيْل"]
+      },
+      {
+        "madde": "inhiyal",
+        "koken": "❌hemzenin ve hânın kesriyle❌",
+        "yazilis": "اَلْإِنْهِيَالُ",
+        "okunus": "el-inhiyâl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Dökülmek;✅❌ yukâlu: هِلْتُهُ فَانْهَالَ أَيْ جَرَى وَانْصَبَّ Ve fil-meseli: “مُحْسِنَةً فَهِيلِي” ❌✅Ve bu mesel bir kimse amelinde isâbet üzere olmakta darb olunur.✅",
+            "misaller": [
+              ["هِلْتُهُ فَانْهَالَ أَيْ جَرَى وَانْصَبَّ", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِنْهِيَال"]
+      },
+      {
+        "madde": "mehil",
+        "koken": "❌mîmin fethi ve hânın kesri ve meddiyle❌",
+        "yazilis": "اَلْمَهِيلُ",
+        "okunus": "el-mehîl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Mehûf olan yer;✅❌ yukâlu: مَكَانٌ مَهِيلٌ أَيْ يُخَافُ فِيهِ❌",
+            "misaller": [
+              ["مَكَانٌ مَهِيلٌ أَيْ يُخَافُ فِيهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["مَهِيل"]
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "mahil",
+        "sayfa": 1312,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَهِيل"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Mâhil",
+        "sayfa": 311,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَهِيل"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "هَيَلَ",
+      "metin": "(هَيَلَ) الْهَاءُ وَالْيَاءُ وَاللَّامُ كَلِمَةٌ وَاحِدَةٌ تَدُلُّ عَلَى دَفْعِ شَيْءٍ يُمَكِنُ كَيْلُهُ دَفْعًا مِنْ غَيْرِ كَيْلٍ. وَهِلْتُ الطَّعَامَ أُهِيلُهُ هَيْلًا: أَرْسَلْتُهُ. قَالَ اللَّهُ سُبْحَانَهُ: {وَكَانَتِ الْجِبَالُ كَثِيبًا مَهِيلًا} [المزمل: 14] . وَمِنْهُ قَوْلُهُمْ: &quot; جَاءَ بِالْهَيْلِ وَالْهَيْلُمَانِ &quot;، أَيِ الشَّيْءِ الْكَثِيرِ.",
+      "baslik_tr": "✅Hayele (هَيَلَ)✅",
+      "metin_tr": "✅(هَيَلَ) Hâ, yâ ve lâm: ölçülebilen bir şeyi, ölçmeden dökmeye delâlet eden tek bir kelimedir. «Hıltü't-taâm ühîluhû heylen»: yemeği saldım. Allah Subhânehû buyurdu: {Dağlar akan bir kum yığını olur} [Müzzemmil: 14]. Bundandır sözleri: «Câe bi'l-heyl ve'l-heylemân»: yânî çok şey getirdi.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الهاء واللام",
+    "baslik": "هيل",
+    "mihveri": "فراغ في أثناء الشيء مع تسيب وصورة من التجمع تراكمًا أو تعلقًا. كحَلْقة الدارة مفركة تقريبًا، وكذرات الهباء في الهواء، وكانهيال الرمل - ومنه \"هَال عليه الترابَ (جعله يشيب عليه) وهال الرملَ: دفعه فانهال، والدقيقَ في الجراب: صبَّه من غير كيل \"ومنه {وَكَانَتِ الْجِبَالُ كَثِيبًا مَهِيلًا} أي كل منها كومة من الدقاق المتسيبة كما قال تعالي: {وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ (5)} [القارعة: 5].",
+    "sesler": "الهاء لخروج ما بالجوف بقوة، واللام تعبر عن الامتداد والاستقلال، والفصل منهما يعبر عن ذهاب وسط الشيء مع بقاء جزء دقيق منه كالهلال. وفي (هيل) تعبر الياء عن اتصال، ويعبر التركيب عن اتصال تراكم مع تسيب الأثناء كما في تخلل أثناء الشيء لذهاب الغلظ من أثنائه - كالهالة دارة القمر والهَيُول الهباء. وفي (أهل) تسبق الهمزة بالدفع، فيعبر التركيب عن تماسكٍ لطيفٍ لأثناء ذلك المتسيب أو الذاهب الوسط -كما في الإهالة. وفي (هلع) تعبر العين عن التحام الجرم على رقة، ويعبر التركيب معها عن رقة في الأثناء فيفرغ الجوف كالهُلَعة: الذي ... يستجيع سريعًا. وفي (هلك) تعبر الكاف عن ضغط غثوري دقيق يتأتى منه السحق أو الحبس على ذلك الفراغ، ويعبر التركيب عما يشبه سحق حقيقة الهَلَك - محركة. جيفة الشيء الهالك.",
+    "tam_metin": "{وَكَانَتِ الْجِبَالُ كَثِيبًا مَهِيلًا} [المزمل: 14].\n__________\n(1) (صوتيًّا): الهاء لخروج ما بالجوف بقوة، واللام تعبر عن الامتداد والاستقلال، والفصل منهما يعبر عن ذهاب وسط الشيء مع بقاء جزء دقيق منه كالهلال. وفي \n(هيل)\n تعبر الياء عن اتصال، ويعبر التركيب عن اتصال تراكم مع تسيب الأثناء كما في تخلل أثناء الشيء لذهاب الغلظ من أثنائه - كالهالة دارة القمر والهَيُول الهباء. وفي (أهل) تسبق الهمزة بالدفع، فيعبر التركيب عن تماسكٍ لطيفٍ لأثناء ذلك المتسيب أو الذاهب الوسط -كما في الإهالة. وفي (هلع) تعبر العين عن التحام الجرم على رقة، ويعبر التركيب معها عن رقة في الأثناء فيفرغ الجوف كالهُلَعة: الذي ... يستجيع سريعًا. وفي (هلك) تعبر الكاف عن ضغط غثوري دقيق يتأتى منه السحق أو الحبس على ذلك الفراغ، ويعبر التركيب عما يشبه سحق حقيقة الهَلَك - محركة. جيفة الشيء الهالك.\n(4/2311)\n\"الهالَةُ دارة القَمر. والهَيُول: الهباء المنبث وهو ما تراه في البيت من ضوء الشمس يدخل في الكُوّة. والهَيل - بالفتح، والهائل من الرمل: الذي لا يَثْبت مكانه حتَّى ينهال فيسقط \".\n° المعنى المحوري\nفراغ في أثناء الشيء مع تسيب وصورة من التجمع تراكمًا أو تعلقًا. كحَلْقة الدارة مفركة تقريبًا، وكذرات الهباء في الهواء، وكانهيال الرمل - ومنه \"هَال عليه الترابَ (جعله يشيب عليه) وهال الرملَ: دفعه فانهال، والدقيقَ في الجراب: صبَّه من غير كيل \"ومنه {وَكَانَتِ الْجِبَالُ كَثِيبًا مَهِيلًا} أي كل منها كومة من الدقاق المتسيبة كما قال تعالي: {وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ (5)} [القارعة: 5].",
+    "fasil_ozeti": "° معنى الفصل المعجمي (هل) : فراغ الأثناء أو ما هو من باب الفراغ. كفراغ دائرة هلال السماء في ما يُرَى، وفراغ أثناء الجمل المهزول من الضِراب أو السير - في (هلل)، وكفراغ أثناء الهَيُول: الهباء المنبث وهو ما يُرى في البيت من ضوء الشمس يدخل في الكوة - في (هيل)، وكالإهالة الذائب من الشحم والودك يفرغ مصدره - في (أهل)، وكفراغ جوف الهُلَعة - كهُمَزة: الذي يجوع سريعًا - في (هلع)، وكفراغ الهلكون: الأرض الجدبة التي ليس فيها شيء وإن كان فيها ماء - في (هلك). هذا، وقد جاء في تركيب (هلم): \"الهُلام طعام يتخذ من لحم عِجْلة بجلدها \". وهنا أقول أن أخذ اللفظ",
+    "mihveri_tr": "✅Bir şeyin içinde boşluk bulunup gevşeklik ve yığılma yahut asılma suretinde bir toplanma: yaklaşık olarak ovulmuş «dâre»nin halkası gibi, havadaki toz zerreleri gibi, kumun akması gibi. Bundandır: «hâle aleyhi't-türâb» (toprağı onun üzerine döktürdü) ve «hâle'r-raml»: kumu itti de aktı; «ve'd-dakîk fi'l-cirâb»: unu torbada ölçmeden döktü. Bundandır {Dağlar akan bir kum yığını olur}; yânî her biri, gevşek ince parçalardan bir yığındır; Allah Teâlâ'nın şu buyruğu gibi: {Ve dağlar atılmış renkli yün gibi olur} [Kâri'a: 5].✅",
+    "sesler_tr": "Hâ, içerdekinin kuvvetle çıkması; lâm, uzanma ve istiklâli ifade eder; ikisinin faslı, şeyin ortasının gitmesini, yalnız ince bir kısmının kalmasını ifade eder; hilâl gibi. «Hayl»de yâ ittisâli ifade eder; terkîb, aralarının gevşemesiyle birlikte yığılmanın ittisâlini ifade eder; kalınlığın aralarından gitmesi sebebiyle şeyin aralarının sızması gibi; «hâle» ayın halkası, «hayûlâ» toz gibi. «Ehl»de hemze itme ile öne geçer; terkîb o gevşeyen yahut ortası giden şeyin aralarında latîf bir tutunmayı ifade eder; «ihâle» gibi. «Hel'»de ayn, inceliğe karşın cirmin kaynaşmasını ifade eder; terkîb onunla aralarda incelik ve iç boşalmasını ifade eder; çabuk acıkan «hülea» gibi. «Helk»te kāf, bu boşluk üzerine ezmek yahut hapsetmek gelen ince, gevşek bir basıncı ifade eder; terkîb, helâk olan şeyin leşi olan «helek»in (harekeli) hakîkatini ezmeye benzer bir şeyi ifade eder."
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "ontoloji": [
+    {
+      "id": "46089",
+      "arapca": ["مَقْبَرَةٌ", "رِجَامٌ", "جَبَّانَةٌ", "نَاوُوسٌ", "مِنْهَالٌ", "مَدْفِنٌ"],
+      "ingilizce": [],
+      "tanim": "المكان المخصص لإنشاء القبور ودفن أجساد الموتى فيه",
+      "misal": "زرتُ _ الشهداء",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46172",
+      "arapca": ["مَقْبَرَةٌ", "جَبَّانَةٌ", "مَرْقَدٌ", "نَاوُوسٌ", "مِنْهَالٌ", "مَدْفِنٌ"],
+      "ingilizce": [],
+      "tanim": "سكن الموتى",
+      "misal": "لكل عائلة _ خاصة بأفرادها",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293171", "Shelter"]
+      ]
+    },
+    {
+      "id": "48066",
+      "arapca": ["أَطْنَبَ في", "غَالَى في", "هَوَّلَ", "هَوَّلَ على", "بالَغَ في"],
+      "ingilizce": [],
+      "tanim": "اجتهد في الأمر و استقصى فيه بكثرة وتشدد",
+      "misal": "_ في حديثه حول إنجازاته إنه شخص يحب المفاخرة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "54430",
+      "arapca": ["هَيُّولَى", "هُيُولَى", "مَادَّةٌ", "عُنْصُرٌ", "جَوْهَرٌ1"],
+      "ingilizce": [],
+      "tanim": "مادَّةُ الشيء التي يصنَع منها وأصلها",
+      "misal": "يهتمّ الباحثون في معرفة أصل ال_ لإجراء البحوث عليها",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "49045",
+      "arapca": ["طُفاوَةٌ", "دَارَةٌ", "هَالَةٌ"],
+      "ingilizce": [],
+      "tanim": "دائرة منيرة يحيط بها الرسامون رؤوس القديسين",
+      "misal": "تُحيط بالقمر _ من ضوء",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "53627",
+      "arapca": ["طُفاوَةٌ", "دَارَةٌ", "هَالَةٌ"],
+      "ingilizce": [],
+      "tanim": "دائرةٌ من الضوء تحيط بجِرْم سمأوي .",
+      "misal": "كانت _ القمر واضحةً جداً الليلة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    },
+    {
+      "id": "42994",
+      "arapca": ["هَيُولِيٌّ"],
+      "ingilizce": [],
+      "tanim": "في الاصطلاح هي جوهر في الجسم قابل لما يعرض لذلك الجسم من الاتّصال والانفصال محلّ للصورتين الجسميّة والنوعيّة",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293201", "dependent entity | specifically dependent entity"]
+      ],
+      "bag": "belirsiz"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "هيل",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "هَيْل • (hayl) m",
+      "etim_sablon": [
+        ["ar-root", "ه ي ل (h y l)"]
+      ],
+      "anlam": ["verbal noun of هَالَ (hāla) (form I)", "piled sand"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["هَالَ"],
+      "okunus": ["hayl"],
+      "etimoloji": 0,
+      "anlam_tr": ["هَالَ (hâle) fiilinin (birinci bâb) masdarı", "yığılmış kum"]
+    },
+    {
+      "madde": "هال",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "هَالَ • (hāla) I (non-past يَهِيلُ (yahīlu), verbal noun هَيْل (hayl))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to pile, to dump"],
+      "etiket": ["transitive"],
+      "okunus": ["hāla"],
+      "ipa": ["/haː.la/"],
+      "anlam_tr": ["yığmak, boşaltmak"]
+    },
+    {
+      "madde": "هيول",
+      "tur": "noun",
+      "baslik": "هَيُول or هُيُول • (hayūl or huyūl) m",
+      "etim_sablon": [
+        ["ar-root", "ه ي ل (h y l)"],
+        [
+          "psm",
+          "phono-semantic matching of Ancient Greek ὕλη (húlē, “stuff, matter, substance”, literally “wood, raw material”)"
+        ],
+        ["psm", "Classical Syriac ܗܝܘܠܐ (hiyūlā)"]
+      ],
+      "anlam": ["matter; particles; plasma"],
+      "etiket": ["uncountable", "usually"],
+      "okunus": ["hayūl", "huyūl"],
+      "ipa": ["/ha.juːl/", "/hu.juːl/"],
+      "etimoloji": 2,
+      "anlam_tr": ["madde; parçacıklar; plazma"]
+    },
+    {
+      "madde": "انهال",
+      "tur": "verb",
+      "baslik": "اِنْهَالَ • (inhāla) VII (non-past يَنْهَالُ (yanhālu), verbal noun اِنْهِيَال (inhiyāl))",
+      "anlam": ["to be piled, to be dumped", "to slip, to slide, to be poured down"],
+      "okunus": ["inhāla"],
+      "anlam_tr": ["yığılmak, boşaltılmak", "kaymak, akmak, dökülmek"]
+    },
+    {
+      "madde": "هيلانة",
+      "tur": "name",
+      "baslik": "هِيلَانَة • (hīlāna) f",
+      "anlam": ["a female given name from Ancient Greek, equivalent to English Helen"],
+      "okunus": ["hīlāna"],
+      "ipa": ["/hiː.laː.na/"],
+      "bag": "müştak",
+      "anlam_tr": ["Eski Yunancadan gelen bir kadın ismi, İngilizce Helen'in karşılığı"]
+    },
+    {
+      "madde": "هيلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هيلا (form II)\n# هَيَّلَا (hayyalā) /haj.ja.laː/: third-person masculine dual past active of هَيَّلَ (hayyala)\n# هُيِّلَا (huyyilā) /huj.ji.laː/: third-person masculine dual past passive of هَيَّلَ (hayyala)\n# هَيِّلَا (hayyilā) /haj.ji.laː/: second-person dual imperative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyalā", "hayyala", "huyyilā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أهيل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أهيل (form II)\n# أُهَيِّلُ (ʔuhayyilu) /ʔu.haj.ji.lu/: first-person singular non-past active indicative of هَيَّلَ (hayyala)\n# أُهَيَّلُ (ʔuhayyalu) /ʔu.haj.ja.lu/: first-person singular non-past passive indicative of هَيَّلَ (hayyala)\n# أُهَيِّلَ (ʔuhayyila) /ʔu.haj.ji.la/: first-person singular non-past active subjunctive of هَيَّلَ (hayyala)\n# أُهَيَّلَ (ʔuhayyala) /ʔu.haj.ja.la/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuhayyilu", "hayyala", "ʔuhayyalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلين (form II)\n# تُهَيِّلِينَ (tuhayyilīna) /tu.haj.ji.liː.na/: second-person feminine singular non-past active indicative of هَيَّلَ (hayyala)\n# تُهَيَّلِينَ (tuhayyalīna) /tu.haj.ja.liː.na/: second-person feminine singular non-past passive indicative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilīna", "hayyala", "tuhayyalīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلان (form II)\n# تُهَيِّلَانِ (tuhayyilāni) /tu.haj.ji.laː.ni/: inflection of هَيَّلَ (hayyala):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهَيَّلَانِ (tuhayyalāni) /tu.haj.ja.laː.ni/: inflection of هَيَّلَ (hayyala):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilāni", "hayyala", "tuhayyalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهيلان (form II)\n# يُهَيِّلَانِ (yuhayyilāni) /ju.haj.ji.laː.ni/: third-person masculine dual non-past active indicative of هَيَّلَ (hayyala)\n# يُهَيَّلَانِ (yuhayyalāni) /ju.haj.ja.laː.ni/: third-person masculine dual non-past passive indicative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilāni", "hayyala", "yuhayyalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهيل (form II)\n# يُهَيِّلُ (yuhayyilu) /ju.haj.ji.lu/: third-person masculine singular non-past active indicative of هَيَّلَ (hayyala)\n# يُهَيَّلُ (yuhayyalu) /ju.haj.ja.lu/: third-person masculine singular non-past passive indicative of هَيَّلَ (hayyala)\n# يُهَيِّلَ (yuhayyila) /ju.haj.ji.la/: third-person masculine singular non-past active subjunctive of هَيَّلَ (hayyala)\n# يُهَيَّلَ (yuhayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilu", "hayyala", "yuhayyalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نهيل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نهيل (form II)\n# نُهَيِّلُ (nuhayyilu) /nu.haj.ji.lu/: first-person plural non-past active indicative of هَيَّلَ (hayyala)\n# نُهَيَّلُ (nuhayyalu) /nu.haj.ja.lu/: first-person plural non-past passive indicative of هَيَّلَ (hayyala)\n# نُهَيِّلَ (nuhayyila) /nu.haj.ji.la/: first-person plural non-past active subjunctive of هَيَّلَ (hayyala)\n# نُهَيَّلَ (nuhayyala) /nu.haj.ja.la/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuhayyilu", "hayyala", "nuhayyalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيل (form II)\n# تُهَيِّلُ (tuhayyilu) /tu.haj.ji.lu/: inflection of هَيَّلَ (hayyala):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهَيَّلُ (tuhayyalu) /tu.haj.ja.lu/: inflection of هَيَّلَ (hayyala):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilu", "hayyala", "tuhayyalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهيلون (form II)\n# يُهَيِّلُونَ (yuhayyilūna) /ju.haj.ji.luː.na/: third-person masculine plural non-past active indicative of هَيَّلَ (hayyala)\n# يُهَيَّلُونَ (yuhayyalūna) /ju.haj.ja.luː.na/: third-person masculine plural non-past passive indicative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilūna", "hayyala", "yuhayyalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلون (form II)\n# تُهَيِّلُونَ (tuhayyilūna) /tu.haj.ji.luː.na/: second-person masculine plural non-past active indicative of هَيَّلَ (hayyala)\n# تُهَيَّلُونَ (tuhayyalūna) /tu.haj.ja.luː.na/: second-person masculine plural non-past passive indicative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilūna", "hayyala", "tuhayyalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلي (form II)\n# تُهَيِّلِي (tuhayyilī) /tu.haj.ji.liː/: second-person feminine singular non-past active subjunctive/jussive of هَيَّلَ (hayyala)\n# تُهَيَّلِي (tuhayyalī) /tu.haj.ja.liː/: second-person feminine singular non-past passive subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilī", "hayyala", "tuhayyalī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهيلا (form II)\n# يُهَيِّلَا (yuhayyilā) /ju.haj.ji.laː/: third-person masculine dual non-past active subjunctive/jussive of هَيَّلَ (hayyala)\n# يُهَيَّلَا (yuhayyalā) /ju.haj.ja.laː/: third-person masculine dual non-past passive subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilā", "hayyala", "yuhayyalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلا (form II)\n# تُهَيِّلَا (tuhayyilā) /tu.haj.ji.laː/: inflection of هَيَّلَ (hayyala):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهَيَّلَا (tuhayyalā) /tu.haj.ja.laː/: inflection of هَيَّلَ (hayyala):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilā", "hayyala", "tuhayyalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهيلوا (form II)\n# تُهَيِّلُوا (tuhayyilū) /tu.haj.ji.luː/: second-person masculine plural non-past active subjunctive/jussive of هَيَّلَ (hayyala)\n# تُهَيَّلُوا (tuhayyalū) /tu.haj.ja.luː/: second-person masculine plural non-past passive subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilū", "hayyala", "tuhayyalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهيلوا (form II)\n# يُهَيِّلُوا (yuhayyilū) /ju.haj.ji.luː/: third-person masculine plural non-past active subjunctive/jussive of هَيَّلَ (hayyala)\n# يُهَيَّلُوا (yuhayyalū) /ju.haj.ja.luː/: third-person masculine plural non-past passive subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilū", "hayyala", "yuhayyalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هَيِّلِي • (hayyilī) (form II) /haj.ji.liː/\n# second-person feminine singular imperative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyilī", "hayyala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هيلوا (form II)\n# هَيَّلُوا (hayyalū) /haj.ja.luː/: third-person masculine plural past active of هَيَّلَ (hayyala)\n# هُيِّلُوا (huyyilū) /huj.ji.luː/: third-person masculine plural past passive of هَيَّلَ (hayyala)\n# هَيِّلُوا (hayyilū) /haj.ji.luː/: second-person masculine plural imperative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyalū", "hayyala", "huyyilū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلت",
+      "tur": "verb",
+      "baslik": "هيلت (form II)\n# هَيَّلْتُ (hayyaltu) /haj.jal.tu/: first-person singular past active of هَيَّلَ (hayyala)\n# هَيَّلْتَ (hayyalta) /haj.jal.ta/: second-person masculine singular past active of هَيَّلَ (hayyala)\n# هَيَّلْتِ (hayyalti) /haj.jal.ti/: second-person feminine singular past active of هَيَّلَ (hayyala)\n# هَيَّلَتْ (hayyalat) /haj.ja.lat/: third-person feminine singular past active of هَيَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyaltu", "hayyala", "hayyalta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلتا",
+      "tur": "verb",
+      "baslik": "هيلتا (form II)\n# هَيَّلَتَا (hayyalatā) /haj.ja.la.taː/: third-person feminine dual past active of هَيَّلَ (hayyala)\n# هُيِّلَتَا (huyyilatā) /huj.ji.la.taː/: third-person feminine dual past passive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyalatā", "hayyala", "huyyilatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلنا",
+      "tur": "verb",
+      "baslik": "هيلنا (form II)\n# هَيَّلْنَا (hayyalnā) /haj.jal.naː/: first-person plural past active of هَيَّلَ (hayyala)\n# هُيِّلْنَا (huyyilnā) /huj.jil.naː/: first-person plural past passive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyalnā", "hayyala", "huyyilnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلتما",
+      "tur": "verb",
+      "baslik": "هيلتما (form II)\n# هَيَّلْتُمَا (hayyaltumā) /haj.jal.tu.maː/: second-person dual past active of هَيَّلَ (hayyala)\n# هُيِّلْتُمَا (huyyiltumā) /huj.jil.tu.maː/: second-person dual past passive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyaltumā", "hayyala", "huyyiltumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلن",
+      "tur": "verb",
+      "baslik": "هيلن (form II)\n# هَيَّلْنَ (hayyalna) /haj.jal.na/: third-person feminine plural past active of هَيَّلَ (hayyala)\n# هُيِّلْنَ (huyyilna) /huj.jil.na/: third-person feminine plural past passive of هَيَّلَ (hayyala)\n# هَيِّلْنَ (hayyilna) /haj.jil.na/: second-person feminine plural imperative of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyalna", "hayyala", "huyyilna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلتن",
+      "tur": "verb",
+      "baslik": "هيلتن (form II)\n# هَيَّلْتُنَّ (hayyaltunna) /haj.jal.tun.na/: second-person feminine plural past active of هَيَّلَ (hayyala)\n# هُيِّلْتُنَّ (huyyiltunna) /huj.jil.tun.na/: second-person feminine plural past passive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyaltunna", "hayyala", "huyyiltunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلن",
+      "tur": "verb",
+      "baslik": "يهيلن (form II)\n# يُهَيِّلْنَ (yuhayyilna) /ju.haj.jil.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of هَيَّلَ (hayyala)\n# يُهَيَّلْنَ (yuhayyalna) /ju.haj.jal.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuhayyilna", "hayyala", "yuhayyalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلن",
+      "tur": "verb",
+      "baslik": "تهيلن (form II)\n# تُهَيِّلْنَ (tuhayyilna) /tu.haj.jil.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of هَيَّلَ (hayyala)\n# تُهَيَّلْنَ (tuhayyalna) /tu.haj.jal.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuhayyilna", "hayyala", "tuhayyalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلتم",
+      "tur": "verb",
+      "baslik": "هيلتم (form II)\n# هَيَّلْتُمْ (hayyaltum) /haj.jal.tum/: second-person masculine plural past active of هَيَّلَ (hayyala)\n# هُيِّلْتُمْ (huyyiltum) /huj.jil.tum/: second-person masculine plural past passive of هَيَّلَ (hayyala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["hayyaltum", "hayyala", "huyyiltum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيولى",
+      "tur": "noun",
+      "baslik": "هَيُولَى or هُيُولَى • (hayūlā or huyūlā) m",
+      "anlam": ["unformed matter that preceded the existence of the universe"],
+      "okunus": ["hayūlā", "huyūlā"],
+      "ipa": ["/ha.juː.laː/"],
+      "torunlar": [
+        ["fa", "هیولا", "hayulâ"]
+      ],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "هيولي",
+      "tur": "adj",
+      "baslik": "هَيُولِيّ • (hayūliyy) (feminine هَيُولِيَّة (hayūliyya), masculine plural هَيُولِيُّون (hayūliyyūn), feminine plural هَيُولِيَّات (hayūliyyāt))",
+      "anlam": ["material, pertaining to primordial matter"],
+      "okunus": ["hayūliyy"],
+      "etimoloji": 5,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "هيولية",
+      "tur": "adj",
+      "baslik": "هَيُولِيَّة • (hayūliyya)",
+      "anlam": ["feminine singular of هَيُولِيّ (hayūliyy)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["هَيُولِيّ"],
+      "okunus": ["hayūliyya"],
+      "etimoloji": 3,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "هيوليون",
+      "tur": "adj",
+      "baslik": "هَيُولِيُّون • (hayūliyyūn)",
+      "anlam": ["masculine plural of هَيُولِيّ (hayūliyy)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["هَيُولِيّ"],
+      "okunus": ["hayūliyyūn"],
+      "etimoloji": 3,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أهيل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أهيل (form I)\n# أَهِيلُ (ʔahīlu) /ʔa.hiː.lu/: first-person singular non-past active indicative of هَالَ (hāla)\n# أَهِيلَ (ʔahīla) /ʔa.hiː.la/: first-person singular non-past active subjunctive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔahīlu", "hāla", "ʔahīla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلِينَ • (tahīlīna) (form I) /ta.hiː.liː.na/\n# second-person feminine singular non-past active indicative of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlīna", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلَانِ • (tahīlāni) (form I) /ta.hiː.laː.ni/\n# inflection of هَالَ (hāla):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlāni", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَهِيلَانِ • (yahīlāni) (form I) /ja.hiː.laː.ni/\n# third-person masculine dual non-past active indicative of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahīlāni", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهيل (form I)\n# يَهِيلُ (yahīlu) /ja.hiː.lu/: third-person masculine singular non-past active indicative of هَالَ (hāla)\n# يَهِيلَ (yahīla) /ja.hiː.la/: third-person masculine singular non-past active subjunctive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahīlu", "hāla", "yahīla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نهيل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نهيل (form I)\n# نَهِيلُ (nahīlu) /na.hiː.lu/: first-person plural non-past active indicative of هَالَ (hāla)\n# نَهِيلَ (nahīla) /na.hiː.la/: first-person plural non-past active subjunctive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahīlu", "hāla", "nahīla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهيل (form I)\n# تَهِيلُ (tahīlu) /ta.hiː.lu/: inflection of هَالَ (hāla):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَهِيلَ (tahīla) /ta.hiː.la/: inflection of هَالَ (hāla):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlu", "hāla", "tahīla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَهِيلُونَ • (yahīlūna) (form I) /ja.hiː.luː.na/\n# third-person masculine plural non-past active indicative of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahīlūna", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلُونَ • (tahīlūna) (form I) /ta.hiː.luː.na/\n# second-person masculine plural non-past active indicative of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlūna", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلِي • (tahīlī) (form I) /ta.hiː.liː/\n# second-person feminine singular non-past active subjunctive/jussive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlī", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَهِيلَا • (yahīlā) (form I) /ja.hiː.laː/\n# third-person masculine dual non-past active subjunctive/jussive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahīlā", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلَا • (tahīlā) (form I) /ta.hiː.laː/\n# inflection of هَالَ (hāla):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlā", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تهيلوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَهِيلُوا • (tahīlū) (form I) /ta.hiː.luː/\n# second-person masculine plural non-past active subjunctive/jussive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahīlū", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يهيلوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَهِيلُوا • (yahīlū) (form I) /ja.hiː.luː/\n# third-person masculine plural non-past active subjunctive/jussive of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahīlū", "hāla"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "هيلي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هِيلِي • (hīlī) (form I) /hiː.liː/\n# second-person feminine singular imperative of هَالَ (hāla)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["hīlī", "hāla"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From the root ه ي ل (h y l) in the sense of “pouring” and “pile”, as the Arab custom is to place cardamom pods in coffee, pouring it through the pods that pile up at the spout of a coffee pot.",
+      "kognatlar": [
+        ["ه ي ل", "Appendix:Arabic roots/ه ي ل"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "From the root ه ي ل (h y l) in the sense of a pile or cluster of things together; piled sand, dust particles. A phono-semantic matching of Ancient Greek ὕλη (húlē, “stuff, matter, substance”, literally “wood, raw material”), supported by the presence in Classical Syriac ܗܝܘܠܐ (hiyūlā), ܗܘܠܐ (hūlā), ܗܝܠܐ (hīlā, “matter, material; wood”).",
+      "kognatlar": [
+        ["ه ي ل", "Appendix:Arabic roots/ه ي ل"],
+        ["ὕλη", "ὕλη#Ancient_Greek"],
+        ["ܗܝܘܠܐ", "ܗܝܘܠܐ#Classical_Syriac"],
+        ["ܗܘܠܐ", "ܗܘܠܐ#Classical_Syriac"],
+        ["ܗܝܠܐ", "ܗܝܠܐ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from Ancient Greek ὕλη (húlē, “matter”).",
+      "kognatlar": [
+        ["ὕλη", "ὕλη#Ancient_Greek"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic هَيُول (hayūl)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic هيولي\nFrom هَيُول (hayūl, “motes, minute particles”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["هَيُول", "هيول#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["motes", "motes"],
+        ["minute", "minute"],
+        ["particles", "particles"],
+        ["هَيُول", "هيول#Arabic"],
+        ["motes", "motes"],
+        ["minute", "minute"],
+        ["particles", "particles"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "73:14:8:1",
+    "tur": {
+      "ADJ": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "PASS": 1,
+      "PCPL": 1
+    },
+    "lemmalar": {
+      "مَّهِيل": 1
+    },
+    "bicimler": {
+      "مَّهِيلًا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "مَهِيل",
+      "hal": "isim",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "مَّهِيلًا",
+          "ilk": "73:14",
+          "adet": 1,
+          "tr": "dökülen kum"
+        }
+      ],
+      "tr": "dökülen kum",
+      "bab_no": "I",
+      "nasil": "ism-i fâil · bâb II · mufa''il ; ism-i fâil · bâb IV · muf'il ; ism-i fâil · bâb IX (illet harfi izhar) · muf'all",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "هَيْل",
+      "hayl",
+      "Bir nesneyi boşaltıp dökmek",
+      "lugat",
+      "Vikisözlük: verbal noun of هَالَ (hāla) (form I) · Kamus"
+    ],
+    [
+      "masdar · sülâsî mücerred",
+      14,
+      "fa'ūl",
+      "semâî aday",
+      "هَيُول",
+      "hayūl",
+      "Zerre tabîr olunan hurde gubâra denir ki güneşin şuâı bacadan oda içre nüfûz…",
+      "lugat",
+      "Vikisözlük: matter; particles; plasma · Kamus"
+    ],
+    [
+      "masdar · bâb VII",
+      0,
+      "infi'āl",
+      "kıyâsî · ilal",
+      "اِنْهِيَال",
+      "inhiyāl",
+      "Bir nesne sapır sapır dökülmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb VII): to be piled, to be dumped · Kamus"
+    ],
+    [
+      "ism-i mef‘ûl · sülâsî",
+      0,
+      "maf'ûl",
+      "kıyâsî · ilal",
+      "مَهِيل",
+      "mahīl",
+      "Mehûf olan yer",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    [
+      "mekân/zaman · sülâsî",
+      2,
+      "maf'il",
+      "kıyâsî · ilal",
+      "مَهِيل",
+      "mahīl",
+      "Mehûf olan yer",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      7,
+      "fa'ūl",
+      "semâî aday",
+      "هَيُول",
+      "hayūl",
+      "Zerre tabîr olunan hurde gubâra denir ki güneşin şuâı bacadan oda içre nüfûz…",
+      "lugat",
+      "Vikisözlük: matter; particles; plasma · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "هَيْل",
+      "hayl",
+      "Bir nesneyi boşaltıp dökmek",
+      "lugat",
+      "Vikisözlük: verbal noun of هَالَ (hāla) (form I) · Kamus"
+    ],
+    [
+      "mübalağa",
+      10,
+      "fa'ūl",
+      "semâî aday",
+      "هَيُول",
+      "hayūl",
+      "Zerre tabîr olunan hurde gubâra denir ki güneşin şuâı bacadan oda içre nüfûz…",
+      "lugat",
+      "Vikisözlük: matter; particles; plasma · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "هَيْل",
+      "hayl",
+      "Bir nesneyi boşaltıp dökmek",
+      "lugat",
+      "Vikisözlük: verbal noun of هَالَ (hāla) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "هَيْل",
+      "hayl",
+      "Bir nesneyi boşaltıp dökmek",
+      "lugat",
+      "Vikisözlük: verbal noun of هَالَ (hāla) (form I) · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "flow.v.01",
+    "orta": "verb.motion",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "flow.v.01",
+    "dayanak_tanim": "move or progress freely as if in a stream",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 30,
+      "merkez_kok": "عقم",
+      "merkez_mana": "Akm: kısır olmak; akim: kısır",
+      "boy": 77
+    },
+    "ince": {
+      "kume": 182,
+      "merkez_kok": "كثب",
+      "merkez_mana": "Kesîb: kum tepesi, kum yığını",
+      "boy": 7
+    }
+  },
+  "wordnet": ["flow.v.01", "such.r.01"],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "أسماء التراب",
+    "kok_gecis": 19.7,
+    "kitapta_gecis": 5.8,
+    "zenginlesme": 2.39
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

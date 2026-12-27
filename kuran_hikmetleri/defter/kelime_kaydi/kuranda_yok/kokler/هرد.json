@@ -1,0 +1,708 @@
+{
+  "kok": "هرد",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ه",
+    "fasil": "هر",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "mekayis": [
+    {
+      "baslik": "هَرَدَ",
+      "metin": "(هَرَدَ) الْهَاءُ وَالرَّاءُ وَالدَّالُ كَلِمَاتٌ تَدُلُّ عَلَى مُعَالَجَةِ شَيْءٍ بِصِبْغٍ أَوْ مَا\nأَشْبَهَهُ. وَثَوْبٌ مَهْرُودٌ: صُبِغَ أَصْفَرَ. وَهَرَّدْتُ الثَّوْبَ شَقَقْتُهُ. وَهَرَدْتُ عِرْضَهُ: ثَلَبْتُهُ. وَهَرَّدْتُ اللَّحْمَ: أَنْضَجْتُهُ شَيْئًا، تَهْرِيدًا.\n[بَابُ الْهَاءِ وَالزَّاءِ وَمَا يَثْلِثُهُمَا]"
+    }
+  ],
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "vikisozluk": [
+    {
+      "madde": "هرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هَرَدَ • (harada) I (non-past يَهْرِدُ (yahridu), verbal noun هَرْد (hard))",
+      "anlam": ["to tear, to lacerate, to rip", "to boil, to stew", "to be able to provide or bring about"],
+      "etiket": ["obsolete"],
+      "okunus": ["harada"],
+      "dr": ["هَرِيد"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "هرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هَرَّدَ • (harrada) II (non-past يُهَرِّدُ (yuharridu), verbal noun تَهْرِيد (tahrīd))",
+      "anlam": ["to boil much up to the point of disintegration"],
+      "etiket": ["obsolete"],
+      "okunus": ["harrada"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "هرد",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "هَرْد • (hard) m",
+      "anlam": ["verbal noun of هَرَدَ (harada) (form I)"],
+      "etiket": ["form-of", "hard", "noun-from-verb", "obsolete"],
+      "form_of": ["هَرَدَ"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "هرد",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "هِرْد • (hird) m",
+      "anlam": ["she-ostrich", "a man who is vile or of meanest sort"],
+      "etiket": ["obsolete"],
+      "okunus": ["hird"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "هرد",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "هُرْد or هُرُد • (hurd or hurud) m",
+      "etim_sablon": [
+        ["der", "Sanskrit हरिद्रा (haridrā)"]
+      ],
+      "esanlamli": ["كُرْكُم"],
+      "anlam": ["turmeric"],
+      "etiket": ["Yemen", "obsolete"],
+      "okunus": ["hurd", "hurud"],
+      "ipa": ["/hurd/", "/hu.rud/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "هرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هَرَدَ • (harada) I (non-past يَهْرِدُ (yahridu), verbal noun هَرْد (hard))",
+      "etim_sablon": [
+        ["der", "Sanskrit हरिद्रा (haridrā)"]
+      ],
+      "anlam": ["to colour yellow"],
+      "etiket": ["obsolete"],
+      "okunus": ["harada"],
+      "ipa": ["/hurd/", "/hu.rud/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "هرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هَرَّدَ • (harrada) II (non-past يُهَرِّدُ (yuharridu), verbal noun تَهْرِيد (tahrīd))",
+      "etim_sablon": [
+        ["der", "Sanskrit हरिद्रा (haridrā)"]
+      ],
+      "anlam": ["to colour yellow", "to put on a yellow garment"],
+      "etiket": ["obsolete"],
+      "okunus": ["harrada"],
+      "ipa": ["/hurd/", "/hu.rud/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "هرد",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "هَرْد • (hard) m",
+      "etim_sablon": [
+        ["der", "Sanskrit हरिद्रा (haridrā)"]
+      ],
+      "anlam": ["verbal noun of هَرَدَ (harada) (form I)"],
+      "etiket": ["form-of", "hard", "noun-from-verb", "obsolete"],
+      "form_of": ["هَرَدَ"],
+      "ipa": ["/hurd/", "/hu.rud/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "هردت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردت (form I)\n# هَرَدْتُ (haradtu) /ha.rad.tu/: first-person singular past active of هَرَدَ (harada)\n# هَرَدْتَ (haradta) /ha.rad.ta/: second-person masculine singular past active of هَرَدَ (harada)\n# هَرَدْتِ (haradti) /ha.rad.ti/: second-person feminine singular past active of هَرَدَ (harada)\n# هَرَدَتْ (haradat) /ha.ra.dat/: third-person feminine singular past active of هَرَدَ (harada)\n# هُرِدْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradtu", "harada", "haradta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردت (form II)\n# هَرَّدْتُ (harradtu) /har.rad.tu/: first-person singular past active of هَرَّدَ (harrada)\n# هَرَّدْتَ (harradta) /har.rad.ta/: second-person masculine singular past active of هَرَّدَ (harrada)\n# هَرَّدْتِ (harradti) /har.rad.ti/: second-person feminine singular past active of هَرَّدَ (harrada)\n# هَرَّدَتْ (harradat) /har.ra.dat/: third-person feminine singular past active of هَرَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradtu", "harrada", "harradta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردا (form I)\n# هَرَدَا (haradā) /ha.ra.daː/: third-person masculine dual past active of هَرَدَ (harada)\n# هُرِدَا (huridā) /hu.ri.daː/: third-person masculine dual past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradā", "harada", "huridā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردا (form II)\n# هَرَّدَا (harradā) /har.ra.daː/: third-person masculine dual past active of هَرَّدَ (harrada)\n# هُرِّدَا (hurridā) /hur.ri.daː/: third-person masculine dual past passive of هَرَّدَ (harrada)\n# هَرِّدَا (harridā) /har.ri.daː/: second-person dual imperative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradā", "harrada", "hurridā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردتما (form I)\n# هَرَدْتُمَا (haradtumā) /ha.rad.tu.maː/: second-person dual past active of هَرَدَ (harada)\n# هُرِدْتُمَا (huridtumā) /hu.rid.tu.maː/: second-person dual past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradtumā", "harada", "huridtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردتما (form II)\n# هَرَّدْتُمَا (harradtumā) /har.rad.tu.maː/: second-person dual past active of هَرَّدَ (harrada)\n# هُرِّدْتُمَا (hurridtumā) /hur.rid.tu.maː/: second-person dual past passive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradtumā", "harrada", "hurridtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردتا (form I)\n# هَرَدَتَا (haradatā) /ha.ra.da.taː/: third-person feminine dual past active of هَرَدَ (harada)\n# هُرِدَتَا (huridatā) /hu.ri.da.taː/: third-person feminine dual past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradatā", "harada", "huridatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردتا (form II)\n# هَرَّدَتَا (harradatā) /har.ra.da.taː/: third-person feminine dual past active of هَرَّدَ (harrada)\n# هُرِّدَتَا (hurridatā) /hur.ri.da.taː/: third-person feminine dual past passive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradatā", "harrada", "hurridatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردتم (form I)\n# هَرَدْتُمْ (haradtum) /ha.rad.tum/: second-person masculine plural past active of هَرَدَ (harada)\n# هُرِدْتُمْ (huridtum) /hu.rid.tum/: second-person masculine plural past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradtum", "harada", "huridtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردتم (form II)\n# هَرَّدْتُمْ (harradtum) /har.rad.tum/: second-person masculine plural past active of هَرَّدَ (harrada)\n# هُرِّدْتُمْ (hurridtum) /hur.rid.tum/: second-person masculine plural past passive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradtum", "harrada", "hurridtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردوا (form I)\n# هَرَدُوا (haradū) /ha.ra.duː/: third-person masculine plural past active of هَرَدَ (harada)\n# هُرِدُوا (huridū) /hu.ri.duː/: third-person masculine plural past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradū", "harada", "huridū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردوا (form II)\n# هَرَّدُوا (harradū) /har.ra.duː/: third-person masculine plural past active of هَرَّدَ (harrada)\n# هُرِّدُوا (hurridū) /hur.ri.duː/: third-person masculine plural past passive of هَرَّدَ (harrada)\n# هَرِّدُوا (harridū) /har.ri.duː/: second-person masculine plural imperative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradū", "harrada", "hurridū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردنا (form I)\n# هَرَدْنَا (haradnā) /ha.rad.naː/: first-person plural past active of هَرَدَ (harada)\n# هُرِدْنَا (huridnā) /hu.rid.naː/: first-person plural past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradnā", "harada", "huridnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردنا (form II)\n# هَرَّدْنَا (harradnā) /har.rad.naː/: first-person plural past active of هَرَّدَ (harrada)\n# هُرِّدْنَا (hurridnā) /hur.rid.naː/: first-person plural past passive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradnā", "harrada", "hurridnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردن (form I)\n# هَرَدْنَ (haradna) /ha.rad.na/: third-person feminine plural past active of هَرَدَ (harada)\n# هُرِدْنَ (huridna) /hu.rid.na/: third-person feminine plural past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradna", "harada", "huridna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردن (form II)\n# هَرَّدْنَ (harradna) /har.rad.na/: third-person feminine plural past active of هَرَّدَ (harrada)\n# هُرِّدْنَ (hurridna) /hur.rid.na/: third-person feminine plural past passive of هَرَّدَ (harrada)\n# هَرِّدْنَ (harridna) /har.rid.na/: second-person feminine plural imperative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradna", "harrada", "hurridna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "هردتن (form I)\n# هَرَدْتُنَّ (haradtunna) /ha.rad.tun.na/: second-person feminine plural past active of هَرَدَ (harada)\n# هُرِدْتُنَّ (huridtunna) /hu.rid.tun.na/: second-person feminine plural past passive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["haradtunna", "harada", "huridtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "هردتن (form II)\n# هَرَّدْتُنَّ (harradtunna) /har.rad.tun.na/: second-person feminine plural past active of هَرَّدَ (harrada)\n# هُرِّدْتُنَّ (hurridtunna) /hur.rid.tun.na/: second-person feminine plural past passive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harradtunna", "harrada", "hurridtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أهرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أهرد (form I)\n# أَهْرِدُ (ʔahridu) /ʔah.ri.du/: first-person singular non-past active indicative of هَرَدَ (harada)\n# أُهْرَدُ (ʔuhradu) /ʔuh.ra.du/: first-person singular non-past passive indicative of هَرَدَ (harada)\n# أَهْرِدَ (ʔahrida) /ʔah.ri.da/: first-person singular non-past active subjunctive of هَرَدَ (harada)\n# أُهْرَدَ (ʔuhrada) /ʔuh.ra.da/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔahridu", "harada", "ʔuhradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أهرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أهرد (form II)\n# أُهَرِّدُ (ʔuharridu) /ʔu.har.ri.du/: first-person singular non-past active indicative of هَرَّدَ (harrada)\n# أُهَرَّدُ (ʔuharradu) /ʔu.har.ra.du/: first-person singular non-past passive indicative of هَرَّدَ (harrada)\n# أُهَرِّدَ (ʔuharrida) /ʔu.har.ri.da/: first-person singular non-past active subjunctive of هَرَّدَ (harrada)\n# أُهَرَّدَ (ʔuharrada) /ʔu.har.ra.da/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuharridu", "harrada", "ʔuharradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردين (form I)\n# تَهْرِدِينَ (tahridīna) /tah.ri.diː.na/: second-person feminine singular non-past active indicative of هَرَدَ (harada)\n# تُهْرَدِينَ (tuhradīna) /tuh.ra.diː.na/: second-person feminine singular non-past passive indicative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridīna", "harada", "tuhradīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردين (form II)\n# تُهَرِّدِينَ (tuharridīna) /tu.har.ri.diː.na/: second-person feminine singular non-past active indicative of هَرَّدَ (harrada)\n# تُهَرَّدِينَ (tuharradīna) /tu.har.ra.diː.na/: second-person feminine singular non-past passive indicative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridīna", "harrada", "tuharradīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهرد (form I)\n# يَهْرِدُ (yahridu) /jah.ri.du/: third-person masculine singular non-past active indicative of هَرَدَ (harada)\n# يُهْرَدُ (yuhradu) /juh.ra.du/: third-person masculine singular non-past passive indicative of هَرَدَ (harada)\n# يَهْرِدَ (yahrida) /jah.ri.da/: third-person masculine singular non-past active subjunctive of هَرَدَ (harada)\n# يُهْرَدَ (yuhrada) /juh.ra.da/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridu", "harada", "yuhradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهرد (form II)\n# يُهَرِّدُ (yuharridu) /ju.har.ri.du/: third-person masculine singular non-past active indicative of هَرَّدَ (harrada)\n# يُهَرَّدُ (yuharradu) /ju.har.ra.du/: third-person masculine singular non-past passive indicative of هَرَّدَ (harrada)\n# يُهَرِّدَ (yuharrida) /ju.har.ri.da/: third-person masculine singular non-past active subjunctive of هَرَّدَ (harrada)\n# يُهَرَّدَ (yuharrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridu", "harrada", "yuharradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهرد (form I)\n# تَهْرِدُ (tahridu) /tah.ri.du/: inflection of هَرَدَ (harada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهْرَدُ (tuhradu) /tuh.ra.du/: inflection of هَرَدَ (harada):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَهْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridu", "harada", "tuhradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهرد (form II)\n# تُهَرِّدُ (tuharridu) /tu.har.ri.du/: inflection of هَرَّدَ (harrada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُهَرَّدُ (tuharradu) /tu.har.ra.du/: inflection of هَرَّدَ (harrada):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridu", "harrada", "tuharradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردان (form I)\n# تَهْرِدَانِ (tahridāni) /tah.ri.daː.ni/: inflection of هَرَدَ (harada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهْرَدَانِ (tuhradāni) /tuh.ra.daː.ni/: inflection of هَرَدَ (harada):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridāni", "harada", "tuhradāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردان (form II)\n# تُهَرِّدَانِ (tuharridāni) /tu.har.ri.daː.ni/: inflection of هَرَّدَ (harrada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُهَرَّدَانِ (tuharradāni) /tu.har.ra.daː.ni/: inflection of هَرَّدَ (harrada):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridāni", "harrada", "tuharradāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهرد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نهرد (form I)\n# نَهْرِدُ (nahridu) /nah.ri.du/: first-person plural non-past active indicative of هَرَدَ (harada)\n# نُهْرَدُ (nuhradu) /nuh.ra.du/: first-person plural non-past passive indicative of هَرَدَ (harada)\n# نَهْرِدَ (nahrida) /nah.ri.da/: first-person plural non-past active subjunctive of هَرَدَ (harada)\n# نُهْرَدَ (nuhrada) /nuh.ra.da/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahridu", "harada", "nuhradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهرد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نهرد (form II)\n# نُهَرِّدُ (nuharridu) /nu.har.ri.du/: first-person plural non-past active indicative of هَرَّدَ (harrada)\n# نُهَرَّدُ (nuharradu) /nu.har.ra.du/: first-person plural non-past passive indicative of هَرَّدَ (harrada)\n# نُهَرِّدَ (nuharrida) /nu.har.ri.da/: first-person plural non-past active subjunctive of هَرَّدَ (harrada)\n# نُهَرَّدَ (nuharrada) /nu.har.ra.da/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuharridu", "harrada", "nuharradu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهردان (form I)\n# يَهْرِدَانِ (yahridāni) /jah.ri.daː.ni/: third-person masculine dual non-past active indicative of هَرَدَ (harada)\n# يُهْرَدَانِ (yuhradāni) /juh.ra.daː.ni/: third-person masculine dual non-past passive indicative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridāni", "harada", "yuhradāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهردان (form II)\n# يُهَرِّدَانِ (yuharridāni) /ju.har.ri.daː.ni/: third-person masculine dual non-past active indicative of هَرَّدَ (harrada)\n# يُهَرَّدَانِ (yuharradāni) /ju.har.ra.daː.ni/: third-person masculine dual non-past passive indicative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridāni", "harrada", "yuharradāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردن (form I)\n# تَهْرِدْنَ (tahridna) /tah.rid.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of هَرَدَ (harada)\n# تُهْرَدْنَ (tuhradna) /tuh.rad.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridna", "harada", "tuhradna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردن (form II)\n# تُهَرِّدْنَ (tuharridna) /tu.har.rid.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of هَرَّدَ (harrada)\n# تُهَرَّدْنَ (tuharradna) /tu.har.rad.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridna", "harrada", "tuharradna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردون (form I)\n# تَهْرِدُونَ (tahridūna) /tah.ri.duː.na/: second-person masculine plural non-past active indicative of هَرَدَ (harada)\n# تُهْرَدُونَ (tuhradūna) /tuh.ra.duː.na/: second-person masculine plural non-past passive indicative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridūna", "harada", "tuhradūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردون (form II)\n# تُهَرِّدُونَ (tuharridūna) /tu.har.ri.duː.na/: second-person masculine plural non-past active indicative of هَرَّدَ (harrada)\n# تُهَرَّدُونَ (tuharradūna) /tu.har.ra.duː.na/: second-person masculine plural non-past passive indicative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridūna", "harrada", "tuharradūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردي (form I)\n# تَهْرِدِي (tahridī) /tah.ri.diː/: second-person feminine singular non-past active subjunctive/jussive of هَرَدَ (harada)\n# تُهْرَدِي (tuhradī) /tuh.ra.diː/: second-person feminine singular non-past passive subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridī", "harada", "tuhradī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردي (form II)\n# تُهَرِّدِي (tuharridī) /tu.har.ri.diː/: second-person feminine singular non-past active subjunctive/jussive of هَرَّدَ (harrada)\n# تُهَرَّدِي (tuharradī) /tu.har.ra.diː/: second-person feminine singular non-past passive subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridī", "harrada", "tuharradī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهردن (form I)\n# يَهْرِدْنَ (yahridna) /jah.rid.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of هَرَدَ (harada)\n# يُهْرَدْنَ (yuhradna) /juh.rad.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridna", "harada", "yuhradna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهردن (form II)\n# يُهَرِّدْنَ (yuharridna) /ju.har.rid.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of هَرَّدَ (harrada)\n# يُهَرَّدْنَ (yuharradna) /ju.har.rad.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridna", "harrada", "yuharradna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهردون (form I)\n# يَهْرِدُونَ (yahridūna) /jah.ri.duː.na/: third-person masculine plural non-past active indicative of هَرَدَ (harada)\n# يُهْرَدُونَ (yuhradūna) /juh.ra.duː.na/: third-person masculine plural non-past passive indicative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridūna", "harada", "yuhradūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهردون (form II)\n# يُهَرِّدُونَ (yuharridūna) /ju.har.ri.duː.na/: third-person masculine plural non-past active indicative of هَرَّدَ (harrada)\n# يُهَرَّدُونَ (yuharradūna) /ju.har.ra.duː.na/: third-person masculine plural non-past passive indicative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridūna", "harrada", "yuharradūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردا (form I)\n# تَهْرِدَا (tahridā) /tah.ri.daː/: inflection of هَرَدَ (harada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهْرَدَا (tuhradā) /tuh.ra.daː/: inflection of هَرَدَ (harada):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridā", "harada", "tuhradā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردا (form II)\n# تُهَرِّدَا (tuharridā) /tu.har.ri.daː/: inflection of هَرَّدَ (harrada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُهَرَّدَا (tuharradā) /tu.har.ra.daː/: inflection of هَرَّدَ (harrada):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridā", "harrada", "tuharradā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تهردوا (form I)\n# تَهْرِدُوا (tahridū) /tah.ri.duː/: second-person masculine plural non-past active subjunctive/jussive of هَرَدَ (harada)\n# تُهْرَدُوا (tuhradū) /tuh.ra.duː/: second-person masculine plural non-past passive subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tahridū", "harada", "tuhradū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تهردوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تهردوا (form II)\n# تُهَرِّدُوا (tuharridū) /tu.har.ri.duː/: second-person masculine plural non-past active subjunctive/jussive of هَرَّدَ (harrada)\n# تُهَرَّدُوا (tuharradū) /tu.har.ra.duː/: second-person masculine plural non-past passive subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuharridū", "harrada", "tuharradū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهردوا (form I)\n# يَهْرِدُوا (yahridū) /jah.ri.duː/: third-person masculine plural non-past active subjunctive/jussive of هَرَدَ (harada)\n# يُهْرَدُوا (yuhradū) /juh.ra.duː/: third-person masculine plural non-past passive subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridū", "harada", "yuhradū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهردوا (form II)\n# يُهَرِّدُوا (yuharridū) /ju.har.ri.duː/: third-person masculine plural non-past active subjunctive/jussive of هَرَّدَ (harrada)\n# يُهَرَّدُوا (yuharradū) /ju.har.ra.duː/: third-person masculine plural non-past passive subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridū", "harrada", "yuharradū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اهردي",
+      "tur": "verb",
+      "baslik": "اِهْرِدِي • (ihridī) (form I) /ih.ri.diː/\n# second-person feminine singular imperative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihridī", "harada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اهرد",
+      "tur": "verb",
+      "baslik": "اِهْرِدْ • (ihrid) (form I) /ih.rid/\n# second-person masculine singular imperative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihrid", "harada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اهردا",
+      "tur": "verb",
+      "baslik": "اِهْرِدَا • (ihridā) (form I) /ih.ri.daː/\n# second-person dual imperative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihridā", "harada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اهردوا",
+      "tur": "verb",
+      "baslik": "اِهْرِدُوا • (ihridū) (form I) /ih.ri.duː/\n# second-person masculine plural imperative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihridū", "harada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اهردن",
+      "tur": "verb",
+      "baslik": "اِهْرِدْنَ • (ihridna) (form I) /ih.rid.na/\n# second-person feminine plural imperative of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ihridna", "harada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "هردي",
+      "tur": "verb",
+      "baslik": "هَرِّدِي • (harridī) (form II) /har.ri.diː/\n# second-person feminine singular imperative of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["harridī", "harrada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يهردا (form I)\n# يَهْرِدَا (yahridā) /jah.ri.daː/: third-person masculine dual non-past active subjunctive/jussive of هَرَدَ (harada)\n# يُهْرَدَا (yuhradā) /juh.ra.daː/: third-person masculine dual non-past passive subjunctive/jussive of هَرَدَ (harada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yahridā", "harada", "yuhradā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يهردا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يهردا (form II)\n# يُهَرِّدَا (yuharridā) /ju.har.ri.daː/: third-person masculine dual non-past active subjunctive/jussive of هَرَّدَ (harrada)\n# يُهَرَّدَا (yuharradā) /ju.har.ra.daː/: third-person masculine dual non-past passive subjunctive/jussive of هَرَّدَ (harrada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuharridā", "harrada", "yuharradā"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Compare هَدَرَ (hadara) also meaning “to boil”.",
+      "kognatlar": [
+        ["هَدَرَ", "هدر#Arabic"]
+      ]
+    },
+    {
+      "metin": "Since the expansion of Arabic into South Arabia and the Iraq, ultimately from Sanskrit हरिद्रा (haridrā), with vocalism change in Arabic as in قُطُب (quṭub), وُرُس (wurus) etc.",
+      "kognatlar": [
+        ["हरिद्रा", "हरिद्रा#Sanskrit"],
+        ["قُطُب", "قطب#Arabic"],
+        ["وُرُس", "ورس#Arabic"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "yellow.v.01",
+    "orta": "verb.change",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "yellow.v.01",
+    "dayanak_tanim": "turn yellow",
+    "dayanak_karsilik": "colour yellow"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 12,
+      "merkez_kok": "حلف",
+      "merkez_mana": "Hilf: yemin, ittifak; halef",
+      "boy": 124
+    },
+    "ince": {
+      "kume": 71,
+      "merkez_kok": "هين",
+      "merkez_mana": "",
+      "boy": 34
+    }
+  },
+  "muhassas": {
+    "kitap": "الطعام",
+    "kok_gecis": 15.0,
+    "kitapta_gecis": 3.0,
+    "zenginlesme": 3.85
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

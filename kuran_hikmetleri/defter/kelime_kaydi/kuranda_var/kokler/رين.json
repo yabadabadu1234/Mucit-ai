@@ -1,0 +1,879 @@
+{
+  "kok": "رين",
+  "tur": "fiil",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["kuran-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Kılma",
+  "baz_ayrim": "paslan",
+  "tur_kuran": {
+    "fiil": 1,
+    "isim": 0
+  },
+  "fiil": "paslan",
+  "fiil_kaynak": "kuran-fiil",
+  "fiil_guven": "orta",
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "ر",
+    "fasil": "رن",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Reyn: pas, kirlilik; râne: kirli",
+  "esas_manalar": "örtmek, kaplamak{pas, kir}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "reyn",
+        "koken": "❌زَيْنٌ [zeyn] vezninde❌",
+        "yazilis": "اَلرَّيْنُ",
+        "okunus": "er-reyn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesne üzere çöküp gereği gibi basıp kaplayan kîr ve pâsa denir;✅❌ yukâlu: غَلَبَ عَلَيْهِ الرَّيْنُ أَيِ الطَّبَعُ وَالدَّنَسُ ❌✅Ve رَيْنٌ [reyn] ve رُيُونٌ [ruyûn]✅❌ (قُعُودٌ [kuûd] vezninde)❌✅ Kalbi günâh ve kasvet basmak manâsına müstameldir;✅❌ yukâlu: رَانَ ذَنْبُهُ عَلَى قَلْبِهِ يَرِينُ رَيْنًا وَرُيُونًا إِذَا غَلَبَ عَلَيْهِ ❌✅Bu münâsebetle mutlakan gâlib olmak manâsına da müstameldir;✅❌ yukâlu: رَانَكَ الشَّيْءُ وَرَانَ عَلَيْكَ أَيْ غَلَبَكَ ❌✅Ve gönül bulanıp gaseyân gelmek manâsınadır;✅❌ yukâlu: رَانَتِ النَّفْسُ إِذَا خَبُثَتْ وَغَثَتْ ❌✅Ve hurûc ve halâsı kudretten hâric bir varta ve sıklete düşmek manâsınadır;✅❌ yukâlu: رِينَ بِهِ عَلَى الْمَجْهُولِ إِذَا وَقَعَ فِيمَا لَا يَسْتَطِيعُ الْخُرُوجَ مِنْهُ❌",
+            "misaller": [
+              ["غَلَبَ عَلَيْهِ الرَّيْنُ أَيِ الطَّبَعُ وَالدَّنَسُ", ""],
+              ["رَانَ ذَنْبُهُ عَلَى قَلْبِهِ يَرِينُ رَيْنًا وَرُيُونًا إِذَا غَلَبَ عَلَيْهِ", ""],
+              ["رَانَكَ الشَّيْءُ وَرَانَ عَلَيْكَ أَيْ غَلَبَكَ", ""],
+              ["رَانَتِ النَّفْسُ إِذَا خَبُثَتْ وَغَثَتْ", ""],
+              ["رِينَ بِهِ عَلَى الْمَجْهُولِ إِذَا وَقَعَ فِيمَا لَا يَسْتَطِيعُ الْخُرُوجَ مِنْهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["رَيْن"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "reyn",
+        "koken": "❌rânın fethi ve yânın sükûnuyla❌",
+        "yazilis": "اَلرَّيْنُ",
+        "okunus": "er-reyn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kîr ve pâs olmak.✅"
+          }
+        ],
+        "kelime": ["رَيْن"]
+      }
+    ],
+    "Kubbealtı Lügati": [],
+    "Kamus-u Türki": [
+      {
+        "madde": "rana",
+        "sayfa": 666,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رانَ"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Ra'nâ",
+        "sayfa": 594,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رانَ"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "رَيَنَ",
+      "metin": "(رَيَنَ) الرَّاءُ وَالْيَاءُ وَالنُّونُ أَصْلٌ يَدُلُّ عَلَى غِطَاءٍ وَسَتْرٍ. فَالرَّيْنُ: الْغِطَاءُ عَلَى الشَّيْءِ. وَقَدْ رِينَ عَلَيْهِ، كَأَنَّهُ غُشِيَ عَلَيْهِ. وَمِنْ هَذَا حَدِيثُ عُمَرَ: &quot; أَلَا إِنَّ الْأُسَيْفِعَ أُسَيْفِعَ جُهَيْنَةَ، رَضِيَ مِنْ دِينِهِ بِأَنْ يُقَالَ سَبَقَ الْحَاجَّ، [فَادَّانَ مُعْرِضًا] ، فَأَصْبَحَ قَدْ رِينَ بِهِ &quot; يُرِيدُ أَنَّهُ مَاتَ. وَرَانَ النُّعَاسُ يَرِينُ. وَرَانَتِ الْخَمْرُ عَلَى قَلْبِهِ: غَلَبَتْ. وَمِنَ الْبَابِ: رَانَتْ نَفْسِي تَرِينُ، أَيْ غَثَتْ. وَمِنْهُ أَرَانَ الْقَوْمُ فَهُمْ مُرِينُونَ، إِذَا هَلَكَتْ مَوَاشِيهِمْ. وَهُوَ مِنَ الْقِيَاسِ; لِأَنَّ مَوَاشِيَهُمْ، إِذَا هَلَكَتْ فَقَدْ رِينَ بِهَا.",
+      "baslik_tr": "✅Reyene (رَيَنَ)✅",
+      "metin_tr": "✅(Reyene) Râ, yâ ve nûn harfleri bir gıtâ (örtü) ve setr (perdeleme) manasına delâlet eden bir asıldır. Binaenaleyh «reyn» (الرَّيْنُ), bir şeyin üzerindeki örtü demektir. «Rîne aleyhi» (رِينَ عَلَيْهِ) denilir; gûya üzerine bir örtü çekilmiş, kendisinden geçmiş (bayılmış) gibidir. Bu cümleden olarak Hazret-i Ömer’in (r.a.) şu hadîs-i şerîfi vârid olmuştur: «أَلَا إِنَّ الْأُسَيْفِعَ أُسَيْفِعَ جُهَيْنَةَ، رَضِيَ مِنْ دِينِهِ بِأَنْ يُقَالَ سَبَقَ الْحَاجَّ، [فَادَّانَ مُعْرِضًا] ، فَأَصْبَحَ قَدْ رِينَ بِهِ» (Dikkat ediniz ki Cüheyne kabilesinin şu Useyfi‘i, kendisi hakkında “Hacıları geçti” denilmesine dininden râzı oldu [da borçlanıp yüz çevirdi]; nihayet sabahleyin kendisiyle örtülüp gidildi [rîne bihi]!). Bu tabirle onun vefat ettiğini murad eylemektedir. Yine «Râne’n-nu‘âsu yerînu» (رَانَ النُّعَاسُ يَرِينُ) denilir ki uyku galebe çaldı demektir. «Râneti’l-hamru alâ kalbihî» (رَانَتِ الْخَمْرُ عَلَى قَلْبِهِ) ise şarap kalbine galebe çaldı manasındadır. Bu babtan olmak üzere «Rânet nefsî terînu» (رَانَتْ نَفْسِي تَرِينُ) denilir; yani gönlüm bulandı, içim karardı (gasâyân etti) demektir. Keza «Erâne’l-kavmu fehum murînûn» (أَرَانَ الْقَوْمُ فَهُمْ مُرِينُونَ) tabiri de bundan me’hûzdur ki, kavmin mevâşîsi (hayvanları) helâk olduğunda söylenir. Bu istimal dahi kıyas üzeredir; zira hayvanları helâk olunca gûya onların üzerine de örtü çekilip helâke duçar olmuş (rîne bihâ) olurlar.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الراء والنون",
+    "baslik": "رين",
+    "mihveri": "تكوّن طبقة غريبة شيئًا فشيئًا على ظاهر الشيء حتى تحجب جوهره. كذلك الصدأ الذي يعلو السيف والمرآة. {كَلَّا بَلْ رَانَ عَلَى قُلُوبِهِمْ مَا كَانُوا يَكْسِبُونَ} في الحديث الصحيح أن كل ذنب لم يتُب صاحبه منه",
+    "sesler": "الراء للاسترسال رقة أو خفة، والنون للامتداد في باطن أو جوف بدقة، فعبر الفصل منهما عن سريان شيء لطيف الجرم لكن له حدة من شيء كالأصوات الشديدة من المرأة والحمامة الخ. وفي (رين) تعبر الياء عن الاتصال, ويعبر التركيب عن تكون طبقة قليلًا قليلًا عل ظاهر الشيء حتى تغشاه كالران الموصوف.",
+    "tam_metin": "{كَلَّا بَلْ رَانَ عَلَى قُلُوبِهِمْ مَا كَانُوا يَكْسِبُونَ} [المطففين: 14]\n\"الرَيْن - بالفتح: الصدأ الذي يعلو السيف والمرآة \".\n° المعنى المحوري\nتكوّن طبقة غريبة شيئًا فشيئًا على ظاهر الشيء حتى تحجب جوهره. كذلك الصدأ الذي يعلو السيف والمرآة. {كَلَّا بَلْ رَانَ عَلَى قُلُوبِهِمْ مَا كَانُوا يَكْسِبُونَ} في الحديث الصحيح أن كل ذنب لم يتُب صاحبه منه\n__________\n(1) (صوتيًّا): الراء للاسترسال رقة أو خفة، والنون للامتداد في باطن أو جوف بدقة، فعبر الفصل منهما عن سريان شيء لطيف الجرم لكن له حدة من شيء كالأصوات الشديدة من المرأة والحمامة الخ. وفي \n(رين)\n تعبر الياء عن الاتصال, ويعبر التركيب عن تكون طبقة قليلًا قليلًا عل ظاهر الشيء حتى تغشاه كالران الموصوف.\n(2/860)\nتنكَتُ به على قلبه نكتةٌ سوداء، فإن عاد إلى الذنب زيد فيها حتى تعلو النكت على قلبه. وهو الران الذي ذكر اللهُ في كتابه [ينظر قر 19/ 2590].\nومنه \"رانت عليه الخمر: غلبته وغشيته، وكذلك النعاس والهم، وكل ما غلبك وعلاك فقد ران بك ورانك وران عليك \".\n° معنى الفصل المعجمي (رن): مادة تغطي على الحس وتمنع النفاذ - كالصوت الشديد - في (رنن)، فإنه يمنع الأذن أي يحجبها عن سماع غيره، وكالصدأ الذي يعلو السيف والمرآة - في (رين) فيحجب جوهرهما ويعوق عملهما.",
+    "fasil_ozeti": "° معنى الفصل المعجمي (رن): مادة تغطي على الحس وتمنع النفاذ - كالصوت الشديد - في (رنن)، فإنه يمنع الأذن أي يحجبها عن سماع غيره، وكالصدأ الذي يعلو السيف والمرآة - في (رين) فيحجب جوهرهما ويعوق عملهما.",
+    "mihveri_tr": "✅Bir şeyin zâhirinde tedricen (azar azar) yabancı bir tabakanın teşekkül edip nihayet onun cevherini hicab altına alması (örtmesi) hâlidir. Kılıcın ve aynanın üzerini kaplayan pas dahi böyledir. Nitekim âyet-i kerîmede {كَلَّا بَلْ رَانَ عَلَى قُلُوبِهِمْ مَا كَانُوا يَكْسِبُونَ} (Mutaffifîn, 83/14) (Hayır! Bilakis onların kesbettikleri [işledikleri günahlar], kalplerinin üzerine pas bağlayıp örtmüştür) buyurulmuştur. Sahîh hadîs-i şerîfte de sâhibinin tevbe etmediği her bir günahın kalpte böyle bir leke husule getirdiği beyan olunmuştur. \n__________\n(1) (Sesce): Râ, incelik yahut hafiflikle devamlı akışı; nûn, bâtında yahut içte incelikle uzanmayı ifâde eder; böylece ikisinden fasıl, cirmi latîf, fakat bir şeyden keskinliği olan bir şeyin sirâyetini, kadından ve güvercinden şiddetli sesler gibi, ifâde etti vs. (Reyn)'de yâ ittisâli ifâde eder; terkîb, şeyin zâhirinde, onu örtünceye kadar azar azar bir tabakanın teşekkülünü ifâde eder; vasfedilen rân gibi.\n(2/860)\nkalbine siyah bir nükte (leke) vurulur; günaha dönerse, nüktelerin kalbi kaplamasına kadar ona ilâve edilir. İşte Allah'ın kitabında zikrettiği ran budur [bk. Kurtubî 19/2590].\nVe ondan: «Râet aleyhi'l-hamr: şarap onu bastı ve örttü; keza uyku ve gam; seni yenip üzerine çıkan her şey seni (ran bike, ranek, ran aleyk) bastırmıştır».✅"
+  },
+  "zemahseri": {
+    "hakikat": "أعوذ بالله من الري والران وهو ما غطى على القلب وركبه من القسوة للذنب بعد الذنب \" كلا بل ران على قلوبهم ما كانوا يكسبون \" من قولهم: ران عليه الشراب والنعاس، وران به إذا غلب على عقله. ورين بفلان ونظيره الغين وقولك: إنه ليغان على قلبي.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "41793",
+      "arapca": ["رَانٌ"],
+      "ingilizce": [],
+      "tanim": "هو الحجاب الحائل بين القلب وعالم القُدُس باستيلاء الهيئات النفسانيّة ورسوخ الظلمات الجسمانيّة فيه بحيث ينحجب عن أنوار الربوبيّة بالكليّة",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293232", "abstract"]
+      ]
+    },
+    {
+      "id": "53855",
+      "arapca": ["مَرْوِيٌّ", "رَيَّانُ", "رَيَّانٌ"],
+      "ingilizce": [],
+      "tanim": "صفة للكائن أو المكان الذي شرب الماء وارتوى",
+      "misal": "هذا النبات _ لا تسقيه مرة أخرى",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Nefsânî hey'etlerin istilâsı ve cismânî zulmetlerin kalpte rüsûhu (kökleşip yerleşmesi) sebebiyle kalp ile âlem-i kuds arasına hâil olan öyle bir hicaptır ki, kalp bu sebeple rubûbiyet nurlarından külliyen mahcûb kalır (perdelenir)."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "ران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رَانَ • (rāna) I (non-past يَرِينُ (yarīnu), verbal noun رَيْن (rayn))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to take possession of",
+        "to seize; to overcome [with عَلَى (ʕalā) or بِ (bi) or accusative ‘someone’] (of passion or other intense emotion)",
+        "to prevail [with عَلَى (ʕalā) ‘somewhere’] (e.g. of silence)"
+      ],
+      "okunus": ["rāna"],
+      "ipa": ["/raː.na/"],
+      "anlam_tr": [
+        "Tasarrufu altına almak, zabt u istilâ etmek",
+        "Kavramak, galebe çalmak [عَلَى (alâ) veya بِ (bi) harf-i cerriyle yahut mef‘ûlün bih sarih ile ‘bir kimseye’] (şiddetli arzu veya sair coşkun hissiyat hakkında)",
+        "Hâkim olmak, hüküm sürmek [عَلَى (alâ) harf-i cerriyle ‘bir mahalde’] (meselâ sükût hakkında)"
+      ]
+    },
+    {
+      "madde": "رين",
+      "tur": "noun",
+      "etim_no": "1.1",
+      "baslik": "رَيْن • (rayn) m",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["verbal noun of رَانَ (rāna) (form I)", "sin; vice", "dirt", "rust"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["رَانَ"],
+      "okunus": ["rayn"],
+      "ipa": ["/rajn/"],
+      "anlam_tr": ["رَانَ (râne) fiilinin (I. bâb) masdarı", "Günah; rezîlet", "Kir, pasak", "Pas"]
+    },
+    {
+      "madde": "رانيا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رَانِيًا • (rāniyan)",
+      "anlam": ["indefinite masculine accusative singular of رَانٍ (rānin)"],
+      "etiket": ["accusative", "form-of", "indefinite", "masculine", "participle", "singular"],
+      "form_of": ["رَانٍ"],
+      "okunus": ["rāniyan"],
+      "ipa": ["/raː.ni.jan/"],
+      "bag": "asıl madde",
+      "anlam_tr": ["رَانٍ (rânin) kelimesinin nekre, müzekker, mansûb ve müfred sîgası"]
+    },
+    {
+      "madde": "رانا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رَانًّا • (rānnan)",
+      "anlam": ["indefinite masculine accusative singular of رَانّ (rānn)"],
+      "etiket": ["accusative", "form-of", "indefinite", "masculine", "participle", "singular"],
+      "form_of": ["رَانّ"],
+      "okunus": ["rānnan"],
+      "ipa": ["/raːn.nan/"],
+      "bag": "asıl madde",
+      "etimoloji": 1,
+      "anlam_tr": ["رَانّ (rânn) kelimesinin nekre, müzekker, mansûb ve müfred sîgası"]
+    },
+    {
+      "madde": "رينا",
+      "tur": "noun",
+      "etim_no": "1.2",
+      "baslik": "رَيْنًا • (raynan)",
+      "anlam": ["indefinite accusative singular of رَيْن (rayn)"],
+      "etiket": ["accusative", "form-of", "indefinite", "singular"],
+      "form_of": ["رَيْن"],
+      "okunus": ["raynan"],
+      "ipa": ["/raj.nan/"],
+      "bag": "asıl madde",
+      "etimoloji": 1,
+      "anlam_tr": ["رَيْن (reyn) kelimesinin nekre, mansûb ve müfred sîgası"]
+    },
+    {
+      "madde": "رائن",
+      "tur": "verb",
+      "anlam": ["active participle of رَانَ (rāna)"],
+      "etiket": ["active", "form-i", "form-of", "participle"],
+      "form_of": ["رَانَ"],
+      "okunus": ["rāʔin"],
+      "ipa": ["/raː.ʔin/"],
+      "anlam_tr": ["رَانَ (râne) fiilinin ism-i fâili"]
+    },
+    {
+      "madde": "مرين",
+      "tur": "verb",
+      "anlam": ["passive participle of رَانَ (rāna)"],
+      "etiket": ["form-i", "form-of", "participle", "passive"],
+      "form_of": ["رَانَ"],
+      "okunus": ["marīn"],
+      "ipa": ["/ma.riːn/"],
+      "anlam_tr": ["رَانَ (râne) fiilinin ism-i mef‘ûlü"]
+    },
+    {
+      "madde": "تراءين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَرَاءَيْنَ • (tarāʔayna) (form VI) /ta.raː.ʔaj.na/\n# inflection of تَرَاءَى (tarāʔā):\n## third-person feminine plural past active\n## second-person feminine plural imperative",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["tarāʔayna", "tarāʔā"],
+      "etimoloji": 1,
+      "bag": "kelime"
+    },
+    {
+      "madde": "تراءينا",
+      "tur": "verb",
+      "baslik": "تَرَاءَيْنَا • (tarāʔaynā) (form VI) /ta.raː.ʔaj.naː/\n# first-person plural past active of تَرَاءَى (tarāʔā)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["tarāʔaynā", "tarāʔā"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "سرياني",
+      "tur": "adj",
+      "baslik": "سُرْيَانِيّ • (suryāniyy) (feminine سُرْيَانِيَّة (suryāniyya), masculine plural سُرْيَانِيُّون (suryāniyyūn), feminine plural سُرْيَانِيَّات (suryāniyyāt))",
+      "etim_sablon": [
+        ["affix", "سُورِيَة (sūriya) + ـَانـ (-ān-) + ـِيّ (-iyy)"],
+        [
+          "ar-etym-nisba-linking",
+          "Relative adjective (nisba) composed of سُورِيَة (sūriya) + ـَانـ (-ān-) + ـِيّ (-iyy)"
+        ]
+      ],
+      "anlam": ["Syriac"],
+      "okunus": ["suryāniyy"],
+      "etimoloji": 2,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "سرياني",
+      "tur": "noun",
+      "baslik": "سُرْيَانِيّ • (suryāniyy) m (plural سُرْيَان (suryān), feminine سُرْيَانِيَّة (suryāniyya))",
+      "etim_sablon": [
+        ["affix", "سُورِيَة (sūriya) + ـَانـ (-ān-) + ـِيّ (-iyy)"],
+        [
+          "ar-etym-nisba-linking",
+          "Relative adjective (nisba) composed of سُورِيَة (sūriya) + ـَانـ (-ān-) + ـِيّ (-iyy)"
+        ]
+      ],
+      "anlam": ["Syriac (person)"],
+      "okunus": ["suryāniyy"],
+      "torunlar": [
+        ["az", "süryani", ""],
+        ["chg", "سریانی", "sryʾny"],
+        ["ms", "Suryani", ""],
+        ["ml", "സുറിയാനി", "suṟiyāni"],
+        ["ota", "سریانی", "Süryânî"],
+        ["ps", "سرياني", ""],
+        ["fa", "سریانی", "soryâni"],
+        ["pa", "سُرْیانِی", "suryānī"],
+        ["sd", "سرياني", "sryāne"],
+        ["tk", "sürýany", ""],
+        ["ur", "سریانی", "suryānī"]
+      ],
+      "etimoloji": 2,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "سريانية",
+      "tur": "adj",
+      "baslik": "سُرْيَانِيَّة • (suryāniyya)",
+      "anlam": ["feminine singular of سُرْيَانِيّ (suryāniyy, “Syriac”)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["سُرْيَانِيّ"],
+      "okunus": ["suryāniyya"],
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "سريانية",
+      "tur": "noun",
+      "baslik": "سُرْيَانِيَّة • (suryāniyya) f",
+      "anlam": ["the Syriac language"],
+      "etiket": ["definite", "usually"],
+      "okunus": ["suryāniyya"],
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "سريانيون",
+      "tur": "adj",
+      "baslik": "سُرْيَانِيُّون • (suryāniyyūn)",
+      "anlam": ["masculine plural of سُرْيَانِيّ (suryāniyy)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["سُرْيَانِيّ"],
+      "okunus": ["suryāniyyūn"],
+      "etimoloji": 1,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "ترين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترين (form I)\n# تَرِينُ (tarīnu) /ta.riː.nu/: inflection of رَانَ (rāna):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَرِينَ (tarīna) /ta.riː.na/: inflection of رَانَ (rāna):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnu", "rāna", "tarīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رين",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "رِينَ • (rīna) (form I) /riː.na/\n# third-person masculine singular past passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīna", "rāna"]
+    },
+    {
+      "madde": "يرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرين (form I)\n# يَرِينُ (yarīnu) /ja.riː.nu/: third-person masculine singular non-past active indicative of رَانَ (rāna)\n# يَرِينَ (yarīna) /ja.riː.na/: third-person masculine singular non-past active subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarīnu", "rāna", "yarīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يران",
+      "tur": "verb",
+      "baslik": "يران (form I)\n# يُرَانُ (yurānu) /ju.raː.nu/: third-person masculine singular non-past passive indicative of رَانَ (rāna)\n# يُرَانَ (yurāna) /ju.raː.na/: third-person masculine singular non-past passive subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yurānu", "rāna", "yurāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرن (form I)\n# يَرِنَّ (yarinna) /ja.rin.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of رَانَ (rāna)\n# يُرَنَّ (yuranna) /ju.ran.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of رَانَ (rāna)\n# يَرِنْ (yarin) /ja.rin/: third-person masculine singular non-past active jussive of رَانَ (rāna)\n# يُرَنْ (yuran) /ju.ran/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarinna", "rāna", "yuranna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رانت",
+      "tur": "verb",
+      "baslik": "رَانَتْ • (rānat) (form I) /raː.nat/\n# third-person feminine singular past active of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rānat", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترن (form I)\n# تَرِنَّ (tarinna) /ta.rin.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of رَانَ (rāna)\n# تُرَنَّ (turanna) /tu.ran.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of رَانَ (rāna)\n# تَرِنْ (tarin) /ta.rin/: inflection of رَانَ (rāna):\n## second-person masculine singular non-past active jussive\n## third-person fem",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarinna", "rāna", "turanna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رينت",
+      "tur": "verb",
+      "baslik": "رِينَتْ • (rīnat) (form I) /riː.nat/\n# third-person feminine singular past passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīnat", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تران",
+      "tur": "verb",
+      "baslik": "تران (form I)\n# تُرَانُ (turānu) /tu.raː.nu/: inflection of رَانَ (rāna):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تُرَانَ (turāna) /tu.raː.na/: inflection of رَانَ (rāna):\n## second-person masculine singular non-past passive subjunctive\n## third-person feminine singular non-past passive subjunctive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānu", "rāna", "turāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رنت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رنت (form I)\n# رِنْتُ (rintu) /rin.tu/: first-person singular past active/passive of رَانَ (rāna)\n# رِنْتَ (rinta) /rin.ta/: second-person masculine singular past active/passive of رَانَ (rāna)\n# رِنْتِ (rinti) /rin.ti/: second-person feminine singular past active/passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rintu", "rāna", "rinta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رن (form I)\n# رِنَّ (rinna) /rin.na/: inflection of رَانَ (rāna):\n## third-person feminine plural past active/passive\n## second-person feminine plural imperative\n# رِنْ (rin) /rin/: second-person masculine singular imperative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rinna", "rāna", "rin"]
+    },
+    {
+      "madde": "ترينين",
+      "tur": "verb",
+      "baslik": "تَرِينِينَ • (tarīnīna) (form I) /ta.riː.niː.na/\n# second-person feminine singular non-past active indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnīna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تريني",
+      "tur": "verb",
+      "baslik": "تَرِينِي • (tarīnī) (form I) /ta.riː.niː/\n# second-person feminine singular non-past active subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnī", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ريني",
+      "tur": "verb",
+      "baslik": "رِينِي • (rīnī) (form I) /riː.niː/\n# second-person feminine singular imperative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīnī", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترانين",
+      "tur": "verb",
+      "baslik": "تُرَانِينَ • (turānīna) (form I) /tu.raː.niː.na/\n# second-person feminine singular non-past passive indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānīna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تراني",
+      "tur": "verb",
+      "baslik": "تُرَانِي • (turānī) (form I) /tu.raː.niː/\n# second-person feminine singular non-past passive subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānī", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أرين (form I)\n# أَرِينُ (ʔarīnu) /ʔa.riː.nu/: first-person singular non-past active indicative of رَانَ (rāna)\n# أَرِينَ (ʔarīna) /ʔa.riː.na/: first-person singular non-past active subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarīnu", "rāna", "ʔarīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أرن (form I)\n# أَرِنْ (ʔarin) /ʔa.rin/: first-person singular non-past active jussive of رَانَ (rāna)\n# أُرَنْ (ʔuran) /ʔu.ran/: first-person singular non-past passive jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔarin", "rāna", "ʔuran"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أران",
+      "tur": "verb",
+      "baslik": "أران (form I)\n# أُرَانُ (ʔurānu) /ʔu.raː.nu/: first-person singular non-past passive indicative of رَانَ (rāna)\n# أُرَانَ (ʔurāna) /ʔu.raː.na/: first-person singular non-past passive subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔurānu", "rāna", "ʔurāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رنا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "رِنَّا • (rinnā) (form I) /rin.naː/\n# first-person plural past active/passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rinnā", "rāna"]
+    },
+    {
+      "madde": "نرين",
+      "tur": "verb",
+      "baslik": "نرين (form I)\n# نَرِينُ (narīnu) /na.riː.nu/: first-person plural non-past active indicative of رَانَ (rāna)\n# نَرِينَ (narīna) /na.riː.na/: first-person plural non-past active subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["narīnu", "rāna", "narīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نرن (form I)\n# نَرِنْ (narin) /na.rin/: first-person plural non-past active jussive of رَانَ (rāna)\n# نُرَنْ (nuran) /nu.ran/: first-person plural non-past passive jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["narin", "rāna", "nuran"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نران",
+      "tur": "verb",
+      "baslik": "نران (form I)\n# نُرَانُ (nurānu) /nu.raː.nu/: first-person plural non-past passive indicative of رَانَ (rāna)\n# نُرَانَ (nurāna) /nu.raː.na/: first-person plural non-past passive subjunctive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nurānu", "rāna", "nurāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رنتم",
+      "tur": "verb",
+      "baslik": "رِنْتُمْ • (rintum) (form I) /rin.tum/\n# second-person masculine plural past active/passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rintum", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترينون",
+      "tur": "verb",
+      "baslik": "تَرِينُونَ • (tarīnūna) (form I) /ta.riː.nuː.na/\n# second-person masculine plural non-past active indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnūna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترينوا",
+      "tur": "verb",
+      "baslik": "تَرِينُوا • (tarīnū) (form I) /ta.riː.nuː/\n# second-person masculine plural non-past active subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترانون",
+      "tur": "verb",
+      "baslik": "تُرَانُونَ • (turānūna) (form I) /tu.raː.nuː.na/\n# second-person masculine plural non-past passive indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānūna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترانوا",
+      "tur": "verb",
+      "baslik": "تُرَانُوا • (turānū) (form I) /tu.raː.nuː/\n# second-person masculine plural non-past passive subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رانوا",
+      "tur": "verb",
+      "baslik": "رَانُوا • (rānū) (form I) /raː.nuː/\n# third-person masculine plural past active of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rānū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرينون",
+      "tur": "verb",
+      "baslik": "يَرِينُونَ • (yarīnūna) (form I) /ja.riː.nuː.na/\n# third-person masculine plural non-past active indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarīnūna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرينوا",
+      "tur": "verb",
+      "baslik": "يَرِينُوا • (yarīnū) (form I) /ja.riː.nuː/\n# third-person masculine plural non-past active subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarīnū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رينوا",
+      "tur": "verb",
+      "baslik": "رِينُوا • (rīnū) (form I) /riː.nuː/\n# inflection of رَانَ (rāna):\n## third-person masculine plural past passive\n## second-person masculine plural imperative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīnū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرانون",
+      "tur": "verb",
+      "baslik": "يُرَانُونَ • (yurānūna) (form I) /ju.raː.nuː.na/\n# third-person masculine plural non-past passive indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yurānūna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرانوا",
+      "tur": "verb",
+      "baslik": "يُرَانُوا • (yurānū) (form I) /ju.raː.nuː/\n# third-person masculine plural non-past passive subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yurānū", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رنتن",
+      "tur": "verb",
+      "baslik": "رِنْتُنَّ • (rintunna) (form I) /rin.tun.na/\n# second-person feminine plural past active/passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rintunna", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رنتما",
+      "tur": "verb",
+      "baslik": "رِنْتُمَا • (rintumā) (form I) /rin.tu.maː/\n# second-person dual past active/passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rintumā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رانا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رَانَا • (rānā) (form I) /raː.naː/\n# third-person masculine dual past active of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rānā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رانتا",
+      "tur": "verb",
+      "baslik": "رَانَتَا • (rānatā) (form I) /raː.na.taː/\n# third-person feminine dual past active of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rānatā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترينان",
+      "tur": "verb",
+      "baslik": "تَرِينَانِ • (tarīnāni) (form I) /ta.riː.naː.ni/\n# inflection of رَانَ (rāna):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnāni", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرينان",
+      "tur": "verb",
+      "baslik": "يَرِينَانِ • (yarīnāni) (form I) /ja.riː.naː.ni/\n# third-person masculine dual non-past active indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarīnāni", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترينا",
+      "tur": "verb",
+      "baslik": "تَرِينَا • (tarīnā) (form I) /ta.riː.naː/\n# inflection of رَانَ (rāna):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tarīnā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرينا",
+      "tur": "verb",
+      "baslik": "يَرِينَا • (yarīnā) (form I) /ja.riː.naː/\n# third-person masculine dual non-past active subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yarīnā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رينا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "رِينَا • (rīnā) (form I) /riː.naː/\n# inflection of رَانَ (rāna):\n## third-person masculine dual past passive\n## second-person dual imperative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīnā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رينتا",
+      "tur": "verb",
+      "baslik": "رِينَتَا • (rīnatā) (form I) /riː.na.taː/\n# third-person feminine dual past passive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["rīnatā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترانان",
+      "tur": "verb",
+      "baslik": "تُرَانَانِ • (turānāni) (form I) /tu.raː.naː.ni/\n# inflection of رَانَ (rāna):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānāni", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرانان",
+      "tur": "verb",
+      "baslik": "يُرَانَانِ • (yurānāni) (form I) /ju.raː.naː.ni/\n# third-person masculine dual non-past passive indicative of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yurānāni", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترانا",
+      "tur": "verb",
+      "baslik": "تُرَانَا • (turānā) (form I) /tu.raː.naː/\n# inflection of رَانَ (rāna):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["turānā", "rāna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرانا",
+      "tur": "verb",
+      "baslik": "يُرَانَا • (yurānā) (form I) /ju.raː.naː/\n# third-person masculine dual non-past passive subjunctive/jussive of رَانَ (rāna)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yurānā", "rāna"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Relative adjective (nisba) composed of سُورِيَة (sūriya) + ـَانـ (-ān-) + ـِيّ (-iyy), based on a modified form of سُورِيَة (sūriya, “Syria”).",
+      "kognatlar": [
+        ["سُورِيَة", "سورية#Arabic"],
+        ["ـَانـ", "ان#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["سُورِيَة", "سورية#Arabic"],
+        ["Syria", "Syria"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "83:14:3:1",
+    "tur": {
+      "V": 1
+    },
+    "bab": {},
+    "zaman_kip": {
+      "PERF": 1
+    },
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "رَانَ": 1
+    },
+    "bicimler": {
+      "رَانَ": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "رانَ",
+      "hal": "fiil",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "رَانَ",
+          "zaman": "Mâzî",
+          "ilk": "83:14",
+          "adet": 1,
+          "tr": "paslandı"
+        }
+      ],
+      "tr": "paslandı",
+      "bab_no": "I",
+      "nasil": "bâb I (fe'ale): sülâsî mücerred: baz fiilin kendisi",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "رَيْن",
+      "rayn",
+      "Bir nesne üzere çöküp gereği gibi basıp kaplayan kîr ve pâsa denir",
+      "lugat",
+      "Vikisözlük: verbal noun of رَانَ (rāna) (form I) · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "رَيْن",
+      "rayn",
+      "Bir nesne üzere çöküp gereği gibi basıp kaplayan kîr ve pâsa denir",
+      "lugat",
+      "Vikisözlük: verbal noun of رَانَ (rāna) (form I) · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "رَيْن",
+      "rayn",
+      "Bir nesne üzere çöküp gereği gibi basıp kaplayan kîr ve pâsa denir",
+      "lugat",
+      "Vikisözlük: verbal noun of رَانَ (rāna) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "رَيْن",
+      "rayn",
+      "Bir nesne üzere çöküp gereği gibi basıp kaplayan kîr ve pâsa denir",
+      "lugat",
+      "Vikisözlük: verbal noun of رَانَ (rāna) (form I) · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "seize.v.01",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "seize.v.01",
+    "dayanak_tanim": "take hold of; grab",
+    "dayanak_karsilik": "seize"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 21,
+      "merkez_kok": "جلد",
+      "merkez_mana": "Cild: deri; cellâd: vurucu",
+      "boy": 120
+    },
+    "ince": {
+      "kume": 128,
+      "merkez_kok": "عصو",
+      "merkez_mana": "Isyân: karşı gelmek",
+      "boy": 46
+    }
+  },
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "نعوت الأرضين في الجدب وقلة الخصب",
+    "kok_gecis": 22.9,
+    "kitapta_gecis": 6.5,
+    "zenginlesme": 2.29
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "tr_ek_belirsiz": {
+    "ارينه": "gösterdi",
+    "راينه": "gördü"
+  }
+}

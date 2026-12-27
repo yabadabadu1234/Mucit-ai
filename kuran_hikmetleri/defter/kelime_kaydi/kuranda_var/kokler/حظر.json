@@ -1,0 +1,1560 @@
+{
+  "kok": "حظر",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Kapı",
+  "baz_ayrim": "yasakla",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 2
+  },
+  "fiil": "yasakla",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ح",
+    "fasil": "حظ",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Hazr: yasak; hâzır: yasaklanmış",
+  "esas_manalar": "men etmek, yasaklamak{ağıl, çit}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "hazr",
+        "koken": "❌hânın fethi ve zâ-yı mucemenin sükûnuyla❌",
+        "yazilis": "اَلْحَظْرُ",
+        "okunus": "el-hazr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesneyi bir kimseye vermeyip men ve hacr eylemek manâsınadır;✅❌ yukâlu: حَظَرَهُ الشَّيْءُ وَحَظَرَ عَلَيْهِ حَظْرًا مِنَ الْبَابِ اْلأَوَّلِ إِذَا مَنَعَهُ وَحَجَرَهُ ❌✅Ve develer için ağıl ittihâz eylemek manâsınadır;✅❌ yukâlu: حَظَرَ لِلْمَالِ إِذَا اتَّخَذَ لَهُ حَظِيرَةً ❌✅ve devâbb ve mevâşîyi ağılda alıkomak manâsınadır;✅❌ yukâlu: حَظَرَ الْمَالَ إِذَا حَبَسَهُ فِي الْحَظِيرَةِ ❌✅Ve bir adam bir nesneyi kendisine doğru biriktirmek manâsına müstameldir;✅❌ yukâlu: حَظَرَ الشَّيْءَ إِذَا حَازَهُ❌",
+            "misaller": [
+              ["حَظَرَهُ الشَّيْءُ وَحَظَرَ عَلَيْهِ حَظْرًا مِنَ الْبَابِ اْلأَوَّلِ إِذَا مَنَعَهُ وَحَجَرَهُ", ""],
+              ["حَظَرَ لِلْمَالِ إِذَا اتَّخَذَ لَهُ حَظِيرَةً", ""],
+              ["حَظَرَ الْمَالَ إِذَا حَبَسَهُ فِي الْحَظِيرَةِ", ""],
+              ["حَظَرَ الشَّيْءَ إِذَا حَازَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَظْر"]
+      },
+      {
+        "madde": "tahzir",
+        "koken": "❌تَفْعِيلٌ [tefîl] vezninde❌",
+        "yazilis": "اَلتَّحْظِيرُ",
+        "okunus": "et-tahzîr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅حَظْرٌ [hazr] gibi men ve hacr eylemek manâsınadır; teksîr ve mübâlaga içindir.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅minhu زَمَنُ التَّحْظِيرِ [zemenut-tahzîr] yanî kütüb-i ehâdîs ü siyerde mastûr olan zamân-ı تَحْظِيرٌ [tahzîr]den murâd Fârûk-ı azam radıyallâhu anhu hazretleri zamân-ı hilâfetlerinde defa-i sâniyede Yehûd tâifesini arz-ı Hicâzdan tard ve iclâ eyledikten sonra Vâdil-Kurâ havzasını müslimîn ile Benî Uzre beynlerinde taksîm ve her bir mahalline hadd ve sınır hâciz tayîn eyledikleri hengâmdır.✅"
+          }
+        ],
+        "kelime": ["تَحْظِير"]
+      },
+      {
+        "madde": "ihtizar",
+        "koken": "❌إِفْتِعَالٌ [iftiâl] vezninde❌",
+        "yazilis": "اَلْإِحْتِظَارُ",
+        "okunus": "el-ihtizâr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bu dahi develer için ağıl edinmek manâsınadır;✅❌ yukâlu: إِحْتَظَرَ الرَّجُلُ إِذَا اتَّخَذَ حَظِيرَةً❌",
+            "misaller": [
+              ["إِحْتَظَرَ الرَّجُلُ إِذَا اتَّخَذَ حَظِيرَةً", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِحْتِظَار"]
+      },
+      {
+        "madde": "mahzur",
+        "yazilis": "اَلْمَحْظُورُ",
+        "okunus": "el-mahzûr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Memnû manâsınadır. Bu münâsebetle مُحَرَّمٌ [muharrem] manâsına müstameldir ki مُبَاحٌ [mubâh] mukâbilidir✅❌ ve minhu kavluhu taâlâ: ﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾ أَيْ مَقْصُورًا عَلَى طَائِفَةٍ دُونَ أُخْرَى❌"
+          }
+        ],
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "el-hazîret",
+        "koken": "❌سَفِينَةٌ [sefînet] vezninde❌",
+        "yazilis": "اَلْحَظِيرَةُ",
+        "okunus": "el-hazîret",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Hurmâ serip kurutacak yere denir;✅❌ yukâlu: نَشَرَ التَّمْرَ فِي الْحَظِيرَةِ أَيِ الْجَرِينِ ❌✅Ve bir nesneyi dâiren-mâ-dâr muhît olan şeye denir, gerek ağaçlıktan ve gerek sâzlıktan olsun, içine duhûlden men eylediği için. Bu cihetle çalıdan ve sâzlıktan çevrilip geceler içinde mevâşî yatırdıkları yere ki Türkîde ağıl tabîr olunur, حَظِيرَةٌ [hazîret] denir; ism-i hâl ile mahalle tesmiye olunmuştur, niteki حِظَارٌ [hizâr] dahi denir;✅❌ tekûlu: أَدْخَلَ الْغَنَمَ فِي الْحَظِيرَةِ❌",
+            "misaller": [
+              ["نَشَرَ التَّمْرَ فِي الْحَظِيرَةِ أَيِ الْجَرِينِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَظِيرَة"]
+      },
+      {
+        "madde": "Hazâir",
+        "yazilis": "اَلْحَظَائِرُ",
+        "okunus": "el-Hazâir",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "❌Yemâmede bir mevzi adıdır.❌"
+          }
+        ],
+        "kelime": ["حَظَائِر"]
+      },
+      {
+        "madde": "mahzur",
+        "metin": "✅اَلْمَحْظُورُ [el-mahzûr] Memnû manâsınadır. Bu münâsebetle مُحَرَّمٌ [muharrem] manâsına müstameldir ki مُبَاحٌ [mubâh] mukâbilidir✅❌ ve minhu kavluhu taâlâ: ﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾ أَيْ مَقْصُورًا عَلَى طَائِفَةٍ دُونَ أُخْرَى❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "hazir",
+        "metin": "✅اَلْحَظِرُ [el-hazir]✅❌ (كَتِفٌ [ketif] vezninde)❌✅ Şol ağaçlara ve çalılara denir ki onlar ile ağıl çevrilir. Ve yaş dikenliklere ıtlâk olunur, ekserî onunla ağıl yaptıkları için. Ve bu manâdandır ki Arablar “filân gücü yetişmeyecek uhde-i tâb u tâkatinden hâric keyfiyyete uğradı” diyecek yerde ✅❌وَقَعَ فِي الْحَظِرِ الرَّطْبِ ❌✅derler, ✅❌فِيمَا لاَ طَاقَةَ لَهُ بِهِ ❌✅manâsınadır. Kezâlik “nemîme ve nakl-i makâl ve siâyetle ilkâ-yı fitne vü fesâd eyledi” diyecek yerde ✅❌أَوْقَدَ فِي الْحَظِرِ الرَّطْبِ ❌✅derler. Ve kâle fil-Esâs✅❌ yukâlu: جَاءَ بِالْحَظِرِ الرَّطْبِ لِلنَّمَّامِ وَالْكَذَّابِ لِأَنَّهُ يَسْتَوْقِدُ بِنَمَائِهِ نَارَ الْعَدَاوَةِ ❌✅Kezâlik bir adam mâl-ı kesîr yâ nâs-ı kesîr yâhûd bir kizb-i şenî ü beşî getirdikte جَاءَ بِالْحَظِرِ الرَّطْبِ derler, ✅❌جَاءَ بِكَثْرَةٍ مِنَ الْمَالِ أَوِ النَّاسِ أَوْ بِالْكَذِبِ الْمُسْتَبْشَعِ ❌✅manâsına.✅",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      },
+      {
+        "madde": "hazir",
+        "metin": "❌اَلْحَظِرُ [el-hazir] (كَتِفٌ [ketif] vezninde) Şol ağaçlara ve çalılara denir ki onlar ile ağıl çevrilir. Ve yaş dikenliklere ıtlâk olunur, ekserî onunla ağıl yaptıkları için. Ve bu manâdandır ki Arablar “filân gücü yetişmeyecek uhde-i tâb u tâkatinden hâric keyfiyyete uğradı” diyecek yerde وَقَعَ فِي الْحَظِرِ الرَّطْبِ derler, فِيمَا لاَ طَاقَةَ لَهُ بِهِ manâsınadır. Kezâlik “nemîme ve nakl-i makâl ve siâyetle ilkâ-yı fitne vü fesâd eyledi” diyecek yerde أَوْقَدَ فِي الْحَظِرِ الرَّطْبِ derler. Ve kâle fil-Esâs yukâlu: جَاءَ بِالْحَظِرِ الرَّطْبِ لِلنَّمَّامِ وَالْكَذَّابِ لِأَنَّهُ يَسْتَوْقِدُ بِنَمَائِهِ نَارَ الْعَدَاوَةِ Kezâlik bir adam mâl-ı kesîr yâ nâs-ı kesîr yâhûd bir kizb-i şenî ü beşî getirdikte جَاءَ بِالْحَظِرِ الرَّطْبِ derler, جَاءَ بِكَثْرَةٍ مِنَ الْمَالِ أَوِ النَّاسِ أَوْ بِالْكَذِبِ الْمُسْتَبْشَعِ manâsına.❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      },
+      {
+        "madde": "hazir",
+        "metin": "❌اَلْحَظِرُ [el-hazir] (كَتِفٌ [ketif] vezninde) Şol ağaçlara ve çalılara denir ki onlar ile ağıl çevrilir. Ve yaş dikenliklere ıtlâk olunur, ekserî onunla ağıl yaptıkları için. Ve bu manâdandır ki Arablar “filân gücü yetişmeyecek uhde-i tâb u tâkatinden hâric keyfiyyete uğradı” diyecek yerde وَقَعَ فِي الْحَظِرِ الرَّطْبِ derler, فِيمَا لاَ طَاقَةَ لَهُ بِهِ manâsınadır. Kezâlik “nemîme ve nakl-i makâl ve siâyetle ilkâ-yı fitne vü fesâd eyledi” diyecek yerde أَوْقَدَ فِي الْحَظِرِ الرَّطْبِ derler. Ve kâle fil-Esâs yukâlu: جَاءَ بِالْحَظِرِ الرَّطْبِ لِلنَّمَّامِ وَالْكَذَّابِ لِأَنَّهُ يَسْتَوْقِدُ بِنَمَائِهِ نَارَ الْعَدَاوَةِ Kezâlik bir adam mâl-ı kesîr yâ nâs-ı kesîr yâhûd bir kizb-i şenî ü beşî getirdikte جَاءَ بِالْحَظِرِ الرَّطْبِ derler, جَاءَ بِكَثْرَةٍ مِنَ الْمَالِ أَوِ النَّاسِ أَوْ بِالْكَذِبِ الْمُسْتَبْشَعِ manâsına.❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      },
+      {
+        "madde": "mahzur",
+        "metin": "❌اَلْمَحْظُورُ [el-mahzûr] Memnû manâsınadır. Bu münâsebetle مُحَرَّمٌ [muharrem] manâsına müstameldir ki مُبَاحٌ [mubâh] mukâbilidir ve minhu kavluhu taâlâ: ﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾ أَيْ مَقْصُورًا عَلَى طَائِفَةٍ دُونَ أُخْرَى❌",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "hazr",
+        "koken": "❌hânın fethi ve zâ-i mucemenin sükûnuyla❌",
+        "yazilis": "اَلْحَظْرُ",
+        "okunus": "el-hazr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Men etmek, حَجْرٌ [hacr] manâsına ki إِبَاحَةٌ [ibâhat]in mukâbilidir.✅"
+          }
+        ],
+        "kelime": ["حَظْر"]
+      },
+      {
+        "madde": "muhtazir",
+        "koken": "❌mîmin zammı ve zânın kesriyle❌",
+        "yazilis": "اَلْمُحْتَظِرُ",
+        "okunus": "el-muhtazir",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Ağıl işleyen kimse.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅Bârî taâlânın kavl-i şerîfinde ﴿كَهَشِيمِ الْمُحْتَظِرِ﴾ (القمر 31) kırâat olunmuştur✅❌, zânın kesriyle ve fethiyle.❌✅ Şol kimse ki kesrle kırâat etti manâ-yı fâili diledi, nitekim fethle kırâat eden mefûlü diledi.✅"
+          }
+        ],
+        "kelime": ["مُحْتَظِر"]
+      },
+      {
+        "madde": "mahzur",
+        "koken": "❌mîmin fethiyle❌",
+        "yazilis": "اَلْمَحْظُورُ",
+        "okunus": "el-mahzûr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Men olunan nesne, مُحَرَّمٌ [muharrem] manâsına.✅"
+          }
+        ],
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "mahzur",
+        "metin": "✅اَلْمَحْظُورُ [el-mahzûr]✅❌ (mîmin fethiyle)❌✅ Men olunan nesne, مُحَرَّمٌ [muharrem] manâsına.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "muhtazir",
+        "metin": "✅اَلْمُحْتَظِرُ [el-muhtazir]✅❌ (mîmin zammı ve zânın kesriyle)❌✅ Ağıl işleyen kimse. Ve Bârî taâlânın kavl-i şerîfinde ﴿كَهَشِيمِ الْمُحْتَظِرِ﴾ (القمر 31) kırâat olunmuştur✅❌, zânın kesriyle ve fethiyle.❌✅ Şol kimse ki kesrle kırâat etti manâ-yı fâili diledi, nitekim fethle kırâat eden mefûlü diledi.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مُحْتَظِر"]
+      },
+      {
+        "madde": "mahzur",
+        "metin": "❌اَلْمَحْظُورُ [el-mahzûr] (mîmin fethiyle) Men olunan nesne, مُحَرَّمٌ [muharrem] manâsına.❌",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "MAHZUR",
+        "tur": "sıf.",
+        "yazilis": "ﻣﺤﻈﻮﺭ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve i. (Ar. ḥaẓr “menetmek”ten maḥẓūr ) din. Şer’an yasaklanmış, menedilmiş (şey), haram. ● Mahzûrat ( ﻣﺤﻈﻮﺭﺍﺕ ) i. (Ar. çoğul eki -at ile) Şer'an yasaklanmış şeyler, haramlar✅",
+            "misaller": [
+              ["Zarûrat mahzûrâtı ibâhe eder", "Cevdet Paşa’dan"]
+            ]
+          }
+        ],
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "HAZÎRE",
+        "tur": "i.",
+        "koken": "✅Ar. ḥaẓіre✅",
+        "yazilis": "ﺣﻈﻴﺮﻩ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Câmi, türbe ve tekke bahçelerinde etrâfı parmaklık veya duvarla çevrili mezarlık✅",
+            "misaller": [
+              [
+                "Mezârı, Zeyrek Câmii’ne varmadan mektebin altındaki sebîlin bitişiğinde küçük bir hazîrededir",
+                "Kâtip Çelebi’den Seç."
+              ],
+              [
+                "Gel sevgilim, seninle bu muzlim hazîreden / Bir lahzacık firâr edelim, bak teferrüce / Şâyeste her taraf",
+                "Tevfik Fikret"
+              ]
+            ]
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Hazîretü’l-kuds",
+            "tanim": "Cennet"
+          }
+        ],
+        "kelime": ["حَظِيرَة"]
+      },
+      {
+        "madde": "HAZÂİR",
+        "tur": "i.",
+        "koken": "✅Ar. ḥaẓіre ’nin çoğul şekli ḥaẓā’ir✅",
+        "yazilis": "ﺣﻈﺎﺋﺮ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Çit veya duvarla çevrili câmi, türbe, tekke mezarlıkları, hazîreler✅",
+            "misaller": [
+              ["O mevce mevce uzanmış duran hazâirden / Duyuldu vurduğu binlerce sînenin birden", "Mehmet Âkif"]
+            ]
+          }
+        ],
+        "kelime": ["حَظَائِر"]
+      },
+      {
+        "madde": "MAHZUR",
+        "metin": "✅( ﻣﺤﻈﻮﺭ ) sıf. ve i. (Ar. ḥaẓr “menetmek”ten maḥẓūr ) din. Şer’an yasaklanmış, menedilmiş (şey), haram. ● Mahzûrat ( ﻣﺤﻈﻮﺭﺍﺕ ) i. (Ar. çoğul eki -at ile) Şer'an yasaklanmış şeyler, haramlar: Zarûrat mahzûrâtı ibâhe eder (Cevdet Paşa’dan).✅",
+        "arapca": ["محظور", "محظورات"],
+        "eslesme": "arapça yazılış kökle uyuştu · başlık tam",
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "HATÎRE",
+        "metin": "✅( ﺧﻄﻴﺮﻩ ) i. (Ar. ḫaṭіre ) [Ar. ḥaẓіre kelimesi yerine yanlış olarak kullanılmıştır] Hazîre.✅",
+        "arapca": ["خطيره"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "hazîre",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Etrafı çevrili yer (mezarlık vs.)✅"
+          }
+        ],
+        "kelime": ["حَظِيرَة"]
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "mahzur",
+        "sayfa": 1302,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Mahzûr",
+        "sayfa": 428,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "Mahzûr",
+        "sayfa": 425,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      },
+      {
+        "madde": "Mahzûr",
+        "sayfa": 422,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["مَحْظُور"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "حَظَرَ",
+      "metin": "(حَظَرَ) الْحَاءُ وَالظَّاءُ وَالرَّاءُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى الْمَنْعِ. يُقَالُ حَظَرْتُ الشَّيْءَ أَحْظُرُهُ حَظْرًا، فَأَنَا حَاظِرٌ وَالشَّيْءُ مَحْظُورٌ. قَالَ اللَّهُ تَعَالَى: {وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا} [الإسراء: 20] . وَالْحِظَارُ: مَا حُظِرَ عَلَى غَنَمٍ أَوْ غَيْرِهَا بِأَغْصَانٍ أَوْ شَيْءٍ مِنْ رَطْبِ\nشَجَرٍ أَوْ يَابِسٍ، وَلَا يَكَادُ يُفْعَلُ ذَلِكَ إِلَّا بِالرَّطْبِ مِنْهُ ثُمَّ يَيْبَسُ. وَفَاعِلُ ذَلِكَ الْمُحْتَظِرُ. قَالَ اللَّهُ تَعَالَى: {فَكَانُوا كَهَشِيمِ الْمُحْتَظِرِ} [القمر: 31] ، أَيِ الَّذِي يَعْمَلُ الْحَظِيرَةَ لِلْغَنَمِ ثُمَّ يَيْبَسُ ذَلِكَ فَيَتَهَشَّمُ. وَيُقَالُ جَاءَ فُلَانٌ بِالْحَظِرِ الرَّطْبِ، إِذَا جَاءَ بِالْكَذِبِ الْمُسْتَشْنَعِ. وَيُقَالُ هُوَ يُوقِدُ فِي الْحَظْرِ، إِذَا كَانَ يَنِمُّ وَقَدْ مَضَى شَاهِدُهُ.",
+      "baslik_tr": "✅Hazara (حَظَرَ)✅",
+      "metin_tr": "✅(Hazara) Hâ, zâ ve râ harfleri menetmeye delalet eden tek bir asıldır. 'Hazartü'ş-şey'e ahzuruhû hazren, fe-ene hâzırun ve'ş-şey'ü mahzûrun' (şeyi menedip yasakladım; ben yasaklayanım, şey de yasaklanmıştır) denir. Allah Teâlâ şöyle buyurmuştur: {Rabbinin bağışı yasaklanmış/esirgenmiş (mahzûren) değildir} [İsrâ: 20]. 'El-hızâr' koyun veya sair hayvanlar için yaş veya kuru ağaç dallarıyla yahut başka bir şeyle yapılan ağıldır; bu da neredeyse yalnız yaş dallarla yapılır, sonra kurur. Bunu yapana 'el-muhtazır' denir. Allah Teâlâ şöyle buyurmuştur: {Ağıl yapanın kurumuş çerçöpü (ke-heşîmi'l-muhtazır) gibi oldular} [Kamer: 31]; yani koyunlar için ağıl yapan kimsenin o dallarının kuruyup ufalanması gibi. Adam pek çirkin bir yalan söylediğinde 'câe fülânün bi'l-hazıri'r-ratb' (filan yaş ağıl dalı/kuru iftira getirdi) denir. Koğuculuk ettiğinde 'hüve yûkıdü fi'l-hazr' denir; bunun şahidi daha önce geçmiştir.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الحاء والظاء",
+    "baslik": "حظر",
+    "mihveri": "المنع عن الشيء بنحو الجدار يصدّ عنه. كالحظار يمنع الهواء البارد ونحوه عن المال أي الأنعام وكذلك الحائط. ومنه \"حَظَر الشئَ (نصر) وحَظَر عليه: مَنَعه {وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا}. والمحتظَر -بفتح الظاء: الحظيرة، وبكسرها: صاحبها أو صانعها \". ولما كانت الحظيرة تُبْتَى من شجر يابس وحَطب ونحو ذلك من غصون مقطوعة من شجرها فإن مادة بنائها هذه يصدق عليها اسم (الهشيم) وعليه: {إِنَّا أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَاحِدَةً فَكَانُوا كَهَشِيمِ الْمُحْتَظِرِ} [القمر: 31] بفتح الظاء أي حُطام الاحتظار -فتكون مصدرًا ميميًا باقيًا على المصدرية أو بمعنى اسم المفعول أي الحظيرة، وبكسرها -أي الحطام الذي يبنى منه الرجلُ الحظيرة.",
+    "sesler": "تعبر (الحاء) عن احتكاك بعرض وجفاف، و (الظاء) عن نفاذ بغلظ وكثافة، والفصل منهما يعبر عن تميز (= نفاذ وانقطاع) قسم من الشئ يُستَعظم. وفي (حظر) عبرت الراء عن استرسال مع تماسك ما، وعبر التركيب معها عن ركم نحو عيدان الشجر الجافة جدارًا ممتدًّا ومستمًّرا (مسترسلًا) يصدّ عن الشئ كما في الحظار.",
+    "tam_metin": "{وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا} [الإسراء: 20]\n__________\n(1) (صوتيًّا): تعبر (الحاء) عن احتكاك بعرض وجفاف، و (الظاء) عن نفاذ بغلظ وكثافة، والفصل منهما يعبر عن تميز (= نفاذ وانقطاع) قسم من الشئ يُستَعظم. وفي \n(حظر)\n عبرت الراء عن استرسال مع تماسك ما، وعبر التركيب معها عن ركم نحو عيدان الشجر الجافة جدارًا ممتدًّا ومستمًّرا (مسترسلًا) يصدّ عن الشئ كما في الحظار.\n(1/457)\n\"الحظار: الجِدَار من الشجر يوضَع بعضُه على بعضه ليكون ذرّى للمال يَرُدّ عنه بَرد الشَمال. وكلُّ ما حال بينك وبين شيء كحائط الحظيرة حِظَارٌ -ككتاب وسَحاب. والحظيرة: ما أحاط بالشيء \".\n° المعنى المحوري\nالمنع عن الشيء بنحو الجدار يصدّ عنه. كالحظار يمنع الهواء البارد ونحوه عن المال أي الأنعام وكذلك الحائط. ومنه \"حَظَر الشئَ (نصر) وحَظَر عليه: مَنَعه {وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا}. والمحتظَر -بفتح الظاء: الحظيرة، وبكسرها: صاحبها أو صانعها \". ولما كانت الحظيرة تُبْتَى من شجر يابس وحَطب ونحو ذلك من غصون مقطوعة من شجرها فإن مادة بنائها هذه يصدق عليها اسم (الهشيم) وعليه: {إِنَّا أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَاحِدَةً فَكَانُوا كَهَشِيمِ الْمُحْتَظِرِ} [القمر: 31] بفتح الظاء أي حُطام الاحتظار -فتكون مصدرًا ميميًا باقيًا على المصدرية أو بمعنى اسم المفعول أي الحظيرة، وبكسرها -أي الحطام الذي يبنى منه الرجلُ الحظيرة.\n° معنى الفصل المعجمي (حظ): عظم الجرم كما يتمثل في عظم القسم أو النصيب في (حظظ)، وفي عظم ركام الشجر الجاف الممتد كالجدار -في (حظر).",
+    "fasil_ozeti": "° معنى الفصل المعجمي (حظ): عظم الجرم كما يتمثل في عظم القسم أو النصيب في (حظظ)، وفي عظم ركام الشجر الجاف الممتد كالجدار -في (حظر).",
+    "mihveri_tr": "✅Engel olacak duvar benzeri bir şeyle şeyden menetmektir. Tıpkı 'hızâr'ın (ağılın) soğuk havayı ve benzerini maldan, yani davarlardan menetmesi gibi; duvar da böyledir. 'Hazara'ş-şey'e (nasara babından) ve hazara aleyhi: onu menetti {Rabbinin bağışı yasaklanmış (mahzûren) değildir}. Zâ harfinin fethasıyla el-muhtazar: ağıl (hazîre); kesresiyle ise sahibi veya yapanıdır' bundandır. Ağıl kuru ağaç, odun ve ağaçlarından kesilmiş benzeri dallardan yapıldığı için onun bu inşa malzemesine 'el-heşîm' ismi sadık olur. Buna binaen: {Biz onların üzerine tek bir sayha gönderdik de ağıl yapanın kurumuş çerçöpü (ke-heşîmi'l-muhtazır) gibi oldular} [Kamer: 31] zâ'nın fethasıyla yani ağıl yapmanın kırıntısı —masdarlığı üzere baki bir mimli masdar yahut meful manasında yani ağıl—; kesresiyle ise yani adamın kendisinden ağıl yaptığı kırıntı demektir.✅"
+  },
+  "zemahseri": {
+    "hakikat": "حظر عليه كذا: حيل بينه وبينه. \" وما كان عطاء ربك محظوراً \" وهذا محظور: غير مباح. والغنم في الحظيرة وفي المحتظر، واحتظر لغنمه: اتخذ حظيرة، وحظاره ما يحظر به من السعف والقصب وهو حائط الحظيرة.",
+    "mecaz": "هو نكد الحظيرة: لبخيل. وفلان يمشي بالحظر، وجاء بالحظر الرطب، يقال للنمام والكذاب، لأنه يستوقد بنمائمه نار العداوة ويشبها، ألا ترى إلى قولهم: \" سمعته من العرب \":\nتشببي تشبب النميمه ... جاءت بها زهراً إلى تميمه\nيخاطب النويرة إذا أراحد إحياءها. وأنشد يعقوب:\nمن البيض لم تصطد على خيل لامةٍ ... ولم تمش بين الحيّ بالحظر الرطب\nوالحظر الشجر الذي يحظر به.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41654",
+      "arapca": ["حَظْرٌ"],
+      "ingilizce": [],
+      "tanim": "وهو ما يُثاب بتركه ويُعاقَب على فعله",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293252", "event | accomplishment"]
+      ],
+      "tanim_tr": "Terk edilmesine sevap, işlenmesine ise ikap terettüp eden şeydir",
+      "misal_tr": ""
+    },
+    {
+      "id": "46093",
+      "arapca": [
+        "تَسْييجٌ",
+        "مَحْبَسَةٌ",
+        "تَطْوِيقٌ",
+        "تَقْيِيدٌ",
+        "مُحَاصَرَةٌ",
+        "إِحَاطَةٌ",
+        "صَفَدَ",
+        "حَظْرٌ",
+        "نِكْلٌ",
+        "غُلٌّ",
+        "غِلٌّ",
+        "أَصْفَادٌ",
+        "مُصَادَرَةٌ",
+        "كَبْلٌ1",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "حَجْزٌ",
+        "حَبْسٌ",
+        "اِعْتِقَالٌ",
+        "رِباطٌ1",
+        "حَصْرٌ",
+        "قَيْدٌ",
+        "مُعتَقَلٌ",
+        "سَجْنٌ",
+        "رَبْطٌ",
+        "مَحْبِسٌ",
+        "اِحْتِجَازٌ",
+        "عِقَالٌ",
+        "أَسْرٌ",
+        "سَبْيٌ",
+        "اِكْتِنَافٌ",
+        "تَوْقيفٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "سلب حرية الآخرين ومنعهم من الحركة أو من مغادرة المكان",
+      "misal": "قام الاحتلال بِ_ عند اعتقال الشباب الفلسطينيين",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Başkalarının hürriyetini elinden almak ve onları hareketten veya mekânı terk etmekten menetmek",
+      "misal_tr": "İşgal kuvvetleri Filistinli gençleri tevkif ederken _ uyguladı"
+    },
+    {
+      "id": "46661",
+      "arapca": [
+        "نَهَى",
+        "نَهَى إلى",
+        "نَهْنَهَ",
+        "نَكَّصَ",
+        "ثَنَى",
+        "زَجَرَ",
+        "أَلْجَمَ",
+        "نَحَّى",
+        "رَدَعَ",
+        "قَرَّعَ",
+        "عاقَ2",
+        "عاقَ1",
+        "زَجْرٌ",
+        "لَجْمٌ",
+        "كَفَّ2",
+        "كَفَّ عن",
+        "صَدَّ",
+        "حَجَرَ",
+        "حَجَرَ على",
+        "صَرَفَ",
+        "حَظَّرَ",
+        "أَوْقَفَ",
+        "عَنَّفَ",
+        "حَجَمَ1",
+        "نَهَرَ",
+        "رَدَّ",
+        "رَدَّ على",
+        "مَنْعٌ",
+        "مَنَعَ",
+        "كَبَحَ",
+        "حَرَمَ",
+        "رَدْعٌ",
+        "نَهْيٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "منع الشخص من القيام بعمل ما",
+      "misal": "_ الشرطي الشاب من القاء نفسه من أعلى البرج",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Şahsı bir işi yapmaktan menetmek",
+      "misal_tr": "Polis genci kendisini kulenin tepesinden atmaktan _ etti"
+    },
+    {
+      "id": "46690",
+      "arapca": [
+        "وَشِيعٌ",
+        "جِدارٌ",
+        "سُورٌ",
+        "مِتْرَاسٌ",
+        "حَائِطٌ",
+        "عَقَبَةٌ",
+        "سِيَاجٌ",
+        "حَاجِزٌ",
+        "حِظَارٌ",
+        "حَائِلٌ 1",
+        "نِطَاقٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "بناء قائم يفصل بين شيئين أو يحيط بمكان ما",
+      "misal": "صُنِعَ ال_ من الاسمنت القوِّي",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İki şeyi birbirinden ayıran veya bir mekânı kuşatan dikili yapı",
+      "misal_tr": "_ kuvvetli çimentodan imal edildi"
+    },
+    {
+      "id": "46781",
+      "arapca": ["صِيرَةٌ", "مُرَاحٌ", "زَرِيبَةٌ", "حَظِيرَةٌ", "إِصْطَبْلٌ", "إِسْطَبْلٌ", "مَرْبِضٌ", "مِرْبَدٌ"],
+      "ingilizce": [],
+      "tanim": "اسم لمكان تربى وتعيش فيه الدواب",
+      "misal": "أدخل أبو خالد أغنامه إلى _ قبل غروب الشمس",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İçinde hayvanların terbiye edilip yaşadığı mekânın ismi",
+      "misal_tr": "Ebu Halid güneş batmadan önce koyunlarını _'ye soktu"
+    },
+    {
+      "id": "46839",
+      "arapca": [
+        "أَرْجَعَ",
+        "أَرْجَعَ في",
+        "نَهَى",
+        "نَهَى إلى",
+        "نَهْنَهَ",
+        "اِنْتَهَزَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "نَكَّصَ",
+        "ثَبَّطَ",
+        "ثَنَى",
+        "زَجَرَ",
+        "أَلْجَمَ",
+        "أَبْطَأَ",
+        "أَبْطَأَ ب",
+        "أَبْطَأَ على",
+        "أَبْطَأَ عن",
+        "أَبْطَأَ في",
+        "بَطَّأَ",
+        "بَطَّأَ ب",
+        "بَطَّأَ في",
+        "أَبْطَلَ",
+        "نَحَّى",
+        "رَدَعَ",
+        "قَرَّعَ",
+        "أَحْبَطَ",
+        "عَدَا3 على",
+        "عَطَفَ",
+        "عَطَفَ إلى",
+        "عَطَفَ على",
+        "عاقَ2",
+        "عاقَ1",
+        "كَفَّ2",
+        "كَفَّ عن",
+        "قَبَضَ",
+        "قَبَضَ على",
+        "صَدَّ",
+        "حَجَرَ",
+        "حَجَرَ على",
+        "صَرَفَ",
+        "عَرْقَلَ",
+        "حَظَرَ",
+        "أَوْقَفَ",
+        "عَنَّفَ",
+        "حَجَمَ1",
+        "نَهَرَ",
+        "عَطَّلَ",
+        "رَدَّ",
+        "رَدَّ على",
+        "مَنَعَ",
+        "كَبَحَ",
+        "وَقَفَ2",
+        "أَبْعَدَ",
+        "أَبْعَدَ في",
+        "أَخَّرَ",
+        "أَعَاقَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل إبعاد ومنع الشخص بالقيام بعمل ما",
+      "misal": "_ الأب ولده عن اللعب تحت الشمس",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Şahsı bir iş yapmaktan uzaklaştırmak ve menetmek fiili",
+      "misal_tr": "Baba çocuğunu güneş altında oynamaktan _ etti"
+    },
+    {
+      "id": "47132",
+      "arapca": [
+        "نَهَى",
+        "نَهَى إلى",
+        "اِنْتَهَزَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "نَكَّصَ",
+        "ثَبَّطَ",
+        "زَجَرَ",
+        "صَدَمَ",
+        "أَلْجَمَ",
+        "دَرَأَ",
+        "دَرَأَ على",
+        "أَبْطَلَ",
+        "نَحَّى",
+        "رَدَعَ",
+        "عَطَفَ",
+        "عَطَفَ إلى",
+        "عَطَفَ على",
+        "عاقَ2",
+        "عاقَ1",
+        "زَجْرٌ",
+        "لَجْمٌ",
+        "كَفَّ2",
+        "كَفَّ عن",
+        "صَدَّ",
+        "حَجَرَ",
+        "حَجَرَ على",
+        "صَرَفَ",
+        "عَرْقَلَ",
+        "حَظَرَ",
+        "أَوْقَفَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "حَجَمَ1",
+        "عَطَّلَ",
+        "رَدَّ",
+        "رَدَّ على",
+        "مَنْعٌ",
+        "مَنَعَ",
+        "كَبَحَ",
+        "وَقَفَ2",
+        "أَبْعَدَ",
+        "أَبْعَدَ في",
+        "حَرَّمَ",
+        "أَعَاقَ",
+        "رَدْعٌ",
+        "نَهْيٌ",
+        "كَبَتَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل منع إكمال عمل أو البدء به",
+      "misal": "_ الجندي السائق من إكمال طريقه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir işi tamamlamaktan veya ona başlamaktan menetme fiili",
+      "misal_tr": "Asker şoförü yoluna devam etmekten _ etti"
+    },
+    {
+      "id": "47442",
+      "arapca": ["مَحْجُورٌ", "مَحْصُورٌ", "حَرامٌ", "مَمْنوعٌ", "مَحْظُورٌ", "مُحَرَّمٌ"],
+      "ingilizce": [],
+      "tanim": "صفة العمل الغير مباح القيام به لأسباب معيّنة",
+      "misal": "التَّدْخِينُ _ فِي القَاعَةِ",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Muayyen sebeplerle yapılması mübah olmayan işin vasfı",
+      "misal_tr": "Salonda sigara içmek _dir"
+    },
+    {
+      "id": "47587",
+      "arapca": ["زَرِيبَةٌ", "حَظِيرَةٌ"],
+      "ingilizce": ["Pen"],
+      "tanim": "مأوى للدواب، يصنعه الإنسان، ويكون محصورا ومحاط لحبسها وحمايتها",
+      "misal": "أدْخَلَ الرَّاعِي الْمَاشِيَةَ إلَى الحَظِيرَةِ",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293566", "Habitation"]
+      ],
+      "tanim_tr": "İnsanın yaptığı hayvan barınağı olup onları hapsetmek ve korumak için sınırlandırılmış ve kuşatılmıştır",
+      "misal_tr": "Çoban davarları ağıla soktu"
+    },
+    {
+      "id": "48975",
+      "arapca": ["حَظْرٌ", "تَحْرِيمٌ", "مَنْعٌ", "كَبْتٌ", "كَتَمَ", "كَبْحٌ"],
+      "ingilizce": [],
+      "tanim": "إصدار حكم بعدم جواز القيام بأمر ما ووضع عقوبات على متجاوزة",
+      "misal": "من الجيد أن تمتلك القدرة على _ شهواتك إذا لم تكن في مكانها",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir işi yapmanın caiz olmadığına dair hüküm vermek ve haddi aşana cezalar koymak",
+      "misal_tr": "Yerinde olmadığı zaman şehvetlerini _ etme kudretine sahip olman güzeldir"
+    },
+    {
+      "id": "49628",
+      "arapca": ["حَظَّرَ", "مَنَعَ", "حَرَّمَ"],
+      "ingilizce": [],
+      "tanim": "لم يسمح بوقوع شيء ما",
+      "misal": "_ الله القتل",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir şeyin vukuuna müsaade etmemek",
+      "misal_tr": "Allah öldürmeyi _ etti"
+    },
+    {
+      "id": "51421",
+      "arapca": ["حَظِيرَةٌ", "حِظَارٌ", "سَقِيفَةٌ"],
+      "ingilizce": [],
+      "tanim": "سكن يُحاط عليه لتأوي إليه الماشيةُ يقيها البردَ والريح",
+      "misal": "أدخل الفلاح أغنامه لل_ وأقفل الباب جيداً",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Soğuktan ve rüzgârdan korumak üzere davarların sığınması için etrafı çevrilmiş mesken",
+      "misal_tr": "Çiftçi koyunlarını _'ye soktu ve kapıyı iyice kilitledi"
+    },
+    {
+      "id": "51618",
+      "arapca": ["حَظِيرَةٌ"],
+      "ingilizce": [],
+      "tanim": "المكان الذي تأوي إليه الماشية والدواب",
+      "misal": "أدخل الفلاح أغنامه إلى ال_ مع حلول الظلام",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Davarların ve binek hayvanlarının sığındığı mekân",
+      "misal_tr": "Çiftçi karanlık çökünce koyunlarını _'ye soktu"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "حظر",
+      "tur": "verb",
+      "baslik": "حَظَرَ • (ḥaẓara) I (non-past يَحْظُرُ (yaḥẓuru), verbal noun حَظْر (ḥaẓr))",
+      "anlam": ["to fence", "to prohibit", "to ban"],
+      "okunus": ["ḥaẓara"],
+      "bag": "müştak",
+      "anlam_tr": ["çitle çevirmek", "yasaklamak", "menetmek"]
+    },
+    {
+      "madde": "حظر",
+      "tur": "verb",
+      "baslik": "حَظَّرَ • (ḥaẓẓara) II (non-past يُحَظِّرُ (yuḥaẓẓiru), verbal noun تَحْظِير (taḥẓīr))",
+      "anlam": [
+        "to bar, to obstruct",
+        "to prohibit, to outlaw; to declare illegal",
+        "to denounce, to banish, to exile; to declare an outlaw"
+      ],
+      "okunus": ["ḥaẓẓara"],
+      "bag": "müştak",
+      "anlam_tr": [
+        "engellemek, yolunu kesmek",
+        "yasaklamak, kanun dışı ilan etmek; gayrimeşru kılmak",
+        "ihbar/mahkûm etmek, sürmek, sürgün etmek; kanun kaçağı ilan etmek"
+      ]
+    },
+    {
+      "madde": "حظر",
+      "tur": "noun",
+      "baslik": "حَظْر • (ḥaẓr) m",
+      "anlam": ["verbal noun of حَظَرَ (ḥaẓara) (form I)", "interdiction, banning, embargo, curfew", "ban, banning"],
+      "etiket": ["Internet", "form-of", "noun-from-verb"],
+      "form_of": ["حَظَرَ"],
+      "okunus": ["ḥaẓr"],
+      "anlam_tr": [
+        "حَظَرَ (ḥaẓara) fiilinin (I. bab) masdarı",
+        "yasaklama, men, ambargo, sokağa çıkma yasağı",
+        "yasak, yasaklama"
+      ]
+    },
+    {
+      "madde": "حظيرة",
+      "tur": "noun",
+      "baslik": "حَظِيرَة • (ḥaẓīra) f (plural حَظَائِر (ḥaẓāʔir))",
+      "anlam": [
+        "enclosure, area to keep something",
+        "pen, corral, coop; barn, byre",
+        "enclosure, area to keep something",
+        "hangar, deck",
+        "realm, domain"
+      ],
+      "etiket": ["figuratively"],
+      "okunus": ["ḥaẓīra"],
+      "ipa": ["/ħa.ðˤiː.ra/"],
+      "torunlar": [
+        ["inc-ogu", "हजीरा", "hajīrā"]
+      ],
+      "wp": ["ar:"],
+      "anlam_tr": [
+        "çevrili alan, bir şeyi muhafaza etmeye mahsus saha",
+        "ağıl, mandıra, kümes; ahır",
+        "çevrili alan, bir şeyi muhafaza etmeye mahsus saha",
+        "hangar, güverte",
+        "âlem, mülk, saha"
+      ]
+    },
+    {
+      "madde": "محظور",
+      "tur": "adj",
+      "baslik": "مَحْظُور • (maḥẓūr) (feminine مَحْظُورَة (maḥẓūra), masculine plural مَحْظُورُون (maḥẓūrūn), feminine plural مَحْظُورَات (maḥẓūrāt))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "esanlamli": ["مَمْنُوع", "مُحَرَّم"],
+      "zit": ["مَسْمُوح", "مُبَاح"],
+      "anlam": ["forbidden, banned", "blocked, banned"],
+      "etiket": ["Internet"],
+      "okunus": ["maḥẓūr"],
+      "ipa": ["/maħ.ðˤuːr/"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["yasaklanmış, memnu", "engellenmiş, yasaklanmış"]
+    },
+    {
+      "madde": "احتظر",
+      "tur": "verb",
+      "baslik": "اِحْتَظَرَ • (iḥtaẓara) VIII (non-past يَحْتَظِرُ (yaḥtaẓiru), verbal noun اِحْتِظَار (iḥtiẓār))",
+      "anlam": ["to protect oneself by the means of"],
+      "okunus": ["iḥtaẓara"],
+      "ipa": ["/iħ.ta.ðˤa.ra/"],
+      "anlam_tr": ["vasıtasıyla kendini korumak"]
+    },
+    {
+      "madde": "حظرت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرت (form I)\n# حَظَرْتُ (ḥaẓartu) /ħa.ðˤar.tu/: first-person singular past active of حَظَرَ (ḥaẓara)\n# حَظَرْتَ (ḥaẓarta) /ħa.ðˤar.ta/: second-person masculine singular past active of حَظَرَ (ḥaẓara)\n# حَظَرْتِ (ḥaẓarti) /ħa.ðˤar.ti/: second-person feminine singular past active of حَظَرَ (ḥaẓara)\n# حَظَرَتْ (ḥaẓarat) /ħa.ðˤa.rat/: third-person feminine singular past active of حَظَرَ (ḥaẓara)\n# حُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓartu", "ḥaẓara", "ḥaẓarta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرت (form II)\n# حَظَّرْتُ (ḥaẓẓartu) /ħaðˤ.ðˤar.tu/: first-person singular past active of حَظَّرَ (ḥaẓẓara)\n# حَظَّرْتَ (ḥaẓẓarta) /ħaðˤ.ðˤar.ta/: second-person masculine singular past active of حَظَّرَ (ḥaẓẓara)\n# حَظَّرْتِ (ḥaẓẓarti) /ħaðˤ.ðˤar.ti/: second-person feminine singular past active of حَظَّرَ (ḥaẓẓara)\n# حَظَّرَتْ (ḥaẓẓarat) /ħaðˤ.ðˤa.rat/: third-person feminine singular past active ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓartu", "ḥaẓẓara", "ḥaẓẓarta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرتما (form I)\n# حَظَرْتُمَا (ḥaẓartumā) /ħa.ðˤar.tu.maː/: second-person dual past active of حَظَرَ (ḥaẓara)\n# حُظِرْتُمَا (ḥuẓirtumā) /ħu.ðˤir.tu.maː/: second-person dual past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓartumā", "ḥaẓara", "ḥuẓirtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرتما (form II)\n# حَظَّرْتُمَا (ḥaẓẓartumā) /ħaðˤ.ðˤar.tu.maː/: second-person dual past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرْتُمَا (ḥuẓẓirtumā) /ħuðˤ.ðˤir.tu.maː/: second-person dual past passive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓartumā", "ḥaẓẓara", "ḥuẓẓirtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرتا (form I)\n# حَظَرَتَا (ḥaẓaratā) /ħa.ðˤa.ra.taː/: third-person feminine dual past active of حَظَرَ (ḥaẓara)\n# حُظِرَتَا (ḥuẓiratā) /ħu.ðˤi.ra.taː/: third-person feminine dual past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓaratā", "ḥaẓara", "ḥuẓiratā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرتا (form II)\n# حَظَّرَتَا (ḥaẓẓaratā) /ħaðˤ.ðˤa.ra.taː/: third-person feminine dual past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرَتَا (ḥuẓẓiratā) /ħuðˤ.ðˤi.ra.taː/: third-person feminine dual past passive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓaratā", "ḥaẓẓara", "ḥuẓẓiratā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظروا (form I)\n# حَظَرُوا (ḥaẓarū) /ħa.ðˤa.ruː/: third-person masculine plural past active of حَظَرَ (ḥaẓara)\n# حُظِرُوا (ḥuẓirū) /ħu.ðˤi.ruː/: third-person masculine plural past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓarū", "ḥaẓara", "ḥuẓirū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظروا (form II)\n# حَظَّرُوا (ḥaẓẓarū) /ħaðˤ.ðˤa.ruː/: third-person masculine plural past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرُوا (ḥuẓẓirū) /ħuðˤ.ðˤi.ruː/: third-person masculine plural past passive of حَظَّرَ (ḥaẓẓara)\n# حَظِّرُوا (ḥaẓẓirū) /ħaðˤ.ðˤi.ruː/: second-person masculine plural imperative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓarū", "ḥaẓẓara", "ḥuẓẓirū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرا (form I)\n# حَظَرَا (ḥaẓarā) /ħa.ðˤa.raː/: third-person masculine dual past active of حَظَرَ (ḥaẓara)\n# حُظِرَا (ḥuẓirā) /ħu.ðˤi.raː/: third-person masculine dual past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓarā", "ḥaẓara", "ḥuẓirā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرا (form II)\n# حَظَّرَا (ḥaẓẓarā) /ħaðˤ.ðˤa.raː/: third-person masculine dual past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرَا (ḥuẓẓirā) /ħuðˤ.ðˤi.raː/: third-person masculine dual past passive of حَظَّرَ (ḥaẓẓara)\n# حَظِّرَا (ḥaẓẓirā) /ħaðˤ.ðˤi.raː/: second-person dual imperative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓarā", "ḥaẓẓara", "ḥuẓẓirā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرنا (form I)\n# حَظَرْنَا (ḥaẓarnā) /ħa.ðˤar.naː/: first-person plural past active of حَظَرَ (ḥaẓara)\n# حُظِرْنَا (ḥuẓirnā) /ħu.ðˤir.naː/: first-person plural past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓarnā", "ḥaẓara", "ḥuẓirnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرنا (form II)\n# حَظَّرْنَا (ḥaẓẓarnā) /ħaðˤ.ðˤar.naː/: first-person plural past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرْنَا (ḥuẓẓirnā) /ħuðˤ.ðˤir.naː/: first-person plural past passive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓarnā", "ḥaẓẓara", "ḥuẓẓirnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرتن (form I)\n# حَظَرْتُنَّ (ḥaẓartunna) /ħa.ðˤar.tun.na/: second-person feminine plural past active of حَظَرَ (ḥaẓara)\n# حُظِرْتُنَّ (ḥuẓirtunna) /ħu.ðˤir.tun.na/: second-person feminine plural past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓartunna", "ḥaẓara", "ḥuẓirtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرتن (form II)\n# حَظَّرْتُنَّ (ḥaẓẓartunna) /ħaðˤ.ðˤar.tun.na/: second-person feminine plural past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرْتُنَّ (ḥuẓẓirtunna) /ħuðˤ.ðˤir.tun.na/: second-person feminine plural past passive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓartunna", "ḥaẓẓara", "ḥuẓẓirtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرتم (form I)\n# حَظَرْتُمْ (ḥaẓartum) /ħa.ðˤar.tum/: second-person masculine plural past active of حَظَرَ (ḥaẓara)\n# حُظِرْتُمْ (ḥuẓirtum) /ħu.ðˤir.tum/: second-person masculine plural past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓartum", "ḥaẓara", "ḥuẓirtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرتم (form II)\n# حَظَّرْتُمْ (ḥaẓẓartum) /ħaðˤ.ðˤar.tum/: second-person masculine plural past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرْتُمْ (ḥuẓẓirtum) /ħuðˤ.ðˤir.tum/: second-person masculine plural past passive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓartum", "ḥaẓẓara", "ḥuẓẓirtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "حظرن (form I)\n# حَظَرْنَ (ḥaẓarna) /ħa.ðˤar.na/: third-person feminine plural past active of حَظَرَ (ḥaẓara)\n# حُظِرْنَ (ḥuẓirna) /ħu.ðˤir.na/: third-person feminine plural past passive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaẓarna", "ḥaẓara", "ḥuẓirna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حظرن (form II)\n# حَظَّرْنَ (ḥaẓẓarna) /ħaðˤ.ðˤar.na/: third-person feminine plural past active of حَظَّرَ (ḥaẓẓara)\n# حُظِّرْنَ (ḥuẓẓirna) /ħuðˤ.ðˤir.na/: third-person feminine plural past passive of حَظَّرَ (ḥaẓẓara)\n# حَظِّرْنَ (ḥaẓẓirna) /ħaðˤ.ðˤir.na/: second-person feminine plural imperative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓarna", "ḥaẓẓara", "ḥuẓẓirna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أحظر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أحظر (form I)\n# أَحْظُرُ (ʔaḥẓuru) /ʔaħ.ðˤu.ru/: first-person singular non-past active indicative of حَظَرَ (ḥaẓara)\n# أُحْظَرُ (ʔuḥẓaru) /ʔuħ.ðˤa.ru/: first-person singular non-past passive indicative of حَظَرَ (ḥaẓara)\n# أَحْظُرَ (ʔaḥẓura) /ʔaħ.ðˤu.ra/: first-person singular non-past active subjunctive of حَظَرَ (ḥaẓara)\n# أُحْظَرَ (ʔuḥẓara) /ʔuħ.ðˤa.ra/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḥẓuru", "ḥaẓara", "ʔuḥẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أحظر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أحظر (form II)\n# أُحَظِّرُ (ʔuḥaẓẓiru) /ʔu.ħaðˤ.ðˤi.ru/: first-person singular non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# أُحَظَّرُ (ʔuḥaẓẓaru) /ʔu.ħaðˤ.ðˤa.ru/: first-person singular non-past passive indicative of حَظَّرَ (ḥaẓẓara)\n# أُحَظِّرَ (ʔuḥaẓẓira) /ʔu.ħaðˤ.ðˤi.ra/: first-person singular non-past active subjunctive of حَظَّرَ (ḥaẓẓara)\n# أُحَظَّرَ (ʔuḥaẓẓara) /ʔu.ħaðˤ.ðˤa.ra/: first",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuḥaẓẓiru", "ḥaẓẓara", "ʔuḥaẓẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظرين (form I)\n# تَحْظُرِينَ (taḥẓurīna) /taħ.ðˤu.riː.na/: second-person feminine singular non-past active indicative of حَظَرَ (ḥaẓara)\n# تُحْظَرِينَ (tuḥẓarīna) /tuħ.ðˤa.riː.na/: second-person feminine singular non-past passive indicative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurīna", "ḥaẓara", "tuḥẓarīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظرين (form II)\n# تُحَظِّرِينَ (tuḥaẓẓirīna) /tu.ħaðˤ.ðˤi.riː.na/: second-person feminine singular non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# تُحَظَّرِينَ (tuḥaẓẓarīna) /tu.ħaðˤ.ðˤa.riː.na/: second-person feminine singular non-past passive indicative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirīna", "ḥaẓẓara", "tuḥaẓẓarīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظر (form I)\n# تَحْظُرُ (taḥẓuru) /taħ.ðˤu.ru/: inflection of حَظَرَ (ḥaẓara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُحْظَرُ (tuḥẓaru) /tuħ.ðˤa.ru/: inflection of حَظَرَ (ḥaẓara):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓuru", "ḥaẓara", "tuḥẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظر (form II)\n# تُحَظِّرُ (tuḥaẓẓiru) /tu.ħaðˤ.ðˤi.ru/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُحَظَّرُ (tuḥaẓẓaru) /tu.ħaðˤ.ðˤa.ru/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past pass",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓiru", "ḥaẓẓara", "tuḥaẓẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظران (form I)\n# يَحْظُرَانِ (yaḥẓurāni) /jaħ.ðˤu.raː.ni/: third-person masculine dual non-past active indicative of حَظَرَ (ḥaẓara)\n# يُحْظَرَانِ (yuḥẓarāni) /juħ.ðˤa.raː.ni/: third-person masculine dual non-past passive indicative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓurāni", "ḥaẓara", "yuḥẓarāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظران (form II)\n# يُحَظِّرَانِ (yuḥaẓẓirāni) /ju.ħaðˤ.ðˤi.raː.ni/: third-person masculine dual non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرَانِ (yuḥaẓẓarāni) /ju.ħaðˤ.ðˤa.raː.ni/: third-person masculine dual non-past passive indicative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓirāni", "ḥaẓẓara", "yuḥaẓẓarāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظرون (form I)\n# تَحْظُرُونَ (taḥẓurūna) /taħ.ðˤu.ruː.na/: second-person masculine plural non-past active indicative of حَظَرَ (ḥaẓara)\n# تُحْظَرُونَ (tuḥẓarūna) /tuħ.ðˤa.ruː.na/: second-person masculine plural non-past passive indicative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurūna", "ḥaẓara", "tuḥẓarūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظرون (form II)\n# تُحَظِّرُونَ (tuḥaẓẓirūna) /tu.ħaðˤ.ðˤi.ruː.na/: second-person masculine plural non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# تُحَظَّرُونَ (tuḥaẓẓarūna) /tu.ħaðˤ.ðˤa.ruː.na/: second-person masculine plural non-past passive indicative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirūna", "ḥaẓẓara", "tuḥaẓẓarūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظران (form I)\n# تَحْظُرَانِ (taḥẓurāni) /taħ.ðˤu.raː.ni/: inflection of حَظَرَ (ḥaẓara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُحْظَرَانِ (tuḥẓarāni) /tuħ.ðˤa.raː.ni/: inflection of حَظَرَ (ḥaẓara):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurāni", "ḥaẓara", "tuḥẓarāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظران (form II)\n# تُحَظِّرَانِ (tuḥaẓẓirāni) /tu.ħaðˤ.ðˤi.raː.ni/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُحَظَّرَانِ (tuḥaẓẓarāni) /tu.ħaðˤ.ðˤa.raː.ni/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirāni", "ḥaẓẓara", "tuḥaẓẓarāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نحظر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نحظر (form I)\n# نَحْظُرُ (naḥẓuru) /naħ.ðˤu.ru/: first-person plural non-past active indicative of حَظَرَ (ḥaẓara)\n# نُحْظَرُ (nuḥẓaru) /nuħ.ðˤa.ru/: first-person plural non-past passive indicative of حَظَرَ (ḥaẓara)\n# نَحْظُرَ (naḥẓura) /naħ.ðˤu.ra/: first-person plural non-past active subjunctive of حَظَرَ (ḥaẓara)\n# نُحْظَرَ (nuḥẓara) /nuħ.ðˤa.ra/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naḥẓuru", "ḥaẓara", "nuḥẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نحظر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نحظر (form II)\n# نُحَظِّرُ (nuḥaẓẓiru) /nu.ħaðˤ.ðˤi.ru/: first-person plural non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# نُحَظَّرُ (nuḥaẓẓaru) /nu.ħaðˤ.ðˤa.ru/: first-person plural non-past passive indicative of حَظَّرَ (ḥaẓẓara)\n# نُحَظِّرَ (nuḥaẓẓira) /nu.ħaðˤ.ðˤi.ra/: first-person plural non-past active subjunctive of حَظَّرَ (ḥaẓẓara)\n# نُحَظَّرَ (nuḥaẓẓara) /nu.ħaðˤ.ðˤa.ra/: first-perso",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuḥaẓẓiru", "ḥaẓẓara", "nuḥaẓẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظرن (form I)\n# يَحْظُرْنَ (yaḥẓurna) /jaħ.ðˤur.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of حَظَرَ (ḥaẓara)\n# يُحْظَرْنَ (yuḥẓarna) /juħ.ðˤar.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓurna", "ḥaẓara", "yuḥẓarna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظرن (form II)\n# يُحَظِّرْنَ (yuḥaẓẓirna) /ju.ħaðˤ.ðˤir.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرْنَ (yuḥaẓẓarna) /ju.ħaðˤ.ðˤar.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓirna", "ḥaẓẓara", "yuḥaẓẓarna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظرن (form I)\n# تَحْظُرْنَ (taḥẓurna) /taħ.ðˤur.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of حَظَرَ (ḥaẓara)\n# تُحْظَرْنَ (tuḥẓarna) /tuħ.ðˤar.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurna", "ḥaẓara", "tuḥẓarna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظرن (form II)\n# تُحَظِّرْنَ (tuḥaẓẓirna) /tu.ħaðˤ.ðˤir.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# تُحَظَّرْنَ (tuḥaẓẓarna) /tu.ħaðˤ.ðˤar.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirna", "ḥaẓẓara", "tuḥaẓẓarna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظري (form I)\n# تَحْظُرِي (taḥẓurī) /taħ.ðˤu.riː/: second-person feminine singular non-past active subjunctive/jussive of حَظَرَ (ḥaẓara)\n# تُحْظَرِي (tuḥẓarī) /tuħ.ðˤa.riː/: second-person feminine singular non-past passive subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurī", "ḥaẓara", "tuḥẓarī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظري (form II)\n# تُحَظِّرِي (tuḥaẓẓirī) /tu.ħaðˤ.ðˤi.riː/: second-person feminine singular non-past active subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# تُحَظَّرِي (tuḥaẓẓarī) /tu.ħaðˤ.ðˤa.riː/: second-person feminine singular non-past passive subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirī", "ḥaẓẓara", "tuḥaẓẓarī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظرا (form I)\n# يَحْظُرَا (yaḥẓurā) /jaħ.ðˤu.raː/: third-person masculine dual non-past active subjunctive/jussive of حَظَرَ (ḥaẓara)\n# يُحْظَرَا (yuḥẓarā) /juħ.ðˤa.raː/: third-person masculine dual non-past passive subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓurā", "ḥaẓara", "yuḥẓarā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظرا (form II)\n# يُحَظِّرَا (yuḥaẓẓirā) /ju.ħaðˤ.ðˤi.raː/: third-person masculine dual non-past active subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرَا (yuḥaẓẓarā) /ju.ħaðˤ.ðˤa.raː/: third-person masculine dual non-past passive subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓirā", "ḥaẓẓara", "yuḥaẓẓarā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظرون (form I)\n# يَحْظُرُونَ (yaḥẓurūna) /jaħ.ðˤu.ruː.na/: third-person masculine plural non-past active indicative of حَظَرَ (ḥaẓara)\n# يُحْظَرُونَ (yuḥẓarūna) /juħ.ðˤa.ruː.na/: third-person masculine plural non-past passive indicative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓurūna", "ḥaẓara", "yuḥẓarūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظرون (form II)\n# يُحَظِّرُونَ (yuḥaẓẓirūna) /ju.ħaðˤ.ðˤi.ruː.na/: third-person masculine plural non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرُونَ (yuḥaẓẓarūna) /ju.ħaðˤ.ðˤa.ruː.na/: third-person masculine plural non-past passive indicative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓirūna", "ḥaẓẓara", "yuḥaẓẓarūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظر (form I)\n# يَحْظُرُ (yaḥẓuru) /jaħ.ðˤu.ru/: third-person masculine singular non-past active indicative of حَظَرَ (ḥaẓara)\n# يُحْظَرُ (yuḥẓaru) /juħ.ðˤa.ru/: third-person masculine singular non-past passive indicative of حَظَرَ (ḥaẓara)\n# يَحْظُرَ (yaḥẓura) /jaħ.ðˤu.ra/: third-person masculine singular non-past active subjunctive of حَظَرَ (ḥaẓara)\n# يُحْظَرَ (yuḥẓara) /juħ.ðˤa.ra/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓuru", "ḥaẓara", "yuḥẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظر (form II)\n# يُحَظِّرُ (yuḥaẓẓiru) /ju.ħaðˤ.ðˤi.ru/: third-person masculine singular non-past active indicative of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرُ (yuḥaẓẓaru) /ju.ħaðˤ.ðˤa.ru/: third-person masculine singular non-past passive indicative of حَظَّرَ (ḥaẓẓara)\n# يُحَظِّرَ (yuḥaẓẓira) /ju.ħaðˤ.ðˤi.ra/: third-person masculine singular non-past active subjunctive of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرَ (yuḥa",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓiru", "ḥaẓẓara", "yuḥaẓẓaru"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "احظر",
+      "tur": "verb",
+      "baslik": "اُحْظُرْ • (uḥẓur) (form I) /uħ.ðˤur/\n# second-person masculine singular imperative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḥẓur", "ḥaẓara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظروا (form I)\n# تَحْظُرُوا (taḥẓurū) /taħ.ðˤu.ruː/: second-person masculine plural non-past active subjunctive/jussive of حَظَرَ (ḥaẓara)\n# تُحْظَرُوا (tuḥẓarū) /tuħ.ðˤa.ruː/: second-person masculine plural non-past passive subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurū", "ḥaẓara", "tuḥẓarū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظروا (form II)\n# تُحَظِّرُوا (tuḥaẓẓirū) /tu.ħaðˤ.ðˤi.ruː/: second-person masculine plural non-past active subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# تُحَظَّرُوا (tuḥaẓẓarū) /tu.ħaðˤ.ðˤa.ruː/: second-person masculine plural non-past passive subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirū", "ḥaẓẓara", "tuḥaẓẓarū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحظروا (form I)\n# يَحْظُرُوا (yaḥẓurū) /jaħ.ðˤu.ruː/: third-person masculine plural non-past active subjunctive/jussive of حَظَرَ (ḥaẓara)\n# يُحْظَرُوا (yuḥẓarū) /juħ.ðˤa.ruː/: third-person masculine plural non-past passive subjunctive/jussive of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥẓurū", "ḥaẓara", "yuḥẓarū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يحظروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحظروا (form II)\n# يُحَظِّرُوا (yuḥaẓẓirū) /ju.ħaðˤ.ðˤi.ruː/: third-person masculine plural non-past active subjunctive/jussive of حَظَّرَ (ḥaẓẓara)\n# يُحَظَّرُوا (yuḥaẓẓarū) /ju.ħaðˤ.ðˤa.ruː/: third-person masculine plural non-past passive subjunctive/jussive of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḥaẓẓirū", "ḥaẓẓara", "yuḥaẓẓarū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحظرا (form I)\n# تَحْظُرَا (taḥẓurā) /taħ.ðˤu.raː/: inflection of حَظَرَ (ḥaẓara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُحْظَرَا (tuḥẓarā) /tuħ.ðˤa.raː/: inflection of حَظَرَ (ḥaẓara):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥẓurā", "ḥaẓara", "tuḥẓarā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحظرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحظرا (form II)\n# تُحَظِّرَا (tuḥaẓẓirā) /tu.ħaðˤ.ðˤi.raː/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُحَظَّرَا (tuḥaẓẓarā) /tu.ħaðˤ.ðˤa.raː/: inflection of حَظَّرَ (ḥaẓẓara):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḥaẓẓirā", "ḥaẓẓara", "tuḥaẓẓarā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "احظري",
+      "tur": "verb",
+      "baslik": "اُحْظُرِي • (uḥẓurī) (form I) /uħ.ðˤu.riː/\n# second-person feminine singular imperative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḥẓurī", "ḥaẓara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "احظرن",
+      "tur": "verb",
+      "baslik": "اُحْظُرْنَ • (uḥẓurna) (form I) /uħ.ðˤur.na/\n# second-person feminine plural imperative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḥẓurna", "ḥaẓara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "حظري",
+      "tur": "verb",
+      "baslik": "حَظِّرِي • (ḥaẓẓirī) (form II) /ħaðˤ.ðˤi.riː/\n# second-person feminine singular imperative of حَظَّرَ (ḥaẓẓara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḥaẓẓirī", "ḥaẓẓara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "احظروا",
+      "tur": "verb",
+      "baslik": "اُحْظُرُوا • (uḥẓurū) (form I) /uħ.ðˤu.ruː/\n# second-person masculine plural imperative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḥẓurū", "ḥaẓara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "احظرا",
+      "tur": "verb",
+      "baslik": "اُحْظُرَا • (uḥẓurā) (form I) /uħ.ðˤu.raː/\n# second-person dual imperative of حَظَرَ (ḥaẓara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḥẓurā", "ḥaẓara"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Derived from the passive participle of the verb حَظَرَ (ḥaẓara, “to forbid”).",
+      "kognatlar": [
+        ["حَظَرَ", "حظر#Arabic"],
+        ["forbid", "forbid"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 2,
+    "ilk": "17:20:12:1",
+    "tur": {
+      "N": 2
+    },
+    "bab": {
+      "VIII": 1
+    },
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "PCPL": 2,
+      "PASS": 1,
+      "ACT": 1
+    },
+    "lemmalar": {
+      "مَحْظُور": 1,
+      "مُحْتَظِر": 1
+    },
+    "bicimler": {
+      "مَحْظُورًا": 1,
+      "مُحْتَظِرِ": 1
+    },
+    "morfoloji_gecis": 2
+  },
+  "kelimeler": [
+    {
+      "lemma": "مَحْظُور",
+      "hal": "isim",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "مَحْظُورًا",
+          "ilk": "17:20",
+          "adet": 1,
+          "tr": "yasaklanmış"
+        }
+      ],
+      "tr": "yasaklanmış",
+      "bab_no": "I",
+      "nasil": "ism-i mef‘ûl · sülâsî · maf'ûl",
+      "adet": 1
+    },
+    {
+      "lemma": "مُحْتَظِر",
+      "hal": "isim",
+      "bab": "ifte'ale",
+      "bicimler": [
+        {
+          "kelime": "ٱلْمُحْتَظِرِ",
+          "ilk": "54:31",
+          "adet": 1,
+          "tr": "sığınak yapan"
+        }
+      ],
+      "tr": "sığınak yapan",
+      "bab_no": "VIII",
+      "nasil": "ism-i fâil · bâb VIII · muftaʿil ; ism-i mef‘ûl · bâb VIII · muftaʿal ; mekân/zaman/masdar-ı mîmî · bâb VIII · muftaʿal",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "حَظْر",
+      "ḥaẓr",
+      "Bir nesneyi bir kimseye vermeyip men ve hacr eylemek",
+      "lugat",
+      "Vikisözlük: verbal noun of حَظَرَ (ḥaẓara) (form I) · Kamus"
+    ],
+    ["masdar · bâb II", 0, "taf'īl", "kıyâsî", "تَحْظِير", "taḥẓīr", "gibi men ve hacr eylemek", "lugat", "Kamus"],
+    [
+      "masdar · bâb VIII",
+      0,
+      "ifti'āl",
+      "kıyâsî",
+      "اِحْتِظَار",
+      "iḥtiẓār",
+      "Bu dahi develer için ağıl edinmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb VIII): to protect oneself by the means of · Kamus"
+    ],
+    [
+      "ism-i fâil · bâb VIII",
+      0,
+      "muftaʿil",
+      "kıyâsî",
+      "مُحْتَظِر",
+      "muḥtaẓir",
+      "Ağıl işleyen kimse",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    ["ism-i mef‘ûl · sülâsî", 0, "maf'ûl", "kıyâsî", "مَحْظُور", "maḥẓūr", "din", "lugat", "Kur'ân · Kubbealtı"],
+    [
+      "sıfat-ı müşebbehe",
+      1,
+      "fa'īl + müennes",
+      "semâî aday",
+      "حَظِيرَة",
+      "ḥaẓīra",
+      "Etrafı çevrili yer (mezarlık vs",
+      "lugat",
+      "Vikisözlük: enclosure, area to keep something · Luggat"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "حَظْر",
+      "ḥaẓr",
+      "Bir nesneyi bir kimseye vermeyip men ve hacr eylemek",
+      "lugat",
+      "Vikisözlük: verbal noun of حَظَرَ (ḥaẓara) (form I) · Kamus"
+    ],
+    [
+      "mübalağa",
+      53,
+      "fa'īl + müennes",
+      "semâî aday",
+      "حَظِيرَة",
+      "ḥaẓīra",
+      "Etrafı çevrili yer (mezarlık vs",
+      "lugat",
+      "Vikisözlük: enclosure, area to keep something · Luggat"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "حَظْر",
+      "ḥaẓr",
+      "Bir nesneyi bir kimseye vermeyip men ve hacr eylemek",
+      "lugat",
+      "Vikisözlük: verbal noun of حَظَرَ (ḥaẓara) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "حَظْر",
+      "ḥaẓr",
+      "Bir nesneyi bir kimseye vermeyip men ve hacr eylemek",
+      "lugat",
+      "Vikisözlük: verbal noun of حَظَرَ (ḥaẓara) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      7,
+      "fa'îl + tâ (tekili)",
+      "semâî aday",
+      "حَظِيرَة",
+      "ḥaẓīra",
+      "Etrafı çevrili yer (mezarlık vs",
+      "lugat",
+      "Vikisözlük: enclosure, area to keep something · Luggat"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      20,
+      "fe'âil",
+      "semâî aday",
+      "حَظَائِر",
+      "ḥaẓāʾir",
+      "Çit veya duvarla çevrili câmi, türbe, tekke mezarlıkları, hazîreler",
+      "lugat",
+      "Kubbealtı"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "written_communication.n.01",
+    "orta": "noun.communication",
+    "ust": "söz ve haber",
+    "dayanak_synset": "prohibition.n.01",
+    "dayanak_tanim": "a law forbidding the sale of alcoholic beverages",
+    "synset_sayisi": 10
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 5,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 566
+    },
+    "orta": {
+      "kume": 16,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 311
+    },
+    "ince": {
+      "kume": 99,
+      "merkez_kok": "سجن",
+      "merkez_mana": "Sicn: hapis, bağlama; sicil",
+      "boy": 18
+    }
+  },
+  "wordnet": [
+    "barricade.v.01",
+    "code.v.02",
+    "kill.v.01",
+    "kill.v.13",
+    "oppress.v.01",
+    "prevent.v.01",
+    "process.n.02",
+    "restrain.v.01",
+    "writing.n.02"
+  ],
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "الدرج",
+    "kok_gecis": 27.0,
+    "kitapta_gecis": 11.0,
+    "zenginlesme": 7.85
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "هو نكد الحظيرة: لبخيل. وفلان يمشي بالحظر، وجاء بالحظر الرطب، يقال للنمام والكذاب، لأنه يستوقد بنمائمه نار العداوة ويشبها، ألا ترى إلى قولهم: \" سمعته من العرب \":",
+        "prototipe_benzerlik": 0.829,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تشببي تشبب النميمه ... جاءت بها زهراً إلى تميمه",
+        "prototipe_benzerlik": 0.599,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "يخاطب النويرة إذا أراحد إحياءها. وأنشد يعقوب:",
+        "prototipe_benzerlik": 0.843,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "من البيض لم تصطد على خيل لامةٍ ... ولم تمش بين الحيّ بالحظر الرطب",
+        "prototipe_benzerlik": 0.28,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "والحظر الشجر الذي يحظر به.",
+        "prototipe_benzerlik": 0.351,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.58
+  }
+}

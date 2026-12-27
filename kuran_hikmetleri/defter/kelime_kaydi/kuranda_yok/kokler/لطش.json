@@ -1,0 +1,608 @@
+{
+  "kok": "لطش",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ل",
+    "fasil": "لط",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "vikisozluk": [
+    {
+      "madde": "لطش",
+      "tur": "verb",
+      "baslik": "لَطَشَ • (laṭaša) I (non-past يَلْطُشُ (yalṭušu), verbal noun لَطْش (laṭš))",
+      "anlam": ["to beat, to hit, to pound"],
+      "okunus": ["laṭaša"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "لطش",
+      "tur": "verb",
+      "baslik": "لَطَّشَ • (laṭṭaša) II (non-past يُلَطِّشُ (yulaṭṭišu), verbal noun تَلْطِيش (talṭīš))",
+      "anlam": ["to beat, to hit, to pound"],
+      "okunus": ["laṭṭaša"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "لطش",
+      "tur": "noun",
+      "baslik": "لَطْش • (laṭš) m",
+      "anlam": ["verbal noun of لَطَشَ (laṭaša) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["لَطَشَ"],
+      "okunus": ["laṭš"]
+    },
+    {
+      "madde": "لطشتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشتما (form I)\n# لَطَشْتُمَا (laṭaštumā) /la.tˤaʃ.tu.maː/: second-person dual past active of لَطَشَ (laṭaša)\n# لُطِشْتُمَا (luṭištumā) /lu.tˤiʃ.tu.maː/: second-person dual past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭaštumā", "laṭaša", "luṭištumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشتما (form II)\n# لَطَّشْتُمَا (laṭṭaštumā) /latˤ.tˤaʃ.tu.maː/: second-person dual past active of لَطَّشَ (laṭṭaša)\n# لُطِّشْتُمَا (luṭṭištumā) /lutˤ.tˤiʃ.tu.maː/: second-person dual past passive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭaštumā", "laṭṭaša", "luṭṭištumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشا (form I)\n# لَطَشَا (laṭašā) /la.tˤa.ʃaː/: third-person masculine dual past active of لَطَشَ (laṭaša)\n# لُطِشَا (luṭišā) /lu.tˤi.ʃaː/: third-person masculine dual past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭašā", "laṭaša", "luṭišā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشا (form II)\n# لَطَّشَا (laṭṭašā) /latˤ.tˤa.ʃaː/: third-person masculine dual past active of لَطَّشَ (laṭṭaša)\n# لُطِّشَا (luṭṭišā) /lutˤ.tˤi.ʃaː/: third-person masculine dual past passive of لَطَّشَ (laṭṭaša)\n# لَطِّشَا (laṭṭišā) /latˤ.tˤi.ʃaː/: second-person dual imperative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭašā", "laṭṭaša", "luṭṭišā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشتا (form I)\n# لَطَشَتَا (laṭašatā) /la.tˤa.ʃa.taː/: third-person feminine dual past active of لَطَشَ (laṭaša)\n# لُطِشَتَا (luṭišatā) /lu.tˤi.ʃa.taː/: third-person feminine dual past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭašatā", "laṭaša", "luṭišatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشتا (form II)\n# لَطَّشَتَا (laṭṭašatā) /latˤ.tˤa.ʃa.taː/: third-person feminine dual past active of لَطَّشَ (laṭṭaša)\n# لُطِّشَتَا (luṭṭišatā) /lutˤ.tˤi.ʃa.taː/: third-person feminine dual past passive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭašatā", "laṭṭaša", "luṭṭišatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشت (form I)\n# لَطَشْتُ (laṭaštu) /la.tˤaʃ.tu/: first-person singular past active of لَطَشَ (laṭaša)\n# لَطَشْتَ (laṭašta) /la.tˤaʃ.ta/: second-person masculine singular past active of لَطَشَ (laṭaša)\n# لَطَشْتِ (laṭašti) /la.tˤaʃ.ti/: second-person feminine singular past active of لَطَشَ (laṭaša)\n# لَطَشَتْ (laṭašat) /la.tˤa.ʃat/: third-person feminine singular past active of لَطَشَ (laṭaša)\n# لُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭaštu", "laṭaša", "laṭašta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشت (form II)\n# لَطَّشْتُ (laṭṭaštu) /latˤ.tˤaʃ.tu/: first-person singular past active of لَطَّشَ (laṭṭaša)\n# لَطَّشْتَ (laṭṭašta) /latˤ.tˤaʃ.ta/: second-person masculine singular past active of لَطَّشَ (laṭṭaša)\n# لَطَّشْتِ (laṭṭašti) /latˤ.tˤaʃ.ti/: second-person feminine singular past active of لَطَّشَ (laṭṭaša)\n# لَطَّشَتْ (laṭṭašat) /latˤ.tˤa.ʃat/: third-person feminine singular past active ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭaštu", "laṭṭaša", "laṭṭašta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشنا (form I)\n# لَطَشْنَا (laṭašnā) /la.tˤaʃ.naː/: first-person plural past active of لَطَشَ (laṭaša)\n# لُطِشْنَا (luṭišnā) /lu.tˤiʃ.naː/: first-person plural past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭašnā", "laṭaša", "luṭišnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشنا (form II)\n# لَطَّشْنَا (laṭṭašnā) /latˤ.tˤaʃ.naː/: first-person plural past active of لَطَّشَ (laṭṭaša)\n# لُطِّشْنَا (luṭṭišnā) /lutˤ.tˤiʃ.naː/: first-person plural past passive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭašnā", "laṭṭaša", "luṭṭišnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشتم (form I)\n# لَطَشْتُمْ (laṭaštum) /la.tˤaʃ.tum/: second-person masculine plural past active of لَطَشَ (laṭaša)\n# لُطِشْتُمْ (luṭištum) /lu.tˤiʃ.tum/: second-person masculine plural past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭaštum", "laṭaša", "luṭištum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشتم (form II)\n# لَطَّشْتُمْ (laṭṭaštum) /latˤ.tˤaʃ.tum/: second-person masculine plural past active of لَطَّشَ (laṭṭaša)\n# لُطِّشْتُمْ (luṭṭištum) /lutˤ.tˤiʃ.tum/: second-person masculine plural past passive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭaštum", "laṭṭaša", "luṭṭištum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشتن (form I)\n# لَطَشْتُنَّ (laṭaštunna) /la.tˤaʃ.tun.na/: second-person feminine plural past active of لَطَشَ (laṭaša)\n# لُطِشْتُنَّ (luṭištunna) /lu.tˤiʃ.tun.na/: second-person feminine plural past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭaštunna", "laṭaša", "luṭištunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشتن (form II)\n# لَطَّشْتُنَّ (laṭṭaštunna) /latˤ.tˤaʃ.tun.na/: second-person feminine plural past active of لَطَّشَ (laṭṭaša)\n# لُطِّشْتُنَّ (luṭṭištunna) /lutˤ.tˤiʃ.tun.na/: second-person feminine plural past passive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭaštunna", "laṭṭaša", "luṭṭištunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشن (form I)\n# لَطَشْنَ (laṭašna) /la.tˤaʃ.na/: third-person feminine plural past active of لَطَشَ (laṭaša)\n# لُطِشْنَ (luṭišna) /lu.tˤiʃ.na/: third-person feminine plural past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭašna", "laṭaša", "luṭišna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشن (form II)\n# لَطَّشْنَ (laṭṭašna) /latˤ.tˤaʃ.na/: third-person feminine plural past active of لَطَّشَ (laṭṭaša)\n# لُطِّشْنَ (luṭṭišna) /lutˤ.tˤiʃ.na/: third-person feminine plural past passive of لَطَّشَ (laṭṭaša)\n# لَطِّشْنَ (laṭṭišna) /latˤ.tˤiʃ.na/: second-person feminine plural imperative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭašna", "laṭṭaša", "luṭṭišna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "لطشوا (form I)\n# لَطَشُوا (laṭašū) /la.tˤa.ʃuː/: third-person masculine plural past active of لَطَشَ (laṭaša)\n# لُطِشُوا (luṭišū) /lu.tˤi.ʃuː/: third-person masculine plural past passive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laṭašū", "laṭaša", "luṭišū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لطشوا (form II)\n# لَطَّشُوا (laṭṭašū) /latˤ.tˤa.ʃuː/: third-person masculine plural past active of لَطَّشَ (laṭṭaša)\n# لُطِّشُوا (luṭṭišū) /lutˤ.tˤi.ʃuː/: third-person masculine plural past passive of لَطَّشَ (laṭṭaša)\n# لَطِّشُوا (laṭṭišū) /latˤ.tˤi.ʃuː/: second-person masculine plural imperative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭašū", "laṭṭaša", "luṭṭišū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ألطش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ألطش (form I)\n# أَلْطُشُ (ʔalṭušu) /ʔal.tˤu.ʃu/: first-person singular non-past active indicative of لَطَشَ (laṭaša)\n# أُلْطَشُ (ʔulṭašu) /ʔul.tˤa.ʃu/: first-person singular non-past passive indicative of لَطَشَ (laṭaša)\n# أَلْطُشَ (ʔalṭuša) /ʔal.tˤu.ʃa/: first-person singular non-past active subjunctive of لَطَشَ (laṭaša)\n# أُلْطَشَ (ʔulṭaša) /ʔul.tˤa.ʃa/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔalṭušu", "laṭaša", "ʔulṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ألطش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ألطش (form II)\n# أُلَطِّشُ (ʔulaṭṭišu) /ʔu.latˤ.tˤi.ʃu/: first-person singular non-past active indicative of لَطَّشَ (laṭṭaša)\n# أُلَطَّشُ (ʔulaṭṭašu) /ʔu.latˤ.tˤa.ʃu/: first-person singular non-past passive indicative of لَطَّشَ (laṭṭaša)\n# أُلَطِّشَ (ʔulaṭṭiša) /ʔu.latˤ.tˤi.ʃa/: first-person singular non-past active subjunctive of لَطَّشَ (laṭṭaša)\n# أُلَطَّشَ (ʔulaṭṭaša) /ʔu.latˤ.tˤa.ʃa/: first",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔulaṭṭišu", "laṭṭaša", "ʔulaṭṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطش (form I)\n# تَلْطُشُ (talṭušu) /tal.tˤu.ʃu/: inflection of لَطَشَ (laṭaša):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُلْطَشُ (tulṭašu) /tul.tˤa.ʃu/: inflection of لَطَشَ (laṭaša):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušu", "laṭaša", "tulṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطش (form II)\n# تُلَطِّشُ (tulaṭṭišu) /tu.latˤ.tˤi.ʃu/: inflection of لَطَّشَ (laṭṭaša):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُلَطَّشُ (tulaṭṭašu) /tu.latˤ.tˤa.ʃu/: inflection of لَطَّشَ (laṭṭaša):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past pass",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišu", "laṭṭaša", "tulaṭṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشان (form I)\n# تَلْطُشَانِ (talṭušāni) /tal.tˤu.ʃaː.ni/: inflection of لَطَشَ (laṭaša):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُلْطَشَانِ (tulṭašāni) /tul.tˤa.ʃaː.ni/: inflection of لَطَشَ (laṭaša):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušāni", "laṭaša", "tulṭašāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشان (form II)\n# تُلَطِّشَانِ (tulaṭṭišāni) /tu.latˤ.tˤi.ʃaː.ni/: inflection of لَطَّشَ (laṭṭaša):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُلَطَّشَانِ (tulaṭṭašāni) /tu.latˤ.tˤa.ʃaː.ni/: inflection of لَطَّشَ (laṭṭaša):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišāni", "laṭṭaša", "tulaṭṭašāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطش (form I)\n# يَلْطُشُ (yalṭušu) /jal.tˤu.ʃu/: third-person masculine singular non-past active indicative of لَطَشَ (laṭaša)\n# يُلْطَشُ (yulṭašu) /jul.tˤa.ʃu/: third-person masculine singular non-past passive indicative of لَطَشَ (laṭaša)\n# يَلْطُشَ (yalṭuša) /jal.tˤu.ʃa/: third-person masculine singular non-past active subjunctive of لَطَشَ (laṭaša)\n# يُلْطَشَ (yulṭaša) /jul.tˤa.ʃa/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušu", "laṭaša", "yulṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطش (form II)\n# يُلَطِّشُ (yulaṭṭišu) /ju.latˤ.tˤi.ʃu/: third-person masculine singular non-past active indicative of لَطَّشَ (laṭṭaša)\n# يُلَطَّشُ (yulaṭṭašu) /ju.latˤ.tˤa.ʃu/: third-person masculine singular non-past passive indicative of لَطَّشَ (laṭṭaša)\n# يُلَطِّشَ (yulaṭṭiša) /ju.latˤ.tˤi.ʃa/: third-person masculine singular non-past active subjunctive of لَطَّشَ (laṭṭaša)\n# يُلَطَّشَ (yula",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišu", "laṭṭaša", "yulaṭṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشين (form I)\n# تَلْطُشِينَ (talṭušīna) /tal.tˤu.ʃiː.na/: second-person feminine singular non-past active indicative of لَطَشَ (laṭaša)\n# تُلْطَشِينَ (tulṭašīna) /tul.tˤa.ʃiː.na/: second-person feminine singular non-past passive indicative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušīna", "laṭaša", "tulṭašīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشين (form II)\n# تُلَطِّشِينَ (tulaṭṭišīna) /tu.latˤ.tˤi.ʃiː.na/: second-person feminine singular non-past active indicative of لَطَّشَ (laṭṭaša)\n# تُلَطَّشِينَ (tulaṭṭašīna) /tu.latˤ.tˤa.ʃiː.na/: second-person feminine singular non-past passive indicative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišīna", "laṭṭaša", "tulaṭṭašīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشون (form I)\n# تَلْطُشُونَ (talṭušūna) /tal.tˤu.ʃuː.na/: second-person masculine plural non-past active indicative of لَطَشَ (laṭaša)\n# تُلْطَشُونَ (tulṭašūna) /tul.tˤa.ʃuː.na/: second-person masculine plural non-past passive indicative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušūna", "laṭaša", "tulṭašūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشون (form II)\n# تُلَطِّشُونَ (tulaṭṭišūna) /tu.latˤ.tˤi.ʃuː.na/: second-person masculine plural non-past active indicative of لَطَّشَ (laṭṭaša)\n# تُلَطَّشُونَ (tulaṭṭašūna) /tu.latˤ.tˤa.ʃuː.na/: second-person masculine plural non-past passive indicative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišūna", "laṭṭaša", "tulaṭṭašūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نلطش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نلطش (form I)\n# نَلْطُشُ (nalṭušu) /nal.tˤu.ʃu/: first-person plural non-past active indicative of لَطَشَ (laṭaša)\n# نُلْطَشُ (nulṭašu) /nul.tˤa.ʃu/: first-person plural non-past passive indicative of لَطَشَ (laṭaša)\n# نَلْطُشَ (nalṭuša) /nal.tˤu.ʃa/: first-person plural non-past active subjunctive of لَطَشَ (laṭaša)\n# نُلْطَشَ (nulṭaša) /nul.tˤa.ʃa/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nalṭušu", "laṭaša", "nulṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نلطش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نلطش (form II)\n# نُلَطِّشُ (nulaṭṭišu) /nu.latˤ.tˤi.ʃu/: first-person plural non-past active indicative of لَطَّشَ (laṭṭaša)\n# نُلَطَّشُ (nulaṭṭašu) /nu.latˤ.tˤa.ʃu/: first-person plural non-past passive indicative of لَطَّشَ (laṭṭaša)\n# نُلَطِّشَ (nulaṭṭiša) /nu.latˤ.tˤi.ʃa/: first-person plural non-past active subjunctive of لَطَّشَ (laṭṭaša)\n# نُلَطَّشَ (nulaṭṭaša) /nu.latˤ.tˤa.ʃa/: first-perso",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nulaṭṭišu", "laṭṭaša", "nulaṭṭašu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطشان (form I)\n# يَلْطُشَانِ (yalṭušāni) /jal.tˤu.ʃaː.ni/: third-person masculine dual non-past active indicative of لَطَشَ (laṭaša)\n# يُلْطَشَانِ (yulṭašāni) /jul.tˤa.ʃaː.ni/: third-person masculine dual non-past passive indicative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušāni", "laṭaša", "yulṭašāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطشان (form II)\n# يُلَطِّشَانِ (yulaṭṭišāni) /ju.latˤ.tˤi.ʃaː.ni/: third-person masculine dual non-past active indicative of لَطَّشَ (laṭṭaša)\n# يُلَطَّشَانِ (yulaṭṭašāni) /ju.latˤ.tˤa.ʃaː.ni/: third-person masculine dual non-past passive indicative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišāni", "laṭṭaša", "yulaṭṭašāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطشون (form I)\n# يَلْطُشُونَ (yalṭušūna) /jal.tˤu.ʃuː.na/: third-person masculine plural non-past active indicative of لَطَشَ (laṭaša)\n# يُلْطَشُونَ (yulṭašūna) /jul.tˤa.ʃuː.na/: third-person masculine plural non-past passive indicative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušūna", "laṭaša", "yulṭašūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطشون (form II)\n# يُلَطِّشُونَ (yulaṭṭišūna) /ju.latˤ.tˤi.ʃuː.na/: third-person masculine plural non-past active indicative of لَطَّشَ (laṭṭaša)\n# يُلَطَّشُونَ (yulaṭṭašūna) /ju.latˤ.tˤa.ʃuː.na/: third-person masculine plural non-past passive indicative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišūna", "laṭṭaša", "yulaṭṭašūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطشن (form I)\n# يَلْطُشْنَ (yalṭušna) /jal.tˤuʃ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of لَطَشَ (laṭaša)\n# يُلْطَشْنَ (yulṭašna) /jul.tˤaʃ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušna", "laṭaša", "yulṭašna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطشن (form II)\n# يُلَطِّشْنَ (yulaṭṭišna) /ju.latˤ.tˤiʃ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# يُلَطَّشْنَ (yulaṭṭašna) /ju.latˤ.tˤaʃ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišna", "laṭṭaša", "yulaṭṭašna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشن (form I)\n# تَلْطُشْنَ (talṭušna) /tal.tˤuʃ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of لَطَشَ (laṭaša)\n# تُلْطَشْنَ (tulṭašna) /tul.tˤaʃ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušna", "laṭaša", "tulṭašna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشن (form II)\n# تُلَطِّشْنَ (tulaṭṭišna) /tu.latˤ.tˤiʃ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# تُلَطَّشْنَ (tulaṭṭašna) /tu.latˤ.tˤaʃ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišna", "laṭṭaša", "tulaṭṭašna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطشا (form I)\n# يَلْطُشَا (yalṭušā) /jal.tˤu.ʃaː/: third-person masculine dual non-past active subjunctive/jussive of لَطَشَ (laṭaša)\n# يُلْطَشَا (yulṭašā) /jul.tˤa.ʃaː/: third-person masculine dual non-past passive subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušā", "laṭaša", "yulṭašā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطشا (form II)\n# يُلَطِّشَا (yulaṭṭišā) /ju.latˤ.tˤi.ʃaː/: third-person masculine dual non-past active subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# يُلَطَّشَا (yulaṭṭašā) /ju.latˤ.tˤa.ʃaː/: third-person masculine dual non-past passive subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišā", "laṭṭaša", "yulaṭṭašā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشا (form I)\n# تَلْطُشَا (talṭušā) /tal.tˤu.ʃaː/: inflection of لَطَشَ (laṭaša):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُلْطَشَا (tulṭašā) /tul.tˤa.ʃaː/: inflection of لَطَشَ (laṭaša):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušā", "laṭaša", "tulṭašā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشا (form II)\n# تُلَطِّشَا (tulaṭṭišā) /tu.latˤ.tˤi.ʃaː/: inflection of لَطَّشَ (laṭṭaša):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُلَطَّشَا (tulaṭṭašā) /tu.latˤ.tˤa.ʃaː/: inflection of لَطَّشَ (laṭṭaša):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišā", "laṭṭaša", "tulaṭṭašā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "الطش",
+      "tur": "verb",
+      "baslik": "اُلْطُشْ • (ulṭuš) (form I) /ul.tˤuʃ/\n# second-person masculine singular imperative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulṭuš", "laṭaša"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشوا (form I)\n# تَلْطُشُوا (talṭušū) /tal.tˤu.ʃuː/: second-person masculine plural non-past active subjunctive/jussive of لَطَشَ (laṭaša)\n# تُلْطَشُوا (tulṭašū) /tul.tˤa.ʃuː/: second-person masculine plural non-past passive subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušū", "laṭaša", "tulṭašū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشوا (form II)\n# تُلَطِّشُوا (tulaṭṭišū) /tu.latˤ.tˤi.ʃuː/: second-person masculine plural non-past active subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# تُلَطَّشُوا (tulaṭṭašū) /tu.latˤ.tˤa.ʃuː/: second-person masculine plural non-past passive subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišū", "laṭṭaša", "tulaṭṭašū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يلطشوا (form I)\n# يَلْطُشُوا (yalṭušū) /jal.tˤu.ʃuː/: third-person masculine plural non-past active subjunctive/jussive of لَطَشَ (laṭaša)\n# يُلْطَشُوا (yulṭašū) /jul.tˤa.ʃuː/: third-person masculine plural non-past passive subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalṭušū", "laṭaša", "yulṭašū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يلطشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يلطشوا (form II)\n# يُلَطِّشُوا (yulaṭṭišū) /ju.latˤ.tˤi.ʃuː/: third-person masculine plural non-past active subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# يُلَطَّشُوا (yulaṭṭašū) /ju.latˤ.tˤa.ʃuː/: third-person masculine plural non-past passive subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulaṭṭišū", "laṭṭaša", "yulaṭṭašū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تلطشي (form I)\n# تَلْطُشِي (talṭušī) /tal.tˤu.ʃiː/: second-person feminine singular non-past active subjunctive/jussive of لَطَشَ (laṭaša)\n# تُلْطَشِي (tulṭašī) /tul.tˤa.ʃiː/: second-person feminine singular non-past passive subjunctive/jussive of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talṭušī", "laṭaša", "tulṭašī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تلطشي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تلطشي (form II)\n# تُلَطِّشِي (tulaṭṭišī) /tu.latˤ.tˤi.ʃiː/: second-person feminine singular non-past active subjunctive/jussive of لَطَّشَ (laṭṭaša)\n# تُلَطَّشِي (tulaṭṭašī) /tu.latˤ.tˤa.ʃiː/: second-person feminine singular non-past passive subjunctive/jussive of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulaṭṭišī", "laṭṭaša", "tulaṭṭašī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "الطشي",
+      "tur": "verb",
+      "baslik": "اُلْطُشِي • (ulṭušī) (form I) /ul.tˤu.ʃiː/\n# second-person feminine singular imperative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulṭušī", "laṭaša"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "الطشا",
+      "tur": "verb",
+      "baslik": "اُلْطُشَا • (ulṭušā) (form I) /ul.tˤu.ʃaː/\n# second-person dual imperative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulṭušā", "laṭaša"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لطشي",
+      "tur": "verb",
+      "baslik": "لَطِّشِي • (laṭṭišī) (form II) /latˤ.tˤi.ʃiː/\n# second-person feminine singular imperative of لَطَّشَ (laṭṭaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["laṭṭišī", "laṭṭaša"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "الطشوا",
+      "tur": "verb",
+      "baslik": "اُلْطُشُوا • (ulṭušū) (form I) /ul.tˤu.ʃuː/\n# second-person masculine plural imperative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulṭušū", "laṭaša"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "الطشن",
+      "tur": "verb",
+      "baslik": "اُلْطُشْنَ • (ulṭušna) (form I) /ul.tˤuʃ.na/\n# second-person feminine plural imperative of لَطَشَ (laṭaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulṭušna", "laṭaša"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "beat.v.01",
+    "orta": "verb.competition",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "beat.v.01",
+    "dayanak_tanim": "come out better in a competition, race, or conflict",
+    "dayanak_karsilik": "beat"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 8,
+      "merkez_kok": "سير",
+      "merkez_mana": "Seyr: gitmek, yürümek; sîre: hayat hikâyesi",
+      "boy": 262
+    },
+    "orta": {
+      "kume": 34,
+      "merkez_kok": "دبب",
+      "merkez_mana": "debbe: sürünmek, hareket / debbe: uğraşmak (?)",
+      "boy": 120
+    },
+    "ince": {
+      "kume": 213,
+      "merkez_kok": "لطش",
+      "merkez_mana": "to beat, to hit, to pound",
+      "boy": 6
+    }
+  },
+  "muhassas": {
+    "durum": "el-Muhassas metninde yeterince geçmiyor"
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

@@ -1,0 +1,832 @@
+{
+  "kok": "حتم",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Oluş",
+  "baz_ayrim": "zorunlu ol",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "zorunlu ol",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ح",
+    "fasil": "حت",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Hatm: kesin hüküm, zorunluluk",
+  "esas_manalar": "bir şeyi sağlam ve kesin kılmak{kesin hüküm, mukadderat{zorunluluk}}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "hatm",
+        "koken": "❌خَتْمٌ [hatm] vezninde❌",
+        "yazilis": "اَلْحَتْمُ",
+        "okunus": "el-hatm",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Hâlis manâsınadır; bunda مَحْتٌ [maht] lafzından maklûbdur;✅❌ yukâlu: شَيْءٌ مَحْتٌ وَحَتْمٌ أَيْ خَالِصٌ ❌✅Ve hükm ve kazâ manâsınadır;✅❌ yukâlu: حَتْمٌ مَقْضِيٌّ أَيْ حُكْمٌ ❌✅Ve îcâb ve ilzâm manâsınadır;✅❌ yukâlu: وَقَعَ بِحَتْمِهِ أَيْ بِإِيجَابِهِ ❌✅Ve bir işi muhkem ve metîn eylemeğe denir;cemi حُتُومٌ [hutûm] gelir. Şârih der ki burada bazı nüshada takdîm ve tehîr vâkidir,savâb olan وَإِحْكَامُ الْأَمْرِ وَإِيجَابُهُ unvânında olmaktır.✅",
+            "misaller": [
+              ["شَيْءٌ مَحْتٌ وَحَتْمٌ أَيْ خَالِصٌ", ""],
+              ["حَتْمٌ مَقْضِيٌّ أَيْ حُكْمٌ", ""],
+              ["وَقَعَ بِحَتْمِهِ أَيْ بِإِيجَابِهِ", ""]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅حَتْمٌ [hatm] lafzı fil-asl masdardır, ism mevkiinde dahi müstameldir.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅حَتْمٌ [hatm] Masdar olur, bir kimse üzere bir nesne ile hükm eylemek manâsına;✅❌ yukâlu: حَتَمَ بِكَذَا حَتْمًا مِنَ الْبَابِ الثَّانِي أَيْ قَضَى ❌✅Ve bir nesneyi bir kimse üzere îcâb ve ilzâm eylemek manâsınadır;✅❌ yukâlu: حَتَمَ عَلَيْهِ الْأَمْرَ إِذَا أَوْجَبَهُ ❌✅Ve bir işi metîn ve muhkem kılmak manâsınadır;✅❌ yukâlu: حَتَمَ الْأَمْرَ إِذَا أَحْكَمَهُ❌",
+            "misaller": [
+              ["حَتَمَ بِكَذَا حَتْمًا مِنَ الْبَابِ الثَّانِي أَيْ قَضَى", ""],
+              ["حَتَمَ عَلَيْهِ الْأَمْرَ إِذَا أَوْجَبَهُ", ""],
+              ["حَتَمَ الْأَمْرَ إِذَا أَحْكَمَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَتْم"]
+      },
+      {
+        "madde": "hatm",
+        "metin": "✅اَلْحَتْمُ [el-hatm]✅❌ (خَتْمٌ [hatm] vezninde)❌✅ Hâlis manâsınadır; bunda مَحْتٌ [maht] lafzından maklûbdur;✅❌ yukâlu: شَيْءٌ مَحْتٌ وَحَتْمٌ أَيْ خَالِصٌ ❌✅Ve hükm ve kazâ manâsınadır;✅❌ yukâlu: حَتْمٌ مَقْضِيٌّ أَيْ حُكْمٌ ❌✅Ve îcâb ve ilzâm manâsınadır;✅❌ yukâlu: وَقَعَ بِحَتْمِهِ أَيْ بِإِيجَابِهِ ❌✅Ve bir işi muhkem ve metîn eylemeğe denir;cemi حُتُومٌ [hutûm] gelir. ✅❌Şârih der ki burada bazı nüshada takdîm ve tehîr vâkidir,savâb olan وَإِحْكَامُ الْأَمْرِ وَإِيجَابُهُ unvânında olmaktır. Ve حَتْمٌ [hatm] lafzı fil-asl masdardır, ism mevkiinde dahi müstameldir. Ve حَتْمٌ [hatm] Masdar olur, bir kimse üzere bir nesne ile hükm eylemek manâsına; yukâlu: حَتَمَ بِكَذَا حَتْمًا مِنَ الْبَابِ الثَّانِي أَيْ قَضَى Ve bir nesneyi bir kimse üzere îcâb ve ilzâm eylemek manâsınadır; yukâlu: حَتَمَ عَلَيْهِ الْأَمْرَ إِذَا أَوْجَبَهُ Ve bir işi metîn ve muhkem kılmak manâsınadır; yukâlu: حَتَمَ الْأَمْرَ إِذَا أَحْكَمَهُ❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "hatm",
+        "koken": "❌hânın fethi ve tânın sükûnuyla❌",
+        "yazilis": "اَلْحَتْمُ",
+        "okunus": "el-hatm",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesneyi muhkem kılmak.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅حَتْمٌ [hatm] Hükme dahi derler, kazâ manâsına.✅"
+          }
+        ],
+        "kelime": ["حَتْم"]
+      },
+      {
+        "madde": "hatm",
+        "metin": "✅اَلْحَتْمُ [el-hatm]✅❌ (hânın fethi ve tânın sükûnuyla)❌✅ Bir nesneyi muhkem kılmak. Ve حَتْمٌ [hatm] Hükme dahi derler, kazâ manâsına.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "hatm",
+        "sayfa": 573,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Hatm",
+        "sayfa": 427,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      },
+      {
+        "madde": "Hatm",
+        "sayfa": 449,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      },
+      {
+        "madde": "Hatm",
+        "sayfa": 502,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      },
+      {
+        "madde": "Hatm",
+        "sayfa": 482,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَتْم"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "حَتَمَ",
+      "metin": "(حَتَمَ) الْحَاءُ وَالتَّاءُ وَالْمِيمُ، لَيْسَ عِنْدِي أَصْلًا، وَأَكْثَرُ ظَنِّي أَنَّهُ أَيْضًا مِنْ بَابِ إِبْدَالِ التَّاءِ مِنَ الْكَافِ، إِلَّا أَنَّ الَّذِي فِيهِ مِنْ إِحْكَامِ الشَّيْءِ. يُقَالُ: حَتَّمَ عَلَيْهِ، وَأَصْلُهُ عَلَى مَا ذَكَرْنَاهُ حَكَمَ، وَقَدْ مَضَى تَفْسِيرُهُ.\nوَالْحَاتِمُ: الَّذِي يَقْضِي الشَّيْءَ. فَأَمَّا تَسْمِيَتُهُمُ الْغُرَابَ حَاتِمًا فَمِنْ هَذَا، لِأَنَّهُمْ يَزْعُمُونَ أَنَّهُ يَحْتِمُ بِالْفِرَاقِ. وَهُوَ كَالْحُكْمِ مِنْهُ. قَالَ:\nوَلَقَدْ غَدَوْتُ وَكُنْتُ لَا ... أَغْدُو عَلَى وَاقٍ وَحَاتِمْ\nوَفِي الْبَابِ كَلِمَةٌ أُخْرَى وَيَقْرُبُ أَيْضًا مِنْ بَابِ الْإِبْدَالِ. وَيَقُولُونَ الْحُتَامَةُ: مَا بَقِيَ مِنَ الطَّعَامِ عَلَى الْمَائِدَةِ - وَهَذَا عِنْدِي مِنْ بَابِ الطَّاءِ لِأَنَّهُ شَيْءٌ لَا يَتَحَتَّمُ أَيْ يَتَفَتَّتُ وَيَتَكَسَّرُ. وَقَدْ مَرَّ تَفْسِيرُهُ.",
+      "baslik_tr": "✅Hateme (حَتَمَ)✅",
+      "metin_tr": "✅(Hateme) Hâ, tâ ve mim harfleri bence bir asıl değildir; en kuvvetli zannıma göre bu da tâ harfinin kâf harfinden ibdal edilmesi babındandır, ancak onda bulunan mana bir şeyi muhkem kılmaktır. 'Hatteme aleyhi' (ona kati surette emretti/farz kıldı) denir; zikrettiğimiz üzere bunun aslı 'hakeme'dir ve tefsiri daha önce geçmiştir.\n'El-hâtim' bir şeye hükmeden/karar veren kimsedir. Kargaya 'hâtim' denilmesi de bundandır; çünkü Araplar onun ayrılığa kati hüküm verdiğini (yahtimü bi'l-firâk) zannederler. Bu da ondan gelen bir hüküm gibidir. Şair demiştir ki:\nSabahleyin erkenden çıkardım; halbuki ne bir 'vâk' ne de bir 'hâtim' (uğursuz kuş) üzerine erkenden çıkmazdım.\nBu babda yine ibdal babına yakın bir başka kelime daha vardır. Sofra üzerinde kalan yemek artıklarına 'el-hutâme' derler; bu bence tâ harfi babındandır, çünkü o 'yetehettemü' yani ufalanıp kırılan bir şeydir. Tefsiri daha önce geçmiştir.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الحاء والتاء",
+    "baslik": "حتم",
+    "mihveri": "تفتت المتماسك ظاهريًا (على ضَعْفٍ) قِطَعًا منفصلةً محدودة الامتداد: كتكسر الزجاج وتفتت الثؤلول ركل ما هو هش كالخبز الرقيق الجاف. ومنه \"الحاتم: الحاكم (يفصل بحكمه ويجزم ويقضى ويقطع) والحتم: القضاء من ذلك \" {كَانَ عَلَى رَبِّكَ حَتْمًا مَقْضِيًّا}: قضاءً قضاه وحكم به وفَصَل القول فيه. ومن الأصل \"الحاتِم: المشئوم (الذي يَقْطع الخير) وسَمَّوا الغراب لذلك حاتمًا لأنه كان عندهم نذير فراق (والغراب أسود عادة. ومنه قالوا الحُتْمة -بالضم: السواد كأنهم يقصدون (الغُرَابية) أي السواد الغرابي).",
+    "tam_metin": "{كَانَ عَلَى رَبِّكَ حَتْمًا مَقْضِيًّا} [مريم: 71]\n\"الحَتَمة -محركة: القارورة المفتتة. والتحتم: تكسُّر الزجاج بعضه على بَغض، وتفتُّت الثُؤْلول إذا جف، والهَشَاشة- كسحابة. والحُتامة- كرخامة: فُتَات الخبز الساقط \".\n° المعنى المحوري\nتفتت المتماسك ظاهريًا (على ضَعْفٍ) قِطَعًا منفصلةً محدودة الامتداد: كتكسر الزجاج وتفتت الثؤلول ركل ما هو هش كالخبز الرقيق الجاف. ومنه \"الحاتم: الحاكم (يفصل بحكمه ويجزم ويقضى ويقطع) والحتم: القضاء من ذلك \" {كَانَ عَلَى رَبِّكَ حَتْمًا مَقْضِيًّا}: قضاءً قضاه وحكم به وفَصَل القول فيه. ومن الأصل \"الحاتِم: المشئوم (الذي يَقْطع الخير) وسَمَّوا الغراب لذلك حاتمًا لأنه كان عندهم نذير فراق (والغراب أسود عادة. ومنه قالوا الحُتْمة -بالضم: السواد كأنهم يقصدون (الغُرَابية) أي السواد الغرابي).\n° \nمعنى الفصل المعجمي (حت)\n: هو تفتت الرقيق الجاف حكًّا، كما في التمر الحتّ- في (حتت)، وفي الدِقاق أو الكثير الذي يلتقمه الحوت فيضخم -في (حوت)، وفي كسر الزجاج ونحوه في (حتم).",
+    "fasil_ozeti": "° معنى الفصل المعجمي (حت) : هو تفتت الرقيق الجاف حكًّا، كما في التمر الحتّ- في (حتت)، وفي الدِقاق أو الكثير الذي يلتقمه الحوت فيضخم -في (حوت)، وفي كسر الزجاج ونحوه في (حتم).",
+    "mihveri_tr": "✅Zahiren birbirini tutan (fakat zayıf olan) şeyin mahdut uzanımlı ayrı parçalara ufalanmasıdır: camın kırılması, siğilin kopması ve ince kuru ekmek gibi gevrek olan her şeyin ufalanması gibi. 'El-hâtim: hâkim' (hükmüyle ayırır, keser, hükmeder ve kat'î karar verir) ve 'el-hatm: kaza ve hüküm' de bundandır. {Rabbinin katında kesinleşmiş bir hüküm (hatmen makdıyyen) olarak} [Meryem: 71]: yani hükmettiği, karara bağladığı ve hakkında sözü kestiği bir kaza. Asıldan olarak 'el-hâtim: uğursuz' (hayrı kesen) manası da vardır; bundan dolayı kargaya 'hâtim' demişlerdir, zira yanlarında ayrılık habercisi idi (karga da ekseriya siyahtır; bundan dolayı damme ile 'el-hutme: siyahlık' demişler, sanki 'kargalık' yani karga siyahlığı kastetmişlerdir).✅"
+  },
+  "zemahseri": {
+    "hakikat": "حتم الله الأمر: أوجبه. وغراب البين يحتم بالفراق، ولذلك قيل له الحاتم. وحتم الحاتم بكذا أي حكم الحاكم. وتقول: هذا حتم مقضيّ، وحكم مرضيّ. وقال الطرماح:\nوإذا النفوس جشأن وقر خالداً ... ثبت اليقين بحتمه المقدار\nأي استيقانه بأن ما حتم الله كائن. وهذا أخ حتم، كقولك: ابن عم لح. وأنت لي بمنزلة الولد الحتم\nوهو ولد الصلب. قال الهذلي:\nفوالله لا أنساك ما عشت ليلة ... صفيّي من الإخوان والولد الحتم\nومعناه الولد الحق المحتوم الذي لا يشك في صحة نسبه.\nح\nت\nن\nهو حتنه أي مثله، وهما حتنان سيّان، وقد تحاتنا في الرمي.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "46188",
+      "arapca": [
+        "حَتَمَ",
+        "حَتَمَ ب",
+        "أوْجَبَ",
+        "فَرْضٌ",
+        "فَرَضَ1",
+        "أَلْزَمَ",
+        "طَلَبَ",
+        "قَضَى",
+        "قَضَى إلى",
+        "قَضَى على",
+        "وَجَبَ1",
+        "وَجَبَ1 على",
+        "تَطَلَّبَ",
+        "اِقْتَضَى",
+        "اِسْتَدْعَى",
+        "اِسْتَوْجَبَ",
+        "اِسْتَلْزَمَ",
+        "اِسْتَجْوَبَ",
+        "اِحْتَاجَ",
+        "اِحْتَاجَ إلى"
+      ],
+      "ingilizce": [],
+      "tanim": "أي كان من شروط قيامه قيام شيء آخر لاعتماده عليه احتاج قيام أمر ما حدوث شيء آخر قبله ليساعده على التحقق",
+      "misal": "وصوله للنجاح _ منه/عليه التدريب لخمس ساعات يومياً",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Yani kıyamının şartlarından biri başka bir şeye dayanması sebebiyle bir başka şeyin kıyamı olmak; bir işin kıyamı, tahakkukuna yardım etmek üzere kendisinden önce başka bir şeyin vukuuna muhtaç olmak",
+      "misal_tr": "Muvaffakiyete ulaşması, günde beş saat talim yapmasını _ etti"
+    },
+    {
+      "id": "46473",
+      "arapca": [
+        "أَفْتَى",
+        "سَنَّ",
+        "شَرَعَ1",
+        "شَرَعَ في",
+        "حَتَمَ",
+        "حَتَمَ ب",
+        "اِسْتَأْهَلَ",
+        "أوْجَبَ",
+        "فَرَضَ1",
+        "أَلْزَمَ",
+        "قَرَّرَ",
+        "طَلَبَ",
+        "قَضَى",
+        "قَضَى إلى",
+        "قَضَى على",
+        "حَكَمَ",
+        "حَكَمَ ب",
+        "حَكَمَ على",
+        "حَكَمَ ل",
+        "أَمَرَ",
+        "وَجَبَ1",
+        "وَجَبَ1 على",
+        "تَطَلَّبَ",
+        "اِقْتَضَى",
+        "اِسْتَدْعَى",
+        "اِسْتَوْجَبَ",
+        "اِسْتَلْزَمَ",
+        "اِسْتَجْوَبَ"
+      ],
+      "ingilizce": [],
+      "tanim": "إصدار أمرٍ ما وطَلَبِ تنفيذه",
+      "misal": "_تْ البلديّةُ قراراً بضرورة الإسراع في دفع الضريبة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir emir sadır etmek ve tenfizini talep etmek",
+      "misal_tr": "Belediye, vergi ödemede sürat gösterilmesi zaruretine dair bir karar _ etti"
+    },
+    {
+      "id": "46592",
+      "arapca": [
+        "إِكْرَاهِيٌّ",
+        "اِضْطِرَارِيٌّ",
+        "مُتَوَجِّبٌ",
+        "قَسْرِيٌّ",
+        "مَفْرُوضٌ",
+        "قَهْريٌّ",
+        "حَتْمِيٌّ",
+        "لَازِمٌ",
+        "إِلْزَامِيٌّ",
+        "جَبْرِيٌّ",
+        "مُلْزِمٌ",
+        "إِجْبَارِيٌّ",
+        "فَرَضِيٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة الشيء المفروض على شخص دون إرادة منه.",
+      "misal": "كان ترميم السجن _ على من وضع فيه والا يتم عقابه بسجنٍ انفرادي لمدة شهر",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İradesi dışında bir şahsın üzerine farz kılınan şeyin vasfı",
+      "misal_tr": "Hapishanenin tamiri oraya konulan kimse üzerine _ idi; aksi halde bir ay müddetle hücre hapsiyle cezalandırılırdı"
+    },
+    {
+      "id": "47012",
+      "arapca": ["حَاتِمٌ", "غاقٌ", "غُدَافٌ", "غُرَابٌ", "نَعَّابٌ", "نُعَابٌ", "أَبْقَعُ"],
+      "ingilizce": [],
+      "tanim": "طائر من جنس الجواثم أسود اللون في الغالب يتميز بحدّة صوته واعتاد العرب التشاؤم منه إذا طار يسارا قبل الرحيل",
+      "misal": "رأيتُ _ فوق شجرة البلّوط",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Ekseriyetle siyah renkli, keskin sesiyle temayüz eden tüneyen kuşlar cinsinden bir kuş olup Araplar göçten önce sola doğru uçtuğunda ondan uğursuzluk saymayı adet edinmişlerdir",
+      "misal_tr": "Meşe ağacının üzerinde bir _ gördüm"
+    },
+    {
+      "id": "47304",
+      "arapca": [
+        "مُتَحَتِّمٌ",
+        "مُبْرِمٌ",
+        "مُقَدِّرٌ",
+        "مُقَدِّرَةٌ",
+        "مُنْجَزٌ",
+        "مَفْرُوضٌ",
+        "مُحَدَّدٌ",
+        "مَكْتُوبٌ",
+        "مَقْضِيٌّ",
+        "مُقَرَّرٌ",
+        "نِهَائِيٌّ",
+        "قَطْعِيٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة للأمر الوجَب وجوبًا لا يمكن إسقاطه فهو مقضيٌ به",
+      "misal": "كانَ الاتفاق ال_ بين الدولتين مُنصِفاً لِكِلاهُما",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Isqat edilmesi mümkün olmayan bir vücub ile vacip olan, dolayısıyla kendisiyle hükmedilmiş bulunan emrin vasfı",
+      "misal_tr": "İki devlet arasındaki _ ittifak her ikisi için de insaflı idi"
+    },
+    {
+      "id": "47317",
+      "arapca": ["مُحَتَّمٌ", "وَاجِبٌ", "ضَرُورِيٌّ", "مَطْلُوبٌ", "لَازِمٌ"],
+      "ingilizce": [],
+      "tanim": "صفة لشيء أو تصرف مهم جداً",
+      "misal": "تناول الطعام أمر _ للبقاء على قيد الحياة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Pek mühim bir şey veya tasarrufun vasfı",
+      "misal_tr": "Yemek yemek hayatta kalmak için _ bir iştir"
+    },
+    {
+      "id": "47772",
+      "arapca": [
+        "إِكْرَاهِيٌّ",
+        "مُتَوَجِّبٌ",
+        "قَسْرِيٌّ",
+        "مُكْرَهٌ",
+        "مَفْرُوضٌ",
+        "حَتْمِيٌّ",
+        "لَازِمٌ",
+        "إِلْزَامِيٌّ",
+        "مُلْزِمٌ",
+        "إِجْبَارِيٌّ",
+        "فَرَضِيٌّ",
+        "مُرْغَمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة العمل الذي تمّأ داؤهبدون رغبة نتيجة إرغام منفِّذه للقيام به",
+      "misal": "دفع ضريبة الأملاك هو عمل _ لجميع المواطنين",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İcra eden kimsenin işi yapmaya mecbur bırakılması neticesinde isteksizce eda edilen amelin vasfı",
+      "misal_tr": "Emlak vergisi ödemek bütün vatandaşlar için _ bir ameldir"
+    },
+    {
+      "id": "52699",
+      "arapca": [
+        "طَبَّقَ",
+        "أَنْفَذَ",
+        "حَتَمَ",
+        "حَتَمَ ب",
+        "أوْجَبَ",
+        "نَفَّذَ",
+        "فَرَضَ1",
+        "أَلْزَمَ",
+        "قَرَّرَ",
+        "أَمَرَ",
+        "اِقْتَضَى",
+        "أَجْرَى"
+      ],
+      "ingilizce": [],
+      "tanim": "أوجب وقوع الامر وجعله للتنفيذ فقط دون إعتراض",
+      "misal": "_ قانون الجناية على المتهم بالسجن حتى تثبت التهمة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "İşin vukuunu vacip kılmak ve itirazsız olarak yalnızca tenfize mahsus hale getirmek",
+      "misal_tr": "Ceza kanunu, töhmet sabit oluncaya kadar zanlının hapsedilmesini _ etti"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "حتام",
+      "tur": "conj",
+      "baslik": "حَتَّامَ • (ḥattāma)",
+      "anlam": ["until what?"],
+      "okunus": ["ḥattāma"],
+      "ipa": ["/ħat.taː.ma/"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["ne zamana kadar?"]
+    },
+    {
+      "madde": "تحتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَحَتَّمَ • (taḥattama) V (non-past يَتَحَتَّمُ (yataḥattamu), verbal noun تَحَتُّم (taḥattum))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to be or become imperative, incumbent upon, imposed on, obligatory, mandatory, inescapable, requisite, indispensable, necessary, inevitable, unavoidable",
+        "to impose, mandate, necessitate, obligate"
+      ],
+      "etiket": ["transitive"],
+      "okunus": ["taḥattama"],
+      "ipa": ["/ta.ħat.ta.ma/"],
+      "anlam_tr": [
+        "kaçınılmaz, üzerine terettüp eden, farz, mecburi, elzem, zaruri, vazgeçilmez, mukadder olmak veya hale gelmek",
+        "farz kılmak, emretmek, icap ettirmek, mecbur kılmak"
+      ]
+    },
+    {
+      "madde": "تحتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحتم (form VIII)\n# تَحْتَمِ (taḥtami) /taħ.ta.mi/: inflection of اِحْتَمَى (iḥtamā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُحْتَمَ (tuḥtama) /tuħ.ta.ma/: inflection of اِحْتَمَى (iḥtamā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["taḥtami", "iḥtamā", "tuḥtama"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "حتمية",
+      "tur": "noun",
+      "baslik": "حَتْمِيَّة • (ḥatmiyya) f (plural حَتْمِيَّات (ḥatmiyyāt))",
+      "anlam": ["decidedness, definitiveness", "necessity"],
+      "okunus": ["ḥatmiyya"],
+      "ipa": ["/ħat.mij.ja/"],
+      "anlam_tr": ["kesinlik, kat'iyet", "zaruret, lüzum"]
+    },
+    {
+      "madde": "أحتم",
+      "tur": "verb",
+      "baslik": "أحتم (form VIII)\n# أَحْتَمِ (ʔaḥtami) /ʔaħ.ta.mi/: first-person singular non-past active jussive of اِحْتَمَى (iḥtamā)\n# أُحْتَمَ (ʔuḥtama) /ʔuħ.ta.ma/: first-person singular non-past passive jussive of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔaḥtami", "iḥtamā", "ʔuḥtama"],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "أحتمى",
+      "tur": "verb",
+      "baslik": "أُحْتَمَى • (ʔuḥtamā) (form VIII) /ʔuħ.ta.maː/\n# first-person singular non-past passive indicative/subjunctive of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔuḥtamā", "iḥtamā"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "أحتمي",
+      "tur": "verb",
+      "baslik": "أحتمي (form VIII)\n# أَحْتَمِي (ʔaḥtamī) /ʔaħ.ta.miː/: first-person singular non-past active indicative of اِحْتَمَى (iḥtamā)\n# أَحْتَمِيَ (ʔaḥtamiya) /ʔaħ.ta.mi.ja/: first-person singular non-past active subjunctive of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔaḥtamī", "iḥtamā", "ʔaḥtamiya"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "احتم",
+      "tur": "verb",
+      "baslik": "اِحْتَمِ • (iḥtami) (form VIII) /iħ.ta.mi/\n# second-person masculine singular imperative of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["iḥtami", "iḥtamā"],
+      "etimoloji": 2,
+      "bag": "kelime"
+    },
+    {
+      "madde": "احتمي",
+      "tur": "verb",
+      "baslik": "احتمي (form VIII)\n# اُحْتُمِيَ (uḥtumiya) /uħ.tu.mi.ja/: third-person masculine singular past passive of اِحْتَمَى (iḥtamā)\n# اِحْتَمِي (iḥtamī) /iħ.ta.miː/: second-person feminine singular imperative of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["uḥtumiya", "iḥtamā", "iḥtamī"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "احتمين",
+      "tur": "verb",
+      "baslik": "احتمين (form VIII)\n# اِحْتَمَيْنَ (iḥtamayna) /iħ.ta.maj.na/: third-person feminine plural past active of اِحْتَمَى (iḥtamā)\n# اُحْتُمِينَ (uḥtumīna) /uħ.tu.miː.na/: third-person feminine plural past passive of اِحْتَمَى (iḥtamā)\n# اِحْتَمِينَ (iḥtamīna) /iħ.ta.miː.na/: second-person feminine plural imperative of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["iḥtamayna", "iḥtamā", "uḥtumīna"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "تحتمون",
+      "tur": "verb",
+      "baslik": "تحتمون (form VIII)\n# تَحْتَمُونَ (taḥtamūna) /taħ.ta.muː.na/: second-person masculine plural non-past active indicative of اِحْتَمَى (iḥtamā)\n# تُحْتَمَوْنَ (tuḥtamawna) /tuħ.ta.maw.na/: second-person masculine plural non-past passive indicative of اِحْتَمَى (iḥtamā)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["taḥtamūna", "iḥtamā", "tuḥtamawna"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "تحتمى",
+      "tur": "verb",
+      "baslik": "تُحْتَمَى • (tuḥtamā) (form VIII) /tuħ.ta.maː/\n# inflection of اِحْتَمَى (iḥtamā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past passive indicative/subjunctive",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tuḥtamā", "iḥtamā"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "تحتمي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحتمي (form VIII)\n# تَحْتَمِي (taḥtamī) /taħ.ta.miː/: inflection of اِحْتَمَى (iḥtamā):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n## second-person feminine singular non-past active subjunctive/jussive\n# تَحْتَمِيَ (taḥtamiya) /taħ.ta.mi.ja/: inflection of اِحْتَمَى (iḥtamā):\n## second-person masculine singular non-pa",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["taḥtamī", "iḥtamā", "taḥtamiya"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "تحتمين",
+      "tur": "verb",
+      "baslik": "تحتمين (form VIII)\n# تَحْتَمِينَ (taḥtamīna) /taħ.ta.miː.na/: inflection of اِحْتَمَى (iḥtamā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُحْتَمَيْنَ (tuḥtamayna) /tuħ.ta.maj.na/: inflection of اِحْتَمَى (iḥtamā):\n## second-person feminine singular/plural non-past passive indicative\n## second-person ",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["taḥtamīna", "iḥtamā", "tuḥtamayna"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "حتما",
+      "tur": "adv",
+      "baslik": "حَتْمًا • (ḥatman)",
+      "etim_sablon": [
+        ["adverbial accusative", "Adverbial accusative of حَتْم (ḥatm, “ultimate verdict”)"]
+      ],
+      "anlam": ["necessarily, decidedly, without fail"],
+      "okunus": ["ḥatman"],
+      "ipa": ["/ħat.man/"],
+      "torunlar": [
+        ["az", "hətmən", ""]
+      ],
+      "etimoloji": 3,
+      "bag": "kelime"
+    },
+    {
+      "madde": "أتحتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أتحتم (form V)\n# أَتَحَتَّمُ (ʔataḥattamu) /ʔa.ta.ħat.ta.mu/: first-person singular non-past active indicative of تَحَتَّمَ (taḥattama)\n# أُتَحَتَّمُ (ʔutaḥattamu) /ʔu.ta.ħat.ta.mu/: first-person singular non-past passive indicative of تَحَتَّمَ (taḥattama)\n# أَتَحَتَّمَ (ʔataḥattama) /ʔa.ta.ħat.ta.ma/: first-person singular non-past active subjunctive of تَحَتَّمَ (taḥattama)\n# أُتَحَتَّمَ (ʔutaḥ",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataḥattamu", "taḥattama", "ʔutaḥattamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَحَتَّمِي • (taḥattamī) (form V) /ta.ħat.ta.miː/\n# second-person feminine singular imperative of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamī", "taḥattama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحتموا (form V)\n# تَحَتَّمُوا (taḥattamū) /ta.ħat.ta.muː/: inflection of تَحَتَّمَ (taḥattama):\n## third-person masculine plural past active\n## second-person masculine plural imperative\n# تُحُتِّمُوا (tuḥuttimū) /tu.ħut.ti.muː/: third-person masculine plural past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamū", "taḥattama", "tuḥuttimū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمت",
+      "tur": "verb",
+      "baslik": "تحتمت (form V)\n# تَحَتَّمْتُ (taḥattamtu) /ta.ħat.tam.tu/: first-person singular past active of تَحَتَّمَ (taḥattama)\n# تَحَتَّمْتَ (taḥattamta) /ta.ħat.tam.ta/: second-person masculine singular past active of تَحَتَّمَ (taḥattama)\n# تَحَتَّمْتِ (taḥattamti) /ta.ħat.tam.ti/: second-person feminine singular past active of تَحَتَّمَ (taḥattama)\n# تَحَتَّمَتْ (taḥattamat) /ta.ħat.ta.mat/: third-perso",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamtu", "taḥattama", "taḥattamta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمتما",
+      "tur": "verb",
+      "baslik": "تحتمتما (form V)\n# تَحَتَّمْتُمَا (taḥattamtumā) /ta.ħat.tam.tu.maː/: second-person dual past active of تَحَتَّمَ (taḥattama)\n# تُحُتِّمْتُمَا (tuḥuttimtumā) /tu.ħut.tim.tu.maː/: second-person dual past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamtumā", "taḥattama", "tuḥuttimtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمنا",
+      "tur": "verb",
+      "baslik": "تحتمنا (form V)\n# تَحَتَّمْنَا (taḥattamnā) /ta.ħat.tam.naː/: first-person plural past active of تَحَتَّمَ (taḥattama)\n# تُحُتِّمْنَا (tuḥuttimnā) /tu.ħut.tim.naː/: first-person plural past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamnā", "taḥattama", "tuḥuttimnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمتم",
+      "tur": "verb",
+      "baslik": "تحتمتم (form V)\n# تَحَتَّمْتُمْ (taḥattamtum) /ta.ħat.tam.tum/: second-person masculine plural past active of تَحَتَّمَ (taḥattama)\n# تُحُتِّمْتُمْ (tuḥuttimtum) /tu.ħut.tim.tum/: second-person masculine plural past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamtum", "taḥattama", "tuḥuttimtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمتن",
+      "tur": "verb",
+      "baslik": "تحتمتن (form V)\n# تَحَتَّمْتُنَّ (taḥattamtunna) /ta.ħat.tam.tun.na/: second-person feminine plural past active of تَحَتَّمَ (taḥattama)\n# تُحُتِّمْتُنَّ (tuḥuttimtunna) /tu.ħut.tim.tun.na/: second-person feminine plural past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamtunna", "taḥattama", "tuḥuttimtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتما",
+      "tur": "verb",
+      "baslik": "تحتما (form V)\n# تَحَتَّمَا (taḥattamā) /ta.ħat.ta.maː/: inflection of تَحَتَّمَ (taḥattama):\n## third-person masculine dual past active\n## second-person dual imperative\n# تُحُتِّمَا (tuḥuttimā) /tu.ħut.ti.maː/: third-person masculine dual past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamā", "taḥattama", "tuḥuttimā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمتا",
+      "tur": "verb",
+      "baslik": "تحتمتا (form V)\n# تَحَتَّمَتَا (taḥattamatā) /ta.ħat.ta.ma.taː/: third-person feminine dual past active of تَحَتَّمَ (taḥattama)\n# تُحُتِّمَتَا (tuḥuttimatā) /tu.ħut.ti.ma.taː/: third-person feminine dual past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamatā", "taḥattama", "tuḥuttimatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتم",
+      "tur": "verb",
+      "baslik": "يتحتم (form V)\n# يَتَحَتَّمُ (yataḥattamu) /ja.ta.ħat.ta.mu/: third-person masculine singular non-past active indicative of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمُ (yutaḥattamu) /ju.ta.ħat.ta.mu/: third-person masculine singular non-past passive indicative of تَحَتَّمَ (taḥattama)\n# يَتَحَتَّمَ (yataḥattama) /ja.ta.ħat.ta.ma/: third-person masculine singular non-past active subjunctive of تَحَتَّمَ (t",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamu", "taḥattama", "yutaḥattamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتمان",
+      "tur": "verb",
+      "baslik": "تتحتمان (form V)\n# تَتَحَتَّمَانِ (tataḥattamāni) /ta.ta.ħat.ta.maː.ni/: inflection of تَحَتَّمَ (taḥattama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُتَحَتَّمَانِ (tutaḥattamāni) /tu.ta.ħat.ta.maː.ni/: inflection of تَحَتَّمَ (taḥattama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past pa",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamāni", "taḥattama", "tutaḥattamāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتمين",
+      "tur": "verb",
+      "baslik": "تتحتمين (form V)\n# تَتَحَتَّمِينَ (tataḥattamīna) /ta.ta.ħat.ta.miː.na/: second-person feminine singular non-past active indicative of تَحَتَّمَ (taḥattama)\n# تُتَحَتَّمِينَ (tutaḥattamīna) /tu.ta.ħat.ta.miː.na/: second-person feminine singular non-past passive indicative of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamīna", "taḥattama", "tutaḥattamīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نتحتم",
+      "tur": "verb",
+      "baslik": "نتحتم (form V)\n# نَتَحَتَّمُ (nataḥattamu) /na.ta.ħat.ta.mu/: first-person plural non-past active indicative of تَحَتَّمَ (taḥattama)\n# نُتَحَتَّمُ (nutaḥattamu) /nu.ta.ħat.ta.mu/: first-person plural non-past passive indicative of تَحَتَّمَ (taḥattama)\n# نَتَحَتَّمَ (nataḥattama) /na.ta.ħat.ta.ma/: first-person plural non-past active subjunctive of تَحَتَّمَ (taḥattama)\n# نُتَحَتَّمَ (nutaḥattama",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataḥattamu", "taḥattama", "nutaḥattamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتمان",
+      "tur": "verb",
+      "baslik": "يتحتمان (form V)\n# يَتَحَتَّمَانِ (yataḥattamāni) /ja.ta.ħat.ta.maː.ni/: third-person masculine dual non-past active indicative of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمَانِ (yutaḥattamāni) /ju.ta.ħat.ta.maː.ni/: third-person masculine dual non-past passive indicative of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamāni", "taḥattama", "yutaḥattamāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتمون",
+      "tur": "verb",
+      "baslik": "تتحتمون (form V)\n# تَتَحَتَّمُونَ (tataḥattamūna) /ta.ta.ħat.ta.muː.na/: second-person masculine plural non-past active indicative of تَحَتَّمَ (taḥattama)\n# تُتَحَتَّمُونَ (tutaḥattamūna) /tu.ta.ħat.ta.muː.na/: second-person masculine plural non-past passive indicative of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamūna", "taḥattama", "tutaḥattamūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتمون",
+      "tur": "verb",
+      "baslik": "يتحتمون (form V)\n# يَتَحَتَّمُونَ (yataḥattamūna) /ja.ta.ħat.ta.muː.na/: third-person masculine plural non-past active indicative of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمُونَ (yutaḥattamūna) /ju.ta.ħat.ta.muː.na/: third-person masculine plural non-past passive indicative of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamūna", "taḥattama", "yutaḥattamūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتم",
+      "tur": "verb",
+      "baslik": "تتحتم (form V)\n# تَتَحَتَّمُ (tataḥattamu) /ta.ta.ħat.ta.mu/: inflection of تَحَتَّمَ (taḥattama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُتَحَتَّمُ (tutaḥattamu) /tu.ta.ħat.ta.mu/: inflection of تَحَتَّمَ (taḥattama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine sing",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamu", "taḥattama", "tutaḥattamu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتمن",
+      "tur": "verb",
+      "baslik": "يتحتمن (form V)\n# يَتَحَتَّمْنَ (yataḥattamna) /ja.ta.ħat.tam.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمْنَ (yutaḥattamna) /ju.ta.ħat.tam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamna", "taḥattama", "yutaḥattamna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتمي",
+      "tur": "verb",
+      "baslik": "تتحتمي (form V)\n# تَتَحَتَّمِي (tataḥattamī) /ta.ta.ħat.ta.miː/: second-person feminine singular non-past active subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# تُتَحَتَّمِي (tutaḥattamī) /tu.ta.ħat.ta.miː/: second-person feminine singular non-past passive subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamī", "taḥattama", "tutaḥattamī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتما",
+      "tur": "verb",
+      "baslik": "تتحتما (form V)\n# تَتَحَتَّمَا (tataḥattamā) /ta.ta.ħat.ta.maː/: inflection of تَحَتَّمَ (taḥattama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُتَحَتَّمَا (tutaḥattamā) /tu.ta.ħat.ta.maː/: inflection of تَحَتَّمَ (taḥattama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamā", "taḥattama", "tutaḥattamā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتموا",
+      "tur": "verb",
+      "baslik": "تتحتموا (form V)\n# تَتَحَتَّمُوا (tataḥattamū) /ta.ta.ħat.ta.muː/: second-person masculine plural non-past active subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# تُتَحَتَّمُوا (tutaḥattamū) /tu.ta.ħat.ta.muː/: second-person masculine plural non-past passive subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamū", "taḥattama", "tutaḥattamū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتما",
+      "tur": "verb",
+      "baslik": "يتحتما (form V)\n# يَتَحَتَّمَا (yataḥattamā) /ja.ta.ħat.ta.maː/: third-person masculine dual non-past active subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمَا (yutaḥattamā) /ju.ta.ħat.ta.maː/: third-person masculine dual non-past passive subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamā", "taḥattama", "yutaḥattamā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتحتموا",
+      "tur": "verb",
+      "baslik": "يتحتموا (form V)\n# يَتَحَتَّمُوا (yataḥattamū) /ja.ta.ħat.ta.muː/: third-person masculine plural non-past active subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# يُتَحَتَّمُوا (yutaḥattamū) /ju.ta.ħat.ta.muː/: third-person masculine plural non-past passive subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥattamū", "taḥattama", "yutaḥattamū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تحتمن",
+      "tur": "verb",
+      "baslik": "تحتمن (form V)\n# تَحَتَّمْنَ (taḥattamna) /ta.ħat.tam.na/: inflection of تَحَتَّمَ (taḥattama):\n## third-person feminine plural past active\n## second-person feminine plural imperative\n# تُحُتِّمْنَ (tuḥuttimna) /tu.ħut.tim.na/: third-person feminine plural past passive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥattamna", "taḥattama", "tuḥuttimna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتحتمن",
+      "tur": "verb",
+      "baslik": "تتحتمن (form V)\n# تَتَحَتَّمْنَ (tataḥattamna) /ta.ta.ħat.tam.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of تَحَتَّمَ (taḥattama)\n# تُتَحَتَّمْنَ (tutaḥattamna) /tu.ta.ħat.tam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of تَحَتَّمَ (taḥattama)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥattamna", "taḥattama", "tutaḥattamna"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From حَتَّى (ḥattā) + مَا (mā).",
+      "kognatlar": [
+        ["حَتَّى", "حتى#Arabic"],
+        ["مَا", "ما#Arabic"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Adverbial accusative of حَتْم (ḥatm, “ultimate verdict”).",
+      "kognatlar": [
+        ["Adverbial accusative", "adverbial accusative"],
+        ["حَتْم", "حتم#Arabic"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "19:71:8:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "حَتْم": 1
+    },
+    "bicimler": {
+      "حَتْمًا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "حَتْم",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "حَتْمًا",
+          "ilk": "19:71",
+          "adet": 1,
+          "tr": "kesin hüküm"
+        }
+      ],
+      "tr": "kesin hüküm",
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    ["masdar · sülâsî mücerred", 0, "fa'l", "semâî aday", "حَتْم", "ḥatm", "Hâlis", "lugat", "Kur'ân · Kamus"],
+    ["sıfat-ı müşebbehe", 35, "fa'l", "semâî aday", "حَتْم", "ḥatm", "Hâlis", "lugat", "Kur'ân · Kamus"],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "حَتْم",
+      "ḥatm",
+      "Hâlis",
+      "lugat",
+      "Kur'ân · Kamus"
+    ],
+    ["ism-i cins · ifrâdî (aday)", 6, "fa'l", "semâî aday", "حَتْم", "ḥatm", "Hâlis", "lugat", "Kur'ân · Kamus"]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "enforce.v.02",
+    "orta": "verb.social",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "enforce.v.02",
+    "dayanak_tanim": "compel to behave in a certain way",
+    "dayanak_karsilik": "impose"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 9,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 283
+    },
+    "ince": {
+      "kume": 52,
+      "merkez_kok": "جوب",
+      "merkez_mana": "cevf: iç, içi boş / cevâb: cevap; geçmek (?)",
+      "boy": 36
+    }
+  },
+  "muhassas": {
+    "kitap": "الحشرات",
+    "kok_gecis": 1004.5,
+    "kitapta_gecis": 101.0,
+    "zenginlesme": 10.44
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

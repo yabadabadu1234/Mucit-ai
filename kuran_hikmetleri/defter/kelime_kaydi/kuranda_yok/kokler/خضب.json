@@ -1,0 +1,766 @@
+{
+  "kok": "خضب",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "خ",
+    "fasil": "خض",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "mekayis": [
+    {
+      "baslik": "خَضَبَ",
+      "metin": "(خَضَبَ) الْخَاءُ وَالضَّادُ وَالْبَاءُ أَصْلٌ وَاحِدٌ، وَهُوَ خَضْبُ الشَّيْءِ. يُقَالُ خَضَّبْتُ الْيَدَ وَغَيْرَهَا أَخْضِبُ. وَيُقَالُ لِلظَّلِيمِ خَاضِبٌ، وَذَلِكَ إِذَا أَكَلَ الرَّبِيعَ فَاحْمَرَّ ظُنْبُوبَاهُ أَوِ اصْفَرَّا. قَالَ أَبُو دُوَادَ:\nلَهُ سَاقَا ظَلِيمٍ خَا ... ضِبٍ فُوجِئَ بِالرُّعْبِ\nوَلَا يُقَالُ إِلَّا لِلظَّلِيمِ، دُونَ النَّعَامَةِ. يُقَالُ: امْرَأَةٌ خُضَبَةٌ: كَثِيرَةُ الِاخْتِضَابِ. وَيُقَالُ [خَضَبَ] النَّخْلُ، إِذَا اخْضَرَّ طَلْعُهُ. وَقَالَ بَعْضُهُمْ: خَضَبَ الشَّجَرُ يَخْضِبُ إِذَا اخْضَرَّ ; وَاخْضَوْضَبَ. وَالْكَفُّ الْخَضِيبُ: نَجْمٌ ; وَهَذَا عَلَى التَّشْبِيهِ. وَأَمَّا الْإِجَّانَةُ وَتَسْمِيَتُهُمْ إِيَّاهَا الْمِخْضَبَ فَهُوَ فِي هَذَا ; لِأَنَّ الَّذِي يُخْضَبُ بِهِ يَكُونُ فِيهَا."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "خضب شعره ويده بالخضاب، وكف خضيب، وبنان مخضب. وطلعت الكف الخضيب وهي نجم. واختضب الرجل وتخضّب. وامرأة خضبة: كثيرة الاختضاب، وقد خضبت تخضب. وأعطني من مخاضب حنائك وهي خرق الخضاب. وغسلت ثيابها في المخضب وهي الإجانة.",
+    "mecaz": "ظليم خاضب: أكل الربيع فاحمرت ساقاه وقوادمه: وخضبت العضاه: اخضرت وتفطرت. وخضبت الأرض وأخضبت وتخضبت: ظهر نبتها. وتقول: رأيت الأرض مخضبة، ويوشك أن تكون مخصبه.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "47207",
+      "arapca": ["طَلَى1", "ضَمَّخَ", "صَبَغَ", "لَوَّنَ", "خَضَّبَ", "تَخَضَّبَ", "تَخَضَّبَ ب", "دَهَنَ"],
+      "ingilizce": [],
+      "tanim": "استخدم مادة سائلة في تغطية شيء ما باستخدام الفرشاة",
+      "misal": "_ العامل البيت بدهانٍ جميل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47642",
+      "arapca": ["لَوْنٌ", "حِنّاءٌ", "طِلَاءٌ", "صِبَاغٌ", "صِبْغٌ", "دِهَانٌ", "مِلَاطٌ", "بُويَةٌ", "خِضَابٌ"],
+      "ingilizce": [],
+      "tanim": "مادة ذات لون معيّن توضع على موجود مادي لإكسابه هذا اللون",
+      "misal": "اشترت أمي _ جديداً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47987",
+      "arapca": ["اِصْطِبَاغٌ", "تَخَضُّبٌ", "صَبْغٌ"],
+      "ingilizce": [],
+      "tanim": "إعطاء الشيء لوناً جديداً",
+      "misal": "قام علي ب_ جدران المنزل بلون جديد",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49118",
+      "arapca": ["طَلَى1", "طانَ", "صَبَغَ", "لَوَّنَ", "خَضَّبَ", "دَهَنَ", "طَرَّفَ"],
+      "ingilizce": [],
+      "tanim": "لطّخ الشيء أو المكان بالطين",
+      "misal": "_ جلال بيته باللون البني من الخارج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50032",
+      "arapca": ["طَلَى1", "طانَ", "صَبَغَ", "لَوَّنَ", "سَتَّرَ", "خَضَّبَ", "دَهَنَ", "طَرَّفَ", "مَوَّهَ"],
+      "ingilizce": [],
+      "tanim": "غطى الشيء بمادة للطلاء",
+      "misal": "_ الرجل باب منزله باللون الأبيض",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54432",
+      "arapca": ["صَبَغَ", "خَضَّبَ", "تَخَضَّبَ", "تَخَضَّبَ ب", "أَشْرَبَ", "شَرَّبَ"],
+      "ingilizce": [],
+      "tanim": "أوصله لدرجة الشباع حتى طغت الصبغة أو اللون عليه",
+      "misal": "_ت المرأة شعرها بالحناء",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "خضب",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "خَضَبَ • (ḵaḍaba) I (non-past يَخْضِبُ (yaḵḍibu), verbal noun خَضْب (ḵaḍb))",
+      "anlam": ["to dye, to tinge, to imbue with color"],
+      "okunus": ["ḵaḍaba"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "خضب",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "خَضِبَ • (ḵaḍiba) I (non-past يَخْضَبُ (yaḵḍabu), verbal noun خُضُوب (ḵuḍūb) or خِضَاب (ḵiḍāb))",
+      "anlam": ["to become green (twigs)"],
+      "okunus": ["ḵaḍiba"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "خضب",
+      "tur": "verb",
+      "etim_no": "1.3",
+      "baslik": "خَضَّبَ • (ḵaḍḍaba) II (non-past يُخَضِّبُ (yuḵaḍḍibu), verbal noun تَخْضِيب (taḵḍīb))",
+      "anlam": ["to dye thoroughly, to tinge, to imbue with color"],
+      "okunus": ["ḵaḍḍaba"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "خضب",
+      "tur": "noun",
+      "etim_no": "1.4",
+      "baslik": "خَضْب • (ḵaḍb) m",
+      "anlam": ["verbal noun of خَضَبَ (ḵaḍaba) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["خَضَبَ"],
+      "okunus": ["ḵaḍb"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "خضب",
+      "tur": "noun",
+      "etim_no": "1.5",
+      "baslik": "خُضُب • (ḵuḍub) pl",
+      "anlam": ["plural of خِضَاب (ḵiḍāb, “dye, pigment”)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["خِضَاب"],
+      "okunus": ["ḵuḍub"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "خضاب",
+      "tur": "noun",
+      "baslik": "خِضَاب • (ḵiḍāb) m (plural خُضُب (ḵuḍub) or أَخْضَاب (ʔaḵḍāb) or أَخْضِبَة (ʔaḵḍiba))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-tool noun", "Tool noun"],
+        ["ar-root", "خ ض ب (ḵ ḍ b)"]
+      ],
+      "anlam": ["pigment, dye"],
+      "okunus": ["ḵiḍāb"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "خضاب",
+      "tur": "noun",
+      "baslik": "خِضَاب • (ḵiḍāb) m",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-tool noun", "Tool noun"],
+        ["ar-root", "خ ض ب (ḵ ḍ b)"]
+      ],
+      "anlam": ["verbal noun of خَضِبَ (ḵaḍiba) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["خَضِبَ"],
+      "okunus": ["ḵiḍāb"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "مخضب",
+      "tur": "noun",
+      "baslik": "مِخْضَب • (miḵḍab) m (plural مَخَاضِب (maḵāḍib))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-tool noun", "Tool noun"],
+        ["ar-root", "خ ض ب (ḵ ḍ b)"]
+      ],
+      "anlam": ["a basin large enough to sit in, for washing clothes; a vat, a sink"],
+      "etiket": ["obsolete"],
+      "okunus": ["miḵḍab"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اخضوضب",
+      "tur": "verb",
+      "baslik": "اِخْضَوْضَبَ • (iḵḍawḍaba) XII (non-past يَخْضَوْضِبُ (yaḵḍawḍibu), verbal noun اِخْضِيضَاب (iḵḍīḍāb))",
+      "anlam": ["to become green (twigs)"],
+      "okunus": ["iḵḍawḍaba"]
+    },
+    {
+      "madde": "خضبتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبتما (form I)\n# خَضَبْتُمَا (ḵaḍabtumā) /xa.dˤab.tu.maː/: second-person dual past active of خَضَبَ (ḵaḍaba)\n# خُضِبْتُمَا (ḵuḍibtumā) /xu.dˤib.tu.maː/: second-person dual past passive of خَضَبَ (ḵaḍaba)\n# خَضِبْتُمَا (ḵaḍibtumā) /xa.dˤib.tu.maː/: second-person dual past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabtumā", "ḵaḍaba", "ḵuḍibtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبتما (form II)\n# خَضَّبْتُمَا (ḵaḍḍabtumā) /xadˤ.dˤab.tu.maː/: second-person dual past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبْتُمَا (ḵuḍḍibtumā) /xudˤ.dˤib.tu.maː/: second-person dual past passive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabtumā", "ḵaḍḍaba", "ḵuḍḍibtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبا (form I)\n# خَضَبَا (ḵaḍabā) /xa.dˤa.baː/: third-person masculine dual past active of خَضَبَ (ḵaḍaba)\n# خُضِبَا (ḵuḍibā) /xu.dˤi.baː/: third-person masculine dual past passive of خَضَبَ (ḵaḍaba)\n# خَضِبَا (ḵaḍibā) /xa.dˤi.baː/: third-person masculine dual past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabā", "ḵaḍaba", "ḵuḍibā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبا (form II)\n# خَضَّبَا (ḵaḍḍabā) /xadˤ.dˤa.baː/: third-person masculine dual past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبَا (ḵuḍḍibā) /xudˤ.dˤi.baː/: third-person masculine dual past passive of خَضَّبَ (ḵaḍḍaba)\n# خَضِّبَا (ḵaḍḍibā) /xadˤ.dˤi.baː/: second-person dual imperative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabā", "ḵaḍḍaba", "ḵuḍḍibā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبتا (form I)\n# خَضَبَتَا (ḵaḍabatā) /xa.dˤa.ba.taː/: third-person feminine dual past active of خَضَبَ (ḵaḍaba)\n# خُضِبَتَا (ḵuḍibatā) /xu.dˤi.ba.taː/: third-person feminine dual past passive of خَضَبَ (ḵaḍaba)\n# خَضِبَتَا (ḵaḍibatā) /xa.dˤi.ba.taː/: third-person feminine dual past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabatā", "ḵaḍaba", "ḵuḍibatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبتا (form II)\n# خَضَّبَتَا (ḵaḍḍabatā) /xadˤ.dˤa.ba.taː/: third-person feminine dual past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبَتَا (ḵuḍḍibatā) /xudˤ.dˤi.ba.taː/: third-person feminine dual past passive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabatā", "ḵaḍḍaba", "ḵuḍḍibatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبنا (form I)\n# خَضَبْنَا (ḵaḍabnā) /xa.dˤab.naː/: first-person plural past active of خَضَبَ (ḵaḍaba)\n# خُضِبْنَا (ḵuḍibnā) /xu.dˤib.naː/: first-person plural past passive of خَضَبَ (ḵaḍaba)\n# خَضِبْنَا (ḵaḍibnā) /xa.dˤib.naː/: first-person plural past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabnā", "ḵaḍaba", "ḵuḍibnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبنا (form II)\n# خَضَّبْنَا (ḵaḍḍabnā) /xadˤ.dˤab.naː/: first-person plural past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبْنَا (ḵuḍḍibnā) /xudˤ.dˤib.naː/: first-person plural past passive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabnā", "ḵaḍḍaba", "ḵuḍḍibnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبت (form I)\n# خَضَبْتُ (ḵaḍabtu) /xa.dˤab.tu/: first-person singular past active of خَضَبَ (ḵaḍaba)\n# خَضَبْتَ (ḵaḍabta) /xa.dˤab.ta/: second-person masculine singular past active of خَضَبَ (ḵaḍaba)\n# خَضَبْتِ (ḵaḍabti) /xa.dˤab.ti/: second-person feminine singular past active of خَضَبَ (ḵaḍaba)\n# خَضَبَتْ (ḵaḍabat) /xa.dˤa.bat/: third-person feminine singular past active of خَضَبَ (ḵaḍaba)\n# خُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabtu", "ḵaḍaba", "ḵaḍabta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبت (form II)\n# خَضَّبْتُ (ḵaḍḍabtu) /xadˤ.dˤab.tu/: first-person singular past active of خَضَّبَ (ḵaḍḍaba)\n# خَضَّبْتَ (ḵaḍḍabta) /xadˤ.dˤab.ta/: second-person masculine singular past active of خَضَّبَ (ḵaḍḍaba)\n# خَضَّبْتِ (ḵaḍḍabti) /xadˤ.dˤab.ti/: second-person feminine singular past active of خَضَّبَ (ḵaḍḍaba)\n# خَضَّبَتْ (ḵaḍḍabat) /xadˤ.dˤa.bat/: third-person feminine singular past active ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabtu", "ḵaḍḍaba", "ḵaḍḍabta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبتم (form I)\n# خَضَبْتُمْ (ḵaḍabtum) /xa.dˤab.tum/: second-person masculine plural past active of خَضَبَ (ḵaḍaba)\n# خُضِبْتُمْ (ḵuḍibtum) /xu.dˤib.tum/: second-person masculine plural past passive of خَضَبَ (ḵaḍaba)\n# خَضِبْتُمْ (ḵaḍibtum) /xa.dˤib.tum/: second-person masculine plural past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabtum", "ḵaḍaba", "ḵuḍibtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبتم (form II)\n# خَضَّبْتُمْ (ḵaḍḍabtum) /xadˤ.dˤab.tum/: second-person masculine plural past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبْتُمْ (ḵuḍḍibtum) /xudˤ.dˤib.tum/: second-person masculine plural past passive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabtum", "ḵaḍḍaba", "ḵuḍḍibtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبن (form I)\n# خَضَبْنَ (ḵaḍabna) /xa.dˤab.na/: third-person feminine plural past active of خَضَبَ (ḵaḍaba)\n# خُضِبْنَ (ḵuḍibna) /xu.dˤib.na/: third-person feminine plural past passive of خَضَبَ (ḵaḍaba)\n# خَضِبْنَ (ḵaḍibna) /xa.dˤib.na/: third-person feminine plural past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabna", "ḵaḍaba", "ḵuḍibna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبن (form II)\n# خَضَّبْنَ (ḵaḍḍabna) /xadˤ.dˤab.na/: third-person feminine plural past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبْنَ (ḵuḍḍibna) /xudˤ.dˤib.na/: third-person feminine plural past passive of خَضَّبَ (ḵaḍḍaba)\n# خَضِّبْنَ (ḵaḍḍibna) /xadˤ.dˤib.na/: second-person feminine plural imperative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabna", "ḵaḍḍaba", "ḵuḍḍibna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبوا (form I)\n# خَضَبُوا (ḵaḍabū) /xa.dˤa.buː/: third-person masculine plural past active of خَضَبَ (ḵaḍaba)\n# خُضِبُوا (ḵuḍibū) /xu.dˤi.buː/: third-person masculine plural past passive of خَضَبَ (ḵaḍaba)\n# خَضِبُوا (ḵaḍibū) /xa.dˤi.buː/: third-person masculine plural past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabū", "ḵaḍaba", "ḵuḍibū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبوا (form II)\n# خَضَّبُوا (ḵaḍḍabū) /xadˤ.dˤa.buː/: third-person masculine plural past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبُوا (ḵuḍḍibū) /xudˤ.dˤi.buː/: third-person masculine plural past passive of خَضَّبَ (ḵaḍḍaba)\n# خَضِّبُوا (ḵaḍḍibū) /xadˤ.dˤi.buː/: second-person masculine plural imperative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabū", "ḵaḍḍaba", "ḵuḍḍibū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبين (form I)\n# تَخْضِبِينَ (taḵḍibīna) /tax.dˤi.biː.na/: second-person feminine singular non-past active indicative of خَضَبَ (ḵaḍaba)\n# تُخْضَبِينَ (tuḵḍabīna) /tux.dˤa.biː.na/: second-person feminine singular non-past passive indicative of خَضَبَ (ḵaḍaba)\n# تَخْضَبِينَ (taḵḍabīna) /tax.dˤa.biː.na/: second-person feminine singular non-past active indicative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibīna", "ḵaḍaba", "tuḵḍabīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبين (form II)\n# تُخَضِّبِينَ (tuḵaḍḍibīna) /tu.xadˤ.dˤi.biː.na/: second-person feminine singular non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# تُخَضَّبِينَ (tuḵaḍḍabīna) /tu.xadˤ.dˤa.biː.na/: second-person feminine singular non-past passive indicative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibīna", "ḵaḍḍaba", "tuḵaḍḍabīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خضبتن (form I)\n# خَضَبْتُنَّ (ḵaḍabtunna) /xa.dˤab.tun.na/: second-person feminine plural past active of خَضَبَ (ḵaḍaba)\n# خُضِبْتُنَّ (ḵuḍibtunna) /xu.dˤib.tun.na/: second-person feminine plural past passive of خَضَبَ (ḵaḍaba)\n# خَضِبْتُنَّ (ḵaḍibtunna) /xa.dˤib.tun.na/: second-person feminine plural past active of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵaḍabtunna", "ḵaḍaba", "ḵuḍibtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خضبتن (form II)\n# خَضَّبْتُنَّ (ḵaḍḍabtunna) /xadˤ.dˤab.tun.na/: second-person feminine plural past active of خَضَّبَ (ḵaḍḍaba)\n# خُضِّبْتُنَّ (ḵuḍḍibtunna) /xudˤ.dˤib.tun.na/: second-person feminine plural past passive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍabtunna", "ḵaḍḍaba", "ḵuḍḍibtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضب (form I)\n# يَخْضِبُ (yaḵḍibu) /jax.dˤi.bu/: third-person masculine singular non-past active indicative of خَضَبَ (ḵaḍaba)\n# يُخْضَبُ (yuḵḍabu) /jux.dˤa.bu/: third-person masculine singular non-past passive indicative of خَضَبَ (ḵaḍaba)\n# يَخْضِبَ (yaḵḍiba) /jax.dˤi.ba/: third-person masculine singular non-past active subjunctive of خَضَبَ (ḵaḍaba)\n# يُخْضَبَ (yuḵḍaba) /jux.dˤa.ba/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibu", "ḵaḍaba", "yuḵḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضب (form II)\n# يُخَضِّبُ (yuḵaḍḍibu) /ju.xadˤ.dˤi.bu/: third-person masculine singular non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبُ (yuḵaḍḍabu) /ju.xadˤ.dˤa.bu/: third-person masculine singular non-past passive indicative of خَضَّبَ (ḵaḍḍaba)\n# يُخَضِّبَ (yuḵaḍḍiba) /ju.xadˤ.dˤi.ba/: third-person masculine singular non-past active subjunctive of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبَ (yuḵa",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibu", "ḵaḍḍaba", "yuḵaḍḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أخضب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أخضب (form I)\n# أَخْضِبُ (ʔaḵḍibu) /ʔax.dˤi.bu/: first-person singular non-past active indicative of خَضَبَ (ḵaḍaba)\n# أُخْضَبُ (ʔuḵḍabu) /ʔux.dˤa.bu/: first-person singular non-past passive indicative of خَضَبَ (ḵaḍaba)\n# أَخْضِبَ (ʔaḵḍiba) /ʔax.dˤi.ba/: first-person singular non-past active subjunctive of خَضَبَ (ḵaḍaba)\n# أُخْضَبَ (ʔuḵḍaba) /ʔux.dˤa.ba/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḵḍibu", "ḵaḍaba", "ʔuḵḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أخضب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أخضب (form II)\n# أُخَضِّبُ (ʔuḵaḍḍibu) /ʔu.xadˤ.dˤi.bu/: first-person singular non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# أُخَضَّبُ (ʔuḵaḍḍabu) /ʔu.xadˤ.dˤa.bu/: first-person singular non-past passive indicative of خَضَّبَ (ḵaḍḍaba)\n# أُخَضِّبَ (ʔuḵaḍḍiba) /ʔu.xadˤ.dˤi.ba/: first-person singular non-past active subjunctive of خَضَّبَ (ḵaḍḍaba)\n# أُخَضَّبَ (ʔuḵaḍḍaba) /ʔu.xadˤ.dˤa.ba/: first",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuḵaḍḍibu", "ḵaḍḍaba", "ʔuḵaḍḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضبان (form I)\n# يَخْضِبَانِ (yaḵḍibāni) /jax.dˤi.baː.ni/: third-person masculine dual non-past active indicative of خَضَبَ (ḵaḍaba)\n# يُخْضَبَانِ (yuḵḍabāni) /jux.dˤa.baː.ni/: third-person masculine dual non-past passive indicative of خَضَبَ (ḵaḍaba)\n# يَخْضَبَانِ (yaḵḍabāni) /jax.dˤa.baː.ni/: third-person masculine dual non-past active indicative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibāni", "ḵaḍaba", "yuḵḍabāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضبان (form II)\n# يُخَضِّبَانِ (yuḵaḍḍibāni) /ju.xadˤ.dˤi.baː.ni/: third-person masculine dual non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبَانِ (yuḵaḍḍabāni) /ju.xadˤ.dˤa.baː.ni/: third-person masculine dual non-past passive indicative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibāni", "ḵaḍḍaba", "yuḵaḍḍabāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبان (form I)\n# تَخْضِبَانِ (taḵḍibāni) /tax.dˤi.baː.ni/: inflection of خَضَبَ (ḵaḍaba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُخْضَبَانِ (tuḵḍabāni) /tux.dˤa.baː.ni/: inflection of خَضَبَ (ḵaḍaba):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative\n# تَخْضَبَانِ (taḵḍa",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibāni", "ḵaḍaba", "tuḵḍabāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبان (form II)\n# تُخَضِّبَانِ (tuḵaḍḍibāni) /tu.xadˤ.dˤi.baː.ni/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُخَضَّبَانِ (tuḵaḍḍabāni) /tu.xadˤ.dˤa.baː.ni/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibāni", "ḵaḍḍaba", "tuḵaḍḍabāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضب (form I)\n# تَخْضِبُ (taḵḍibu) /tax.dˤi.bu/: inflection of خَضَبَ (ḵaḍaba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُخْضَبُ (tuḵḍabu) /tux.dˤa.bu/: inflection of خَضَبَ (ḵaḍaba):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibu", "ḵaḍaba", "tuḵḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضب (form II)\n# تُخَضِّبُ (tuḵaḍḍibu) /tu.xadˤ.dˤi.bu/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُخَضَّبُ (tuḵaḍḍabu) /tu.xadˤ.dˤa.bu/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past pass",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibu", "ḵaḍḍaba", "tuḵaḍḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نخضب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نخضب (form I)\n# نَخْضِبُ (naḵḍibu) /nax.dˤi.bu/: first-person plural non-past active indicative of خَضَبَ (ḵaḍaba)\n# نُخْضَبُ (nuḵḍabu) /nux.dˤa.bu/: first-person plural non-past passive indicative of خَضَبَ (ḵaḍaba)\n# نَخْضِبَ (naḵḍiba) /nax.dˤi.ba/: first-person plural non-past active subjunctive of خَضَبَ (ḵaḍaba)\n# نُخْضَبَ (nuḵḍaba) /nux.dˤa.ba/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naḵḍibu", "ḵaḍaba", "nuḵḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نخضب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نخضب (form II)\n# نُخَضِّبُ (nuḵaḍḍibu) /nu.xadˤ.dˤi.bu/: first-person plural non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# نُخَضَّبُ (nuḵaḍḍabu) /nu.xadˤ.dˤa.bu/: first-person plural non-past passive indicative of خَضَّبَ (ḵaḍḍaba)\n# نُخَضِّبَ (nuḵaḍḍiba) /nu.xadˤ.dˤi.ba/: first-person plural non-past active subjunctive of خَضَّبَ (ḵaḍḍaba)\n# نُخَضَّبَ (nuḵaḍḍaba) /nu.xadˤ.dˤa.ba/: first-perso",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuḵaḍḍibu", "ḵaḍḍaba", "nuḵaḍḍabu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبن (form I)\n# تَخْضِبْنَ (taḵḍibna) /tax.dˤib.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تُخْضَبْنَ (tuḵḍabna) /tux.dˤab.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تَخْضَبْنَ (taḵḍabna) /tax.dˤab.na/: second-person feminine plural non-past active indicative/subjunctive/jussiv",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibna", "ḵaḍaba", "tuḵḍabna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبن (form II)\n# تُخَضِّبْنَ (tuḵaḍḍibna) /tu.xadˤ.dˤib.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# تُخَضَّبْنَ (tuḵaḍḍabna) /tu.xadˤ.dˤab.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibna", "ḵaḍḍaba", "tuḵaḍḍabna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبون (form I)\n# تَخْضِبُونَ (taḵḍibūna) /tax.dˤi.buː.na/: second-person masculine plural non-past active indicative of خَضَبَ (ḵaḍaba)\n# تُخْضَبُونَ (tuḵḍabūna) /tux.dˤa.buː.na/: second-person masculine plural non-past passive indicative of خَضَبَ (ḵaḍaba)\n# تَخْضَبُونَ (taḵḍabūna) /tax.dˤa.buː.na/: second-person masculine plural non-past active indicative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibūna", "ḵaḍaba", "tuḵḍabūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبون (form II)\n# تُخَضِّبُونَ (tuḵaḍḍibūna) /tu.xadˤ.dˤi.buː.na/: second-person masculine plural non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# تُخَضَّبُونَ (tuḵaḍḍabūna) /tu.xadˤ.dˤa.buː.na/: second-person masculine plural non-past passive indicative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibūna", "ḵaḍḍaba", "tuḵaḍḍabūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضبن (form I)\n# يَخْضِبْنَ (yaḵḍibna) /jax.dˤib.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يُخْضَبْنَ (yuḵḍabna) /jux.dˤab.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يَخْضَبْنَ (yaḵḍabna) /jax.dˤab.na/: third-person feminine plural non-past active indicative/subjunctive/jussive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibna", "ḵaḍaba", "yuḵḍabna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضبن (form II)\n# يُخَضِّبْنَ (yuḵaḍḍibna) /ju.xadˤ.dˤib.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبْنَ (yuḵaḍḍabna) /ju.xadˤ.dˤab.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibna", "ḵaḍḍaba", "yuḵaḍḍabna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضبا (form I)\n# يَخْضِبَا (yaḵḍibā) /jax.dˤi.baː/: third-person masculine dual non-past active subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يُخْضَبَا (yuḵḍabā) /jux.dˤa.baː/: third-person masculine dual non-past passive subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يَخْضَبَا (yaḵḍabā) /jax.dˤa.baː/: third-person masculine dual non-past active subjunctive/jussive of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibā", "ḵaḍaba", "yuḵḍabā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضبا (form II)\n# يُخَضِّبَا (yuḵaḍḍibā) /ju.xadˤ.dˤi.baː/: third-person masculine dual non-past active subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبَا (yuḵaḍḍabā) /ju.xadˤ.dˤa.baː/: third-person masculine dual non-past passive subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibā", "ḵaḍḍaba", "yuḵaḍḍabā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضبون (form I)\n# يَخْضِبُونَ (yaḵḍibūna) /jax.dˤi.buː.na/: third-person masculine plural non-past active indicative of خَضَبَ (ḵaḍaba)\n# يُخْضَبُونَ (yuḵḍabūna) /jux.dˤa.buː.na/: third-person masculine plural non-past passive indicative of خَضَبَ (ḵaḍaba)\n# يَخْضَبُونَ (yaḵḍabūna) /jax.dˤa.buː.na/: third-person masculine plural non-past active indicative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibūna", "ḵaḍaba", "yuḵḍabūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضبون (form II)\n# يُخَضِّبُونَ (yuḵaḍḍibūna) /ju.xadˤ.dˤi.buː.na/: third-person masculine plural non-past active indicative of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبُونَ (yuḵaḍḍabūna) /ju.xadˤ.dˤa.buː.na/: third-person masculine plural non-past passive indicative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibūna", "ḵaḍḍaba", "yuḵaḍḍabūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخضبوا (form I)\n# يَخْضِبُوا (yaḵḍibū) /jax.dˤi.buː/: third-person masculine plural non-past active subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يُخْضَبُوا (yuḵḍabū) /jux.dˤa.buː/: third-person masculine plural non-past passive subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# يَخْضَبُوا (yaḵḍabū) /jax.dˤa.buː/: third-person masculine plural non-past active subjunctive/jussive of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵḍibū", "ḵaḍaba", "yuḵḍabū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يخضبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخضبوا (form II)\n# يُخَضِّبُوا (yuḵaḍḍibū) /ju.xadˤ.dˤi.buː/: third-person masculine plural non-past active subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# يُخَضَّبُوا (yuḵaḍḍabū) /ju.xadˤ.dˤa.buː/: third-person masculine plural non-past passive subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵaḍḍibū", "ḵaḍḍaba", "yuḵaḍḍabū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضب",
+      "tur": "verb",
+      "baslik": "اخضب (form I)\n# اِخْضِبْ (iḵḍib) /ix.dˤib/: second-person masculine singular imperative of خَضَبَ (ḵaḍaba)\n# اِخْضَبْ (iḵḍab) /ix.dˤab/: second-person masculine singular imperative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḵḍib", "ḵaḍaba", "iḵḍab"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبي (form I)\n# تَخْضِبِي (taḵḍibī) /tax.dˤi.biː/: second-person feminine singular non-past active subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تُخْضَبِي (tuḵḍabī) /tux.dˤa.biː/: second-person feminine singular non-past passive subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تَخْضَبِي (taḵḍabī) /tax.dˤa.biː/: second-person feminine singular non-past active subjunctive/jussive of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibī", "ḵaḍaba", "tuḵḍabī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبي (form II)\n# تُخَضِّبِي (tuḵaḍḍibī) /tu.xadˤ.dˤi.biː/: second-person feminine singular non-past active subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# تُخَضَّبِي (tuḵaḍḍabī) /tu.xadˤ.dˤa.biː/: second-person feminine singular non-past passive subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibī", "ḵaḍḍaba", "tuḵaḍḍabī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبا (form I)\n# تَخْضِبَا (taḵḍibā) /tax.dˤi.baː/: inflection of خَضَبَ (ḵaḍaba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُخْضَبَا (tuḵḍabā) /tux.dˤa.baː/: inflection of خَضَبَ (ḵaḍaba):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibā", "ḵaḍaba", "tuḵḍabā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبا (form II)\n# تُخَضِّبَا (tuḵaḍḍibā) /tu.xadˤ.dˤi.baː/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُخَضَّبَا (tuḵaḍḍabā) /tu.xadˤ.dˤa.baː/: inflection of خَضَّبَ (ḵaḍḍaba):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibā", "ḵaḍḍaba", "tuḵaḍḍabā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تخضبوا (form I)\n# تَخْضِبُوا (taḵḍibū) /tax.dˤi.buː/: second-person masculine plural non-past active subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تُخْضَبُوا (tuḵḍabū) /tux.dˤa.buː/: second-person masculine plural non-past passive subjunctive/jussive of خَضَبَ (ḵaḍaba)\n# تَخْضَبُوا (taḵḍabū) /tax.dˤa.buː/: second-person masculine plural non-past active subjunctive/jussive of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵḍibū", "ḵaḍaba", "tuḵḍabū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخضبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخضبوا (form II)\n# تُخَضِّبُوا (tuḵaḍḍibū) /tu.xadˤ.dˤi.buː/: second-person masculine plural non-past active subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)\n# تُخَضَّبُوا (tuḵaḍḍabū) /tu.xadˤ.dˤa.buː/: second-person masculine plural non-past passive subjunctive/jussive of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵaḍḍibū", "ḵaḍḍaba", "tuḵaḍḍabū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضبي",
+      "tur": "verb",
+      "baslik": "اخضبي (form I)\n# اِخْضِبِي (iḵḍibī) /ix.dˤi.biː/: second-person feminine singular imperative of خَضَبَ (ḵaḍaba)\n# اِخْضَبِي (iḵḍabī) /ix.dˤa.biː/: second-person feminine singular imperative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḵḍibī", "ḵaḍaba", "iḵḍabī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضبوا",
+      "tur": "verb",
+      "baslik": "اخضبوا (form I)\n# اِخْضِبُوا (iḵḍibū) /ix.dˤi.buː/: second-person masculine plural imperative of خَضَبَ (ḵaḍaba)\n# اِخْضَبُوا (iḵḍabū) /ix.dˤa.buː/: second-person masculine plural imperative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḵḍibū", "ḵaḍaba", "iḵḍabū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "خضبي",
+      "tur": "verb",
+      "baslik": "خَضِّبِي • (ḵaḍḍibī) (form II) /xadˤ.dˤi.biː/\n# second-person feminine singular imperative of خَضَّبَ (ḵaḍḍaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵaḍḍibī", "ḵaḍḍaba"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضبن",
+      "tur": "verb",
+      "baslik": "اخضبن (form I)\n# اِخْضِبْنَ (iḵḍibna) /ix.dˤib.na/: second-person feminine plural imperative of خَضَبَ (ḵaḍaba)\n# اِخْضَبْنَ (iḵḍabna) /ix.dˤab.na/: second-person feminine plural imperative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḵḍibna", "ḵaḍaba", "iḵḍabna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضبا",
+      "tur": "verb",
+      "baslik": "اخضبا (form I)\n# اِخْضِبَا (iḵḍibā) /ix.dˤi.baː/: second-person dual imperative of خَضَبَ (ḵaḍaba)\n# اِخْضَبَا (iḵḍabā) /ix.dˤa.baː/: second-person dual imperative of خَضِبَ (ḵaḍiba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḵḍibā", "ḵaḍaba", "iḵḍabā"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Tool noun from the root خ ض ب (ḵ ḍ b).",
+      "kognatlar": [
+        ["خ ض ب", "Appendix:Arabic roots/خ ض ب"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "color.v.04",
+    "orta": "verb.creation",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "color.v.04",
+    "dayanak_tanim": "decorate with colors",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 42,
+      "merkez_kok": "دثر",
+      "merkez_mana": "Tedsîr: örtmek, bürümek; desr: örtü",
+      "boy": 109
+    },
+    "ince": {
+      "kume": 280,
+      "merkez_kok": "كشط",
+      "merkez_mana": "Keşt: sıyırmak, soymak",
+      "boy": 30
+    }
+  },
+  "wordnet": ["color.v.04", "paint.v.01"],
+  "muhassas": {
+    "kitap": "الإبل",
+    "bab": "مواضع الظباء والبقر وربضها",
+    "kok_gecis": 66.0,
+    "kitapta_gecis": 14.0,
+    "zenginlesme": 3.26
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ظليم خاضب: أكل الربيع فاحمرت ساقاه وقوادمه: وخضبت العضاه: اخضرت وتفطرت. وخضبت الأرض وأخضبت وتخضبت: ظهر نبتها. وتقول: رأيت الأرض مخضبة، ويوشك أن تكون مخصبه.",
+        "prototipe_benzerlik": 0.211,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.211
+  }
+}

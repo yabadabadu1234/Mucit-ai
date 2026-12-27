@@ -1,0 +1,969 @@
+{
+  "kok": "خضر",
+  "tur": "isim",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 8
+  },
+  "fiil": "yeşer",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "خ",
+    "fasil": "خض",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Hadr: yeşil; hadrâ: yeşil",
+  "esas_manalar": "yeşillik{yeşil, taze;çayır, ekin}",
+  "lugat": {
+    "Luggat": [
+      {
+        "madde": "ahzar",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yeşil✅"
+          }
+        ],
+        "kelime": ["أَخْضَر"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "AHDAR – AHZAR",
+        "tur": "sıf.",
+        "koken": "✅Ar. ḫaḍr – ḫuḍret “yeşermek”ten aḫḍar✅",
+        "yazilis": "ﺍﺧﻀﺮ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yeşil, yemyeşil✅",
+            "misaller": [
+              ["Hattı hem çünki cennet-i ahdardır", "Kadı Burhâneddin"],
+              ["Onu hem sulaya sakkā-i nîsan / Döşeye ferş-i ahdar der-gülistan", "Şemseddin Sivâsî"],
+              ["Çemen bir bahr-i ahdar şeklini aldı, şöyle kim…", "Recâîzâde M. Ekrem"]
+            ]
+          }
+        ],
+        "kelime": ["أَخْضَر"]
+      },
+      {
+        "madde": "HADRÂ – HAZRÂ",
+        "tur": "sıf.",
+        "koken": "✅Ar. ḫaḍr – ḫuḍre t “yeşermek”ten aḫḍar ’ın müennes şekli ḫaḍrā’✅",
+        "yazilis": "ﺧﻀﺮﺍﺀ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yeşil✅",
+            "misaller": [
+              ["Dıraht-ı hadrâ.", ""],
+              ["Kubbe-i hadrâ.", ""],
+              ["Havâ ârâyiş-i gülzâra oldu çehre-güşâ / Bahâr gülşene giydirdi hulle-i hadrâ", "Fuzûlî"]
+            ]
+          },
+          {
+            "no": 2,
+            "etiket": "i.",
+            "tanim": "✅Yenen yeşillik, sebze✅"
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Hadrâ-i dimen",
+            "tanim": "“Çöplük bitkisi” mec"
+          },
+          {
+            "deyim": "Orta malı olan, soysuz güzel kadın",
+            "tanim": "Mehpeyker gibi seyyiat ile perverde olmuş bir hadrâ-i dimen (Nâmık Kemal)"
+          }
+        ],
+        "kelime": ["خَضْرَاء"]
+      },
+      {
+        "madde": "AHDAR – AHZAR",
+        "metin": "✅( ﺍﺧﻀﺮ ) sıf. (Ar. ḫaḍr – ḫuḍret “yeşermek”ten aḫḍar ) Yeşil, yemyeşil: Hattı hem çünki cennet-i ahdardır (Kadı Burhâneddin). Onu hem sulaya sakkā-i nîsan / Döşeye ferş-i ahdar der-gülistan (Şemseddin Sivâsî). Çemen bir bahr-i ahdar şeklini aldı, şöyle kim… (Recâîzâde M. Ekrem).✅",
+        "arapca": ["اخضر"],
+        "eslesme": "arapça yazılış kökle uyuştu",
+        "kelime": ["أَخْضَر"]
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "Ahzar",
+        "sayfa": 81,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["أَخْضَر"]
+      }
+    ],
+    "Kamus": [],
+    "Vankulu": [],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Hâzir",
+        "sayfa": 473,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["خَضِر"]
+      },
+      {
+        "madde": "Hâzir",
+        "sayfa": 472,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["خَضِر"]
+      },
+      {
+        "madde": "Hâzir",
+        "sayfa": 420,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["خَضِر"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "خَضِرَ",
+      "metin": "(خَضِرَ) الْخَاءُ وَالضَّادُ وَالرَّاءُ أَصْلٌ وَاحِدٌ مُسْتَقِيمٌ، وَمَحْمُولٌ عَلَيْهِ. فَالْخُضْرَةُ مِنَ الْأَلْوَانِ مَعْرُوفَةٌ. وَالْخَضْرَاءُ: السَّمَاءُ، لِلَوْنِهَا، كَمَا سُمِّيَتِ الْأَرْضُ الْغَبْرَاءُ. وَكَتِيبَةٌ خَضْرَاءُ، إِذَا كَانَتْ عِلْيَتُهَا سَوَادَ الْحَدِيدِ، وَذَلِكَ أَنَّ كُلَّ مَا خَالَفَ الْبَيَاضَ فَهُوَ فِي حَيِّزِ السَّوَادِ ; فَلِذَلِكَ تَدَاخَلَتْ هَذِهِ الصِّفَاتُ، فَيُسَمَّى الْأَسْوَدُ أَخْضَرَ. قَالَ اللَّهُ تَعَالَى فِي صِفَةِ الْجَنَّتَيْنِ: {مُدْهَامَّتَانِ} [الرحمن: 64] أَيْ سَوْدَاوَانِ. وَهَذَا مِنَ الْخُضْرَةِ ; وَذَلِكَ أَنَّ النَّبَاتَ النَّاعِمَ الرَّيَّانَ يُرَى لِشِدَّةِ خُضْرَتِهِ مِنْ بُعْدٍ أَسْوَدَ. وَلِذَلِكَ سُمِّيَ سَوَادُ الْعِرَاقِ لِكَثْرَةِ شَجَرِهِ. وَالْخُضْرُ: قَوْمٌ سُمُّوا بِذَلِكَ لِسَوَادِ أَلْوَانِهِمْ. وَالْخُضْرَةُ فِي شِيَاتِ الْخَيْلِ: الْغُبْرَةُ تُخَالِطُهَا دُهْمَةٌ. فَأَمَّا قَوْلُهُ:\nوَأَنَا الْأَخْضَرُ مَنْ يَعْرِفُنِي ... أَخْضَرُ الْجِلْدَةِ فِي بَيْتِ الْعَرَبْ\nفَإِنَّهُ يَقُولُ: أَنَا خَالِصٌ; لِأَنَّ أَلْوَانَ الْعَرَبِ سُمْرَةٌ. فَأَمَّا الْحَدِيثُ: &quot; «إِيَّاكُمْ وَخَضْرَاءَ الدِّمَنْ» &quot; فَإِنَّ تِلْكَ الْمَرْأَةَ الْحَسْنَاءَ فِي مُنْبِتٍ سَوْءٍ، كَأَنَّهَا شَجَرَةٌ نَاضِرَةٌ فِي دِمْنَةِ بَعْرٍ. وَالْمُخَاضَرَةُ: بَيْعُ الثِّمَارِ قَبْلَ بُدُوِّ صَلَاحِهَا ; وَهُوَ مَنْهِيٌّ عَنْهُ. وَأَمَّا قَوْلُهُمْ: &quot; خُضْرُ الْمَزَادِ &quot; فَيُقَالُ إِنَّهَا الَّتِي بَقِيَتْ فِيهَا بَقَايَا مَاءٍ فَاخْضَرَّتْ مِنَ الْقِدَمِ، وَيُقَالُ بَلْ خُضْرُ الْمَزَادِ الْكُرُوشُ.\nوَيُقَالُ إِنَّ الْخَضَارَ الْبَقْلُ الْأَوَّلُ.\nفَأَمَّا قَوْلُهُ: &quot; ذَهَبَ دَمُهُ خِضْرًا &quot;، إِذَا طُلَّ. فَأَحْسِبُهُ مِنَ الْبَابِ. يَقُولُ: ذَهَبَ دَمُهُ طَرِيًّا كَالنَّبَاتِ الْأَخْضَرِ، الَّذِي إِذَا قُطِعَ لَمْ يُنْتَفَعْ بِهِ بَعْدَ ذَلِكَ وَبَطَلَ وَذَبُلَ.\nفَأَمَّا قَوْلُهُمْ إِنَّ الْخَضَارَ اللَّبَنُ الَّذِي أُكْثِرُ مَاؤُهُ، فَصَحِيحٌ، وَهُوَ مِنَ الْبَابِ ; لِأَنَّهُ إِذَا كَانَ كَذَا غَلَبَ الْمَاءُ، وَالْمَاءُ يُسَمَّى الْأَسْمَرُ. وَقَدْ قُلْنَا إِنَّهُمْ يُسَمُّونَ الْأَسْوَدَ أَخْضَرَ، وَلِذَلِكَ يُسَمَّى الْبَحْرُ خُضَارَةً.\n[بَابُ الْخَاءِ وَالطَّاءِ وَمَا يَثْلِثُهُمَا]",
+      "baslik_tr": "✅Hadira (خَضِرَ)✅",
+      "metin_tr": "✅(Hadira) Hâ, dâd ve râ harfleri müstakim tek bir asıl ve buna hamledilen manalardır. Malum olduğu üzere 'hudre' renklerden yeşilliktir. Semaya renginden ötürü 'hadrâ' denilmiştir; tıpkı yerin 'gabrâ' diye isimlendirilmesi gibi. Bir süvari bölüğünün ekseriyeti demir karası (zırh) içinde olduğunda 'ketîbetün hadrâ' denilir. Zira beyazlığa muhalif olan her renk siyahlık dairesindedir; bu yüzden bu vasıflar birbirine tedahül etmiş ve siyaha da 'ahdar' (yeşil) denilmiştir. Allah Teâlâ iki cennetin vasfında {مُدْهَامَّتَانِ} [Rahman: 64] yani yemyeşil olduklarından dolayı kapkara görünen buyurmuştur. Bu mana da yeşilliktendir; çünkü taze ve sulu nebat, yeşilliğinin şiddetinden ötürü uzaktan siyah görünür. Irak'a da ağaçlarının kesretinden dolayı 'Sevâdü'l-Irak' denilmiştir. 'Hudr' kabilesi renklerinin esmer ve siyaha çalar olmasından ötürü bu isimle anılmıştır. Atların alacalarındaki 'hudre' ise siyahlığa karışmış boz renktir. Şairin 'Ve ene'l-ahdaru men ya'rifunî... ahdaru'l-cildeti fî beyti'l-Arab' sözüne gelince, 'ben halis Arabım' demek istemektedir; zira Arapların rengi esmerdir. 'İyyâküm ve hadrâe'd-dimen' (mezbelelikte biten güzel kadından sakınınız) hadis-i şerifindeki 'hadrâü'd-dimen', gübre yığını üzerinde bitmiş taze bir ağaç gibi kötü bir menşeden yetişen güzel kadın demektir. 'Muhâdara', meyvelerin olgunluğu belirmeden önce satılması olup nehyedilmiştir. 'Hudru'l-mezâd' tabirine gelince; içinde su artıkları kalıp eskimekten yeşermiş kırbalar olduğu söylendiği gibi, kırba yapımında kullanılan işkembeler olduğu da söylenmiştir. 'Hadâr'ın ilk çıkan sebze olduğu da söylenir. 'Zehebe demuhû hidren' sözü, kanı heder olup boşa gittiğinde söylenir; bunun da bu babdan olduğunu zannediyorum. Sanki kesildiğinde artık kendisinden istifade edilemeyen, batıl olup solan yeşil nebat gibi kanı taze iken boşa gitti demek olur. 'Hadâr'ın suyu çok katılmış süt olduğu sözü de sahih olup bu babdandır; zira öyle olunca su galip gelir, suya ise 'esmer' denilir. Arapların siyaha 'ahdar' dediklerini söylemiştik; bu sebeple denize de 'hudâre' denilmiştir. [Hâ ve Tâ ile Mütesallis Kelimeler Babı]✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الخاء والضاد",
+    "baslik": "خضر",
+    "mihveri": "الامتلاء بالغضاضة والري مع ذلك اللون المريح. كما في النبات الغض. {وَسَبْعَ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ} [يوسف: 43]، {فَأَخْرَجْنَا مِنْهُ خَضِرًا} [الأنعام: 99] نباتا غضّا {الَّذِي جَعَلَ لَكُمْ مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا} [يس: 80] وملاحظة الأصل تبدى المفارقة التي تثير الإيمان بالقُدرة. والخُضرة اللون المعروف هي من جنس الغضاضة، للُطف وقعها على حس العين، مع اقترانها الدائم أو الغالب بالنبات. {وَيَلْبَسُونَ ثِيَابًا خُضْرًا مِنْ سُنْدُسٍ وَإِسْتَبْرَقٍ} [الكهف: 31]. وسائر ما في القرآن من التركيب هو من خضرة اللون هذه.",
+    "tam_metin": "{مُتَّكِئِينَ عَلَى رَفْرَفٍ خُضْرٍ وَعَبْقَرِيٍّ حِسَانٍ (76)} [الرحمن: 76]\n\"كل غَضٍّ خَضِرٌ -كفرح-. وشجرة خضراء وخَضِرَة -كفرحة: غَضّة. والخُضَيرة -كالمصغرة: النِعمة \"يملأ القبر عيه خَضِرًا \"أي نِعَمًا غضة. خَضِرَ الزرعُ (فرح): نَعِمَ، وأخضره الرِيُّ \".\n° المعنى المحوري\nالامتلاء بالغضاضة والري مع ذلك اللون المريح. كما في النبات الغض. {وَسَبْعَ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ} [يوسف: 43]، {فَأَخْرَجْنَا مِنْهُ خَضِرًا} [الأنعام: 99] نباتا غضّا {الَّذِي جَعَلَ لَكُمْ مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا} [يس: 80] وملاحظة الأصل تبدى المفارقة التي تثير الإيمان بالقُدرة.\nوالخُضرة اللون المعروف هي من جنس الغضاضة، للُطف وقعها على حس العين، مع اقترانها الدائم أو الغالب بالنبات. {وَيَلْبَسُونَ ثِيَابًا خُضْرًا مِنْ سُنْدُسٍ وَإِسْتَبْرَقٍ} [الكهف: 31]. وسائر ما في القرآن من التركيب هو من خضرة اللون هذه.",
+    "fasil_ozeti": "° معنى الفصل المعجمي (خض): رخاوة الأثناء مع خثورتها كما يتمثل في الخَضْخاض: النفط -في (خضض)، وفي ما يخاض أي يُخْلط من السويق -في (خوض)، وفي ليونة باطن الشيء الذي يخْضَد فلا يكر أي لا ينفضل بل ينثني فحسب -في (خضد)، وفي غضاضة النبات الأخضر الريان -في (خضر)، وفي العنق الذي يتطامن وشأنه أن يكون منتصبًا مما بوهم إنّه رخو الأثناء، -في (خضع).",
+    "mihveri_tr": "✅O rahatlatıcı renkle birlikte tazelik ve sululukla dolu olmaktır; tıpkı taze nebattaki gibi. {وَسَبْعَ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ} [Yusuf: 43] (yedi yeşil başak ve diğerleri kuru), {فَأَخْرَجْنَا مِنْهُ خَضِرًا} [En'âm: 99] yani ondan taze bir nebat çıkardık, {الَّذِي جَعَلَ لَكُمْ مِنَ الشَّجَرِ الْأَخْضَرِ نَارًا} [Yâsîn: 80] (sizin için yeşil ağaçtan ateş çıkaran). Aslın mülahaza edilmesi, kudret-i İlahiyyeye imanı harekete geçiren o şayan-ı hayret tezadı (yeşil ve yaş ağaçtan ateş çıkmasını) meydana çıkarır. Bilinen yeşil renk olan 'hudre', göz hassasına latif tesiri ve daima veya ekseriyetle nebata mukarin olması hasebiyle tazelik cinsindendir. {وَيَلْبَسُونَ ثِيَابًا خُضْرًا مِنْ سُنْدُسٍ وَإِسْتَبْرَقٍ} [Kehf: 31] (ince ve kalın ipekten yeşil elbiseler giyerler). Kur'an-ı Kerim'de bu kökten gelen sair ifadeler de bu renk yeşilliğindendir.✅"
+  },
+  "zemahseri": {
+    "hakikat": "أرض كثيرة الخضرة والخضر والخضراوات، وأنبتت خضراً أي نباتاً حسناً أخضر. واختضر النبات: أكل أخضر، واختضرت الفاكهة: أكلت قبل إدراكها. وخضرت الشجر واختضرته: قطعته أخضر. ونهى عن المخاضرة وهي بيع الثمر قبل بدو صلاحه.",
+    "mecaz": "ما تحت الخضراء أكرم منه. وكتيبة خضراء لخضرة الحديد. وأباد الله خضراءهم: شجرتهم التي منها تفرعوا. وشاب أخضر. وفلان أخضر: كثير الخير. وأخضر القفا: ابن سوداء أو صفعان. وأخضر البطن: حائك. وأخضر النواجذ: حراث لأكله البقول. \" وإياكم وخضراء الدّمن \" أي المرأة الحسناء في منبت سوء. والأمر بيننا أخضر: جديد لم يخلق. والودة بيننا خضراء. قال ذو الرمة:\nوقد يرى فيها لعين منظر ... أتراب مي والوصال أخضر\nوكنت وراء الأخضر، ووراء خضير وخضارة وهو البحر. واستقى بالخضراء الفري وهي الدلو. وجن عليه أخضر الجناحين، وطار عنا أخضر الجناحين وهو الليل. قال ساعدة بن عليّ بن طفيل:\nوقلت له إني أخاف مفازة ... عليك وملتجاً من الليل أخضرا\nواخضرت الظلمة: اشتد سوادها. قوال الفضل:\nوأنا الأخضر من يعرفني ... أخضر الجلدة من بيت العرب\nخ ض ر م\nوبحر خضرم: كثير الماء، وبئر\nخضرم. ورجل خضرم: كثير العطاء. ورجل مخضرم: دعيّ. وناقة مخضرمة: جدع نصف أذنها، ومنه المخضرم: الذي أدرك الجاهلية والإسلام، كأنما قطع نصفه حيث كان في الجاهلية.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41731",
+      "arapca": ["الخضر"],
+      "ingilizce": [],
+      "tanim": "يعبّر به عن البَسْط فإنّ قُواه المزاجيّة مبسوطة الى عالم الشهادة والغَيب وكذلك قُواه الروحانيّة",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293226", "state"]
+      ],
+      "tanim_tr": "Kendisiyle 'bast' (açılım ve genişlik) ifade edilir; zira onun mizacî kuvvetleri şehadet ve gayb âlemine mebsuttur, ruhani kuvvetleri de böyledir.",
+      "misal_tr": ""
+    },
+    {
+      "id": "46457",
+      "arapca": ["مُوَرِّقٌ", "مُخَضَّرٌ", "خَضِيِرٌ", "نَضِيرٌ", "غَضٌّ", "أَخْضَرُ1", "خُضْرَةٌ"],
+      "ingilizce": [],
+      "tanim": "ما كان له لون أخضر",
+      "misal": "اكتست الأشجار بلونٍ _ بقدوم شهر الربيع",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Yeşil renge sahip olan şey.",
+      "misal_tr": "Bahar ayının gelmesiyle ağaçlar yeşil bir renge büründü."
+    },
+    {
+      "id": "51565",
+      "arapca": ["خَضْراءُ"],
+      "ingilizce": [],
+      "tanim": "صفة مادية تعبر عن خاصية اللون لموجود مادي لونه مثل العشب اليانع",
+      "misal": "اشترت رباب سيارة _",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Rengi taze çimen gibi olan maddî bir mevcudun renk hususiyetini ifade eden maddî sıfat.",
+      "misal_tr": "Rebâb yeşil bir araba satın aldı."
+    },
+    {
+      "id": "52870",
+      "arapca": ["نَباتيٌّ", "خُضَرِيٌّ"],
+      "ingilizce": [],
+      "tanim": "وصف للشخص الذي يأكل الطعام ذي المصدر النباتي ويمتنع عن كل اللحوم والطعام ذي المصدر الحيواني",
+      "misal": "نَصحه الطَّبيب أن يتناول طعاماً _اً حتّى تتحسّن صحته",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bitkisel menşeli gıdalarla beslenip her türlü etten ve hayvansal gıdadan sakınan kimsenin vasfı (vejetaryen).",
+      "misal_tr": "Tabip ona sıhhati düzelinceye kadar bitkisel (vejetaryen) yemek yemesini tavsiye etti."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "اخضر",
+      "tur": "verb",
+      "baslik": "اِخْضَرَّ • (iḵḍarra) IX (non-past يَخْضَرُّ (yaḵḍarru), verbal noun اِخْضِرَار (iḵḍirār))",
+      "anlam": ["to become green", "to become dark"],
+      "etiket": ["obsolete"],
+      "okunus": ["iḵḍarra"],
+      "ipa": ["/ix.dˤar.ra/"],
+      "rl": ["اِخْضَارَّ"],
+      "anlam_tr": ["yeşermek", "kararmak, koyulaşmak"]
+    },
+    {
+      "madde": "أخضر",
+      "tur": "adj",
+      "etim_no": "1.1",
+      "baslik": "أَخْضَر • (ʔaḵḍar) (feminine خَضْرَاء (ḵaḍrāʔ), common plural خُضْر (ḵuḍr))",
+      "etim_sablon": [
+        ["ar-color/defect adjective", "Color or defect adjective"],
+        ["ar-root", "خ ض ر (ḵ ḍ r)"]
+      ],
+      "anlam": ["green; verdant", "dark; black", "gray"],
+      "etiket": ["obsolete"],
+      "okunus": ["ʔaḵḍar"],
+      "ipa": ["/ʔax.dˤar/"],
+      "torunlar": [
+        ["ms", "akhdar", ""],
+        ["mt", "aħdar", ""]
+      ],
+      "etimoloji": 1,
+      "anlam_tr": ["yeşil; yemyeşil", "koyu; siyah", "gri, boz"]
+    },
+    {
+      "madde": "خضرة",
+      "tur": "noun",
+      "baslik": "خُضْرَة • (ḵuḍra) f (plural خُضَر (ḵuḍar))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "green, greenness, green color, verdure",
+        "green plant, vegetable, herb",
+        "dark gray, blackish color",
+        "softness, tenderness"
+      ],
+      "okunus": ["ḵuḍra"],
+      "ipa": ["/xudˤ.ra/"],
+      "etimoloji": 2,
+      "anlam_tr": ["yeşil, yeşillik, yeşil renk", "yeşil nebat, sebze, ot", "koyu gri, siyahımsı renk", "yumuşaklık, tazelik"]
+    },
+    {
+      "madde": "اخضوضر",
+      "tur": "verb",
+      "baslik": "اِخْضَوْضَرَ • (iḵḍawḍara) XII (non-past يَخْضَوْضِرُ (yaḵḍawḍiru), verbal noun اِخْضِيضَار (iḵḍīḍār))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to be green", "to be dark"],
+      "okunus": ["iḵḍawḍara"],
+      "etimoloji": 2,
+      "anlam_tr": ["yeşil olmak", "koyu/siyah olmak"]
+    },
+    {
+      "madde": "اخضوضر",
+      "tur": "verb",
+      "baslik": "اخضوضر (form XII)\n# اِخْضَوْضَرَ (iḵḍawḍara) /ix.dˤaw.dˤa.ra/: third-person masculine singular past active of اِخْضَوْضَرَ (iḵḍawḍara)\n# اِخْضَوْضِرْ (iḵḍawḍir) /ix.dˤaw.dˤir/: second-person masculine singular imperative of اِخْضَوْضَرَ (iḵḍawḍara)",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "etiket": ["form-xii", "no-gloss"],
+      "okunus": ["iḵḍawḍara", "iḵḍawḍir"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اخضار",
+      "tur": "verb",
+      "baslik": "اِخْضَارَّ • (iḵḍārra) XI (non-past يَخْضَارُّ (yaḵḍārru), verbal noun اِخْضِيرَار (iḵḍīrār))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to become green", "to become dark"],
+      "okunus": ["iḵḍārra"],
+      "etimoloji": 2,
+      "anlam_tr": ["yeşermek", "koyulaşmak, kararmak"]
+    },
+    {
+      "madde": "خضر",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "خُضَر • (ḵuḍar) f pl",
+      "anlam": ["plural of خُضْرَة (ḵuḍra)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["خُضْرَة"],
+      "okunus": ["ḵuḍar"],
+      "ipa": ["/xu.dˤar/"],
+      "bag": "asıl madde",
+      "etimoloji": 3,
+      "anlam_tr": ["خُضْرَة (ḵuḍra) kelimesinin cem'i"]
+    },
+    {
+      "madde": "خضر",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "خُضْر • (ḵuḍr) m pl",
+      "anlam": ["plural of أَخْضَر (ʔaḵḍar)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["أَخْضَر"],
+      "okunus": ["ḵuḍr"],
+      "ipa": ["/xudˤr/"],
+      "bag": "asıl madde",
+      "etimoloji": 3,
+      "anlam_tr": ["أَخْضَر (ʔaḵḍar) kelimesinin cem'i"]
+    },
+    {
+      "madde": "اخضيرار",
+      "tur": "noun",
+      "baslik": "اِخْضِيرَار • (iḵḍīrār) m",
+      "anlam": ["verbal noun of اِخْضَارَّ (iḵḍārra) (form XI)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["اِخْضَارَّ"],
+      "okunus": ["iḵḍīrār"],
+      "bag": "asıl madde",
+      "anlam_tr": ["اِخْضَارَّ (iḵḍārra) fiilinin (XI. bab) masdarı"]
+    },
+    {
+      "madde": "اخضرار",
+      "tur": "noun",
+      "baslik": "اِخْضِرَار • (iḵḍirār) m",
+      "anlam": ["verbal noun of اِخْضَرَّ (iḵḍarra) (form IX)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["اِخْضَرَّ"],
+      "okunus": ["iḵḍirār"],
+      "bag": "asıl madde",
+      "anlam_tr": ["اِخْضَرَّ (iḵḍarra) fiilinin (IX. bab) masdarı"]
+    },
+    {
+      "madde": "اخضيضار",
+      "tur": "noun",
+      "baslik": "اِخْضِيضَار • (iḵḍīḍār) m",
+      "anlam": ["verbal noun of اِخْضَوْضَرَ (iḵḍawḍara) (form XII)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["اِخْضَوْضَرَ"],
+      "okunus": ["iḵḍīḍār"],
+      "bag": "asıl madde",
+      "anlam_tr": ["اِخْضَوْضَرَ (iḵḍawḍara) fiilinin (XII. bab) masdarı"]
+    },
+    {
+      "madde": "خضراء",
+      "tur": "adj",
+      "baslik": "خَضْرَاء • (ḵaḍrāʔ)",
+      "anlam": ["feminine singular of أَخْضَر (ʔaḵḍar)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["أَخْضَر"],
+      "okunus": ["ḵaḍrāʔ"],
+      "ipa": ["/xadˤ.raːʔ/"],
+      "torunlar": [
+        ["ota", "خضرا", "hazrâ"],
+        ["fa", "خضرا", "xazrâ"]
+      ],
+      "bag": "asıl madde",
+      "anlam_tr": ["أَخْضَر (ʔaḵḍar) kelimesinin müfred müennesi"]
+    },
+    {
+      "madde": "خضراء",
+      "tur": "noun",
+      "baslik": "خَضْرَاء • (ḵaḍrāʔ) f (dual خَضْرَاوَان (ḵaḍrāwān), plural خَضْرَاوَات (ḵaḍrāwāt))",
+      "anlam": ["vegetable"],
+      "okunus": ["ḵaḍrāʔ"],
+      "ipa": ["/xadˤ.raːʔ/"],
+      "bag": "müştak",
+      "anlam_tr": ["sebze"]
+    },
+    {
+      "madde": "أخضار",
+      "tur": "verb",
+      "baslik": "أخضار (form XI)\n# أَخْضَارُّ (ʔaḵḍārru) /ʔax.dˤaːr.ru/: first-person singular non-past active indicative of اِخْضَارَّ (iḵḍārra)\n# أَخْضَارَّ (ʔaḵḍārra) /ʔax.dˤaːr.ra/: first-person singular non-past active subjunctive/jussive of اِخْضَارَّ (iḵḍārra)\n# أَخْضَارِّ (ʔaḵḍārri) /ʔax.dˤaːr.ri/: first-person singular non-past active jussive of اِخْضَارَّ (iḵḍārra)",
+      "etiket": ["form-xi", "no-gloss"],
+      "okunus": ["ʔaḵḍārru", "iḵḍārra", "ʔaḵḍārra"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "مخضار",
+      "tur": "verb",
+      "anlam": ["active participle of اِخْضَارَّ (iḵḍārra)"],
+      "etiket": ["active", "form-of", "participle"],
+      "form_of": ["اِخْضَارَّ"],
+      "okunus": ["muḵḍārr"],
+      "bag": "asıl madde",
+      "anlam_tr": ["اِخْضَارَّ (iḵḍārra) fiilinin ism-i faili"]
+    },
+    {
+      "madde": "خضار",
+      "tur": "noun",
+      "baslik": "خَضَّار • (ḵaḍḍār) m (plural خَضَّارُون (ḵaḍḍārūn), feminine خَضَّارَة (ḵaḍḍāra))",
+      "esanlamli": ["بَقَّال"],
+      "anlam": ["greengrocer"],
+      "okunus": ["ḵaḍḍār"],
+      "ipa": ["/xadˤ.dˤaːr/"],
+      "anlam_tr": ["manav, sebzeci"]
+    },
+    {
+      "madde": "اخضارا",
+      "tur": "verb",
+      "baslik": "اِخْضَارَّا • (iḵḍārrā) (form XI) /ix.dˤaːr.raː/\n# inflection of اِخْضَارَّ (iḵḍārra):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-xi", "no-gloss"],
+      "okunus": ["iḵḍārrā", "iḵḍārra"],
+      "etimoloji": 3,
+      "bag": "ek"
+    },
+    {
+      "madde": "اخضاري",
+      "tur": "verb",
+      "baslik": "اِخْضَارِّي • (iḵḍārrī) (form XI) /ix.dˤaːr.riː/\n# second-person feminine singular imperative of اِخْضَارَّ (iḵḍārra)",
+      "etiket": ["form-xi", "no-gloss"],
+      "okunus": ["iḵḍārrī", "iḵḍārra"],
+      "etimoloji": 3,
+      "bag": "kelime"
+    },
+    {
+      "madde": "خضراوات",
+      "tur": "noun",
+      "baslik": "خَضْرَاوَات • (ḵaḍrāwāt)",
+      "anlam": ["plural of خَضْرَاء (ḵaḍrāʔ)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["خَضْرَاء"],
+      "okunus": ["ḵaḍrāwāt"],
+      "etimoloji": 3,
+      "bag": "kelime"
+    },
+    {
+      "madde": "أخضر",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "أخضر (form IX)\n# أَخْضَرُّ (ʔaḵḍarru) /ʔax.dˤar.ru/: first-person singular non-past active indicative of اِخْضَرَّ (iḵḍarra)\n# أَخْضَرَّ (ʔaḵḍarra) /ʔax.dˤar.ra/: first-person singular non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)\n# أَخْضَرِّ (ʔaḵḍarri) /ʔax.dˤar.ri/: first-person singular non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["ʔaḵḍarru", "iḵḍarra", "ʔaḵḍarra"]
+    },
+    {
+      "madde": "يخضر",
+      "tur": "verb",
+      "baslik": "يخضر (form IX)\n# يَخْضَرُّ (yaḵḍarru) /jax.dˤar.ru/: third-person masculine singular non-past active indicative of اِخْضَرَّ (iḵḍarra)\n# يَخْضَرَّ (yaḵḍarra) /jax.dˤar.ra/: third-person masculine singular non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)\n# يَخْضَرِّ (yaḵḍarri) /jax.dˤar.ri/: third-person masculine singular non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarru", "iḵḍarra", "yaḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضرر",
+      "tur": "verb",
+      "baslik": "يَخْضَرِرْ • (yaḵḍarir) (form IX) /jax.dˤa.rir/\n# third-person masculine singular non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarir", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضرت",
+      "tur": "verb",
+      "baslik": "اِخْضَرَّتْ • (iḵḍarrat) (form IX) /ix.dˤar.rat/\n# third-person feminine singular past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarrat", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضر",
+      "tur": "verb",
+      "baslik": "تخضر (form IX)\n# تَخْضَرُّ (taḵḍarru) /tax.dˤar.ru/: inflection of اِخْضَرَّ (iḵḍarra):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَخْضَرَّ (taḵḍarra) /tax.dˤar.ra/: inflection of اِخْضَرَّ (iḵḍarra):\n## second-person masculine singular non-past active subjunctive/jussive\n## third-person feminine singular non-past ",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarru", "iḵḍarra", "taḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضرر",
+      "tur": "verb",
+      "baslik": "تَخْضَرِرْ • (taḵḍarir) (form IX) /tax.dˤa.rir/\n# inflection of اِخْضَرَّ (iḵḍarra):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarir", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررت",
+      "tur": "verb",
+      "baslik": "اخضررت (form IX)\n# اِخْضَرَرْتُ (iḵḍarartu) /ix.dˤa.rar.tu/: first-person singular past active of اِخْضَرَّ (iḵḍarra)\n# اِخْضَرَرْتَ (iḵḍararta) /ix.dˤa.rar.ta/: second-person masculine singular past active of اِخْضَرَّ (iḵḍarra)\n# اِخْضَرَرْتِ (iḵḍararti) /ix.dˤa.rar.ti/: second-person feminine singular past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarartu", "iḵḍarra", "iḵḍararta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضرر",
+      "tur": "verb",
+      "baslik": "اِخْضَرِرْ • (iḵḍarir) (form IX) /ix.dˤa.rir/\n# second-person masculine singular imperative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarir", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضرين",
+      "tur": "verb",
+      "baslik": "تَخْضَرِّينَ • (taḵḍarrīna) (form IX) /tax.dˤar.riː.na/\n# second-person feminine singular non-past active indicative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrīna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضري",
+      "tur": "verb",
+      "baslik": "تَخْضَرِّي • (taḵḍarrī) (form IX) /tax.dˤar.riː/\n# second-person feminine singular non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrī", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضري",
+      "tur": "verb",
+      "baslik": "اِخْضَرِّي • (iḵḍarrī) (form IX) /ix.dˤar.riː/\n# second-person feminine singular imperative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarrī", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أخضرر",
+      "tur": "verb",
+      "baslik": "أَخْضَرِرْ • (ʔaḵḍarir) (form IX) /ʔax.dˤa.rir/\n# first-person singular non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["ʔaḵḍarir", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررنا",
+      "tur": "verb",
+      "baslik": "اِخْضَرَرْنَا • (iḵḍararnā) (form IX) /ix.dˤa.rar.naː/\n# first-person plural past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍararnā", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نخضر",
+      "tur": "verb",
+      "baslik": "نخضر (form IX)\n# نَخْضَرُّ (naḵḍarru) /nax.dˤar.ru/: first-person plural non-past active indicative of اِخْضَرَّ (iḵḍarra)\n# نَخْضَرَّ (naḵḍarra) /nax.dˤar.ra/: first-person plural non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)\n# نَخْضَرِّ (naḵḍarri) /nax.dˤar.ri/: first-person plural non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["naḵḍarru", "iḵḍarra", "naḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نخضرر",
+      "tur": "verb",
+      "baslik": "نَخْضَرِرْ • (naḵḍarir) (form IX) /nax.dˤa.rir/\n# first-person plural non-past active jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["naḵḍarir", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررتم",
+      "tur": "verb",
+      "baslik": "اِخْضَرَرْتُمْ • (iḵḍarartum) (form IX) /ix.dˤa.rar.tum/\n# second-person masculine plural past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarartum", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضرون",
+      "tur": "verb",
+      "baslik": "تَخْضَرُّونَ • (taḵḍarrūna) (form IX) /tax.dˤar.ruː.na/\n# second-person masculine plural non-past active indicative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrūna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضروا",
+      "tur": "verb",
+      "baslik": "تَخْضَرُّوا • (taḵḍarrū) (form IX) /tax.dˤar.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrū", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضروا",
+      "tur": "verb",
+      "baslik": "اِخْضَرُّوا • (iḵḍarrū) (form IX) /ix.dˤar.ruː/\n# inflection of اِخْضَرَّ (iḵḍarra):\n## third-person masculine plural past active\n## second-person masculine plural imperative",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarrū", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضرون",
+      "tur": "verb",
+      "baslik": "يَخْضَرُّونَ • (yaḵḍarrūna) (form IX) /jax.dˤar.ruː.na/\n# third-person masculine plural non-past active indicative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarrūna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضروا",
+      "tur": "verb",
+      "baslik": "يَخْضَرُّوا • (yaḵḍarrū) (form IX) /jax.dˤar.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarrū", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررتن",
+      "tur": "verb",
+      "baslik": "اِخْضَرَرْتُنَّ • (iḵḍarartunna) (form IX) /ix.dˤa.rar.tun.na/\n# second-person feminine plural past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarartunna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضررن",
+      "tur": "verb",
+      "baslik": "تَخْضَرِرْنَ • (taḵḍarirna) (form IX) /tax.dˤa.rir.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarirna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررن",
+      "tur": "verb",
+      "baslik": "اخضررن (form IX)\n# اِخْضَرَرْنَ (iḵḍararna) /ix.dˤa.rar.na/: third-person feminine plural past active of اِخْضَرَّ (iḵḍarra)\n# اِخْضَرِرْنَ (iḵḍarirna) /ix.dˤa.rir.na/: second-person feminine plural imperative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍararna", "iḵḍarra", "iḵḍarirna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضررن",
+      "tur": "verb",
+      "baslik": "يَخْضَرِرْنَ • (yaḵḍarirna) (form IX) /jax.dˤa.rir.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarirna", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضررتما",
+      "tur": "verb",
+      "baslik": "اِخْضَرَرْتُمَا • (iḵḍarartumā) (form IX) /ix.dˤa.rar.tu.maː/\n# second-person dual past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarartumā", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضرتا",
+      "tur": "verb",
+      "baslik": "اِخْضَرَّتَا • (iḵḍarratā) (form IX) /ix.dˤar.ra.taː/\n# third-person feminine dual past active of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarratā", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضران",
+      "tur": "verb",
+      "baslik": "تَخْضَرَّانِ • (taḵḍarrāni) (form IX) /tax.dˤar.raː.ni/\n# inflection of اِخْضَرَّ (iḵḍarra):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrāni", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اخضرا",
+      "tur": "verb",
+      "baslik": "اِخْضَرَّا • (iḵḍarrā) (form IX) /ix.dˤar.raː/\n# inflection of اِخْضَرَّ (iḵḍarra):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["iḵḍarrā", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضرا",
+      "tur": "verb",
+      "baslik": "يَخْضَرَّا • (yaḵḍarrā) (form IX) /jax.dˤar.raː/\n# third-person masculine dual non-past active subjunctive/jussive of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarrā", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يخضران",
+      "tur": "verb",
+      "baslik": "يَخْضَرَّانِ • (yaḵḍarrāni) (form IX) /jax.dˤar.raː.ni/\n# third-person masculine dual non-past active indicative of اِخْضَرَّ (iḵḍarra)",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["yaḵḍarrāni", "iḵḍarra"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخضرا",
+      "tur": "verb",
+      "baslik": "تَخْضَرَّا • (taḵḍarrā) (form IX) /tax.dˤar.raː/\n# inflection of اِخْضَرَّ (iḵḍarra):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-ix", "no-gloss"],
+      "okunus": ["taḵḍarrā", "iḵḍarra"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Color or defect adjective from root خ ض ر (ḵ ḍ r).",
+      "kognatlar": [
+        ["خ ض ر", "Appendix:Arabic roots/خ ض ر"]
+      ]
+    },
+    {
+      "metin": "Compare أَخْضَر (ʔaḵḍar, “green”).",
+      "kognatlar": [
+        ["أَخْضَر", "أخضر#Arabic"],
+        ["green", "green"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "etymarab": {
+    "latin": "ḪḌR",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye Dönüş EtymArab ḪḌR خضر BP – • HDAL • © SG | 15Şubat2021 √ḪḌR \"kök\" ❌✅▪ ḪḌR_1 ‘yeşil’ ↗ ʔaḫḍar✅❌ ▪ ḪḌR_2 ‘…’ ↗ …❌✅ ♦ Klasik Arapçadaki semantik değer yelpazesi (BAH2008'e göre): ‘çayırlar, yeşillik, nebat, ağaçlar, yeşil, taze, yumuşak, hoş kokulu, yemyeşil, genç, tecrübesiz, yeni; bereketlenmek’✅❌ ▪ …❌✅ – ▪ DRS 10 (2012) #ḪḌR- 1 Akadca ḫaṣart- , ḫaṣert- ‘yeşil’, İbranice ḥāṣīr ‘yeşil ot, yeşillik’, Arapça ʔaḫḍarᵘ ‘yeşil’, ḫaḍira ‘yeşil ve yemyeşil olmak’, ḫaḍiraẗ ‘yeşil sebze’; ḫuḍraẗ ‘otlar, sebzeler’. – Süryanice ḥērē ‘kamışlar’. - 2 Harsûsî ḫəźōr ‘çentik açmak’.✅❌ ▪ … ▪ … ▪ … ▪ … – – Kaynaklar ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;❌",
+    "temiz": "✅▪ ḪḌR_1 ‘green’ ↗ ʔaḫḍar ♦ Semantic value spectrum in ClassAr (acc. to BAH2008): ‘meadows, herbage, plantation, trees, green, fresh, soft, fragrant, verdant, youthful, inexperienced, new; to be blessed’ – ▪ DRS 10 (2012) #ḪḌR- 1 Akk ḫaṣart- , ḫaṣert- ‘vert’, Hbr ḥāṣīr ‘herbe verte, herbage’, Ar ʔaḫḍarᵘ ‘vert’, ḫaḍira ‘être vert, verdoyant’, ḫaḍiraẗ ‘légume vert’; ḫuḍraẗ ‘herbes, légumes’. – Syr ḥērē ‘roseaux’. - 2 Ḥrs ḫəźōr ‘entailler’. –✅",
+    "anlam_tayfi_en": "meadows, herbage, plantation, trees, green, fresh, soft, fragrant, verdant, youthful, inexperienced, new; to be blessed"
+  },
+  "kuran": {
+    "gecis": 8,
+    "ilk": "6:99:14:1",
+    "tur": {
+      "N": 6,
+      "ADJ": 2
+    },
+    "bab": {
+      "IX": 1
+    },
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "ACT": 1,
+      "PCPL": 1
+    },
+    "lemmalar": {
+      "خُضْر": 5,
+      "خَضِر": 1,
+      "مُخْضَرَّة": 1,
+      "أَخْضَر": 1
+    },
+    "bicimler": {
+      "خُضْرٍ": 3,
+      "خَضِرًا": 1,
+      "خُضْرًا": 1,
+      "مُخْضَرَّةً": 1,
+      "أَخْضَرِ": 1,
+      "خُضْرٌ": 1
+    },
+    "morfoloji_gecis": 8
+  },
+  "kelimeler": [
+    {
+      "lemma": "خُضْر",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "خُضْرٍ",
+          "ilk": "12:43",
+          "adet": 3,
+          "tr": "yeşiller"
+        },
+        {
+          "kelime": "خُضْرًا",
+          "ilk": "18:31",
+          "adet": 1,
+          "tr": "yeşiller"
+        },
+        {
+          "kelime": "خُضْرٌ",
+          "ilk": "76:21",
+          "adet": 1,
+          "tr": "yeşiller"
+        }
+      ],
+      "tr": "yeşiller",
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 5
+    },
+    {
+      "lemma": "خَضِر",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "خَضِرًا",
+          "ilk": "6:99",
+          "adet": 1,
+          "tr": "yeşiller"
+        }
+      ],
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 1
+    },
+    {
+      "lemma": "مُخْضَرَّة",
+      "hal": "isim",
+      "bab": "if'alle",
+      "bicimler": [
+        {
+          "kelime": "مُخْضَرَّةً",
+          "ilk": "22:63",
+          "adet": 1,
+          "tr": "yeşilleşmiş"
+        }
+      ],
+      "tr": "yeşilleşmiş",
+      "bab_no": "IX",
+      "nasil": "bâb IX (if'alle): if'ilâl: renk ve ayıp hâli",
+      "adet": 1
+    },
+    {
+      "lemma": "أَخْضَر",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "ٱلْأَخْضَرِ",
+          "ilk": "36:80",
+          "adet": 1,
+          "tr": "yeşil"
+        }
+      ],
+      "tr": "yeşil",
+      "nasil": "cem‘-i mükesser (aday) · af'ul (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    ["masdar · sülâsî mücerred", 2, "fu'l", "semâî aday", "خُضْر", "ḫuḍr", "yeşiller", "kuran", "Kur'ân"],
+    [
+      "ism-i fâil · bâb IX",
+      1,
+      "muf'all + müennes",
+      "kıyâsî",
+      "مُخْضَرَّة",
+      "muḫḍarra",
+      "yeşilleşmiş",
+      "kuran",
+      "Kur'ân"
+    ],
+    [
+      "tafdîl · sülâsî",
+      0,
+      "af'al",
+      "kıyâsî",
+      "أَخْضَر",
+      "ʾaḫḍar",
+      "Yeşil",
+      "lugat",
+      "Vikisözlük: green; verdant · Luggat"
+    ],
+    ["tafdîl (müennes) · sülâsî", 2, "fa'lâ'", "kıyâsî", "خَضْرَاء", "ḫaḍrāʾ", "Yeşil", "lugat", "Kubbealtı"],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      3,
+      "fu'l (şükr)",
+      "semâî aday",
+      "خُضْر",
+      "ḫuḍr",
+      "yeşiller",
+      "kuran",
+      "Kur'ân"
+    ],
+    ["ism-i cins · ifrâdî (aday)", 9, "fu'l", "semâî aday", "خُضْر", "ḫuḍr", "yeşiller", "kuran", "Kur'ân"]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "solid.n.01",
+    "orta": "noun.food",
+    "ust": "canlı ve beden",
+    "dayanak_synset": "greens.n.01",
+    "dayanak_tanim": "any of various leafy plants or their leaves and stems eaten as vegetables",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 25,
+      "merkez_kok": "نمش",
+      "merkez_mana": "to be freckled",
+      "boy": 58
+    },
+    "ince": {
+      "kume": 149,
+      "merkez_kok": "شقر",
+      "merkez_mana": "yellowish; fair, blond",
+      "boy": 16
+    }
+  },
+  "wordnet": ["food.n.02"],
+  "muhassas": {
+    "kitap": "الطير",
+    "kok_gecis": 374.0,
+    "kitapta_gecis": 28.0,
+    "zenginlesme": 4.13
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ما تحت الخضراء أكرم منه. وكتيبة خضراء لخضرة الحديد. وأباد الله خضراءهم: شجرتهم التي منها تفرعوا. وشاب أخضر. وفلان أخضر: كثير الخير. وأخضر القفا: ابن سوداء أو صفعان. وأخضر البطن: حائك. وأخضر النواجذ: حراث لأكله البقول. \" وإياكم وخضراء الدّمن \" أي المرأة الحسناء في منبت سوء. والأمر بيننا أخضر: جديد لم يخلق. والودة بيننا خضراء. قال ذو الرمة:",
+        "prototipe_benzerlik": 0.634,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وقد يرى فيها لعين منظر ... أتراب مي والوصال أخضر",
+        "prototipe_benzerlik": 0.697,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وكنت وراء الأخضر، ووراء خضير وخضارة وهو البحر. واستقى بالخضراء الفري وهي الدلو. وجن عليه أخضر الجناحين، وطار عنا أخضر الجناحين وهو الليل. قال ساعدة بن عليّ بن طفيل:",
+        "prototipe_benzerlik": 0.443,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وقلت له إني أخاف مفازة ... عليك وملتجاً من الليل أخضرا",
+        "prototipe_benzerlik": 0.291,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "واخضرت الظلمة: اشتد سوادها. قوال الفضل:",
+        "prototipe_benzerlik": 0.537,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وأنا الأخضر من يعرفني ... أخضر الجلدة من بيت العرب",
+        "prototipe_benzerlik": 0.625,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "خ ض ر م",
+        "prototipe_benzerlik": 0.526,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وبحر خضرم: كثير الماء، وبئر",
+        "prototipe_benzerlik": 0.343,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "خضرم. ورجل خضرم: كثير العطاء. ورجل مخضرم: دعيّ. وناقة مخضرمة: جدع نصف أذنها، ومنه المخضرم: الذي أدرك الجاهلية والإسلام، كأنما قطع نصفه حيث كان في الجاهلية.",
+        "prototipe_benzerlik": 0.69,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.532
+  },
+  "tr_ek": {
+    "الاخضر": "yeşil"
+  }
+}

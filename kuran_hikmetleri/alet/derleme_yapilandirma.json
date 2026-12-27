@@ -1,0 +1,70 @@
+{
+  "proje_adi": "Kur'an-ı Kerim Tertibindeki Hikmetler ve Sure Cetvelleri",
+  "alt_baslik": "Ayet Sayıları, Nüzul ve Tertip Cetveli ile Kısımlar Haritası",
+  "surum": "1.0.0",
+  "cikti_pdf": "kuran_hikmetleri.pdf",
+  "cikti_html": "kuran_hikmetleri_kitap.html",
+  "dosya_sirasi": [
+    {
+      "tur": "KAPAK",
+      "baslik": "Kur'an-ı Kerim Sureleri ve Hikmetleri"
+    },
+    {
+      "tur": "MEVZU_PASTA"
+    },
+    {
+      "tur": "KONU_HARITASI"
+    },
+    {
+      "tur": "KONU_AG"
+    },
+    {
+      "tur": "MEVZU_OZETI"
+    },
+    {
+      "tur": "SOZLUK",
+      "sarf_dosya": "menba/kaynak/sozluk/SARF_NAHIV.md",
+      "kelimeler_dosya": "menba/kaynak/sozluk/kelimeler.json"
+    },
+    {
+      "tur": "GRAFIK_TERTIP",
+      "baslik": "Kur'an Sureleri Âyet Sayıları ve Mevzular Cetveli (Mushaf Tertip Sırasıyla)",
+      "dosya": "grafikler/kuran_sureleri_tertip_cetveli.png",
+      "aciklama": "Mushaf tertip sırasına göre (1-114) surelerin âyet sayıları ve kendi içlerindeki mevzu/kısım taksimatı."
+    },
+    {
+      "tur": "GRAFIK_NUZUL",
+      "baslik": "Kur'an Sureleri Âyet Sayıları ve Mevzular Cetveli (Nüzul Sırasıyla)",
+      "dosya": "grafikler/kuran_sureleri_nuzul_cetveli.png",
+      "aciklama": "Kronolojik nüzul sırasına göre (Alak'tan Nasr'a) 114 surenin âyet sayıları ve mevzu blokları."
+    },
+    {
+      "tur": "FIHRIST",
+      "dosya": "00_FIHRIST.md"
+    },
+    {
+      "tur": "SURELER",
+      "dahil_edilecek_ekler": [
+        "sure.md",
+        "gayeler-ve-hikmetler.md"
+      ],
+      "sure_grafik_dahil_et": true,
+      "ayet_pencereleri_modu": "ozet_ve_harita"
+    }
+  ],
+  "izleme_ayarlari": {
+    "klasorler": [
+      "eser/sureler",
+      "menba/kaynak",
+      "."
+    ],
+    "uzantilar": [
+      ".md",
+      ".json",
+      ".html"
+    ],
+    "kontrol_araligi_saniye": 3
+  },
+  "mod": "nesriyat",
+  "tembel_yukleme": false
+}

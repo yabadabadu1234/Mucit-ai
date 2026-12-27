@@ -1,0 +1,752 @@
+{
+  "kok": "نهد",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ن",
+    "fasil": "نه",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "نَهَدَ",
+      "metin": "(نَهَدَ) النُّونُ وَالْهَاءُ وَالدَّالُ أَصْلٌ صَحِيحٌ يَدُلُّ عَلَى إِشْرَافِ شَيْءٍ وَارْتِفَاعِهِ. وَفَرَسٌ نَهْدٌ: مُشْرِفٌ جَسِيمٌ. وَنَهَدَ ثَدْيُ الْمَرْأَةِ: أَشْرَفَ وَكَعَبَ ; وَهِيَ نَاهِدٌ. وَيَقُولُونَ لِلزُّبْدَةِ الضَّخْمَةِ نَهِيدَةً.\nوَمِنَ الْبَابِ الْمُنَاهَدَةُ فِي الْحُرُوبِ، كَالْمُنَاهَضَةِ، لِأَنَّ كُلًّا يَنْهَدُ إِلَى كُلٍّ، قَالُوا: غَيْرَ أَنَّ النُّهُوضَ يَكُونُ عَنْ قُعُودٍ، وَالنُّهُودُ كَيْفَ كَانَ. وَرَجُلٌ نَهْدٌ: كَرِيمٌ يَنْهَدُ إِلَى مَعَالِي الْأُمُورِ. وَالنَّهْدَاءُ: رَمْلَةٌ كَرِيمَةٌ تُنْبِتُ كِرَامَ الْبَقْلِ. وَيُقَالُ أَنْهَدْتُ\nالْحَوْضَ: مَلَأْتُهُ، وَهُوَ حَوْضٌ نَهْدَانُ. وَيَقُولُونَ - وَمَا أَدْرِي كَيْفَ صِحَّتُهُ -: إِنَّ التَّنَاهُدَ: إِخْرَاجُ كُلِّ وَاحِدٍ مِنَ الرُّفَقَاءِ نَفَقَةً عَلَى قَدْرِ نَفَقَةِ صَاحِبِهِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "نهد إلى العدوّ وناهد العدو. ناهضه. وتناهدوا في الحرب: نهض بعضهم إلى بعض للمحاربة. وتنهّدت المرأة: تنهّضت، ونهد ثديها نهوداً، وثديٌ وامرأة ناهد، وثديٌّ ونساء نواهد. وفرس نهد، ونهدُ القذال: مشرف. وتناهدوا من النّهد وهو أن يخرجوا نفقاتهم على التّساوي. وناهد بعضهم بعضاً. ونهدت القربة: قربت من الامتلاء. وإناء نهدان. وأنهدت القدح. وغلام ناهد: مراهق.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "41465",
+      "arapca": ["تَنَاهُدٌ"],
+      "ingilizce": [],
+      "tanim": "إخراج كلّ واحد من الرفقة نفقة على قدر نفقة صاحبه",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293252", "event | accomplishment"]
+      ]
+    },
+    {
+      "id": "47247",
+      "arapca": ["نافِرٌ", "ناهِدٌ", "مُنْتَفِخٌ", "مُنْتَفِخَةٌ", "ظَاهِرٌ", "بَارِزٌ", "نَاتِئٌ", "بادٍ"],
+      "ingilizce": [],
+      "tanim": "صفة الشّيءُ البارز في مكانه من غير أن ينفصل عن محيطه",
+      "misal": "يوجد مسمار _ في الجارور تسبب بجرح إصبعي",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48426",
+      "arapca": ["نَهَدَ", "نتَأَ", "بَرَزَ", "بَرَزَ إلى", "بَرَزَ في", "بَرَزَ ل", "كَعَبَ"],
+      "ingilizce": [],
+      "tanim": "خَرَجَ مِنْ مَوْضِعِهِ وَبَرَزَ مِنْ غَيْر أَنْ يَنْفَصِلَ وأصبح ظاهراً أعلى ممن حوله",
+      "misal": "_ المسمار من خشبة الخزانة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52158",
+      "arapca": ["نَاهِدَةٌ", "ناهِدٌ", "كاعِبٌ"],
+      "ingilizce": [],
+      "tanim": "NULL",
+      "misal": "كانت سعاد فتاة _",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53581",
+      "arapca": ["طِبِّيٌّ", "ضَرْعٌ", "ثَدْيٌ", "نَهْدٌ"],
+      "ingilizce": [],
+      "tanim": "غُدَّةٌ كَبيرَةٌ ناتِئَةٌ في صَدْرِ المَرْأةِ يفرز منها اللَّبنُ حين الرضاع وفي وَسَطِها حَلَمَةٌ مَثْقوبَةٌ",
+      "misal": "ترضع المرأة صغارها من _ها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54458",
+      "arapca": ["طِبِّيٌّ", "ضَرْعٌ", "ثَدْيٌ", "نَهْدٌ"],
+      "ingilizce": [],
+      "tanim": "غُدَّةٌ كَبيرَةٌ ناتِئَةٌ في صَدْرِ المَرْأةِ يفرز منها اللَّبنُ حين الرضاع وفي وَسَطِها حَلَمَةٌ مَثْقوبَةٌ",
+      "misal": "ترضع المرأة صغارها من _ها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46703",
+      "arapca": [
+        "تَضَعْضَعَ",
+        "تَضَعْضَعَ ب",
+        "اِضْمَحَلَّ",
+        "خَرِبَ",
+        "تَخَرَّبَ",
+        "اِنْدَكَّ",
+        "تَدَمَّرَ",
+        "اِنْقَضَّ",
+        "اِنْقَضَّ عَلَى",
+        "تَقَوَّضَ",
+        "اِنْهَدَّ",
+        "اِنْهَدَمَ",
+        "هُدِمَ",
+        "هَلَكَ",
+        "اِمَّحى",
+        "تَحَطَّمَ",
+        "اِنْعَدَمَ",
+        "عَفَا2",
+        "فَنِيَ",
+        "فَنِيَ في",
+        "زالَ3",
+        "زالَ3 عن",
+        "زالَ3 من",
+        "ذَهَبَ",
+        "ذَهَبَ إلى",
+        "ذَهَبَ ب",
+        "ذَهَبَ على",
+        "ذَهَبَ عن",
+        "ذَهَبَ في",
+        "اِنْهَارَ",
+        "تَهَدَّمَ",
+        "غَابَ3",
+        "غَابَ3 عن",
+        "غَابَ3 في"
+      ],
+      "ingilizce": [],
+      "tanim": "خراب الشيء وتدميره و زواله كلياً",
+      "misal": "_ أكثر من ثلاثة آلاف منزل بسبب الزلزال",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "kelime"
+    },
+    {
+      "id": "46071",
+      "arapca": [
+        "تَضَعْضَعَ",
+        "تَضَعْضَعَ ب",
+        "اِنْدَكَّ",
+        "اِنْقَضَّ",
+        "اِنْقَضَّ عَلَى",
+        "تَقَوَّضَ",
+        "اِنْهَدَّ",
+        "اِنْهَدَمَ",
+        "هُدِمَ",
+        "اِنْهَارَ",
+        "تَهَدَّمَ"
+      ],
+      "ingilizce": [],
+      "tanim": "رمى نفسه على فريسته فأحكم الإمساك بها",
+      "misal": "_ أكثر من ثلاثة آلاف منزل بسبب الزلزال",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "kelime"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "نهد",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "نَهْد • (nahd) m (plural نُهُود (nuhūd))",
+      "etim_sablon": [
+        ["bor", "Middle Persian ʾnʾhyt' (anāhīd, “Anahita, Venus, a goddess of fertility in the Iranian pantheon”)"]
+      ],
+      "esanlamli": ["ثَدْي"],
+      "anlam": ["breast"],
+      "okunus": ["nahd"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "نهد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نَهَدَ • (nahada) I (non-past يَنْهَدُ (yanhadu) or يَنْهُدُ (yanhudu), verbal noun نُهُود (nuhūd))",
+      "etim_sablon": [
+        ["bor", "Middle Persian ʾnʾhyt' (anāhīd, “Anahita, Venus, a goddess of fertility in the Iranian pantheon”)"]
+      ],
+      "etiket": ["no-gloss"],
+      "okunus": ["nahada"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "نهد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نَهَدَ • (nahada) I (non-past يَنْهَدُ (yanhadu) or يَنْهُدُ (yanhudu), verbal noun نَهْد (nahd) or نَهَد (nahad))",
+      "etim_sablon": [
+        ["bor", "Middle Persian ʾnʾhyt' (anāhīd, “Anahita, Venus, a goddess of fertility in the Iranian pantheon”)"]
+      ],
+      "etiket": ["no-gloss"],
+      "okunus": ["nahada"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "نهد",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "نهد (form I)\n# نَهُدُّ (nahuddu) /na.hud.du/: first-person plural non-past active indicative of هَدَّ (hadda)\n# نُهَدُّ (nuhaddu) /nu.had.du/: first-person plural non-past passive indicative of هَدَّ (hadda)\n# نَهُدَّ (nahudda) /na.hud.da/: first-person plural non-past active subjunctive/jussive of هَدَّ (hadda)\n# نُهَدَّ (nuhadda) /nu.had.da/: first-person plural non-past passive subjunctive/juss",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahuddu", "hadda", "nuhaddu"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "تنهد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَهَّدَ • (tanahhada) V (non-past يَتَنَهَّدُ (yatanahhadu), verbal noun تَنَهُّد (tanahhud))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to sigh"],
+      "okunus": ["tanahhada"],
+      "ipa": ["/ta.nah.ha.da/"],
+      "torunlar": [
+        ["mt", "tniehed", ""]
+      ]
+    },
+    {
+      "madde": "تنهد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنهد (form I)\n# تَنْهَدُ (tanhadu) /tan.ha.du/: inflection of نَهَدَ (nahada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَنْهُدُ (tanhudu) /tan.hu.du/: inflection of نَهَدَ (nahada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنْهَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadu", "nahada", "tanhudu"]
+    },
+    {
+      "madde": "تنهدن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنهدن (form I)\n# تَنْهَدْنَ (tanhadna) /tan.had.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَهَدَ (nahada)\n# تَنْهُدْنَ (tanhudna) /tan.hud.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَهَدَ (nahada)\n# تُنْهَدْنَ (tunhadna) /tun.had.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadna", "nahada", "tanhudna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنهدا (form I)\n# تَنْهَدَا (tanhadā) /tan.ha.daː/: inflection of نَهَدَ (nahada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَنْهُدَا (tanhudā) /tan.hu.daː/: inflection of نَهَدَ (nahada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# ت",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadā", "nahada", "tanhudā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنهدي (form I)\n# تَنْهَدِي (tanhadī) /tan.ha.diː/: second-person feminine singular non-past active subjunctive/jussive of نَهَدَ (nahada)\n# تَنْهُدِي (tanhudī) /tan.hu.diː/: second-person feminine singular non-past active subjunctive/jussive of نَهَدَ (nahada)\n# تُنْهَدِي (tunhadī) /tun.ha.diː/: second-person feminine singular non-past passive subjunctive/jussive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadī", "nahada", "tanhudī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنهدوا (form I)\n# تَنْهَدُوا (tanhadū) /tan.ha.duː/: second-person masculine plural non-past active subjunctive/jussive of نَهَدَ (nahada)\n# تَنْهُدُوا (tanhudū) /tan.hu.duː/: second-person masculine plural non-past active subjunctive/jussive of نَهَدَ (nahada)\n# تُنْهَدُوا (tunhadū) /tun.ha.duː/: second-person masculine plural non-past passive subjunctive/jussive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadū", "nahada", "tanhudū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدتما",
+      "tur": "verb",
+      "baslik": "نهدتما (form I)\n# نَهَدْتُمَا (nahadtumā) /na.had.tu.maː/: second-person dual past active of نَهَدَ (nahada)\n# نُهِدْتُمَا (nuhidtumā) /nu.hid.tu.maː/: second-person dual past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadtumā", "nahada", "nuhidtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدا",
+      "tur": "verb",
+      "baslik": "نهدا (form I)\n# نَهَدَا (nahadā) /na.ha.daː/: third-person masculine dual past active of نَهَدَ (nahada)\n# نُهِدَا (nuhidā) /nu.hi.daː/: third-person masculine dual past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadā", "nahada", "nuhidā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدتا",
+      "tur": "verb",
+      "baslik": "نهدتا (form I)\n# نَهَدَتَا (nahadatā) /na.ha.da.taː/: third-person feminine dual past active of نَهَدَ (nahada)\n# نُهِدَتَا (nuhidatā) /nu.hi.da.taː/: third-person feminine dual past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadatā", "nahada", "nuhidatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدت",
+      "tur": "verb",
+      "baslik": "نهدت (form I)\n# نَهَدْتُ (nahadtu) /na.had.tu/: first-person singular past active of نَهَدَ (nahada)\n# نَهَدْتَ (nahadta) /na.had.ta/: second-person masculine singular past active of نَهَدَ (nahada)\n# نَهَدْتِ (nahadti) /na.had.ti/: second-person feminine singular past active of نَهَدَ (nahada)\n# نَهَدَتْ (nahadat) /na.ha.dat/: third-person feminine singular past active of نَهَدَ (nahada)\n# نُهِدْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadtu", "nahada", "nahadta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدنا",
+      "tur": "verb",
+      "baslik": "نهدنا (form I)\n# نَهَدْنَا (nahadnā) /na.had.naː/: first-person plural past active of نَهَدَ (nahada)\n# نُهِدْنَا (nuhidnā) /nu.hid.naː/: first-person plural past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadnā", "nahada", "nuhidnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدتن",
+      "tur": "verb",
+      "baslik": "نهدتن (form I)\n# نَهَدْتُنَّ (nahadtunna) /na.had.tun.na/: second-person feminine plural past active of نَهَدَ (nahada)\n# نُهِدْتُنَّ (nuhidtunna) /nu.hid.tun.na/: second-person feminine plural past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadtunna", "nahada", "nuhidtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدتم",
+      "tur": "verb",
+      "baslik": "نهدتم (form I)\n# نَهَدْتُمْ (nahadtum) /na.had.tum/: second-person masculine plural past active of نَهَدَ (nahada)\n# نُهِدْتُمْ (nuhidtum) /nu.hid.tum/: second-person masculine plural past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadtum", "nahada", "nuhidtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدوا",
+      "tur": "verb",
+      "baslik": "نهدوا (form I)\n# نَهَدُوا (nahadū) /na.ha.duː/: third-person masculine plural past active of نَهَدَ (nahada)\n# نُهِدُوا (nuhidū) /nu.hi.duː/: third-person masculine plural past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadū", "nahada", "nuhidū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نهدن",
+      "tur": "verb",
+      "baslik": "نهدن (form I)\n# نَهَدْنَ (nahadna) /na.had.na/: third-person feminine plural past active of نَهَدَ (nahada)\n# نُهِدْنَ (nuhidna) /nu.hid.na/: third-person feminine plural past passive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nahadna", "nahada", "nuhidna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهد",
+      "tur": "verb",
+      "baslik": "ينهد (form I)\n# يَنْهَدُ (yanhadu) /jan.ha.du/: third-person masculine singular non-past active indicative of نَهَدَ (nahada)\n# يَنْهُدُ (yanhudu) /jan.hu.du/: third-person masculine singular non-past active indicative of نَهَدَ (nahada)\n# يُنْهَدُ (yunhadu) /jun.ha.du/: third-person masculine singular non-past passive indicative of نَهَدَ (nahada)\n# يَنْهَدَ (yanhada) /jan.ha.da/: third-person ma",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadu", "nahada", "yanhudu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدين",
+      "tur": "verb",
+      "baslik": "تنهدين (form I)\n# تَنْهَدِينَ (tanhadīna) /tan.ha.diː.na/: second-person feminine singular non-past active indicative of نَهَدَ (nahada)\n# تَنْهُدِينَ (tanhudīna) /tan.hu.diː.na/: second-person feminine singular non-past active indicative of نَهَدَ (nahada)\n# تُنْهَدِينَ (tunhadīna) /tun.ha.diː.na/: second-person feminine singular non-past passive indicative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadīna", "nahada", "tanhudīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنهد",
+      "tur": "verb",
+      "baslik": "أنهد (form I)\n# أَنْهَدُ (ʔanhadu) /ʔan.ha.du/: first-person singular non-past active indicative of نَهَدَ (nahada)\n# أَنْهُدُ (ʔanhudu) /ʔan.hu.du/: first-person singular non-past active indicative of نَهَدَ (nahada)\n# أُنْهَدُ (ʔunhadu) /ʔun.ha.du/: first-person singular non-past passive indicative of نَهَدَ (nahada)\n# أَنْهَدَ (ʔanhada) /ʔan.ha.da/: first-person singular non-past active subjunc",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔanhadu", "nahada", "ʔanhudu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدان",
+      "tur": "verb",
+      "baslik": "تنهدان (form I)\n# تَنْهَدَانِ (tanhadāni) /tan.ha.daː.ni/: inflection of نَهَدَ (nahada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَنْهُدَانِ (tanhudāni) /tan.hu.daː.ni/: inflection of نَهَدَ (nahada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنْهَدَانِ (tunhadāni",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadāni", "nahada", "tanhudāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهدان",
+      "tur": "verb",
+      "baslik": "ينهدان (form I)\n# يَنْهَدَانِ (yanhadāni) /jan.ha.daː.ni/: third-person masculine dual non-past active indicative of نَهَدَ (nahada)\n# يَنْهُدَانِ (yanhudāni) /jan.hu.daː.ni/: third-person masculine dual non-past active indicative of نَهَدَ (nahada)\n# يُنْهَدَانِ (yunhadāni) /jun.ha.daː.ni/: third-person masculine dual non-past passive indicative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadāni", "nahada", "yanhudāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننهد",
+      "tur": "verb",
+      "baslik": "ننهد (form I)\n# نَنْهَدُ (nanhadu) /nan.ha.du/: first-person plural non-past active indicative of نَهَدَ (nahada)\n# نَنْهُدُ (nanhudu) /nan.hu.du/: first-person plural non-past active indicative of نَهَدَ (nahada)\n# نُنْهَدُ (nunhadu) /nun.ha.du/: first-person plural non-past passive indicative of نَهَدَ (nahada)\n# نَنْهَدَ (nanhada) /nan.ha.da/: first-person plural non-past active subjunctive of ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nanhadu", "nahada", "nanhudu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدون",
+      "tur": "verb",
+      "baslik": "تنهدون (form I)\n# تَنْهَدُونَ (tanhadūna) /tan.ha.duː.na/: second-person masculine plural non-past active indicative of نَهَدَ (nahada)\n# تَنْهُدُونَ (tanhudūna) /tan.hu.duː.na/: second-person masculine plural non-past active indicative of نَهَدَ (nahada)\n# تُنْهَدُونَ (tunhadūna) /tun.ha.duː.na/: second-person masculine plural non-past passive indicative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanhadūna", "nahada", "tanhudūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهدا",
+      "tur": "verb",
+      "baslik": "ينهدا (form I)\n# يَنْهَدَا (yanhadā) /jan.ha.daː/: third-person masculine dual non-past active subjunctive/jussive of نَهَدَ (nahada)\n# يَنْهُدَا (yanhudā) /jan.hu.daː/: third-person masculine dual non-past active subjunctive/jussive of نَهَدَ (nahada)\n# يُنْهَدَا (yunhadā) /jun.ha.daː/: third-person masculine dual non-past passive subjunctive/jussive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadā", "nahada", "yanhudā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهدون",
+      "tur": "verb",
+      "baslik": "ينهدون (form I)\n# يَنْهَدُونَ (yanhadūna) /jan.ha.duː.na/: third-person masculine plural non-past active indicative of نَهَدَ (nahada)\n# يَنْهُدُونَ (yanhudūna) /jan.hu.duː.na/: third-person masculine plural non-past active indicative of نَهَدَ (nahada)\n# يُنْهَدُونَ (yunhadūna) /jun.ha.duː.na/: third-person masculine plural non-past passive indicative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadūna", "nahada", "yanhudūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهدوا",
+      "tur": "verb",
+      "baslik": "ينهدوا (form I)\n# يَنْهَدُوا (yanhadū) /jan.ha.duː/: third-person masculine plural non-past active subjunctive/jussive of نَهَدَ (nahada)\n# يَنْهُدُوا (yanhudū) /jan.hu.duː/: third-person masculine plural non-past active subjunctive/jussive of نَهَدَ (nahada)\n# يُنْهَدُوا (yunhadū) /jun.ha.duː/: third-person masculine plural non-past passive subjunctive/jussive of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadū", "nahada", "yanhudū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينهدن",
+      "tur": "verb",
+      "baslik": "ينهدن (form I)\n# يَنْهَدْنَ (yanhadna) /jan.had.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَهَدَ (nahada)\n# يَنْهُدْنَ (yanhudna) /jan.hud.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَهَدَ (nahada)\n# يُنْهَدْنَ (yunhadna) /jun.had.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of ن",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanhadna", "nahada", "yanhudna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انهدي",
+      "tur": "verb",
+      "baslik": "انهدي (form I)\n# اِنْهَدِي (inhadī) /in.ha.diː/: second-person feminine singular imperative of نَهَدَ (nahada)\n# اُنْهُدِي (unhudī) /un.hu.diː/: second-person feminine singular imperative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inhadī", "nahada", "unhudī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انهد",
+      "tur": "verb",
+      "baslik": "انهد (form I)\n# اِنْهَدْ (inhad) /in.had/: second-person masculine singular imperative of نَهَدَ (nahada)\n# اُنْهُدْ (unhud) /un.hud/: second-person masculine singular imperative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inhad", "nahada", "unhud"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انهدن",
+      "tur": "verb",
+      "baslik": "انهدن (form I)\n# اِنْهَدْنَ (inhadna) /in.had.na/: second-person feminine plural imperative of نَهَدَ (nahada)\n# اُنْهُدْنَ (unhudna) /un.hud.na/: second-person feminine plural imperative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inhadna", "nahada", "unhudna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انهدا",
+      "tur": "verb",
+      "baslik": "انهدا (form I)\n# اِنْهَدَا (inhadā) /in.ha.daː/: second-person dual imperative of نَهَدَ (nahada)\n# اُنْهُدَا (unhudā) /un.hu.daː/: second-person dual imperative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inhadā", "nahada", "unhudā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انهدوا",
+      "tur": "verb",
+      "baslik": "انهدوا (form I)\n# اِنْهَدُوا (inhadū) /in.ha.duː/: second-person masculine plural imperative of نَهَدَ (nahada)\n# اُنْهُدُوا (unhudū) /un.hu.duː/: second-person masculine plural imperative of نَهَدَ (nahada)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inhadū", "nahada", "unhudū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدنا",
+      "tur": "verb",
+      "baslik": "تَنَهَّدْنَا • (tanahhadnā) (form V) /ta.nah.had.naː/\n# first-person plural past active of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadnā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدتما",
+      "tur": "verb",
+      "baslik": "تَنَهَّدْتُمَا • (tanahhadtumā) (form V) /ta.nah.had.tu.maː/\n# second-person dual past active of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadtumā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدت",
+      "tur": "verb",
+      "baslik": "تنهدت (form V)\n# تَنَهَّدْتُ (tanahhadtu) /ta.nah.had.tu/: first-person singular past active of تَنَهَّدَ (tanahhada)\n# تَنَهَّدْتَ (tanahhadta) /ta.nah.had.ta/: second-person masculine singular past active of تَنَهَّدَ (tanahhada)\n# تَنَهَّدْتِ (tanahhadti) /ta.nah.had.ti/: second-person feminine singular past active of تَنَهَّدَ (tanahhada)\n# تَنَهَّدَتْ (tanahhadat) /ta.nah.ha.dat/: third-perso",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadtu", "tanahhada", "tanahhadta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدتا",
+      "tur": "verb",
+      "baslik": "تَنَهَّدَتَا • (tanahhadatā) (form V) /ta.nah.ha.da.taː/\n# third-person feminine dual past active of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadatā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أتنهد",
+      "tur": "verb",
+      "baslik": "أتنهد (form V)\n# أَتَنَهَّدُ (ʔatanahhadu) /ʔa.ta.nah.ha.du/: first-person singular non-past active indicative of تَنَهَّدَ (tanahhada)\n# أَتَنَهَّدَ (ʔatanahhada) /ʔa.ta.nah.ha.da/: first-person singular non-past active subjunctive of تَنَهَّدَ (tanahhada)\n# أَتَنَهَّدْ (ʔatanahhad) /ʔa.ta.nah.had/: first-person singular non-past active jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔatanahhadu", "tanahhada", "ʔatanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهد",
+      "tur": "verb",
+      "baslik": "يتنهد (form V)\n# يَتَنَهَّدُ (yatanahhadu) /ja.ta.nah.ha.du/: third-person masculine singular non-past active indicative of تَنَهَّدَ (tanahhada)\n# يَتَنَهَّدَ (yatanahhada) /ja.ta.nah.ha.da/: third-person masculine singular non-past active subjunctive of تَنَهَّدَ (tanahhada)\n# يَتَنَهَّدْ (yatanahhad) /ja.ta.nah.had/: third-person masculine singular non-past active jussive of تَنَهَّدَ (tanahhad",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadu", "tanahhada", "yatanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدين",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدِينَ • (tatanahhadīna) (form V) /ta.ta.nah.ha.diː.na/\n# second-person feminine singular non-past active indicative of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadīna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدتن",
+      "tur": "verb",
+      "baslik": "تَنَهَّدْتُنَّ • (tanahhadtunna) (form V) /ta.nah.had.tun.na/\n# second-person feminine plural past active of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadtunna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهدان",
+      "tur": "verb",
+      "baslik": "يَتَنَهَّدَانِ • (yatanahhadāni) (form V) /ja.ta.nah.ha.daː.ni/\n# third-person masculine dual non-past active indicative of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadāni", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدان",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدَانِ • (tatanahhadāni) (form V) /ta.ta.nah.ha.daː.ni/\n# inflection of تَنَهَّدَ (tanahhada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadāni", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهد",
+      "tur": "verb",
+      "baslik": "تتنهد (form V)\n# تَتَنَهَّدُ (tatanahhadu) /ta.ta.nah.ha.du/: inflection of تَنَهَّدَ (tanahhada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتَنَهَّدَ (tatanahhada) /ta.ta.nah.ha.da/: inflection of تَنَهَّدَ (tanahhada):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine sing",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadu", "tanahhada", "tatanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدتم",
+      "tur": "verb",
+      "baslik": "تَنَهَّدْتُمْ • (tanahhadtum) (form V) /ta.nah.had.tum/\n# second-person masculine plural past active of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadtum", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نتنهد",
+      "tur": "verb",
+      "baslik": "نتنهد (form V)\n# نَتَنَهَّدُ (natanahhadu) /na.ta.nah.ha.du/: first-person plural non-past active indicative of تَنَهَّدَ (tanahhada)\n# نَتَنَهَّدَ (natanahhada) /na.ta.nah.ha.da/: first-person plural non-past active subjunctive of تَنَهَّدَ (tanahhada)\n# نَتَنَهَّدْ (natanahhad) /na.ta.nah.had/: first-person plural non-past active jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["natanahhadu", "tanahhada", "natanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَهَّدْنَ • (tanahhadna) (form V) /ta.nah.had.na/\n# inflection of تَنَهَّدَ (tanahhada):\n## third-person feminine plural past active\n## second-person feminine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدون",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدُونَ • (tatanahhadūna) (form V) /ta.ta.nah.ha.duː.na/\n# second-person masculine plural non-past active indicative of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadūna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدن",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدْنَ • (tatanahhadna) (form V) /ta.ta.nah.had.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهدون",
+      "tur": "verb",
+      "baslik": "يَتَنَهَّدُونَ • (yatanahhadūna) (form V) /ja.ta.nah.ha.duː.na/\n# third-person masculine plural non-past active indicative of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadūna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهدن",
+      "tur": "verb",
+      "baslik": "يَتَنَهَّدْنَ • (yatanahhadna) (form V) /ja.ta.nah.had.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadna", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدي",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدِي • (tatanahhadī) (form V) /ta.ta.nah.ha.diː/\n# second-person feminine singular non-past active subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadī", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَهَّدَا • (tanahhadā) (form V) /ta.nah.ha.daː/\n# inflection of تَنَهَّدَ (tanahhada):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدا",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدَا • (tatanahhadā) (form V) /ta.ta.nah.ha.daː/\n# inflection of تَنَهَّدَ (tanahhada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنهدوا",
+      "tur": "verb",
+      "baslik": "تَتَنَهَّدُوا • (tatanahhadū) (form V) /ta.ta.nah.ha.duː/\n# second-person masculine plural non-past active subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatanahhadū", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهدوا",
+      "tur": "verb",
+      "baslik": "يَتَنَهَّدُوا • (yatanahhadū) (form V) /ja.ta.nah.ha.duː/\n# third-person masculine plural non-past active subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadū", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنهدا",
+      "tur": "verb",
+      "baslik": "يَتَنَهَّدَا • (yatanahhadā) (form V) /ja.ta.nah.ha.daː/\n# third-person masculine dual non-past active subjunctive/jussive of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatanahhadā", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَهَّدِي • (tanahhadī) (form V) /ta.nah.ha.diː/\n# second-person feminine singular imperative of تَنَهَّدَ (tanahhada)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadī", "tanahhada"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنهدوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَهَّدُوا • (tanahhadū) (form V) /ta.nah.ha.duː/\n# inflection of تَنَهَّدَ (tanahhada):\n## third-person masculine plural past active\n## second-person masculine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tanahhadū", "tanahhada"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From Middle Persian ʾnʾhyt' (anāhīd, “Anahita, Venus, a goddess of fertility in the Iranian pantheon”). نَاهِد (nāhid, “buxom, full, swelling (said of a female breast)”) is the original within this root formula.",
+      "kognatlar": [
+        ["ʾnʾhyt'", "ʾnʾhyt'#Middle_Persian"],
+        ["نَاهِد", "ناهد#Arabic"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "tr_ek": {
+    "نهدي": "hidayet etti, doğru yola iletti"
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "part.n.03",
+    "orta": "noun.body",
+    "ust": "canlı ve beden",
+    "dayanak_synset": "breast.n.02",
+    "dayanak_tanim": "either of two soft fleshy milk-secreting glandular organs on the chest of a woman",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 31,
+      "merkez_kok": "لفف",
+      "merkez_mana": "Lef: sarmak, dolamak",
+      "boy": 260
+    },
+    "ince": {
+      "kume": 194,
+      "merkez_kok": "جوف",
+      "merkez_mana": "Cevf: iç, içi boş",
+      "boy": 39
+    }
+  },
+  "wordnet": ["body_part.n.01", "sigh.v.01"],
+  "muhassas": {
+    "kitap": "المقصور والممدود",
+    "bab": "ما يمد فيكون له معنى وإذا مد وقصر كان له معنى آخر",
+    "kok_gecis": 54.0,
+    "kitapta_gecis": 18.0,
+    "zenginlesme": 2.24
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

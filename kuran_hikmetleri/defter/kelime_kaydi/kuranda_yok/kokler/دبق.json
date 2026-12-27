@@ -1,0 +1,709 @@
+{
+  "kok": "دبق",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "د",
+    "fasil": "دب",
+    "mahrec": "nit‘iyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "دَبَقَ",
+      "metin": "(دَبَقَ) الدَّالُ وَالْبَاءُ وَالْقَافُ لَيْسَ بِشَيْءٍ. يَقُولُونَ لِذِي الْبَطْنِ الدَّبُوقَاءُ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "أخذته فتدبق أي تلزج من الدبق وهو حمل شجرة في جوفه كالغراء يلزق بجناح الطائر فيصاد، يقال: دبقت الطائر تدبيقاً ودبقته دبقاً، ومنه دبق به إذا ضريَ به. وقيل للعذرة الدبوقاء.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "49338",
+      "arapca": ["غِرَائِيٌّ", "دَبِقٌ", "مُخَاطِيٌّ", "غَرَوِيٌّ", "غِرَوِيٌّ", "لَزِجٌ"],
+      "ingilizce": [],
+      "tanim": "المادة اللينة التي يمكنها أن تتمدد بدون أن تنقطع",
+      "misal": "اشترى مالك مادة _ة ليصلح إناء الزهور",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52731",
+      "arapca": ["دَبِقٌ", "لَزِجٌ", "لَصُوقٌ"],
+      "ingilizce": [],
+      "tanim": "صفة الشيء الذي يثبت عند ملامسته لشيء آخر و يصعب إزالته",
+      "misal": "وضع الولد مادة _ة على كرسي زميله كنوع من الدعابة",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "دبق",
+      "tur": "verb",
+      "baslik": "دَبِقَ • (dabiqa) I (non-past يَدْبَقُ (yadbaqu), verbal noun دَبَق (dabaq))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["cog", "Hebrew דבק (daváq)"]
+      ],
+      "anlam": ["to stick, to stay attached, to adhere, to cleave"],
+      "okunus": ["dabiqa"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "دبق",
+      "tur": "verb",
+      "baslik": "دَبَّقَ • (dabbaqa) II (non-past يُدَبِّقُ (yudabbiqu), verbal noun تَدْبِيق (tadbīq))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["cog", "Hebrew דבק (daváq)"]
+      ],
+      "anlam": ["to catch with lime (دِبْق (dibq))"],
+      "okunus": ["dabbaqa"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "دبق",
+      "tur": "noun",
+      "baslik": "دَبَق • (dabaq) m",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["cog", "Hebrew דבק (daváq)"]
+      ],
+      "anlam": ["verbal noun of دَبِقَ (dabiqa) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["دَبِقَ"],
+      "okunus": ["dabaq"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "دبق",
+      "tur": "noun",
+      "baslik": "دِبْق • (dibq) m",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["cog", "Hebrew דבק (daváq)"]
+      ],
+      "esanlamli": ["سِبِسْتَان"],
+      "anlam": ["glue, lime", "mistletoe (Viscum gen. et spp.)", "Assyrian plum, Cordia myxa"],
+      "etiket": ["rare"],
+      "okunus": ["dibq"],
+      "dr": ["دِبْقِيّ"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "دبق",
+      "tur": "adj",
+      "baslik": "دَبِق • (dabiq) (feminine دَبِقَة (dabiqa), masculine plural دَبِقُون (dabiqūn), feminine plural دَبِقَات (dabiqāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["cog", "Hebrew דבק (daváq)"]
+      ],
+      "anlam": ["sticky, cleaving, adhesive, gooey"],
+      "okunus": ["dabiq"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "دبقي",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "دِبْقِيّ • (dibqiyy) (feminine دِبْقِيَّة (dibqiyya), masculine plural دِبْقِيُّون (dibqiyyūn), feminine plural دِبْقِيَّات (dibqiyyāt))",
+      "etim_sablon": [
+        ["af", "دِبْق (dibq, “glue, goo”) + ـِيّ (-iyy)"],
+        ["ar-root", "د ب ق (d b q)"]
+      ],
+      "anlam": ["glial"],
+      "okunus": ["dibqiyy"],
+      "ipa": ["/dib.qijj/"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دبقي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دَبِّقِي • (dabbiqī) (form II) /dab.bi.qiː/\n# second-person feminine singular imperative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbiqī", "dabbaqa"]
+    },
+    {
+      "madde": "دبقنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقْنَا • (dabiqnā) (form I) /da.biq.naː/\n# first-person plural past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqnā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقنا (form II)\n# دَبَّقْنَا (dabbaqnā) /dab.baq.naː/: first-person plural past active of دَبَّقَ (dabbaqa)\n# دُبِّقْنَا (dubbiqnā) /dub.biq.naː/: first-person plural past passive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqnā", "dabbaqa", "dubbiqnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقَتَا • (dabiqatā) (form I) /da.bi.qa.taː/\n# third-person feminine dual past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqatā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقتا (form II)\n# دَبَّقَتَا (dabbaqatā) /dab.ba.qa.taː/: third-person feminine dual past active of دَبَّقَ (dabbaqa)\n# دُبِّقَتَا (dubbiqatā) /dub.bi.qa.taː/: third-person feminine dual past passive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqatā", "dabbaqa", "dubbiqatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقْتُمْ • (dabiqtum) (form I) /da.biq.tum/\n# second-person masculine plural past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqtum", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقتم (form II)\n# دَبَّقْتُمْ (dabbaqtum) /dab.baq.tum/: second-person masculine plural past active of دَبَّقَ (dabbaqa)\n# دُبِّقْتُمْ (dubbiqtum) /dub.biq.tum/: second-person masculine plural past passive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqtum", "dabbaqa", "dubbiqtum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقَا • (dabiqā) (form I) /da.bi.qaː/\n# third-person masculine dual past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقا (form II)\n# دَبَّقَا (dabbaqā) /dab.ba.qaː/: third-person masculine dual past active of دَبَّقَ (dabbaqa)\n# دُبِّقَا (dubbiqā) /dub.bi.qaː/: third-person masculine dual past passive of دَبَّقَ (dabbaqa)\n# دَبِّقَا (dabbiqā) /dab.bi.qaː/: second-person dual imperative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqā", "dabbaqa", "dubbiqā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دبقت (form I)\n# دَبِقْتُ (dabiqtu) /da.biq.tu/: first-person singular past active of دَبِقَ (dabiqa)\n# دَبِقْتَ (dabiqta) /da.biq.ta/: second-person masculine singular past active of دَبِقَ (dabiqa)\n# دَبِقْتِ (dabiqti) /da.biq.ti/: second-person feminine singular past active of دَبِقَ (dabiqa)\n# دَبِقَتْ (dabiqat) /da.bi.qat/: third-person feminine singular past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqtu", "dabiqa", "dabiqta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقت (form II)\n# دَبَّقْتُ (dabbaqtu) /dab.baq.tu/: first-person singular past active of دَبَّقَ (dabbaqa)\n# دَبَّقْتَ (dabbaqta) /dab.baq.ta/: second-person masculine singular past active of دَبَّقَ (dabbaqa)\n# دَبَّقْتِ (dabbaqti) /dab.baq.ti/: second-person feminine singular past active of دَبَّقَ (dabbaqa)\n# دَبَّقَتْ (dabbaqat) /dab.ba.qat/: third-person feminine singular past active of دَبَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqtu", "dabbaqa", "dabbaqta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقْنَ • (dabiqna) (form I) /da.biq.na/\n# third-person feminine plural past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقن (form II)\n# دَبَّقْنَ (dabbaqna) /dab.baq.na/: third-person feminine plural past active of دَبَّقَ (dabbaqa)\n# دُبِّقْنَ (dubbiqna) /dub.biq.na/: third-person feminine plural past passive of دَبَّقَ (dabbaqa)\n# دَبِّقْنَ (dabbiqna) /dab.biq.na/: second-person feminine plural imperative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqna", "dabbaqa", "dubbiqna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقْتُمَا • (dabiqtumā) (form I) /da.biq.tu.maː/\n# second-person dual past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqtumā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقتما (form II)\n# دَبَّقْتُمَا (dabbaqtumā) /dab.baq.tu.maː/: second-person dual past active of دَبَّقَ (dabbaqa)\n# دُبِّقْتُمَا (dubbiqtumā) /dub.biq.tu.maː/: second-person dual past passive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqtumā", "dabbaqa", "dubbiqtumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقْتُنَّ • (dabiqtunna) (form I) /da.biq.tun.na/\n# second-person feminine plural past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqtunna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقتن (form II)\n# دَبَّقْتُنَّ (dabbaqtunna) /dab.baq.tun.na/: second-person feminine plural past active of دَبَّقَ (dabbaqa)\n# دُبِّقْتُنَّ (dubbiqtunna) /dub.biq.tun.na/: second-person feminine plural past passive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqtunna", "dabbaqa", "dubbiqtunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دَبِقُوا • (dabiqū) (form I) /da.bi.quː/\n# third-person masculine plural past active of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dabiqū", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "دبقوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دبقوا (form II)\n# دَبَّقُوا (dabbaqū) /dab.ba.quː/: third-person masculine plural past active of دَبَّقَ (dabbaqa)\n# دُبِّقُوا (dubbiqū) /dub.bi.quː/: third-person masculine plural past passive of دَبَّقَ (dabbaqa)\n# دَبِّقُوا (dabbiqū) /dab.bi.quː/: second-person masculine plural imperative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dabbaqū", "dabbaqa", "dubbiqū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أدبق",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أدبق (form I)\n# أَدْبَقُ (ʔadbaqu) /ʔad.ba.qu/: first-person singular non-past active indicative of دَبِقَ (dabiqa)\n# أَدْبَقَ (ʔadbaqa) /ʔad.ba.qa/: first-person singular non-past active subjunctive of دَبِقَ (dabiqa)\n# أَدْبَقْ (ʔadbaq) /ʔad.baq/: first-person singular non-past active jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔadbaqu", "dabiqa", "ʔadbaqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أدبق",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أدبق (form II)\n# أُدَبِّقُ (ʔudabbiqu) /ʔu.dab.bi.qu/: first-person singular non-past active indicative of دَبَّقَ (dabbaqa)\n# أُدَبَّقُ (ʔudabbaqu) /ʔu.dab.ba.qu/: first-person singular non-past passive indicative of دَبَّقَ (dabbaqa)\n# أُدَبِّقَ (ʔudabbiqa) /ʔu.dab.bi.qa/: first-person singular non-past active subjunctive of دَبَّقَ (dabbaqa)\n# أُدَبَّقَ (ʔudabbaqa) /ʔu.dab.ba.qa/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔudabbiqu", "dabbaqa", "ʔudabbaqu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبق",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدبق (form I)\n# يَدْبَقُ (yadbaqu) /jad.ba.qu/: third-person masculine singular non-past active indicative of دَبِقَ (dabiqa)\n# يُدْبَقُ (yudbaqu) /jud.ba.qu/: third-person masculine singular non-past passive indicative of دَبِقَ (dabiqa)\n# يَدْبَقَ (yadbaqa) /jad.ba.qa/: third-person masculine singular non-past active subjunctive of دَبِقَ (dabiqa)\n# يُدْبَقَ (yudbaqa) /jud.ba.qa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqu", "dabiqa", "yudbaqu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبق",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبق (form II)\n# يُدَبِّقُ (yudabbiqu) /ju.dab.bi.qu/: third-person masculine singular non-past active indicative of دَبَّقَ (dabbaqa)\n# يُدَبَّقُ (yudabbaqu) /ju.dab.ba.qu/: third-person masculine singular non-past passive indicative of دَبَّقَ (dabbaqa)\n# يُدَبِّقَ (yudabbiqa) /ju.dab.bi.qa/: third-person masculine singular non-past active subjunctive of دَبَّقَ (dabbaqa)\n# يُدَبَّقَ (yudabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqu", "dabbaqa", "yudabbaqu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبق",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدبق (form I)\n# تَدْبَقُ (tadbaqu) /tad.ba.qu/: inflection of دَبِقَ (dabiqa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَدْبَقَ (tadbaqa) /tad.ba.qa/: inflection of دَبِقَ (dabiqa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَدْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqu", "dabiqa", "tadbaqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبق",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبق (form II)\n# تُدَبِّقُ (tudabbiqu) /tu.dab.bi.qu/: inflection of دَبَّقَ (dabbaqa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُدَبَّقُ (tudabbaqu) /tu.dab.ba.qu/: inflection of دَبَّقَ (dabbaqa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqu", "dabbaqa", "tudabbaqu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقِينَ • (tadbaqīna) (form I) /tad.ba.qiː.na/\n# second-person feminine singular non-past active indicative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqīna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقين (form II)\n# تُدَبِّقِينَ (tudabbiqīna) /tu.dab.bi.qiː.na/: second-person feminine singular non-past active indicative of دَبَّقَ (dabbaqa)\n# تُدَبَّقِينَ (tudabbaqīna) /tu.dab.ba.qiː.na/: second-person feminine singular non-past passive indicative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqīna", "dabbaqa", "tudabbaqīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ندبق",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ندبق (form I)\n# نَدْبَقُ (nadbaqu) /nad.ba.qu/: first-person plural non-past active indicative of دَبِقَ (dabiqa)\n# نَدْبَقَ (nadbaqa) /nad.ba.qa/: first-person plural non-past active subjunctive of دَبِقَ (dabiqa)\n# نَدْبَقْ (nadbaq) /nad.baq/: first-person plural non-past active jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nadbaqu", "dabiqa", "nadbaqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ندبق",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ندبق (form II)\n# نُدَبِّقُ (nudabbiqu) /nu.dab.bi.qu/: first-person plural non-past active indicative of دَبَّقَ (dabbaqa)\n# نُدَبَّقُ (nudabbaqu) /nu.dab.ba.qu/: first-person plural non-past passive indicative of دَبَّقَ (dabbaqa)\n# نُدَبِّقَ (nudabbiqa) /nu.dab.bi.qa/: first-person plural non-past active subjunctive of دَبَّقَ (dabbaqa)\n# نُدَبَّقَ (nudabbaqa) /nu.dab.ba.qa/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nudabbiqu", "dabbaqa", "nudabbaqu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقَانِ • (tadbaqāni) (form I) /tad.ba.qaː.ni/\n# inflection of دَبِقَ (dabiqa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqāni", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقان (form II)\n# تُدَبِّقَانِ (tudabbiqāni) /tu.dab.bi.qaː.ni/: inflection of دَبَّقَ (dabbaqa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُدَبَّقَانِ (tudabbaqāni) /tu.dab.ba.qaː.ni/: inflection of دَبَّقَ (dabbaqa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqāni", "dabbaqa", "tudabbaqāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَدْبَقَانِ • (yadbaqāni) (form I) /jad.ba.qaː.ni/\n# third-person masculine dual non-past active indicative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqāni", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبقان (form II)\n# يُدَبِّقَانِ (yudabbiqāni) /ju.dab.bi.qaː.ni/: third-person masculine dual non-past active indicative of دَبَّقَ (dabbaqa)\n# يُدَبَّقَانِ (yudabbaqāni) /ju.dab.ba.qaː.ni/: third-person masculine dual non-past passive indicative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqāni", "dabbaqa", "yudabbaqāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقُونَ • (tadbaqūna) (form I) /tad.ba.quː.na/\n# second-person masculine plural non-past active indicative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqūna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقون (form II)\n# تُدَبِّقُونَ (tudabbiqūna) /tu.dab.bi.quː.na/: second-person masculine plural non-past active indicative of دَبَّقَ (dabbaqa)\n# تُدَبَّقُونَ (tudabbaqūna) /tu.dab.ba.quː.na/: second-person masculine plural non-past passive indicative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqūna", "dabbaqa", "tudabbaqūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقْنَ • (tadbaqna) (form I) /tad.baq.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقن (form II)\n# تُدَبِّقْنَ (tudabbiqna) /tu.dab.biq.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of دَبَّقَ (dabbaqa)\n# تُدَبَّقْنَ (tudabbaqna) /tu.dab.baq.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqna", "dabbaqa", "tudabbaqna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقِي • (tadbaqī) (form I) /tad.ba.qiː/\n# second-person feminine singular non-past active subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqī", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقي (form II)\n# تُدَبِّقِي (tudabbiqī) /tu.dab.bi.qiː/: second-person feminine singular non-past active subjunctive/jussive of دَبَّقَ (dabbaqa)\n# تُدَبَّقِي (tudabbaqī) /tu.dab.ba.qiː/: second-person feminine singular non-past passive subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqī", "dabbaqa", "tudabbaqī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَدْبَقْنَ • (yadbaqna) (form I) /jad.baq.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبقن (form II)\n# يُدَبِّقْنَ (yudabbiqna) /ju.dab.biq.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of دَبَّقَ (dabbaqa)\n# يُدَبَّقْنَ (yudabbaqna) /ju.dab.baq.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqna", "dabbaqa", "yudabbaqna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقَا • (tadbaqā) (form I) /tad.ba.qaː/\n# inflection of دَبِقَ (dabiqa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقا (form II)\n# تُدَبِّقَا (tudabbiqā) /tu.dab.bi.qaː/: inflection of دَبَّقَ (dabbaqa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُدَبَّقَا (tudabbaqā) /tu.dab.ba.qaː/: inflection of دَبَّقَ (dabbaqa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqā", "dabbaqa", "tudabbaqā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَدْبَقَا • (yadbaqā) (form I) /jad.ba.qaː/\n# third-person masculine dual non-past active subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبقا (form II)\n# يُدَبِّقَا (yudabbiqā) /ju.dab.bi.qaː/: third-person masculine dual non-past active subjunctive/jussive of دَبَّقَ (dabbaqa)\n# يُدَبَّقَا (yudabbaqā) /ju.dab.ba.qaː/: third-person masculine dual non-past passive subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqā", "dabbaqa", "yudabbaqā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَدْبَقُونَ • (yadbaqūna) (form I) /jad.ba.quː.na/\n# third-person masculine plural non-past active indicative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqūna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبقون (form II)\n# يُدَبِّقُونَ (yudabbiqūna) /ju.dab.bi.quː.na/: third-person masculine plural non-past active indicative of دَبَّقَ (dabbaqa)\n# يُدَبَّقُونَ (yudabbaqūna) /ju.dab.ba.quː.na/: third-person masculine plural non-past passive indicative of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqūna", "dabbaqa", "yudabbaqūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادبقي",
+      "tur": "verb",
+      "baslik": "اِدْبَقِي • (idbaqī) (form I) /id.ba.qiː/\n# second-person feminine singular imperative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["idbaqī", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَدْبَقُوا • (tadbaqū) (form I) /tad.ba.quː/\n# second-person masculine plural non-past active subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadbaqū", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تدبقوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدبقوا (form II)\n# تُدَبِّقُوا (tudabbiqū) /tu.dab.bi.quː/: second-person masculine plural non-past active subjunctive/jussive of دَبَّقَ (dabbaqa)\n# تُدَبَّقُوا (tudabbaqū) /tu.dab.ba.quː/: second-person masculine plural non-past passive subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudabbiqū", "dabbaqa", "tudabbaqū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَدْبَقُوا • (yadbaqū) (form I) /jad.ba.quː/\n# third-person masculine plural non-past active subjunctive/jussive of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadbaqū", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يدبقوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدبقوا (form II)\n# يُدَبِّقُوا (yudabbiqū) /ju.dab.bi.quː/: third-person masculine plural non-past active subjunctive/jussive of دَبَّقَ (dabbaqa)\n# يُدَبَّقُوا (yudabbaqū) /ju.dab.ba.quː/: third-person masculine plural non-past passive subjunctive/jussive of دَبَّقَ (dabbaqa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudabbiqū", "dabbaqa", "yudabbaqū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادبقا",
+      "tur": "verb",
+      "baslik": "اِدْبَقَا • (idbaqā) (form I) /id.ba.qaː/\n# second-person dual imperative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["idbaqā", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادبق",
+      "tur": "verb",
+      "baslik": "اِدْبَقْ • (idbaq) (form I) /id.baq/\n# second-person masculine singular imperative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["idbaq", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادبقن",
+      "tur": "verb",
+      "baslik": "اِدْبَقْنَ • (idbaqna) (form I) /id.baq.na/\n# second-person feminine plural imperative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["idbaqna", "dabiqa"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ادبقوا",
+      "tur": "verb",
+      "baslik": "اِدْبَقُوا • (idbaqū) (form I) /id.ba.quː/\n# second-person masculine plural imperative of دَبِقَ (dabiqa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["idbaqū", "dabiqa"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Cognate to Hebrew דבק (daváq)",
+      "kognatlar": [
+        ["דבק", "דבק#Hebrew"]
+      ]
+    },
+    {
+      "metin": "دِبْق (dibq, “glue, goo”) + ـِيّ (-iyy), from the root د ب ق (d b q).",
+      "kognatlar": [
+        ["دِبْق", "دبق#Arabic"],
+        ["glue", "glue#English"],
+        ["goo", "goo#English"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["د ب ق", "Appendix:Arabic roots/د ب ق"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "lodge.v.02",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "lodge.v.02",
+    "dayanak_tanim": "put, fix, force, or implant",
+    "dayanak_karsilik": "stick"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 42,
+      "merkez_kok": "دثر",
+      "merkez_mana": "Tedsîr: örtmek, bürümek; desr: örtü",
+      "boy": 109
+    },
+    "ince": {
+      "kume": 280,
+      "merkez_kok": "كشط",
+      "merkez_mana": "Keşt: sıyırmak, soymak",
+      "boy": 30
+    }
+  },
+  "muhassas": {
+    "kitap": "المقصور والممدود",
+    "bab": "ما يمد فيكون له معنى وإذا مد وقصر كان له معنى آخر",
+    "kok_gecis": 5.0,
+    "kitapta_gecis": 3.0,
+    "zenginlesme": 4.04
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

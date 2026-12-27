@@ -1,0 +1,945 @@
+{
+  "kok": "زنر",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ز",
+    "fasil": "زن",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "زَنَرَ",
+      "metin": "(زَنَرَ) الزَّاءُ وَالنُّونُ وَالرَّاءُ لَيْسَ بِأَصْلٍ ; لِأَنَّ النُّونَ لَا يَكُونُ بَعْدَهَا رَاءٌ. عَلَى أَنَّ فِي الْبَابِ كَلِمَةً. يَقُولُونَ: إِنَّ الزَّنَانِيرَ الْحَصَى الصِّغَارُ إِذَا هَبَّتْ عَلَيْهَا الرِّيحُ سَمِعْتَ لَهَا صَوْتًا. [وَالزَّنَانِيرُ: أَرْضٌ بِقُرْبِ جُرَشَ] . وَقَالَ ابْنُ مُقْبِلٍ:\nزَنَانِيرُ أَرْوَاحَ الْمَصِيفِ لَهَا"
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "شدّ الزنار أو الزنارة على وسطه. وتزنر النصراني. وتقول رمى الله تعالى بالزنانير، أصحاب الزنانير؛ أي بالحصى.",
+    "mecaz": "تزنر الشيء: دق حتى صار كالزنار. وزنر إليّ بعينه. وزنرت عينه إذا دقق النظر.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41849",
+      "arapca": ["زُنَّارٌ"],
+      "ingilizce": [],
+      "tanim": "هو خيط غليظ بقدر الإصبع من الابرسيم يشدّ الوسط وهو غير الكُسْتيج",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293256", "artifact"]
+      ]
+    },
+    {
+      "id": "46334",
+      "arapca": [
+        "عِصَامٌ",
+        "وِكَاءٌ",
+        "زُنَّارٌ",
+        "حَبْلٌ",
+        "حِزَامٌ",
+        "حَسِيبٌ",
+        "سَيْرٌ2",
+        "غُلٌّ",
+        "كَبْلٌ1",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "طَوْقٌ",
+        "ضِمَادَةٌ",
+        "رِباطٌ1",
+        "قَيْدٌ",
+        "مِنْطَقَةٌ",
+        "صِلَةٌ",
+        "زِمَامٌ",
+        "وُشَاحٌ",
+        "وِشَاحٌ",
+        "عِقَالٌ",
+        "عِصَابَةٌ",
+        "إِزَارٌ",
+        "شِدَادٌ",
+        "نِطَاقٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "قطعة عريضة من قماش أو جلد وما شابههما تلف ا يُ تُلَّف حول شيء معين سواء أكان وَسْط لإنسان أو جُرح أو غيره",
+      "misal": "يُصنع _ من جلدٍ قوي ليتحمَّل الشدّ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50521",
+      "arapca": ["وِكَاءٌ", "زُنَّارٌ", "حِزَامٌ", "سَيْرٌ2", "قِمَاطٌ", "طَوْقٌ", "رِباطٌ1", "إِزَارٌ", "شَرِيطٌ", "نِطَاقٌ"],
+      "ingilizce": [],
+      "tanim": "قطعة من ثوب أو جلد أو نحوهما يشد بها الوسط",
+      "misal": "وضعت ليلى على فستانها _ جميل",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "زنر",
+      "tur": "verb",
+      "baslik": "زَنَرَ • (zanara) I (non-past يَزْنُرُ (yaznuru), verbal noun زَنْر (zanr))",
+      "anlam": ["to belt, to gird", "to fill"],
+      "okunus": ["zanara"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "زنر",
+      "tur": "verb",
+      "baslik": "زَنَّرَ • (zannara) II (non-past يُزَنِّرُ (yuzanniru), verbal noun تَزْنِير (taznīr))",
+      "anlam": ["to examine, to scrutinize", "to belt, to gird"],
+      "okunus": ["zannara"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "زنر",
+      "tur": "noun",
+      "baslik": "زَنْر • (zanr) m",
+      "anlam": ["verbal noun of زَنَرَ (zanara) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["زَنَرَ"],
+      "okunus": ["zanr"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "تزنر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزَنَّرَ • (tazannara) V (non-past يَتَزَنَّرُ (yatazannaru), verbal noun تَزَنُّر (tazannur))",
+      "anlam": ["to put on a belt"],
+      "okunus": ["tazannara"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "تزنر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تزنر (form I)\n# تَزْنُرُ (taznuru) /taz.nu.ru/: inflection of زَنَرَ (zanara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَزْنُرَ (taznura) /taz.nu.ra/: inflection of زَنَرَ (zanara):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَزْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznuru", "zanara", "taznura"]
+    },
+    {
+      "madde": "تزنر",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تزنر (form II)\n# تُزَنِّرُ (tuzanniru) /tu.zan.ni.ru/: inflection of زَنَّرَ (zannara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُزَنِّرَ (tuzannira) /tu.zan.ni.ra/: inflection of زَنَّرَ (zannara):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active s",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzanniru", "zannara", "tuzannira"]
+    },
+    {
+      "madde": "زنار",
+      "tur": "noun",
+      "baslik": "زُنَّار • (zunnār) m (plural زَنَانِير (zanānīr))",
+      "etim_sablon": [
+        ["der", "Ancient Greek ζωνάριον (zōnárion)"],
+        ["bor", "Aramaic זונרא"]
+      ],
+      "anlam": ["belt, girdle", "a kind of coarse mantle"],
+      "etiket": ["al-Andalus"],
+      "okunus": ["zunnār"],
+      "ipa": ["/zun.naːr/"],
+      "torunlar": [
+        ["gez", "ዝናር", "zənar"],
+        ["ota", "زنار", ""],
+        ["fa", "زنار", "zonnâr"]
+      ],
+      "dr": ["زَنَّرَ", "تَزَنَّرَ", "زُنَّيْر"],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزنروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَزْنُرُوا • (taznurū) (form I) /taz.nu.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurū", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنروا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تُزَنِّرُوا • (tuzannirū) (form II) /tu.zan.ni.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirū", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَزْنُرَا • (taznurā) (form I) /taz.nu.raː/\n# inflection of زَنَرَ (zanara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تُزَنِّرَا • (tuzannirā) (form II) /tu.zan.ni.raː/\n# inflection of زَنَّرَ (zannara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirā", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَزْنُرْنَ • (taznurna) (form I) /taz.nur.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تُزَنِّرْنَ • (tuzannirna) (form II) /tu.zan.nir.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَزْنُرِي • (taznurī) (form I) /taz.nu.riː/\n# second-person feminine singular non-past active subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurī", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنري",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تُزَنِّرِي • (tuzannirī) (form II) /tu.zan.ni.riː/\n# second-person feminine singular non-past active subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirī", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرْتُمَا • (zanartumā) (form I) /za.nar.tu.maː/\n# second-person dual past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanartumā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زَنَّرْتُمَا • (zannartumā) (form II) /zan.nar.tu.maː/\n# second-person dual past active of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannartumā", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زنرت (form I)\n# زَنَرْتُ (zanartu) /za.nar.tu/: first-person singular past active of زَنَرَ (zanara)\n# زَنَرْتَ (zanarta) /za.nar.ta/: second-person masculine singular past active of زَنَرَ (zanara)\n# زَنَرْتِ (zanarti) /za.nar.ti/: second-person feminine singular past active of زَنَرَ (zanara)\n# زَنَرَتْ (zanarat) /za.na.rat/: third-person feminine singular past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanartu", "zanara", "zanarta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زنرت (form II)\n# زَنَّرْتُ (zannartu) /zan.nar.tu/: first-person singular past active of زَنَّرَ (zannara)\n# زَنَّرْتَ (zannarta) /zan.nar.ta/: second-person masculine singular past active of زَنَّرَ (zannara)\n# زَنَّرْتِ (zannarti) /zan.nar.ti/: second-person feminine singular past active of زَنَّرَ (zannara)\n# زَنَّرَتْ (zannarat) /zan.na.rat/: third-person feminine singular past active of زَنَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannartu", "zannara", "zannarta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرَا • (zanarā) (form I) /za.na.raː/\n# third-person masculine dual past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanarā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زنرا (form II)\n# زَنَّرَا (zannarā) /zan.na.raː/: third-person masculine dual past active of زَنَّرَ (zannara)\n# زَنِّرَا (zannirā) /zan.ni.raː/: second-person dual imperative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannarā", "zannara", "zannirā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرَتَا • (zanaratā) (form I) /za.na.ra.taː/\n# third-person feminine dual past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanaratā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زَنَّرَتَا • (zannaratā) (form II) /zan.na.ra.taː/\n# third-person feminine dual past active of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannaratā", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرْنَ • (zanarna) (form I) /za.nar.na/\n# third-person feminine plural past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanarna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زنرن (form II)\n# زَنَّرْنَ (zannarna) /zan.nar.na/: third-person feminine plural past active of زَنَّرَ (zannara)\n# زَنِّرْنَ (zannirna) /zan.nir.na/: second-person feminine plural imperative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannarna", "zannara", "zannirna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرْتُمْ • (zanartum) (form I) /za.nar.tum/\n# second-person masculine plural past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanartum", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زَنَّرْتُمْ • (zannartum) (form II) /zan.nar.tum/\n# second-person masculine plural past active of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannartum", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أزنر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أزنر (form I)\n# أَزْنُرُ (ʔaznuru) /ʔaz.nu.ru/: first-person singular non-past active indicative of زَنَرَ (zanara)\n# أَزْنُرَ (ʔaznura) /ʔaz.nu.ra/: first-person singular non-past active subjunctive of زَنَرَ (zanara)\n# أَزْنُرْ (ʔaznur) /ʔaz.nur/: first-person singular non-past active jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaznuru", "zanara", "ʔaznura"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أزنر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أزنر (form II)\n# أُزَنِّرُ (ʔuzanniru) /ʔu.zan.ni.ru/: first-person singular non-past active indicative of زَنَّرَ (zannara)\n# أُزَنِّرَ (ʔuzannira) /ʔu.zan.ni.ra/: first-person singular non-past active subjunctive of زَنَّرَ (zannara)\n# أُزَنِّرْ (ʔuzannir) /ʔu.zan.nir/: first-person singular non-past active jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuzanniru", "zannara", "ʔuzannira"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرْتُنَّ • (zanartunna) (form I) /za.nar.tun.na/\n# second-person feminine plural past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanartunna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زَنَّرْتُنَّ • (zannartunna) (form II) /zan.nar.tun.na/\n# second-person feminine plural past active of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannartunna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزْنُرِينَ • (taznurīna) (form I) /taz.nu.riː.na/\n# second-person feminine singular non-past active indicative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurīna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُزَنِّرِينَ • (tuzannirīna) (form II) /tu.zan.ni.riː.na/\n# second-person feminine singular non-past active indicative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirīna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يزنر (form I)\n# يَزْنُرُ (yaznuru) /jaz.nu.ru/: third-person masculine singular non-past active indicative of زَنَرَ (zanara)\n# يَزْنُرَ (yaznura) /jaz.nu.ra/: third-person masculine singular non-past active subjunctive of زَنَرَ (zanara)\n# يَزْنُرْ (yaznur) /jaz.nur/: third-person masculine singular non-past active jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznuru", "zanara", "yaznura"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يزنر (form II)\n# يُزَنِّرُ (yuzanniru) /ju.zan.ni.ru/: third-person masculine singular non-past active indicative of زَنَّرَ (zannara)\n# يُزَنِّرَ (yuzannira) /ju.zan.ni.ra/: third-person masculine singular non-past active subjunctive of زَنَّرَ (zannara)\n# يُزَنِّرْ (yuzannir) /ju.zan.nir/: third-person masculine singular non-past active jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzanniru", "zannara", "yuzannira"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرُوا • (zanarū) (form I) /za.na.ruː/\n# third-person masculine plural past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanarū", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زنروا (form II)\n# زَنَّرُوا (zannarū) /zan.na.ruː/: third-person masculine plural past active of زَنَّرَ (zannara)\n# زَنِّرُوا (zannirū) /zan.ni.ruː/: second-person masculine plural imperative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannarū", "zannara", "zannirū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نزنر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نزنر (form I)\n# نَزْنُرُ (naznuru) /naz.nu.ru/: first-person plural non-past active indicative of زَنَرَ (zanara)\n# نَزْنُرَ (naznura) /naz.nu.ra/: first-person plural non-past active subjunctive of زَنَرَ (zanara)\n# نَزْنُرْ (naznur) /naz.nur/: first-person plural non-past active jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naznuru", "zanara", "naznura"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نزنر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نزنر (form II)\n# نُزَنِّرُ (nuzanniru) /nu.zan.ni.ru/: first-person plural non-past active indicative of زَنَّرَ (zannara)\n# نُزَنِّرَ (nuzannira) /nu.zan.ni.ra/: first-person plural non-past active subjunctive of زَنَّرَ (zannara)\n# نُزَنِّرْ (nuzannir) /nu.zan.nir/: first-person plural non-past active jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuzanniru", "zannara", "nuzannira"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَزْنُرَانِ • (yaznurāni) (form I) /jaz.nu.raː.ni/\n# third-person masculine dual non-past active indicative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznurāni", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُزَنِّرَانِ • (yuzannirāni) (form II) /ju.zan.ni.raː.ni/\n# third-person masculine dual non-past active indicative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzannirāni", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنران",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزْنُرَانِ • (taznurāni) (form I) /taz.nu.raː.ni/\n# inflection of زَنَرَ (zanara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurāni", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنران",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُزَنِّرَانِ • (tuzannirāni) (form II) /tu.zan.ni.raː.ni/\n# inflection of زَنَّرَ (zannara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirāni", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَزْنُرُونَ • (yaznurūna) (form I) /jaz.nu.ruː.na/\n# third-person masculine plural non-past active indicative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznurūna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُزَنِّرُونَ • (yuzannirūna) (form II) /ju.zan.ni.ruː.na/\n# third-person masculine plural non-past active indicative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzannirūna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزْنُرُونَ • (taznurūna) (form I) /taz.nu.ruː.na/\n# second-person masculine plural non-past active indicative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taznurūna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُزَنِّرُونَ • (tuzannirūna) (form II) /tu.zan.ni.ruː.na/\n# second-person masculine plural non-past active indicative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuzannirūna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَزْنُرْنَ • (yaznurna) (form I) /jaz.nur.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznurna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُزَنِّرْنَ • (yuzannirna) (form II) /ju.zan.nir.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzannirna", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ازنرا",
+      "tur": "verb",
+      "baslik": "اُزْنُرَا • (uznurā) (form I) /uz.nu.raː/\n# second-person dual imperative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uznurā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَزْنُرُوا • (yaznurū) (form I) /jaz.nu.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznurū", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُزَنِّرُوا • (yuzannirū) (form II) /ju.zan.ni.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzannirū", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "زَنَرْنَا • (zanarnā) (form I) /za.nar.naː/\n# first-person plural past active of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zanarnā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنرنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "زَنَّرْنَا • (zannarnā) (form II) /zan.nar.naː/\n# first-person plural past active of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannarnā", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ازنري",
+      "tur": "verb",
+      "baslik": "اُزْنُرِي • (uznurī) (form I) /uz.nu.riː/\n# second-person feminine singular imperative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uznurī", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَزْنُرَا • (yaznurā) (form I) /jaz.nu.raː/\n# third-person masculine dual non-past active subjunctive/jussive of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaznurā", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يزنرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُزَنِّرَا • (yuzannirā) (form II) /ju.zan.ni.raː/\n# third-person masculine dual non-past active subjunctive/jussive of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuzannirā", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ازنروا",
+      "tur": "verb",
+      "baslik": "اُزْنُرُوا • (uznurū) (form I) /uz.nu.ruː/\n# second-person masculine plural imperative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uznurū", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "زنري",
+      "tur": "verb",
+      "baslik": "زَنِّرِي • (zannirī) (form II) /zan.ni.riː/\n# second-person feminine singular imperative of زَنَّرَ (zannara)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["zannirī", "zannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ازنرن",
+      "tur": "verb",
+      "baslik": "اُزْنُرْنَ • (uznurna) (form I) /uz.nur.na/\n# second-person feminine plural imperative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uznurna", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ازنر",
+      "tur": "verb",
+      "baslik": "اُزْنُرْ • (uznur) (form I) /uz.nur/\n# second-person masculine singular imperative of زَنَرَ (zanara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uznur", "zanara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرتا",
+      "tur": "verb",
+      "baslik": "تَزَنَّرَتَا • (tazannaratā) (form V) /ta.zan.na.ra.taː/\n# third-person feminine dual past active of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannaratā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرت",
+      "tur": "verb",
+      "baslik": "تزنرت (form V)\n# تَزَنَّرْتُ (tazannartu) /ta.zan.nar.tu/: first-person singular past active of تَزَنَّرَ (tazannara)\n# تَزَنَّرْتَ (tazannarta) /ta.zan.nar.ta/: second-person masculine singular past active of تَزَنَّرَ (tazannara)\n# تَزَنَّرْتِ (tazannarti) /ta.zan.nar.ti/: second-person feminine singular past active of تَزَنَّرَ (tazannara)\n# تَزَنَّرَتْ (tazannarat) /ta.zan.na.rat/: third-perso",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannartu", "tazannara", "tazannarta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرتن",
+      "tur": "verb",
+      "baslik": "تَزَنَّرْتُنَّ • (tazannartunna) (form V) /ta.zan.nar.tun.na/\n# second-person feminine plural past active of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannartunna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرتما",
+      "tur": "verb",
+      "baslik": "تَزَنَّرْتُمَا • (tazannartumā) (form V) /ta.zan.nar.tu.maː/\n# second-person dual past active of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannartumā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرتم",
+      "tur": "verb",
+      "baslik": "تَزَنَّرْتُمْ • (tazannartum) (form V) /ta.zan.nar.tum/\n# second-person masculine plural past active of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannartum", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرنا",
+      "tur": "verb",
+      "baslik": "تَزَنَّرْنَا • (tazannarnā) (form V) /ta.zan.nar.naː/\n# first-person plural past active of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannarnā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتزنر",
+      "tur": "verb",
+      "baslik": "أتزنر (form V)\n# أَتَزَنَّرُ (ʔatazannaru) /ʔa.ta.zan.na.ru/: first-person singular non-past active indicative of تَزَنَّرَ (tazannara)\n# أَتَزَنَّرَ (ʔatazannara) /ʔa.ta.zan.na.ra/: first-person singular non-past active subjunctive of تَزَنَّرَ (tazannara)\n# أَتَزَنَّرْ (ʔatazannar) /ʔa.ta.zan.nar/: first-person singular non-past active jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔatazannaru", "tazannara", "ʔatazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنر",
+      "tur": "verb",
+      "baslik": "تتزنر (form V)\n# تَتَزَنَّرُ (tatazannaru) /ta.ta.zan.na.ru/: inflection of تَزَنَّرَ (tazannara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتَزَنَّرَ (tatazannara) /ta.ta.zan.na.ra/: inflection of تَزَنَّرَ (tazannara):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine sing",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannaru", "tazannara", "tatazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنران",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرَانِ • (tatazannarāni) (form V) /ta.ta.zan.na.raː.ni/\n# inflection of تَزَنَّرَ (tazannara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarāni", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنرين",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرِينَ • (tatazannarīna) (form V) /ta.ta.zan.na.riː.na/\n# second-person feminine singular non-past active indicative of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarīna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنر",
+      "tur": "verb",
+      "baslik": "يتزنر (form V)\n# يَتَزَنَّرُ (yatazannaru) /ja.ta.zan.na.ru/: third-person masculine singular non-past active indicative of تَزَنَّرَ (tazannara)\n# يَتَزَنَّرَ (yatazannara) /ja.ta.zan.na.ra/: third-person masculine singular non-past active subjunctive of تَزَنَّرَ (tazannara)\n# يَتَزَنَّرْ (yatazannar) /ja.ta.zan.nar/: third-person masculine singular non-past active jussive of تَزَنَّرَ (tazannar",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannaru", "tazannara", "yatazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنران",
+      "tur": "verb",
+      "baslik": "يَتَزَنَّرَانِ • (yatazannarāni) (form V) /ja.ta.zan.na.raː.ni/\n# third-person masculine dual non-past active indicative of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannarāni", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنرون",
+      "tur": "verb",
+      "baslik": "يَتَزَنَّرُونَ • (yatazannarūna) (form V) /ja.ta.zan.na.ruː.na/\n# third-person masculine plural non-past active indicative of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannarūna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نتزنر",
+      "tur": "verb",
+      "baslik": "نتزنر (form V)\n# نَتَزَنَّرُ (natazannaru) /na.ta.zan.na.ru/: first-person plural non-past active indicative of تَزَنَّرَ (tazannara)\n# نَتَزَنَّرَ (natazannara) /na.ta.zan.na.ra/: first-person plural non-past active subjunctive of تَزَنَّرَ (tazannara)\n# نَتَزَنَّرْ (natazannar) /na.ta.zan.nar/: first-person plural non-past active jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["natazannaru", "tazannara", "natazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنرن",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرْنَ • (tatazannarna) (form V) /ta.ta.zan.nar.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنري",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرِي • (tatazannarī) (form V) /ta.ta.zan.na.riː/\n# second-person feminine singular non-past active subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarī", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنرن",
+      "tur": "verb",
+      "baslik": "يَتَزَنَّرْنَ • (yatazannarna) (form V) /ja.ta.zan.nar.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannarna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنرون",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرُونَ • (tatazannarūna) (form V) /ta.ta.zan.na.ruː.na/\n# second-person masculine plural non-past active indicative of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarūna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنرا",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرَا • (tatazannarā) (form V) /ta.ta.zan.na.raː/\n# inflection of تَزَنَّرَ (tazannara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنرا",
+      "tur": "verb",
+      "baslik": "يَتَزَنَّرَا • (yatazannarā) (form V) /ja.ta.zan.na.raː/\n# third-person masculine dual non-past active subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannarā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتزنروا",
+      "tur": "verb",
+      "baslik": "يَتَزَنَّرُوا • (yatazannarū) (form V) /ja.ta.zan.na.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatazannarū", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزَنَّرُوا • (tazannarū) (form V) /ta.zan.na.ruː/\n# inflection of تَزَنَّرَ (tazannara):\n## third-person masculine plural past active\n## second-person masculine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannarū", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزَنَّرَا • (tazannarā) (form V) /ta.zan.na.raː/\n# inflection of تَزَنَّرَ (tazannara):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannarā", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتزنروا",
+      "tur": "verb",
+      "baslik": "تَتَزَنَّرُوا • (tatazannarū) (form V) /ta.ta.zan.na.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatazannarū", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنرن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزَنَّرْنَ • (tazannarna) (form V) /ta.zan.nar.na/\n# inflection of تَزَنَّرَ (tazannara):\n## third-person feminine plural past active\n## second-person feminine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannarna", "tazannara"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تزنري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَزَنَّرِي • (tazannarī) (form V) /ta.zan.na.riː/\n# second-person feminine singular imperative of تَزَنَّرَ (tazannara)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tazannarī", "tazannara"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Denominal verb from زُنَّار (zunnār).",
+      "kognatlar": [
+        ["زُنَّار", "زنار#Arabic"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "From Ancient Greek ζωνάριον (zōnárion), likely via Aramaic זונרא / ܙܘܢܪܐ (zūnārā). See the usage notes for distinctions between various types of belts.",
+      "kognatlar": [
+        ["ζωνάριον", "ζωνάριον#Ancient_Greek"],
+        ["זונרא", "זונרא#Aramaic"],
+        ["ܙܘܢܪܐ", "ܙܘܢܪܐ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "talk.v.02",
+    "orta": "verb.creation",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "belt_out.v.01",
+    "dayanak_tanim": "sing loudly and forcefully",
+    "dayanak_karsilik": "belt"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 43,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 77
+    },
+    "ince": {
+      "kume": 283,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 16
+    }
+  },
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "من قبل صغرها",
+    "kok_gecis": 4.0,
+    "kitapta_gecis": 2.0,
+    "zenginlesme": 4.03
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تزنر الشيء: دق حتى صار كالزنار. وزنر إليّ بعينه. وزنرت عينه إذا دقق النظر.",
+        "prototipe_benzerlik": 0.38,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.38
+  }
+}

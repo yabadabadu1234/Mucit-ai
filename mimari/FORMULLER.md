@@ -467,11 +467,35 @@ Zâtî(çeşit) = { kemiyet, keyfiyet }       κ = münkasım-bi'l-mıkdâr(x)?
 
 İzafî(çeşit) = { izafet, eyne, metâ, vazʻ, mülk, fiʻl, infiʻal }   ⊬ (yalnız enümere, tükenmişlik ispatsız)
 
+İzafî kesimi   ⊬ (taslak, tasdik bekliyor)
+esas ≔ lüzum(nisbet, karşı-taraf)     [nisbet: arazın kendisi ; karşı-taraf: nisbetin bağlandığı öteki]
+⟺ₜ: κ₁ = karşılıklı-lüzum(x)?                  [karşı taraf da bunu gerektirir mi?]
+  κ₁  → κ₂ = nisbetin-kendisi-değişme(x)?
+          ¬κ₂ → izafet
+          κ₂  → κ₃ = karşı-taraf-illet(x)?      [illet âdîdir; hakikî fâil Allah'tır]
+                  κ₃ → infiʻal ; ¬κ₃ → fiʻl
+  ¬κ₁ → κ₄ = karşı-tarafın-cüzleri-bir-arada(x)?
+          ¬κ₄ → metâ
+          κ₄  → κ₅ = mahalle-tâbi-gider(x)?     [mahal yer değiştirince karşı taraf onunla gider mi?]
+                  ¬κ₅ → eyne
+                  κ₅  → κ₆ = karşı-taraf-mahallin-cüzleri(x)?
+                          κ₆ → vazʻ ; ¬κ₆ → mülk
+
+dehliz: eş-zamanlılık → izafet ; yakınlık → izafet ; ısıtmak → fiʻl ; ısınmak → infiʻal
+        evde-olmak → eyne ; dün-olmak → metâ ; oturuyor-olmak → vazʻ ; silahlı-olmak → mülk
+
+∴ κ₁ ile: {izafet, fiʻl, infiʻal} | {eyne, metâ, vazʻ, mülk}
+∴ cüzleri bir arada bulunmayana bağlı olanlar: {fiʻl, infiʻal, metâ}
+∴ mahalle tâbi gidenler: {vazʻ, mülk}
+
 Makûlât(çeşit) = Cevher ⊔ Zâtî ⊔ İzafî
   = { cevher, kemiyet, keyfiyet, izafet, eyne, metâ, vazʻ, mülk, fiʻl, infiʻal }
 
 ⊢: {Cevher/Araz, Zâtî/İzafî, Kemiyet/Keyfiyet}   [her biri κ+Nakzeyn]
 ⊬: İzafî'nin 7'si arası kesim   [enümere, zincir yok]
+  → teklif (taslak): yukarıdaki κ₁…κ₆ zinciri. Her düğüm evet/hayırdır, "diğer" kolu yoktur;
+    tükenmişlik Nakzeyn'den gelir. Yaprak adlarının doğruluğu dehliz misalleriyle sınandı, ispat edilmedi.
+    Tasdik edilirse bu satır ⊢'ye geçer.
 ```
 
 ---

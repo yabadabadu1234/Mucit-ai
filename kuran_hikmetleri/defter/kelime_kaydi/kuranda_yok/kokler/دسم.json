@@ -1,0 +1,984 @@
+{
+  "kok": "دسم",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "د",
+    "fasil": "دس",
+    "mahrec": "nit‘iyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "دَسَمَ",
+      "metin": "(دَسَمَ) الدَّالُ وَالسِّينُ وَالْمِيمُ أَصْلَانِ: أَحَدُهُمَا يَدُلُّ عَلَى سَدِّ الشَّيْءِ، وَالْآخَرُ يَدُلُّ عَلَى تَلَطُّخِ الشَّيْءِ بِالشَّيْءِ.\nفَالْأَوَّلُ الدِّسَامُ، وَهُوَ سِدَادُ كُلِّ شَيْءٍ. وَقَالَ قَوْمٌ: دَسَمَ الْبَابَ: أَغْلَقَهُ.\nوَالثَّانِي الدَّسَمُ مَعْرُوفٌ، وَسُمِّيَ بِذَلِكَ لِأَنَّهُ يُلَطَّخُ بِالشَّيْءِ. وَالدُّسْمَةُ: الدَّنِيءُ مِنَ الرِّجَالِ الرَّدِيُّ. وَسُمِّيَ بِذَلِكَ لِأَنَّهُ كَالْمُلَطَّخِ بِالْقَبِيحِ. وَيُقَالُ لِلْغَادِرِ: هُوَ دَسَمُ الثِّيَابِ، كَأَنَّهُ قَدْ لُطِّخَ بِقَبِيحٍ. قَالَ:\nيَا رَبِّ إِنَّ الْحَارِثَ بْنَ الْجَهْمِ ... أَوْذَمَ حَجًّا فِي ثِيَابٍ دُسْمِ\nوَمِنَ التَّشْبِيهِ قَوْلُهُمْ: دَسَمَ الْمَطَرُ الْأَرْضَ، إِذَا قَلَّ وَلَمْ يَبْلُغْ أَنْ يَبُلَّ الثَّرَى. وَمِمَّا شَذَّ عَنِ الْبَابِ: الدَّيْسَمُ، وَهُوَ وَلَدُ الذِّئْبِ مِنَ الْكَلْبَةِ. وَالدَّيْسَمُ أَيْضًا:\nالنَّبَاتُ الَّذِي يُقَالُ لَهُ: &quot; بُسْتَانْ أَفْرُوزَ &quot;. وَيُقَالُ إِنَّ الدَّيْسَمَةَ الذَّرَّةُ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "طعام كثير الدسم وهو ودك اللحم والشحم. وقد دسم الطعام دسماً، ومرقة دسمة، وجوز دسم، وتدسموا: أكلوا الدسم. قال:\nوقدر ككفّ القرد لا مستعيرها ... يعار ولا من يأتها يتدسم\nودسم ثيابه، فتدسمت، وهو أدسم الثياب: وسخها، وقوم دسم الثياب. ودسم الخرق: سدّه بالدّسام وهو السّداد. وقارورة مدسومة الفم. ودسم الجرح: جعل فيه فتيلة. ويقال للمستحاضة: أدسمي وصلّى.",
+    "mecaz": "ما في ديسم دسم: لمن لا فائدة فيه. ودسموا سبالهم: أطعموهم. وفلان أدسم الثوبين ودنس الثوبين وأطلس الثوبين: للذي يعاب في دينه أو مروءته. قال:\nلا هم إن عامر بن جهم ... أوذم جحاً في ثياب دسم\nوما أنت إلا دسمة أي لا خير فيك، وهي مصدر الأدسم كالحمرة ونحوها. ودسم المرأة: جامعها.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46402",
+      "arapca": ["دَيْسَمٌ", "ثَعْلَبٌ"],
+      "ingilizce": [],
+      "tanim": "آكل لحوم من فصيلة من فصائل الكلبيّات القارتة أكلة للحوم والنباتاتصغيرة الحجم ولها الخطم الدقيق والذيل الكثّ الكثيف والأذنين الصغيرتان العموديتان بشكل واضح و تمتاز بذكائها الحاد ومكرها",
+      "misal": "رأيتُ _اً في حديقة الحيوانات له فروٌ وفير",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48123",
+      "arapca": ["دَسَمٌ", "دُهْنٌ", "شَحْمٌ2", "وَدَكٌ"],
+      "ingilizce": [],
+      "tanim": "مادة فى الحيوان والنبات جامدة فى درجة الحرارة العادية ، فإذا سالت كانت زيتًا،  مكونة من الجليسرات",
+      "misal": "لا تكثر من أكل الأطعمة التي تحتوي _ لانه يسبب تصلب الشرايين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49027",
+      "arapca": ["دَيْسَمٌ"],
+      "ingilizce": [],
+      "tanim": "وصف لشدة الظلام الناتجة عن انعدام النور في المكان",
+      "misal": "ذَهَبَ سعيدٌ في ال_ ليصلِّي الفجر في المسجد",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "ديسم",
+      "tur": "noun",
+      "baslik": "دَيْسَم • (daysam) m (plural دَيَاسِم (dayāsim))",
+      "anlam": ["the young of a bear"],
+      "okunus": ["daysam"],
+      "ipa": ["/daj.sam/"]
+    },
+    {
+      "madde": "دسومة",
+      "tur": "noun",
+      "baslik": "دُسُومَة • (dusūma) f",
+      "anlam": [
+        "greasiness, the state of having much fat on oneself, verbal noun of دَسِمَ (dasima) (form I)",
+        "richness, fertility"
+      ],
+      "okunus": ["dusūma"]
+    },
+    {
+      "madde": "دسامة",
+      "tur": "noun",
+      "baslik": "دَسَامَة • (dasāma) f",
+      "anlam": ["greasiness, the state of having much fat on oneself"],
+      "okunus": ["dasāma"]
+    },
+    {
+      "madde": "دسم",
+      "tur": "verb",
+      "baslik": "دَسَمَ • (dasama) I (non-past يَدْسُمُ (yadsumu), verbal noun دَسْم (dasm))",
+      "anlam": ["to obturate, to block up, to lock up, to stuff", "to besmear, to efface, to obliterate"],
+      "okunus": ["dasama"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "دسم",
+      "tur": "verb",
+      "baslik": "دَسِمَ • (dasima) I (non-past يَدْسَمُ (yadsamu), verbal noun دَسَم (dasam) or دُسُومَة (dusūma))",
+      "anlam": ["to have much fat, to be greasy, to drip of lard"],
+      "okunus": ["dasima"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "دسم",
+      "tur": "verb",
+      "baslik": "دَسَّمَ • (dassama) II (non-past يُدَسِّمُ (yudassimu), verbal noun تَدْسِيم (tadsīm))",
+      "anlam": ["to make greasy"],
+      "okunus": ["dassama"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "دسم",
+      "tur": "noun",
+      "baslik": "دَسَم • (dasam) m (plural أَدْسَام (ʔadsām))",
+      "esanlamli": ["وَدَك"],
+      "anlam": ["verbal noun of دَسِمَ (dasima) (form I)", "fat, grease, adeps"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["دَسِمَ"],
+      "okunus": ["dasam"]
+    },
+    {
+      "madde": "دسم",
+      "tur": "adj",
+      "baslik": "دَسِم • (dasim) (feminine دَسِمَة (dasima), masculine plural دُسُم (dusum) or دُسم, feminine plural دَسِمات (dasimāt))",
+      "anlam": ["fatty, greasy, creamy", "rich, succulent, substantial etc., much that nurtures the body or mind"],
+      "etiket": ["figuratively"],
+      "okunus": ["dasim"]
+    },
+    {
+      "madde": "دسم",
+      "tur": "adj",
+      "baslik": "دُسْم • (dusm) c pl",
+      "anlam": ["common plural of أَدْسَم (ʔadsam, “greasy”)"],
+      "etiket": ["common", "form-of", "plural"],
+      "form_of": ["أَدْسَم"],
+      "okunus": ["dusm"]
+    },
+    {
+      "madde": "أدسم",
+      "tur": "adj",
+      "etim_no": "1.1",
+      "baslik": "أَدْسَم • (ʔadsam) (feminine دَسْمَاء (dasmāʔ), common plural دُسْم (dusm))",
+      "anlam": ["greasy, dripping of adeps", "sordid, of greyish-greasy colour"],
+      "okunus": ["ʔadsam"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "أدسم",
+      "tur": "adj",
+      "etim_no": "1.1",
+      "baslik": "أَدْسَم • (ʔadsam)",
+      "anlam": ["elative degree of دَسِم (dasim), greasier, being of more fat (also figuratively)"],
+      "okunus": ["ʔadsam"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "أدسم",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "أَدْسَمَ • (ʔadsama) IV (non-past يُدْسِمُ (yudsimu), verbal noun إِدْسَام (ʔidsām))",
+      "anlam": ["to stop up, to plug"],
+      "okunus": ["ʔadsama"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "أدسم",
+      "tur": "verb",
+      "etim_no": "1.3",
+      "baslik": "أدسم (form I)\n# أَدْسُمُ (ʔadsumu) /ʔad.su.mu/: first-person singular non-past active indicative of دَسَمَ (dasama)\n# أُدْسَمُ (ʔudsamu) /ʔud.sa.mu/: first-person singular non-past passive indicative of دَسَمَ (dasama)\n# أَدْسُمَ (ʔadsuma) /ʔad.su.ma/: first-person singular non-past active subjunctive of دَسَمَ (dasama)\n# أُدْسَمَ (ʔudsama) /ʔud.sa.ma/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔadsumu", "dasama", "ʔudsamu"]
+    },
+    {
+      "madde": "أدسم",
+      "tur": "verb",
+      "etim_no": "1.4",
+      "baslik": "أدسم (form II)\n# أُدَسِّمُ (ʔudassimu) /ʔu.das.si.mu/: first-person singular non-past active indicative of دَسَّمَ (dassama)\n# أُدَسَّمُ (ʔudassamu) /ʔu.das.sa.mu/: first-person singular non-past passive indicative of دَسَّمَ (dassama)\n# أُدَسِّمَ (ʔudassima) /ʔu.das.si.ma/: first-person singular non-past active subjunctive of دَسَّمَ (dassama)\n# أُدَسَّمَ (ʔudassama) /ʔu.das.sa.ma/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔudassimu", "dassama", "ʔudassamu"]
+    },
+    {
+      "madde": "دسمة",
+      "tur": "noun",
+      "baslik": "دُسْمَة • (dusma) f",
+      "anlam": ["a أَدْسَم (ʔadsam) colour, a sordid colour"],
+      "okunus": ["dusma"]
+    },
+    {
+      "madde": "دسمة",
+      "tur": "adj",
+      "baslik": "دَسِمَة • (dasima) f",
+      "anlam": ["feminine of دَسِم (dasim, “greasy”)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["دَسِم"],
+      "okunus": ["dasima"]
+    },
+    {
+      "madde": "دسام",
+      "tur": "noun",
+      "baslik": "دِسَام • (disām) m",
+      "anlam": ["stopper, plug"],
+      "okunus": ["disām"]
+    },
+    {
+      "madde": "تدسمين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسمين (form I)\n# تَدْسُمِينَ (tadsumīna) /tad.su.miː.na/: second-person feminine singular non-past active indicative of دَسَمَ (dasama)\n# تُدْسَمِينَ (tudsamīna) /tud.sa.miː.na/: second-person feminine singular non-past passive indicative of دَسَمَ (dasama)\n# تَدْسَمِينَ (tadsamīna) /tad.sa.miː.na/: second-person feminine singular non-past active indicative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumīna", "dasama", "tudsamīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسمين (form II)\n# تُدَسِّمِينَ (tudassimīna) /tu.das.si.miː.na/: second-person feminine singular non-past active indicative of دَسَّمَ (dassama)\n# تُدَسَّمِينَ (tudassamīna) /tu.das.sa.miː.na/: second-person feminine singular non-past passive indicative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimīna", "dassama", "tudassamīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسم (form I)\n# يَدْسُمُ (yadsumu) /jad.su.mu/: third-person masculine singular non-past active indicative of دَسَمَ (dasama)\n# يُدْسَمُ (yudsamu) /jud.sa.mu/: third-person masculine singular non-past passive indicative of دَسَمَ (dasama)\n# يَدْسُمَ (yadsuma) /jad.su.ma/: third-person masculine singular non-past active subjunctive of دَسَمَ (dasama)\n# يُدْسَمَ (yudsama) /jud.sa.ma/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumu", "dasama", "yudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسم",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسم (form II)\n# يُدَسِّمُ (yudassimu) /ju.das.si.mu/: third-person masculine singular non-past active indicative of دَسَّمَ (dassama)\n# يُدَسَّمُ (yudassamu) /ju.das.sa.mu/: third-person masculine singular non-past passive indicative of دَسَّمَ (dassama)\n# يُدَسِّمَ (yudassima) /ju.das.si.ma/: third-person masculine singular non-past active subjunctive of دَسَّمَ (dassama)\n# يُدَسَّمَ (yudassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimu", "dassama", "yudassamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسمان (form I)\n# تَدْسُمَانِ (tadsumāni) /tad.su.maː.ni/: inflection of دَسَمَ (dasama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُدْسَمَانِ (tudsamāni) /tud.sa.maː.ni/: inflection of دَسَمَ (dasama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative\n# تَدْسَمَانِ (tadsamā",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumāni", "dasama", "tudsamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسمان (form II)\n# تُدَسِّمَانِ (tudassimāni) /tu.das.si.maː.ni/: inflection of دَسَّمَ (dassama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُدَسَّمَانِ (tudassamāni) /tu.das.sa.maː.ni/: inflection of دَسَّمَ (dassama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimāni", "dassama", "tudassamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسم (form I)\n# تَدْسُمُ (tadsumu) /tad.su.mu/: inflection of دَسَمَ (dasama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُدْسَمُ (tudsamu) /tud.sa.mu/: inflection of دَسَمَ (dasama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَدْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumu", "dasama", "tudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسم",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسم (form II)\n# تُدَسِّمُ (tudassimu) /tu.das.si.mu/: inflection of دَسَّمَ (dassama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُدَسَّمُ (tudassamu) /tu.das.sa.mu/: inflection of دَسَّمَ (dassama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimu", "dassama", "tudassamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسمان (form I)\n# يَدْسُمَانِ (yadsumāni) /jad.su.maː.ni/: third-person masculine dual non-past active indicative of دَسَمَ (dasama)\n# يُدْسَمَانِ (yudsamāni) /jud.sa.maː.ni/: third-person masculine dual non-past passive indicative of دَسَمَ (dasama)\n# يَدْسَمَانِ (yadsamāni) /jad.sa.maː.ni/: third-person masculine dual non-past active indicative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumāni", "dasama", "yudsamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسمان (form II)\n# يُدَسِّمَانِ (yudassimāni) /ju.das.si.maː.ni/: third-person masculine dual non-past active indicative of دَسَّمَ (dassama)\n# يُدَسَّمَانِ (yudassamāni) /ju.das.sa.maː.ni/: third-person masculine dual non-past passive indicative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimāni", "dassama", "yudassamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ندسم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ندسم (form I)\n# نَدْسُمُ (nadsumu) /nad.su.mu/: first-person plural non-past active indicative of دَسَمَ (dasama)\n# نُدْسَمُ (nudsamu) /nud.sa.mu/: first-person plural non-past passive indicative of دَسَمَ (dasama)\n# نَدْسُمَ (nadsuma) /nad.su.ma/: first-person plural non-past active subjunctive of دَسَمَ (dasama)\n# نُدْسَمَ (nudsama) /nud.sa.ma/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nadsumu", "dasama", "nudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ندسم",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ندسم (form II)\n# نُدَسِّمُ (nudassimu) /nu.das.si.mu/: first-person plural non-past active indicative of دَسَّمَ (dassama)\n# نُدَسَّمُ (nudassamu) /nu.das.sa.mu/: first-person plural non-past passive indicative of دَسَّمَ (dassama)\n# نُدَسِّمَ (nudassima) /nu.das.si.ma/: first-person plural non-past active subjunctive of دَسَّمَ (dassama)\n# نُدَسَّمَ (nudassama) /nu.das.sa.ma/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nudassimu", "dassama", "nudassamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسمون (form I)\n# تَدْسُمُونَ (tadsumūna) /tad.su.muː.na/: second-person masculine plural non-past active indicative of دَسَمَ (dasama)\n# تُدْسَمُونَ (tudsamūna) /tud.sa.muː.na/: second-person masculine plural non-past passive indicative of دَسَمَ (dasama)\n# تَدْسَمُونَ (tadsamūna) /tad.sa.muː.na/: second-person masculine plural non-past active indicative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumūna", "dasama", "tudsamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسمون (form II)\n# تُدَسِّمُونَ (tudassimūna) /tu.das.si.muː.na/: second-person masculine plural non-past active indicative of دَسَّمَ (dassama)\n# تُدَسَّمُونَ (tudassamūna) /tu.das.sa.muː.na/: second-person masculine plural non-past passive indicative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimūna", "dassama", "tudassamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسمن (form I)\n# يَدْسُمْنَ (yadsumna) /jad.sum.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of دَسَمَ (dasama)\n# يُدْسَمْنَ (yudsamna) /jud.sam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of دَسَمَ (dasama)\n# يَدْسَمْنَ (yadsamna) /jad.sam.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of د",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumna", "dasama", "yudsamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسمن (form II)\n# يُدَسِّمْنَ (yudassimna) /ju.das.sim.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of دَسَّمَ (dassama)\n# يُدَسَّمْنَ (yudassamna) /ju.das.sam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimna", "dassama", "yudassamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسمن (form I)\n# تَدْسُمْنَ (tadsumna) /tad.sum.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of دَسَمَ (dasama)\n# تُدْسَمْنَ (tudsamna) /tud.sam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of دَسَمَ (dasama)\n# تَدْسَمْنَ (tadsamna) /tad.sam.na/: second-person feminine plural non-past active indicative/subjunctive/jussive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumna", "dasama", "tudsamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسمن (form II)\n# تُدَسِّمْنَ (tudassimna) /tu.das.sim.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of دَسَّمَ (dassama)\n# تُدَسَّمْنَ (tudassamna) /tu.das.sam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimna", "dassama", "tudassamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسما (form I)\n# تَدْسُمَا (tadsumā) /tad.su.maː/: inflection of دَسَمَ (dasama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُدْسَمَا (tudsamā) /tud.sa.maː/: inflection of دَسَمَ (dasama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive\n#",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumā", "dasama", "tudsamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسما",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسما (form II)\n# تُدَسِّمَا (tudassimā) /tu.das.si.maː/: inflection of دَسَّمَ (dassama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُدَسَّمَا (tudassamā) /tu.das.sa.maː/: inflection of دَسَّمَ (dassama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimā", "dassama", "tudassamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسمون (form I)\n# يَدْسُمُونَ (yadsumūna) /jad.su.muː.na/: third-person masculine plural non-past active indicative of دَسَمَ (dasama)\n# يُدْسَمُونَ (yudsamūna) /jud.sa.muː.na/: third-person masculine plural non-past passive indicative of دَسَمَ (dasama)\n# يَدْسَمُونَ (yadsamūna) /jad.sa.muː.na/: third-person masculine plural non-past active indicative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumūna", "dasama", "yudsamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسمون (form II)\n# يُدَسِّمُونَ (yudassimūna) /ju.das.si.muː.na/: third-person masculine plural non-past active indicative of دَسَّمَ (dassama)\n# يُدَسَّمُونَ (yudassamūna) /ju.das.sa.muː.na/: third-person masculine plural non-past passive indicative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimūna", "dassama", "yudassamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسمي (form I)\n# تَدْسُمِي (tadsumī) /tad.su.miː/: second-person feminine singular non-past active subjunctive/jussive of دَسَمَ (dasama)\n# تُدْسَمِي (tudsamī) /tud.sa.miː/: second-person feminine singular non-past passive subjunctive/jussive of دَسَمَ (dasama)\n# تَدْسَمِي (tadsamī) /tad.sa.miː/: second-person feminine singular non-past active subjunctive/jussive of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumī", "dasama", "tudsamī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمي",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسمي (form II)\n# تُدَسِّمِي (tudassimī) /tu.das.si.miː/: second-person feminine singular non-past active subjunctive/jussive of دَسَّمَ (dassama)\n# تُدَسَّمِي (tudassamī) /tu.das.sa.miː/: second-person feminine singular non-past passive subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimī", "dassama", "tudassamī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تدسموا (form I)\n# تَدْسُمُوا (tadsumū) /tad.su.muː/: second-person masculine plural non-past active subjunctive/jussive of دَسَمَ (dasama)\n# تُدْسَمُوا (tudsamū) /tud.sa.muː/: second-person masculine plural non-past passive subjunctive/jussive of دَسَمَ (dasama)\n# تَدْسَمُوا (tadsamū) /tad.sa.muː/: second-person masculine plural non-past active subjunctive/jussive of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tadsumū", "dasama", "tudsamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسموا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تدسموا (form II)\n# تُدَسِّمُوا (tudassimū) /tu.das.si.muː/: second-person masculine plural non-past active subjunctive/jussive of دَسَّمَ (dassama)\n# تُدَسَّمُوا (tudassamū) /tu.das.sa.muː/: second-person masculine plural non-past passive subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tudassimū", "dassama", "tudassamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسما (form I)\n# يَدْسُمَا (yadsumā) /jad.su.maː/: third-person masculine dual non-past active subjunctive/jussive of دَسَمَ (dasama)\n# يُدْسَمَا (yudsamā) /jud.sa.maː/: third-person masculine dual non-past passive subjunctive/jussive of دَسَمَ (dasama)\n# يَدْسَمَا (yadsamā) /jad.sa.maː/: third-person masculine dual non-past active subjunctive/jussive of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumā", "dasama", "yudsamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسما",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسما (form II)\n# يُدَسِّمَا (yudassimā) /ju.das.si.maː/: third-person masculine dual non-past active subjunctive/jussive of دَسَّمَ (dassama)\n# يُدَسَّمَا (yudassamā) /ju.das.sa.maː/: third-person masculine dual non-past passive subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimā", "dassama", "yudassamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يدسموا (form I)\n# يَدْسُمُوا (yadsumū) /jad.su.muː/: third-person masculine plural non-past active subjunctive/jussive of دَسَمَ (dasama)\n# يُدْسَمُوا (yudsamū) /jud.sa.muː/: third-person masculine plural non-past passive subjunctive/jussive of دَسَمَ (dasama)\n# يَدْسَمُوا (yadsamū) /jad.sa.muː/: third-person masculine plural non-past active subjunctive/jussive of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yadsumū", "dasama", "yudsamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسموا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يدسموا (form II)\n# يُدَسِّمُوا (yudassimū) /ju.das.si.muː/: third-person masculine plural non-past active subjunctive/jussive of دَسَّمَ (dassama)\n# يُدَسَّمُوا (yudassamū) /ju.das.sa.muː/: third-person masculine plural non-past passive subjunctive/jussive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yudassimū", "dassama", "yudassamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمت (form I)\n# دَسَمْتُ (dasamtu) /da.sam.tu/: first-person singular past active of دَسَمَ (dasama)\n# دَسَمْتَ (dasamta) /da.sam.ta/: second-person masculine singular past active of دَسَمَ (dasama)\n# دَسَمْتِ (dasamti) /da.sam.ti/: second-person feminine singular past active of دَسَمَ (dasama)\n# دَسَمَتْ (dasamat) /da.sa.mat/: third-person feminine singular past active of دَسَمَ (dasama)\n# دُسِمْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamtu", "dasama", "dasamta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمت (form II)\n# دَسَّمْتُ (dassamtu) /das.sam.tu/: first-person singular past active of دَسَّمَ (dassama)\n# دَسَّمْتَ (dassamta) /das.sam.ta/: second-person masculine singular past active of دَسَّمَ (dassama)\n# دَسَّمْتِ (dassamti) /das.sam.ti/: second-person feminine singular past active of دَسَّمَ (dassama)\n# دَسَّمَتْ (dassamat) /das.sa.mat/: third-person feminine singular past active of دَسَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamtu", "dassama", "dassamta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمتما (form I)\n# دَسَمْتُمَا (dasamtumā) /da.sam.tu.maː/: second-person dual past active of دَسَمَ (dasama)\n# دُسِمْتُمَا (dusimtumā) /du.sim.tu.maː/: second-person dual past passive of دَسَمَ (dasama)\n# دَسِمْتُمَا (dasimtumā) /da.sim.tu.maː/: second-person dual past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamtumā", "dasama", "dusimtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمتما (form II)\n# دَسَّمْتُمَا (dassamtumā) /das.sam.tu.maː/: second-person dual past active of دَسَّمَ (dassama)\n# دُسِّمْتُمَا (dussimtumā) /dus.sim.tu.maː/: second-person dual past passive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamtumā", "dassama", "dussimtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمتن (form I)\n# دَسَمْتُنَّ (dasamtunna) /da.sam.tun.na/: second-person feminine plural past active of دَسَمَ (dasama)\n# دُسِمْتُنَّ (dusimtunna) /du.sim.tun.na/: second-person feminine plural past passive of دَسَمَ (dasama)\n# دَسِمْتُنَّ (dasimtunna) /da.sim.tun.na/: second-person feminine plural past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamtunna", "dasama", "dusimtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمتن (form II)\n# دَسَّمْتُنَّ (dassamtunna) /das.sam.tun.na/: second-person feminine plural past active of دَسَّمَ (dassama)\n# دُسِّمْتُنَّ (dussimtunna) /dus.sim.tun.na/: second-person feminine plural past passive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamtunna", "dassama", "dussimtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسما (form I)\n# دَسَمَا (dasamā) /da.sa.maː/: third-person masculine dual past active of دَسَمَ (dasama)\n# دُسِمَا (dusimā) /du.si.maː/: third-person masculine dual past passive of دَسَمَ (dasama)\n# دَسِمَا (dasimā) /da.si.maː/: third-person masculine dual past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamā", "dasama", "dusimā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسما (form II)\n# دَسَّمَا (dassamā) /das.sa.maː/: third-person masculine dual past active of دَسَّمَ (dassama)\n# دُسِّمَا (dussimā) /dus.si.maː/: third-person masculine dual past passive of دَسَّمَ (dassama)\n# دَسِّمَا (dassimā) /das.si.maː/: second-person dual imperative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamā", "dassama", "dussimā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسموا (form I)\n# دَسَمُوا (dasamū) /da.sa.muː/: third-person masculine plural past active of دَسَمَ (dasama)\n# دُسِمُوا (dusimū) /du.si.muː/: third-person masculine plural past passive of دَسَمَ (dasama)\n# دَسِمُوا (dasimū) /da.si.muː/: third-person masculine plural past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamū", "dasama", "dusimū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسموا (form II)\n# دَسَّمُوا (dassamū) /das.sa.muː/: third-person masculine plural past active of دَسَّمَ (dassama)\n# دُسِّمُوا (dussimū) /dus.si.muː/: third-person masculine plural past passive of دَسَّمَ (dassama)\n# دَسِّمُوا (dassimū) /das.si.muː/: second-person masculine plural imperative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamū", "dassama", "dussimū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمن (form I)\n# دَسَمْنَ (dasamna) /da.sam.na/: third-person feminine plural past active of دَسَمَ (dasama)\n# دُسِمْنَ (dusimna) /du.sim.na/: third-person feminine plural past passive of دَسَمَ (dasama)\n# دَسِمْنَ (dasimna) /da.sim.na/: third-person feminine plural past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamna", "dasama", "dusimna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمن (form II)\n# دَسَّمْنَ (dassamna) /das.sam.na/: third-person feminine plural past active of دَسَّمَ (dassama)\n# دُسِّمْنَ (dussimna) /dus.sim.na/: third-person feminine plural past passive of دَسَّمَ (dassama)\n# دَسِّمْنَ (dassimna) /das.sim.na/: second-person feminine plural imperative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamna", "dassama", "dussimna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمتم (form I)\n# دَسَمْتُمْ (dasamtum) /da.sam.tum/: second-person masculine plural past active of دَسَمَ (dasama)\n# دُسِمْتُمْ (dusimtum) /du.sim.tum/: second-person masculine plural past passive of دَسَمَ (dasama)\n# دَسِمْتُمْ (dasimtum) /da.sim.tum/: second-person masculine plural past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamtum", "dasama", "dusimtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمتم (form II)\n# دَسَّمْتُمْ (dassamtum) /das.sam.tum/: second-person masculine plural past active of دَسَّمَ (dassama)\n# دُسِّمْتُمْ (dussimtum) /dus.sim.tum/: second-person masculine plural past passive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamtum", "dassama", "dussimtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ادسم",
+      "tur": "verb",
+      "baslik": "ادسم (form I)\n# اُدْسُمْ (udsum) /ud.sum/: second-person masculine singular imperative of دَسَمَ (dasama)\n# اِدْسَمْ (idsam) /id.sam/: second-person masculine singular imperative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udsum", "dasama", "idsam"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمتا (form I)\n# دَسَمَتَا (dasamatā) /da.sa.ma.taː/: third-person feminine dual past active of دَسَمَ (dasama)\n# دُسِمَتَا (dusimatā) /du.si.ma.taː/: third-person feminine dual past passive of دَسَمَ (dasama)\n# دَسِمَتَا (dasimatā) /da.si.ma.taː/: third-person feminine dual past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamatā", "dasama", "dusimatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمتا (form II)\n# دَسَّمَتَا (dassamatā) /das.sa.ma.taː/: third-person feminine dual past active of دَسَّمَ (dassama)\n# دُسِّمَتَا (dussimatā) /dus.si.ma.taː/: third-person feminine dual past passive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamatā", "dassama", "dussimatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "دسمنا (form I)\n# دَسَمْنَا (dasamnā) /da.sam.naː/: first-person plural past active of دَسَمَ (dasama)\n# دُسِمْنَا (dusimnā) /du.sim.naː/: first-person plural past passive of دَسَمَ (dasama)\n# دَسِمْنَا (dasimnā) /da.sim.naː/: first-person plural past active of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["dasamnā", "dasama", "dusimnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "دسمنا (form II)\n# دَسَّمْنَا (dassamnā) /das.sam.naː/: first-person plural past active of دَسَّمَ (dassama)\n# دُسِّمْنَا (dussimnā) /dus.sim.naː/: first-person plural past passive of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassamnā", "dassama", "dussimnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ادسما",
+      "tur": "verb",
+      "baslik": "ادسما (form I)\n# اُدْسُمَا (udsumā) /ud.su.maː/: second-person dual imperative of دَسَمَ (dasama)\n# اِدْسَمَا (idsamā) /id.sa.maː/: second-person dual imperative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udsumā", "dasama", "idsamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ادسمن",
+      "tur": "verb",
+      "baslik": "ادسمن (form I)\n# اُدْسُمْنَ (udsumna) /ud.sum.na/: second-person feminine plural imperative of دَسَمَ (dasama)\n# اِدْسَمْنَ (idsamna) /id.sam.na/: second-person feminine plural imperative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udsumna", "dasama", "idsamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ادسمي",
+      "tur": "verb",
+      "baslik": "ادسمي (form I)\n# اُدْسُمِي (udsumī) /ud.su.miː/: second-person feminine singular imperative of دَسَمَ (dasama)\n# اِدْسَمِي (idsamī) /id.sa.miː/: second-person feminine singular imperative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udsumī", "dasama", "idsamī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "دسمي",
+      "tur": "verb",
+      "baslik": "دَسِّمِي • (dassimī) (form II) /das.si.miː/\n# second-person feminine singular imperative of دَسَّمَ (dassama)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["dassimī", "dassama"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ادسموا",
+      "tur": "verb",
+      "baslik": "ادسموا (form I)\n# اُدْسُمُوا (udsumū) /ud.su.muː/: second-person masculine plural imperative of دَسَمَ (dasama)\n# اِدْسَمُوا (idsamū) /id.sa.muː/: second-person masculine plural imperative of دَسِمَ (dasima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["udsumū", "dasama", "idsamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمت",
+      "tur": "verb",
+      "baslik": "أدسمت (form IV)\n# أَدْسَمْتُ (ʔadsamtu) /ʔad.sam.tu/: first-person singular past active of أَدْسَمَ (ʔadsama)\n# أَدْسَمْتَ (ʔadsamta) /ʔad.sam.ta/: second-person masculine singular past active of أَدْسَمَ (ʔadsama)\n# أَدْسَمْتِ (ʔadsamti) /ʔad.sam.ti/: second-person feminine singular past active of أَدْسَمَ (ʔadsama)\n# أَدْسَمَتْ (ʔadsamat) /ʔad.sa.mat/: third-person feminine singular past active ",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamtu", "ʔadsama", "ʔadsamta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمتما",
+      "tur": "verb",
+      "baslik": "أدسمتما (form IV)\n# أَدْسَمْتُمَا (ʔadsamtumā) /ʔad.sam.tu.maː/: second-person dual past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمْتُمَا (ʔudsimtumā) /ʔud.sim.tu.maː/: second-person dual past passive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamtumā", "ʔadsama", "ʔudsimtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمتا",
+      "tur": "verb",
+      "baslik": "أدسمتا (form IV)\n# أَدْسَمَتَا (ʔadsamatā) /ʔad.sa.ma.taː/: third-person feminine dual past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمَتَا (ʔudsimatā) /ʔud.si.ma.taː/: third-person feminine dual past passive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamatā", "ʔadsama", "ʔudsimatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسما",
+      "tur": "verb",
+      "baslik": "أدسما (form IV)\n# أَدْسَمَا (ʔadsamā) /ʔad.sa.maː/: third-person masculine dual past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمَا (ʔudsimā) /ʔud.si.maː/: third-person masculine dual past passive of أَدْسَمَ (ʔadsama)\n# أَدْسِمَا (ʔadsimā) /ʔad.si.maː/: second-person dual imperative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamā", "ʔadsama", "ʔudsimā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمنا",
+      "tur": "verb",
+      "baslik": "أدسمنا (form IV)\n# أَدْسَمْنَا (ʔadsamnā) /ʔad.sam.naː/: first-person plural past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمْنَا (ʔudsimnā) /ʔud.sim.naː/: first-person plural past passive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamnā", "ʔadsama", "ʔudsimnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسموا",
+      "tur": "verb",
+      "baslik": "أدسموا (form IV)\n# أَدْسَمُوا (ʔadsamū) /ʔad.sa.muː/: third-person masculine plural past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمُوا (ʔudsimū) /ʔud.si.muː/: third-person masculine plural past passive of أَدْسَمَ (ʔadsama)\n# أَدْسِمُوا (ʔadsimū) /ʔad.si.muː/: second-person masculine plural imperative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamū", "ʔadsama", "ʔudsimū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمتن",
+      "tur": "verb",
+      "baslik": "أدسمتن (form IV)\n# أَدْسَمْتُنَّ (ʔadsamtunna) /ʔad.sam.tun.na/: second-person feminine plural past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمْتُنَّ (ʔudsimtunna) /ʔud.sim.tun.na/: second-person feminine plural past passive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamtunna", "ʔadsama", "ʔudsimtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمتم",
+      "tur": "verb",
+      "baslik": "أدسمتم (form IV)\n# أَدْسَمْتُمْ (ʔadsamtum) /ʔad.sam.tum/: second-person masculine plural past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمْتُمْ (ʔudsimtum) /ʔud.sim.tum/: second-person masculine plural past passive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamtum", "ʔadsama", "ʔudsimtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسمين (form IV)\n# تُدْسِمِينَ (tudsimīna) /tud.si.miː.na/: second-person feminine singular non-past active indicative of أَدْسَمَ (ʔadsama)\n# تُدْسَمِينَ (tudsamīna) /tud.sa.miː.na/: second-person feminine singular non-past passive indicative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimīna", "ʔadsama", "tudsamīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمن",
+      "tur": "verb",
+      "baslik": "أدسمن (form IV)\n# أَدْسَمْنَ (ʔadsamna) /ʔad.sam.na/: third-person feminine plural past active of أَدْسَمَ (ʔadsama)\n# أُدْسِمْنَ (ʔudsimna) /ʔud.sim.na/: third-person feminine plural past passive of أَدْسَمَ (ʔadsama)\n# أَدْسِمْنَ (ʔadsimna) /ʔad.sim.na/: second-person feminine plural imperative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsamna", "ʔadsama", "ʔudsimna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسم (form IV)\n# يُدْسِمُ (yudsimu) /jud.si.mu/: third-person masculine singular non-past active indicative of أَدْسَمَ (ʔadsama)\n# يُدْسَمُ (yudsamu) /jud.sa.mu/: third-person masculine singular non-past passive indicative of أَدْسَمَ (ʔadsama)\n# يُدْسِمَ (yudsima) /jud.si.ma/: third-person masculine singular non-past active subjunctive of أَدْسَمَ (ʔadsama)\n# يُدْسَمَ (yudsama) /jud.sa.ma/: thir",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimu", "ʔadsama", "yudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسمان (form IV)\n# تُدْسِمَانِ (tudsimāni) /tud.si.maː.ni/: inflection of أَدْسَمَ (ʔadsama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُدْسَمَانِ (tudsamāni) /tud.sa.maː.ni/: inflection of أَدْسَمَ (ʔadsama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimāni", "ʔadsama", "tudsamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسم (form IV)\n# تُدْسِمُ (tudsimu) /tud.si.mu/: inflection of أَدْسَمَ (ʔadsama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُدْسَمُ (tudsamu) /tud.sa.mu/: inflection of أَدْسَمَ (ʔadsama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimu", "ʔadsama", "tudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسمان (form IV)\n# يُدْسِمَانِ (yudsimāni) /jud.si.maː.ni/: third-person masculine dual non-past active indicative of أَدْسَمَ (ʔadsama)\n# يُدْسَمَانِ (yudsamāni) /jud.sa.maː.ni/: third-person masculine dual non-past passive indicative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimāni", "ʔadsama", "yudsamāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ندسم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ندسم (form IV)\n# نُدْسِمُ (nudsimu) /nud.si.mu/: first-person plural non-past active indicative of أَدْسَمَ (ʔadsama)\n# نُدْسَمُ (nudsamu) /nud.sa.mu/: first-person plural non-past passive indicative of أَدْسَمَ (ʔadsama)\n# نُدْسِمَ (nudsima) /nud.si.ma/: first-person plural non-past active subjunctive of أَدْسَمَ (ʔadsama)\n# نُدْسَمَ (nudsama) /nud.sa.ma/: first-person plural non-past passive sub",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nudsimu", "ʔadsama", "nudsamu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسمون (form IV)\n# تُدْسِمُونَ (tudsimūna) /tud.si.muː.na/: second-person masculine plural non-past active indicative of أَدْسَمَ (ʔadsama)\n# تُدْسَمُونَ (tudsamūna) /tud.sa.muː.na/: second-person masculine plural non-past passive indicative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimūna", "ʔadsama", "tudsamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسمن (form IV)\n# يُدْسِمْنَ (yudsimna) /jud.sim.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# يُدْسَمْنَ (yudsamna) /jud.sam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimna", "ʔadsama", "yudsamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسمن (form IV)\n# تُدْسِمْنَ (tudsimna) /tud.sim.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# تُدْسَمْنَ (tudsamna) /tud.sam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimna", "ʔadsama", "tudsamna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسما (form IV)\n# تُدْسِمَا (tudsimā) /tud.si.maː/: inflection of أَدْسَمَ (ʔadsama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُدْسَمَا (tudsamā) /tud.sa.maː/: inflection of أَدْسَمَ (ʔadsama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/ju",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimā", "ʔadsama", "tudsamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسمون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسمون (form IV)\n# يُدْسِمُونَ (yudsimūna) /jud.si.muː.na/: third-person masculine plural non-past active indicative of أَدْسَمَ (ʔadsama)\n# يُدْسَمُونَ (yudsamūna) /jud.sa.muː.na/: third-person masculine plural non-past passive indicative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimūna", "ʔadsama", "yudsamūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسمي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسمي (form IV)\n# تُدْسِمِي (tudsimī) /tud.si.miː/: second-person feminine singular non-past active subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# تُدْسَمِي (tudsamī) /tud.sa.miː/: second-person feminine singular non-past passive subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimī", "ʔadsama", "tudsamī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تدسموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تدسموا (form IV)\n# تُدْسِمُوا (tudsimū) /tud.si.muː/: second-person masculine plural non-past active subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# تُدْسَمُوا (tudsamū) /tud.sa.muː/: second-person masculine plural non-past passive subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tudsimū", "ʔadsama", "tudsamū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أدسمي",
+      "tur": "verb",
+      "baslik": "أَدْسِمِي • (ʔadsimī) (form IV) /ʔad.si.miː/\n# second-person feminine singular imperative of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔadsimī", "ʔadsama"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسما (form IV)\n# يُدْسِمَا (yudsimā) /jud.si.maː/: third-person masculine dual non-past active subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# يُدْسَمَا (yudsamā) /jud.sa.maː/: third-person masculine dual non-past passive subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimā", "ʔadsama", "yudsamā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يدسموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يدسموا (form IV)\n# يُدْسِمُوا (yudsimū) /jud.si.muː/: third-person masculine plural non-past active subjunctive/jussive of أَدْسَمَ (ʔadsama)\n# يُدْسَمُوا (yudsamū) /jud.sa.muː/: third-person masculine plural non-past passive subjunctive/jussive of أَدْسَمَ (ʔadsama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yudsimū", "ʔadsama", "yudsamū"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "obstruct.v.02",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "obstruct.v.02",
+    "dayanak_tanim": "block passage through",
+    "dayanak_karsilik": "obturate"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 26,
+      "merkez_kok": "بلع",
+      "merkez_mana": "Bel': yutmak; bel'a: yutkunma",
+      "boy": 61
+    },
+    "ince": {
+      "kume": 159,
+      "merkez_kok": "معز",
+      "merkez_mana": "Maaz: keçi; me'ziz: keçi",
+      "boy": 11
+    }
+  },
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "التحسي",
+    "kok_gecis": 53.0,
+    "kitapta_gecis": 27.0,
+    "zenginlesme": 9.81
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ما في ديسم دسم: لمن لا فائدة فيه. ودسموا سبالهم: أطعموهم. وفلان أدسم الثوبين ودنس الثوبين وأطلس الثوبين: للذي يعاب في دينه أو مروءته. قال:",
+        "prototipe_benzerlik": 0.985,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "لا هم إن عامر بن جهم ... أوذم جحاً في ثياب دسم",
+        "prototipe_benzerlik": 0.45,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وما أنت إلا دسمة أي لا خير فيك، وهي مصدر الأدسم كالحمرة ونحوها. ودسم المرأة: جامعها.",
+        "prototipe_benzerlik": 0.136,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.524
+  }
+}

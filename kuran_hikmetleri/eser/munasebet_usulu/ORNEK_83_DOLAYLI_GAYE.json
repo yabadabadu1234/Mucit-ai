@@ -1,0 +1,431 @@
+{
+ "sure": "S083",
+ "kapsam": [
+  "83:1-6"
+ ],
+ "gayeler": [
+  {
+   "id": "W0",
+   "tur": "def-i-mefsedet",
+   "tasiyici": "baskasi",
+   "ufuk": [
+    "dunya"
+   ],
+   "seviye": "mushaf",
+   "icerik": "Alışverişte başkaları haksızlığa uğramasın; ölçüde ve tartıda adalet olsun.",
+   "kapanis_testi": "Haksız eksik ölçüm azalır; sonucu metnin dışındadır.",
+   "ust": [],
+   "onkosul": [],
+   "ayrisim": "ve",
+   "sual": "Ölçüde ve tartıda haksızlık nasıl azalır?",
+   "mevzu": "Ölçüde ve tartıda başkaları haksızlığa uğramaz.",
+   "kifaye": {
+    "yeter": "kismi",
+    "varsayilan_malumat": [
+     "Ölçüde adaletin gerekli olduğu okuyanca bilinir"
+    ],
+    "katiyet": "hipotez"
+   },
+   "alt_sira": [
+    "W1"
+   ],
+   "capa": {
+    "ayet": "kok"
+   }
+  },
+  {
+   "id": "W1",
+   "tur": "irade",
+   "tasiyici": "muhatap",
+   "ufuk": [
+    "dunya"
+   ],
+   "seviye": "ayet",
+   "icerik": "Ölçüde ve tartıda haksızlık yapanlar bundan vazgeçsin.",
+   "kapanis_testi": "Muhataplar eylemlerini tatfîf olarak tanır.",
+   "ust": [
+    "W0"
+   ],
+   "onkosul": [],
+   "ayrisim": "ve",
+   "kip": [
+    "duzeltme"
+   ],
+   "sual": "Eksik ölçenler bundan nasıl vazgeçer?",
+   "mevzu": "Eksik ölçenler eksik ölçmekten vazgeçer.",
+   "ust_bag": {
+    "W0": {
+     "bag": "karisik",
+     "sual_turu": "nasil",
+     "gerekce": "Haksızlığın azalması sonuçtur; vazgeçme eylemi sonucun şartıdır. Tür farklıdır; Grosz–Sidner yalnız saf inanç ve saf eylem hâlini tarif eder; bu kenar G&S dışıdır."
+    }
+   },
+   "kifaye": {
+    "yeter": "kismi",
+    "varsayilan_malumat": [
+     "Eksik ölçmenin haksızlık olduğu bilinir"
+    ],
+    "katiyet": "hipotez"
+   },
+   "alt_sira": [
+    "W2",
+    "W6"
+   ],
+   "capa": {
+    "ayet": "kok"
+   }
+  },
+  {
+   "id": "W2",
+   "tur": "his",
+   "tasiyici": "muhatap",
+   "ufuk": [
+    "dunya"
+   ],
+   "seviye": "ayet",
+   "icerik": "Hesap şuuruyla haşyet duysunlar.",
+   "kapanis_testi": "Uyarı ve hesap günü anıldı.",
+   "ust": [
+    "W1"
+   ],
+   "onkosul": [],
+   "ayrisim": "ve",
+   "sual": "Eksik ölçenler eksik ölçerken neden korkmalı?",
+   "mevzu": "Eksik ölçenler hesap günü şuuruyla haşyet duyar.",
+   "ust_bag": {
+    "W1": {
+     "bag": "karisik",
+     "sual_turu": "neden",
+     "gerekce": "Haşyet, vazgeçme irâdesini doğurur. Tür farklıdır; Grosz–Sidner yalnız saf inanç ve saf eylem hâlini tarif eder; bu kenar G&S dışıdır."
+    }
+   },
+   "kifaye": {
+    "yeter": "kismi",
+    "varsayilan_malumat": [
+     "Hesap gününün varlığı muhatabın zihninde en azından ihtimal olarak bulunur"
+    ],
+    "katiyet": "hipotez"
+   },
+   "alt_sira": [
+    "W3"
+   ],
+   "capa": {
+    "ayet": "kok"
+   }
+  },
+  {
+   "id": "W3",
+   "tur": "tasdik",
+   "tasiyici": "muhatap",
+   "ufuk": [
+    "dunya",
+    "ahiret"
+   ],
+   "seviye": "ayet",
+   "icerik": "Diriltilip hesap vereceklerine kanaat getirsinler.",
+   "kapanis_testi": "Diriltilme sorusu soruldu.",
+   "ust": [
+    "W2"
+   ],
+   "onkosul": [
+    "W6"
+   ],
+   "kip": [
+    "pekistirme",
+    "duzeltme"
+   ],
+   "ilim_cinsi": "nazari",
+   "ayrisim": "ve",
+   "sual": "Eksik ölçenler neye kanaat getirmiyor?",
+   "mevzu": "Eksik ölçenler dirileceklerine ve hesap vereceklerine kanaat getirir.",
+   "ust_bag": {
+    "W2": {
+     "bag": "karisik",
+     "sual_turu": "neden",
+     "gerekce": "Kanaat, haşyetin sebebidir. Tür farklıdır; Grosz–Sidner yalnız saf inanç ve saf eylem hâlini tarif eder; bu kenar G&S dışıdır."
+    }
+   },
+   "kifaye": {
+    "yeter": "kismi",
+    "varsayilan_malumat": [
+     "Diriltilmenin imkânı"
+    ],
+    "katiyet": "hipotez"
+   },
+   "alt_sira": [
+    "W4"
+   ],
+   "oncul": [
+    {
+     "gaye": "W6",
+     "mevzu": "Eksik ölçenlerin kim olduğu bilindi"
+    }
+   ],
+   "capa": {
+    "ayet": "83:3",
+    "blok": 2
+   }
+  },
+  {
+   "id": "W4",
+   "tur": "tasavvur",
+   "tasiyici": "muhatap",
+   "ufuk": [
+    "ahiret"
+   ],
+   "seviye": "ayet",
+   "icerik": "Hesap gününün büyüklüğü ve insanların Rab önünde duracağı gün bilinsin.",
+   "kapanis_testi": "Büyük gün tarif edildi.",
+   "ust": [
+    "W3"
+   ],
+   "onkosul": [
+    "W3"
+   ],
+   "ilim_cinsi": "nazari",
+   "sual": "Dirileceklerini sandıkları gün nasıl bir gündür?",
+   "mevzu": "Dirilme günü büyük bir gündür; o gün insanlar âlemlerin Rabbi için kalkar.",
+   "ust_bag": {
+    "W3": {
+     "bag": "karisik",
+     "sual_turu": "nasil",
+     "gerekce": "Günün tarifi kanaatin konusudur. Tür farklıdır; Grosz–Sidner yalnız saf inanç ve saf eylem hâlini tarif eder; bu kenar G&S dışıdır."
+    }
+   },
+   "oncul": [
+    {
+     "gaye": "W3",
+     "mevzu": "Dirilmekten söz edildi"
+    }
+   ],
+   "capa": {
+    "ayet": "83:4",
+    "blok": 1
+   }
+  },
+  {
+   "id": "W6",
+   "tur": "tasavvur",
+   "tasiyici": "muhatap",
+   "ufuk": [
+    "dunya"
+   ],
+   "seviye": "ayet",
+   "icerik": "Suçun mahiyeti bilinsin: kendi lehine tam alıp başkasına eksik vermek.",
+   "kapanis_testi": "Çifte ölçü tarif edildi.",
+   "ust": [
+    "W1"
+   ],
+   "onkosul": [
+    "W2"
+   ],
+   "ilim_cinsi": "ameli",
+   "sual": "Eksik ölçenler kimlerdir?",
+   "mevzu": "Eksik ölçenler, kendi lehine tam alıp başkasına eksik verenlerdir.",
+   "ust_bag": {
+    "W1": {
+     "bag": "karisik",
+     "sual_turu": "kim",
+     "gerekce": "Suçun mahiyeti, vazgeçilecek eylemin tarifidir. Tür farklıdır; Grosz–Sidner yalnız saf inanç ve saf eylem hâlini tarif eder; bu kenar G&S dışıdır."
+    }
+   },
+   "oncul": [
+    {
+     "gaye": "W2",
+     "mevzu": "Eksik ölçenlerin anıldığı"
+    }
+   ],
+   "capa": {
+    "ayet": "83:1",
+    "blok": 1
+   }
+  }
+ ],
+ "kisitlar": [],
+ "kararlar": [
+  {
+   "id": "KW1",
+   "gaye": [
+    "W2"
+   ],
+   "karsilik": [
+    "83:1"
+   ],
+   "gerekce": [
+    {
+     "yon": "muhatap",
+     "cumle": "İlk cümledeki uyarı dikkat ve haşyet uyandırır."
+    },
+    {
+     "yon": "netice",
+     "cumle": "Tatfîf azalsın: ölçü ve tartıda haksızlığa uğrayanlar zarar görmesin.",
+     "atif": [
+      "W0"
+     ]
+    },
+    {
+     "yon": "sonraki",
+     "cumle": "Suçu (83:2-3) ve hesap gerekçesini (83:4-6) açar.",
+     "atif": [
+      "W6",
+      "W3"
+     ]
+    }
+   ],
+   "neden_bu_kadar": "Tek cümle: uyarı yalın kalır, açıklama sonraya bırakılır.",
+   "katiyet": "hipotez",
+   "odak": {
+    "W2": [
+     "83:1#0",
+     "83:1#1"
+    ]
+   },
+   "isaret": {
+    "tur": "edat",
+    "blok": "83:1#0",
+    "not": "Veyl: uyarı kalıbı."
+   },
+   "cevap_uygunlugu": {
+    "W2": "odaksiz"
+   }
+  },
+  {
+   "id": "KW2",
+   "gaye": [
+    "W6"
+   ],
+   "karsilik": [
+    "83:2",
+    "83:3"
+   ],
+   "gerekce": [
+    {
+     "yon": "onceki",
+     "cumle": "'Vay kime?' sorusunu cevaplar.",
+     "atif": [
+      "W2"
+     ]
+    },
+    {
+     "yon": "konu",
+     "cumle": "Suçun mahiyeti: kendi lehine tam, başkası aleyhine eksik; çifte ölçüdür."
+    },
+    {
+     "yon": "sonraki",
+     "cumle": "83:4'teki 'ulâike' bu tarife işaret eder.",
+     "atif": [
+      "W3"
+     ]
+    }
+   ],
+   "neden_bu_kadar": "İki cümle: biri alırken, biri verirken; çifte ölçü iki yönüyle görünür.",
+   "katiyet": "hipotez",
+   "odak": {
+    "W6": [
+     "83:2#0",
+     "83:2#1",
+     "83:2#2",
+     "83:3#0",
+     "83:3#1",
+     "83:3#2"
+    ]
+   },
+   "isaret": {
+    "tur": "edat",
+    "blok": "83:2#0",
+    "not": "Ellezîne: ism-i mevsûl."
+   },
+   "cevap_uygunlugu": {
+    "W6": "dogrudan"
+   }
+  },
+  {
+   "id": "KW3",
+   "gaye": [
+    "W3"
+   ],
+   "karsilik": [
+    "83:4"
+   ],
+   "gerekce": [
+    {
+     "yon": "onceki",
+     "cumle": "'Ulâike' ile az önce tarif edilenlere dönülür.",
+     "atif": [
+      "W6"
+     ]
+    },
+    {
+     "yon": "konu",
+     "cumle": "Sorun ölçü tekniği değil hesap inancı eksikliğidir (kök sebep)."
+    },
+    {
+     "yon": "muhatap",
+     "cumle": "Soru olarak sorulur; cevap muhatapta doğar."
+    }
+   ],
+   "neden_bu_kadar": "Tek soru: tasdik boşluğu isimlendirilir.",
+   "katiyet": "hipotez",
+   "odak": {
+    "W3": [
+     "83:4#0",
+     "83:4#1"
+    ]
+   },
+   "isaret": {
+    "tur": "isaret_zamiri",
+    "blok": "83:4#0",
+    "not": "Eler (istifham) ve ulâike: önceki parçaya dönüş."
+   },
+   "cevap_uygunlugu": {
+    "W3": "dogrudan"
+   }
+  },
+  {
+   "id": "KW4",
+   "gaye": [
+    "W4"
+   ],
+   "karsilik": [
+    "83:5",
+    "83:6"
+   ],
+   "gerekce": [
+    {
+     "yon": "onceki",
+     "cumle": "83:5 diriltilme fiiline bağlanır; 83:4'ün devamıdır.",
+     "atif": [
+      "W3"
+     ]
+    },
+    {
+     "yon": "konu",
+     "cumle": "Gün büyüktür ve bütün insanlar aynı hesap makamında durur; terazi bir tek makama çıkar."
+    },
+    {
+     "yon": "netice",
+     "cumle": "Hesap günü bilgisi dünyada haksızlığın azalmasına hizmet eder.",
+     "atif": [
+      "W0"
+     ]
+    }
+   ],
+   "neden_bu_kadar": "Gün iki yönüyle (büyüklük ve herkesin Rab önünde duruşu) tarif edilir.",
+   "katiyet": "hipotez",
+   "odak": {
+    "W4": [
+     "83:5#0",
+     "83:6#0",
+     "83:6#1"
+    ]
+   },
+   "isaret": {
+    "tur": "yok"
+   },
+   "cevap_uygunlugu": {
+    "W4": "dogrudan"
+   }
+  }
+ ],
+ "sema": 2
+}

@@ -1,0 +1,721 @@
+{
+  "kok": "نكه",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ن",
+    "fasil": "نك",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "نَكَهَ",
+      "metin": "(نَكَهَ) النُّونُ وَالْكَافُ وَالْهَاءُ كَلِمَةٌ وَاحِدَةٌ، وَهِيَ نَكْهَةُ الْإِنْسَانِ. وَاسْتَنْكَهْتُهُ: تَشَمَّمْتُ رِيحَ فَمِهِ. وَيَقُولُونَ وَمَا أَدْرِي كَيْفَ هُوَ: إِنَّ النُّكَّهَ مِنَ الْإِبِلِ: الَّتِي ذَهَبَتْ أَصْوَاتُهَا مِنَ الضَّعْفِ. قَالَ:\nبَعْدَ اهْتِضَامِ الرَّاغِيَاتِ النُّكَّهِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "هو طيّب النّكهة. واستنكهت الشارب ونكهته: تشمّمت ريح فيه، ونكه الشارب في وجهه.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "46079",
+      "arapca": [
+        "رَيَّا",
+        "رائِحَةٌ",
+        "نَشْرٌ",
+        "طِيبٌ",
+        "عَرْفٌ",
+        "عَبِيرٌ",
+        "أَرِيجٌ",
+        "مِسْكٌ",
+        "نَكْهَةٌ",
+        "نَفْحةٌ",
+        "شَمِيمٌ",
+        "فَوْحٌ",
+        "فَوْعَةٌ",
+        "عِطْرٌ",
+        "شَذَا1"
+      ],
+      "ingilizce": [],
+      "tanim": "الرائحة الطيبة الفوّاحة",
+      "misal": "عندما تهب الريح الخفيفة تحرك أزهار الياسمين على باب منزلنا فيفوح _ معلناً بدأ صباحٍ جميل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46250",
+      "arapca": [
+        "فَوْحَةٌ",
+        "نَفَسٌ",
+        "عَطِرٌ",
+        "رَيَّا",
+        "رائِحَةٌ",
+        "نَشَا",
+        "نَشْرٌ",
+        "طِيبٌ",
+        "عَرْفٌ",
+        "عَبِيرٌ",
+        "أَرِيجٌ",
+        "أَرِجٌ",
+        "مِسْكٌ",
+        "نَكْهَةٌ",
+        "نَفْحةٌ",
+        "شَمِيمٌ",
+        "فَوْحٌ",
+        "فَوَّاحٌ",
+        "فَوْعَةٌ",
+        "عِطْرٌ",
+        "شَذَا1"
+      ],
+      "ingilizce": [],
+      "tanim": "الرائحة الذكية و القوية المنتشرة",
+      "misal": "أحبُّ الورود ذات ال_ والألوان الزاهية",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52439",
+      "arapca": ["مَذَاقٌ", "طَعْمٌ", "نَكْهَةٌ"],
+      "ingilizce": [],
+      "tanim": "خاصيّة تُميز الأطعمة عن بعضها وتدرك بحاسَّةُ الذَّوْقِ كَالحَلأوَةِ وَغَيْرِها",
+      "misal": "الفرأولة لها _ حلو",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "نكه",
+      "tur": "verb",
+      "baslik": "نَكَهَ • (nakaha) I (non-past يَنْكِهُ (yankihu) or يَنْكَهُ (yankahu), verbal noun نَكْه (nakh))",
+      "anlam": ["to blow into the nostrils of, to exhale one’s spirit towards"],
+      "okunus": ["nakaha"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "نكه",
+      "tur": "verb",
+      "baslik": "نَكَّهَ • (nakkaha) II (non-past يُنَكِّهُ (yunakkihu), verbal noun تَنْكِيه (tankīh))",
+      "anlam": ["to flavour, to add aroma to"],
+      "okunus": ["nakkaha"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "نكه",
+      "tur": "noun",
+      "baslik": "نَكْه • (nakh) m",
+      "anlam": ["verbal noun of نَكَهَ (nakaha) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["نَكَهَ"],
+      "okunus": ["nakh"]
+    },
+    {
+      "madde": "نكهة",
+      "tur": "noun",
+      "baslik": "نَكْهَة • (nakha) f",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-instance noun", "Instance noun"]
+      ],
+      "esanlamli": ["رَائِحَة", "عَبِير", "أَرِيج", "شَذًا", "طَعْم"],
+      "anlam": ["exhaled smell, aroma, scent", "flavour, flavor"],
+      "okunus": ["nakha"],
+      "ipa": ["/nak.ha/"],
+      "torunlar": [
+        ["fa-cls", "نکهت", "nakhat"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تنكيه",
+      "tur": "noun",
+      "baslik": "تَنْكِيه • (tankīh) m",
+      "anlam": ["verbal noun of نَكَّهَ (nakkaha) (form II)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["نَكَّهَ"],
+      "okunus": ["tankīh"],
+      "ipa": ["/tan.kiːh/"]
+    },
+    {
+      "madde": "تنكه",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكه (form I)\n# تَنْكِهُ (tankihu) /tan.ki.hu/: inflection of نَكَهَ (nakaha):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَنْكَهُ (tankahu) /tan.ka.hu/: inflection of نَكَهَ (nakaha):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنْكَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihu", "nakaha", "tankahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكه",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكه (form II)\n# تُنَكِّهُ (tunakkihu) /tu.nak.ki.hu/: inflection of نَكَّهَ (nakkaha):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنَكَّهُ (tunakkahu) /tu.nak.ka.hu/: inflection of نَكَّهَ (nakkaha):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihu", "nakkaha", "tunakkahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهن (form I)\n# نَكَهْنَ (nakahna) /na.kah.na/: third-person feminine plural past active of نَكَهَ (nakaha)\n# نُكِهْنَ (nukihna) /nu.kih.na/: third-person feminine plural past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahna", "nakaha", "nukihna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "نكهن (form II)\n# نَكَّهْنَ (nakkahna) /nak.kah.na/: third-person feminine plural past active of نَكَّهَ (nakkaha)\n# نُكِّهْنَ (nukkihna) /nuk.kih.na/: third-person feminine plural past passive of نَكَّهَ (nakkaha)\n# نَكِّهْنَ (nakkihna) /nak.kih.na/: second-person feminine plural imperative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahna", "nakkaha", "nukkihna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهت (form I)\n# نَكَهْتُ (nakahtu) /na.kah.tu/: first-person singular past active of نَكَهَ (nakaha)\n# نَكَهْتَ (nakahta) /na.kah.ta/: second-person masculine singular past active of نَكَهَ (nakaha)\n# نَكَهْتِ (nakahti) /na.kah.ti/: second-person feminine singular past active of نَكَهَ (nakaha)\n# نَكَهَتْ (nakahat) /na.ka.hat/: third-person feminine singular past active of نَكَهَ (nakaha)\n# نُكِهْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahtu", "nakaha", "nakahta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهت (form II)\n# نَكَّهْتُ (nakkahtu) /nak.kah.tu/: first-person singular past active of نَكَّهَ (nakkaha)\n# نَكَّهْتَ (nakkahta) /nak.kah.ta/: second-person masculine singular past active of نَكَّهَ (nakkaha)\n# نَكَّهْتِ (nakkahti) /nak.kah.ti/: second-person feminine singular past active of نَكَّهَ (nakkaha)\n# نَكَّهَتْ (nakkahat) /nak.ka.hat/: third-person feminine singular past active of نَكَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahtu", "nakkaha", "nakkahta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكها",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكها (form I)\n# نَكَهَا (nakahā) /na.ka.haː/: third-person masculine dual past active of نَكَهَ (nakaha)\n# نُكِهَا (nukihā) /nu.ki.haː/: third-person masculine dual past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahā", "nakaha", "nukihā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكها",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكها (form II)\n# نَكَّهَا (nakkahā) /nak.ka.haː/: third-person masculine dual past active of نَكَّهَ (nakkaha)\n# نُكِّهَا (nukkihā) /nuk.ki.haː/: third-person masculine dual past passive of نَكَّهَ (nakkaha)\n# نَكِّهَا (nakkihā) /nak.ki.haː/: second-person dual imperative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahā", "nakkaha", "nukkihā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهتم (form I)\n# نَكَهْتُمْ (nakahtum) /na.kah.tum/: second-person masculine plural past active of نَكَهَ (nakaha)\n# نُكِهْتُمْ (nukihtum) /nu.kih.tum/: second-person masculine plural past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahtum", "nakaha", "nukihtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهتم (form II)\n# نَكَّهْتُمْ (nakkahtum) /nak.kah.tum/: second-person masculine plural past active of نَكَّهَ (nakkaha)\n# نُكِّهْتُمْ (nukkihtum) /nuk.kih.tum/: second-person masculine plural past passive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahtum", "nakkaha", "nukkihtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهتا (form I)\n# نَكَهَتَا (nakahatā) /na.ka.ha.taː/: third-person feminine dual past active of نَكَهَ (nakaha)\n# نُكِهَتَا (nukihatā) /nu.ki.ha.taː/: third-person feminine dual past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahatā", "nakaha", "nukihatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهتا (form II)\n# نَكَّهَتَا (nakkahatā) /nak.ka.ha.taː/: third-person feminine dual past active of نَكَّهَ (nakkaha)\n# نُكِّهَتَا (nukkihatā) /nuk.ki.ha.taː/: third-person feminine dual past passive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahatā", "nakkaha", "nukkihatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهنا (form I)\n# نَكَهْنَا (nakahnā) /na.kah.naː/: first-person plural past active of نَكَهَ (nakaha)\n# نُكِهْنَا (nukihnā) /nu.kih.naː/: first-person plural past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahnā", "nakaha", "nukihnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهنا (form II)\n# نَكَّهْنَا (nakkahnā) /nak.kah.naː/: first-person plural past active of نَكَّهَ (nakkaha)\n# نُكِّهْنَا (nukkihnā) /nuk.kih.naː/: first-person plural past passive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahnā", "nakkaha", "nukkihnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهتن (form I)\n# نَكَهْتُنَّ (nakahtunna) /na.kah.tun.na/: second-person feminine plural past active of نَكَهَ (nakaha)\n# نُكِهْتُنَّ (nukihtunna) /nu.kih.tun.na/: second-person feminine plural past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahtunna", "nakaha", "nukihtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهتن (form II)\n# نَكَّهْتُنَّ (nakkahtunna) /nak.kah.tun.na/: second-person feminine plural past active of نَكَّهَ (nakkaha)\n# نُكِّهْتُنَّ (nukkihtunna) /nuk.kih.tun.na/: second-person feminine plural past passive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahtunna", "nakkaha", "nukkihtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهين (form I)\n# تَنْكِهِينَ (tankihīna) /tan.ki.hiː.na/: second-person feminine singular non-past active indicative of نَكَهَ (nakaha)\n# تَنْكَهِينَ (tankahīna) /tan.ka.hiː.na/: second-person feminine singular non-past active indicative of نَكَهَ (nakaha)\n# تُنْكَهِينَ (tunkahīna) /tun.ka.hiː.na/: second-person feminine singular non-past passive indicative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihīna", "nakaha", "tankahīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهين (form II)\n# تُنَكِّهِينَ (tunakkihīna) /tu.nak.ki.hiː.na/: second-person feminine singular non-past active indicative of نَكَّهَ (nakkaha)\n# تُنَكَّهِينَ (tunakkahīna) /tu.nak.ka.hiː.na/: second-person feminine singular non-past passive indicative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihīna", "nakkaha", "tunakkahīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهوا (form I)\n# نَكَهُوا (nakahū) /na.ka.huː/: third-person masculine plural past active of نَكَهَ (nakaha)\n# نُكِهُوا (nukihū) /nu.ki.huː/: third-person masculine plural past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahū", "nakaha", "nukihū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهوا (form II)\n# نَكَّهُوا (nakkahū) /nak.ka.huː/: third-person masculine plural past active of نَكَّهَ (nakkaha)\n# نُكِّهُوا (nukkihū) /nuk.ki.huː/: third-person masculine plural past passive of نَكَّهَ (nakkaha)\n# نَكِّهُوا (nakkihū) /nak.ki.huː/: second-person masculine plural imperative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahū", "nakkaha", "nukkihū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنكه",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أنكه (form I)\n# أَنْكِهُ (ʔankihu) /ʔan.ki.hu/: first-person singular non-past active indicative of نَكَهَ (nakaha)\n# أَنْكَهُ (ʔankahu) /ʔan.ka.hu/: first-person singular non-past active indicative of نَكَهَ (nakaha)\n# أُنْكَهُ (ʔunkahu) /ʔun.ka.hu/: first-person singular non-past passive indicative of نَكَهَ (nakaha)\n# أَنْكِهَ (ʔankiha) /ʔan.ki.ha/: first-person singular non-past active subjunc",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔankihu", "nakaha", "ʔankahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنكه",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أنكه (form II)\n# أُنَكِّهُ (ʔunakkihu) /ʔu.nak.ki.hu/: first-person singular non-past active indicative of نَكَّهَ (nakkaha)\n# أُنَكَّهُ (ʔunakkahu) /ʔu.nak.ka.hu/: first-person singular non-past passive indicative of نَكَّهَ (nakkaha)\n# أُنَكِّهَ (ʔunakkiha) /ʔu.nak.ki.ha/: first-person singular non-past active subjunctive of نَكَّهَ (nakkaha)\n# أُنَكَّهَ (ʔunakkaha) /ʔu.nak.ka.ha/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔunakkihu", "nakkaha", "ʔunakkahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نكهتما (form I)\n# نَكَهْتُمَا (nakahtumā) /na.kah.tu.maː/: second-person dual past active of نَكَهَ (nakaha)\n# نُكِهْتُمَا (nukihtumā) /nu.kih.tu.maː/: second-person dual past passive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nakahtumā", "nakaha", "nukihtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نكهتما (form II)\n# نَكَّهْتُمَا (nakkahtumā) /nak.kah.tu.maː/: second-person dual past active of نَكَّهَ (nakkaha)\n# نُكِّهْتُمَا (nukkihtumā) /nuk.kih.tu.maː/: second-person dual past passive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkahtumā", "nakkaha", "nukkihtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكه",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكه (form I)\n# يَنْكِهُ (yankihu) /jan.ki.hu/: third-person masculine singular non-past active indicative of نَكَهَ (nakaha)\n# يَنْكَهُ (yankahu) /jan.ka.hu/: third-person masculine singular non-past active indicative of نَكَهَ (nakaha)\n# يُنْكَهُ (yunkahu) /jun.ka.hu/: third-person masculine singular non-past passive indicative of نَكَهَ (nakaha)\n# يَنْكِهَ (yankiha) /jan.ki.ha/: third-person ma",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihu", "nakaha", "yankahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكه",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكه (form II)\n# يُنَكِّهُ (yunakkihu) /ju.nak.ki.hu/: third-person masculine singular non-past active indicative of نَكَّهَ (nakkaha)\n# يُنَكَّهُ (yunakkahu) /ju.nak.ka.hu/: third-person masculine singular non-past passive indicative of نَكَّهَ (nakkaha)\n# يُنَكِّهَ (yunakkiha) /ju.nak.ki.ha/: third-person masculine singular non-past active subjunctive of نَكَّهَ (nakkaha)\n# يُنَكَّهَ (yunakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihu", "nakkaha", "yunakkahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهان (form I)\n# تَنْكِهَانِ (tankihāni) /tan.ki.haː.ni/: inflection of نَكَهَ (nakaha):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَنْكَهَانِ (tankahāni) /tan.ka.haː.ni/: inflection of نَكَهَ (nakaha):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنْكَهَانِ (tunkahāni",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihāni", "nakaha", "tankahāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهان (form II)\n# تُنَكِّهَانِ (tunakkihāni) /tu.nak.ki.haː.ni/: inflection of نَكَّهَ (nakkaha):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنَكَّهَانِ (tunakkahāni) /tu.nak.ka.haː.ni/: inflection of نَكَّهَ (nakkaha):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihāni", "nakkaha", "tunakkahāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننكه",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ننكه (form I)\n# نَنْكِهُ (nankihu) /nan.ki.hu/: first-person plural non-past active indicative of نَكَهَ (nakaha)\n# نَنْكَهُ (nankahu) /nan.ka.hu/: first-person plural non-past active indicative of نَكَهَ (nakaha)\n# نُنْكَهُ (nunkahu) /nun.ka.hu/: first-person plural non-past passive indicative of نَكَهَ (nakaha)\n# نَنْكِهَ (nankiha) /nan.ki.ha/: first-person plural non-past active subjunctive of ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nankihu", "nakaha", "nankahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننكه",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ننكه (form II)\n# نُنَكِّهُ (nunakkihu) /nu.nak.ki.hu/: first-person plural non-past active indicative of نَكَّهَ (nakkaha)\n# نُنَكَّهُ (nunakkahu) /nu.nak.ka.hu/: first-person plural non-past passive indicative of نَكَّهَ (nakkaha)\n# نُنَكِّهَ (nunakkiha) /nu.nak.ki.ha/: first-person plural non-past active subjunctive of نَكَّهَ (nakkaha)\n# نُنَكَّهَ (nunakkaha) /nu.nak.ka.ha/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nunakkihu", "nakkaha", "nunakkahu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكهان (form I)\n# يَنْكِهَانِ (yankihāni) /jan.ki.haː.ni/: third-person masculine dual non-past active indicative of نَكَهَ (nakaha)\n# يَنْكَهَانِ (yankahāni) /jan.ka.haː.ni/: third-person masculine dual non-past active indicative of نَكَهَ (nakaha)\n# يُنْكَهَانِ (yunkahāni) /jun.ka.haː.ni/: third-person masculine dual non-past passive indicative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihāni", "nakaha", "yankahāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكهان (form II)\n# يُنَكِّهَانِ (yunakkihāni) /ju.nak.ki.haː.ni/: third-person masculine dual non-past active indicative of نَكَّهَ (nakkaha)\n# يُنَكَّهَانِ (yunakkahāni) /ju.nak.ka.haː.ni/: third-person masculine dual non-past passive indicative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihāni", "nakkaha", "yunakkahāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهون (form I)\n# تَنْكِهُونَ (tankihūna) /tan.ki.huː.na/: second-person masculine plural non-past active indicative of نَكَهَ (nakaha)\n# تَنْكَهُونَ (tankahūna) /tan.ka.huː.na/: second-person masculine plural non-past active indicative of نَكَهَ (nakaha)\n# تُنْكَهُونَ (tunkahūna) /tun.ka.huː.na/: second-person masculine plural non-past passive indicative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihūna", "nakaha", "tankahūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهون (form II)\n# تُنَكِّهُونَ (tunakkihūna) /tu.nak.ki.huː.na/: second-person masculine plural non-past active indicative of نَكَّهَ (nakkaha)\n# تُنَكَّهُونَ (tunakkahūna) /tu.nak.ka.huː.na/: second-person masculine plural non-past passive indicative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihūna", "nakkaha", "tunakkahūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهي (form I)\n# تَنْكِهِي (tankihī) /tan.ki.hiː/: second-person feminine singular non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# تَنْكَهِي (tankahī) /tan.ka.hiː/: second-person feminine singular non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# تُنْكَهِي (tunkahī) /tun.ka.hiː/: second-person feminine singular non-past passive subjunctive/jussive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihī", "nakaha", "tankahī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهي (form II)\n# تُنَكِّهِي (tunakkihī) /tu.nak.ki.hiː/: second-person feminine singular non-past active subjunctive/jussive of نَكَّهَ (nakkaha)\n# تُنَكَّهِي (tunakkahī) /tu.nak.ka.hiː/: second-person feminine singular non-past passive subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihī", "nakkaha", "tunakkahī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهن (form I)\n# تَنْكِهْنَ (tankihna) /tan.kih.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَكَهَ (nakaha)\n# تَنْكَهْنَ (tankahna) /tan.kah.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَكَهَ (nakaha)\n# تُنْكَهْنَ (tunkahna) /tun.kah.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihna", "nakaha", "tankahna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهن (form II)\n# تُنَكِّهْنَ (tunakkihna) /tu.nak.kih.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَكَّهَ (nakkaha)\n# تُنَكَّهْنَ (tunakkahna) /tu.nak.kah.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihna", "nakkaha", "tunakkahna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكهون (form I)\n# يَنْكِهُونَ (yankihūna) /jan.ki.huː.na/: third-person masculine plural non-past active indicative of نَكَهَ (nakaha)\n# يَنْكَهُونَ (yankahūna) /jan.ka.huː.na/: third-person masculine plural non-past active indicative of نَكَهَ (nakaha)\n# يُنْكَهُونَ (yunkahūna) /jun.ka.huː.na/: third-person masculine plural non-past passive indicative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihūna", "nakaha", "yankahūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكهون (form II)\n# يُنَكِّهُونَ (yunakkihūna) /ju.nak.ki.huː.na/: third-person masculine plural non-past active indicative of نَكَّهَ (nakkaha)\n# يُنَكَّهُونَ (yunakkahūna) /ju.nak.ka.huː.na/: third-person masculine plural non-past passive indicative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihūna", "nakkaha", "yunakkahūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكهن (form I)\n# يَنْكِهْنَ (yankihna) /jan.kih.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَكَهَ (nakaha)\n# يَنْكَهْنَ (yankahna) /jan.kah.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَكَهَ (nakaha)\n# يُنْكَهْنَ (yunkahna) /jun.kah.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of ن",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihna", "nakaha", "yankahna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكهن (form II)\n# يُنَكِّهْنَ (yunakkihna) /ju.nak.kih.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَكَّهَ (nakkaha)\n# يُنَكَّهْنَ (yunakkahna) /ju.nak.kah.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihna", "nakkaha", "yunakkahna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكهوا (form I)\n# تَنْكِهُوا (tankihū) /tan.ki.huː/: second-person masculine plural non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# تَنْكَهُوا (tankahū) /tan.ka.huː/: second-person masculine plural non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# تُنْكَهُوا (tunkahū) /tun.ka.huː/: second-person masculine plural non-past passive subjunctive/jussive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihū", "nakaha", "tankahū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكهوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكهوا (form II)\n# تُنَكِّهُوا (tunakkihū) /tu.nak.ki.huː/: second-person masculine plural non-past active subjunctive/jussive of نَكَّهَ (nakkaha)\n# تُنَكَّهُوا (tunakkahū) /tu.nak.ka.huː/: second-person masculine plural non-past passive subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihū", "nakkaha", "tunakkahū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انكها",
+      "tur": "verb",
+      "baslik": "انكها (form I)\n# اِنْكِهَا (inkihā) /in.ki.haː/: second-person dual imperative of نَكَهَ (nakaha)\n# اِنْكَهَا (inkahā) /in.ka.haː/: second-person dual imperative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inkihā", "nakaha", "inkahā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انكهي",
+      "tur": "verb",
+      "baslik": "انكهي (form I)\n# اِنْكِهِي (inkihī) /in.ki.hiː/: second-person feminine singular imperative of نَكَهَ (nakaha)\n# اِنْكَهِي (inkahī) /in.ka.hiː/: second-person feminine singular imperative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inkihī", "nakaha", "inkahī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكهوا (form I)\n# يَنْكِهُوا (yankihū) /jan.ki.huː/: third-person masculine plural non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# يَنْكَهُوا (yankahū) /jan.ka.huː/: third-person masculine plural non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# يُنْكَهُوا (yunkahū) /jun.ka.huː/: third-person masculine plural non-past passive subjunctive/jussive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihū", "nakaha", "yankahū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكهوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكهوا (form II)\n# يُنَكِّهُوا (yunakkihū) /ju.nak.ki.huː/: third-person masculine plural non-past active subjunctive/jussive of نَكَّهَ (nakkaha)\n# يُنَكَّهُوا (yunakkahū) /ju.nak.ka.huː/: third-person masculine plural non-past passive subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihū", "nakkaha", "yunakkahū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انكه",
+      "tur": "verb",
+      "baslik": "انكه (form I)\n# اِنْكِهْ (inkih) /in.kih/: second-person masculine singular imperative of نَكَهَ (nakaha)\n# اِنْكَهْ (inkah) /in.kah/: second-person masculine singular imperative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inkih", "nakaha", "inkah"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكها",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينكها (form I)\n# يَنْكِهَا (yankihā) /jan.ki.haː/: third-person masculine dual non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# يَنْكَهَا (yankahā) /jan.ka.haː/: third-person masculine dual non-past active subjunctive/jussive of نَكَهَ (nakaha)\n# يُنْكَهَا (yunkahā) /jun.ka.haː/: third-person masculine dual non-past passive subjunctive/jussive of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yankihā", "nakaha", "yankahā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكها",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينكها (form II)\n# يُنَكِّهَا (yunakkihā) /ju.nak.ki.haː/: third-person masculine dual non-past active subjunctive/jussive of نَكَّهَ (nakkaha)\n# يُنَكَّهَا (yunakkahā) /ju.nak.ka.haː/: third-person masculine dual non-past passive subjunctive/jussive of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkihā", "nakkaha", "yunakkahā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكهي",
+      "tur": "verb",
+      "baslik": "نَكِّهِي • (nakkihī) (form II) /nak.ki.hiː/\n# second-person feminine singular imperative of نَكَّهَ (nakkaha)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkihī", "nakkaha"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكها",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنكها (form I)\n# تَنْكِهَا (tankihā) /tan.ki.haː/: inflection of نَكَهَ (nakaha):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَنْكَهَا (tankahā) /tan.ka.haː/: inflection of نَكَهَ (nakaha):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# ت",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tankihā", "nakaha", "tankahā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكها",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنكها (form II)\n# تُنَكِّهَا (tunakkihā) /tu.nak.ki.haː/: inflection of نَكَّهَ (nakkaha):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُنَكَّهَا (tunakkahā) /tu.nak.ka.haː/: inflection of نَكَّهَ (nakkaha):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkihā", "nakkaha", "tunakkahā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انكهن",
+      "tur": "verb",
+      "baslik": "انكهن (form I)\n# اِنْكِهْنَ (inkihna) /in.kih.na/: second-person feminine plural imperative of نَكَهَ (nakaha)\n# اِنْكَهْنَ (inkahna) /in.kah.na/: second-person feminine plural imperative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inkihna", "nakaha", "inkahna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انكهوا",
+      "tur": "verb",
+      "baslik": "انكهوا (form I)\n# اِنْكِهُوا (inkihū) /in.ki.huː/: second-person masculine plural imperative of نَكَهَ (nakaha)\n# اِنْكَهُوا (inkahū) /in.ka.huː/: second-person masculine plural imperative of نَكَهَ (nakaha)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["inkihū", "nakaha", "inkahū"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Instance noun from ن ك ه (n k h, root)",
+      "kognatlar": [
+        ["ن ك ه", "Appendix:Arabic roots/ن ك ه"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "substance.n.07",
+    "orta": "noun.food",
+    "ust": "canlı ve beden",
+    "dayanak_synset": "flavorer.n.01",
+    "dayanak_tanim": "something added to food primarily for the savor it imparts",
+    "synset_sayisi": 1
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 41,
+      "merkez_kok": "وقد",
+      "merkez_mana": "Vakd: ateş yakmak; vakîd: ateş",
+      "boy": 58
+    },
+    "ince": {
+      "kume": 271,
+      "merkez_kok": "نشر",
+      "merkez_mana": "Neşr: yaymak, dağıtmak; neşr: canlanmak",
+      "boy": 13
+    }
+  },
+  "wordnet": ["food.n.01"],
+  "muhassas": {
+    "kitap": "النخل",
+    "bab": "الريح الطيبة",
+    "kok_gecis": 6.0,
+    "kitapta_gecis": 6.0,
+    "zenginlesme": 5.67
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

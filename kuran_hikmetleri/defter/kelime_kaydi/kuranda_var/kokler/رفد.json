@@ -1,0 +1,790 @@
+{
+  "kok": "رفد",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Bağ",
+  "baz_ayrim": "destekle",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 2
+  },
+  "fiil": "destekle",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ر",
+    "fasil": "رف",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Refd: yardım, destek",
+  "esas_manalar": "yardım etmek, ihsanla arka çıkmak{bağış, ikram;destek}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "rifd",
+        "koken": "❌rânın kesri ve fânın sükûnuyla❌",
+        "yazilis": "اَلرِّفْدُ",
+        "okunus": "er-rifd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅İsmdir, atâ ve bahşîşe ve sıla ve câizeye denir;✅❌ yukâlu: هُوَ عَظِيمُ الرِّفْدِ أَيِ الْعَطَاءِ وَالصِّلَةِ❌",
+            "misaller": [
+              ["هُوَ عَظِيمُ الرِّفْدِ أَيِ الْعَطَاءِ وَالصِّلَةِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["رِفْد"]
+      },
+      {
+        "madde": "istirfad",
+        "yazilis": "اَلْإِسْتِرْفَادُ",
+        "okunus": "el-istirfâd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yardım istemek manâsınadır;✅❌ yukâlu: إِسْتَرْفَدَهُ إِذَا اسْتَعَانَهُ❌",
+            "misaller": [
+              ["إِسْتَرْفَدَهُ إِذَا اسْتَعَانَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِسْتِرْفَاد"]
+      },
+      {
+        "madde": "Rafid",
+        "yazilis": "رَافِدٌ",
+        "okunus": "Râfid",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve رُفَيْدٌ [Rufeyd]✅❌ (زُبَيْرٌ [zubeyr] vezninde)❌✅ ve مُرْفِدٌ [Murfid]✅❌ (مُظْهِرٌ [muzhir] vezninde)❌✅ Esâmî-i ricâldendir.✅"
+          }
+        ],
+        "kelime": ["رَافِد"]
+      },
+      {
+        "madde": "rifd",
+        "metin": "✅اَلرِّفْدُ [er-rifd]✅❌ (rânın kesri ve fânın sükûnuyla)❌✅ İsmdir, atâ ve bahşîşe ve sıla ve câizeye denir;✅❌ yukâlu: هُوَ عَظِيمُ الرِّفْدِ أَيِ الْعَطَاءِ وَالصِّلَةِ❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رِفْد"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "rifd",
+        "koken": "❌rânın kesriyle ve fânın sükûnuyla❌",
+        "yazilis": "اَلرِّفْدُ",
+        "okunus": "er-rifd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Atâ ve bahşiş.✅"
+          }
+        ],
+        "kelime": ["رِفْد"]
+      },
+      {
+        "madde": "rifd",
+        "koken": "❌rânın fethi ve fânın sükûnuyla❌",
+        "yazilis": "اَلرَّفْدُ",
+        "okunus": "er-refd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Masdardır, bağışlamak manâsına;✅❌ yukâlu: رَفَدْتُهُ أَرْفُدَهُ رَفْدًا مِنَ الْبَابِ الثَّانِي ❌✅Ve yardım etmek manâsına da gelir;✅❌ yukâlu: رَفَدْتُهُ أَيْ أَعَنْتُهُ ❌✅Ve رَفْدٌ [refd] ve رِفْدٌ [rifd]✅❌ (rânın fethi ve kesriyle)❌✅ Şol kadehtir ki büyük ola.✅",
+            "misaller": [
+              ["رَفَدْتُهُ أَرْفُدَهُ رَفْدًا مِنَ الْبَابِ الثَّانِي", ""],
+              ["رَفَدْتُهُ أَيْ أَعَنْتُهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["رِفْد"]
+      },
+      {
+        "madde": "istirfad",
+        "koken": "❌hemzenin ve tânın kesriyle❌",
+        "yazilis": "اَلْإِسْتِرْفَادُ",
+        "okunus": "el-istirfâd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yardım taleb etmek, istiânet manâsına.✅"
+          }
+        ],
+        "kelime": ["اِسْتِرْفَاد"]
+      },
+      {
+        "madde": "rifd",
+        "metin": "✅اَلرِّفْدُ [er-rifd]✅❌ (rânın kesriyle ve fânın sükûnuyla)❌✅ Atâ ve bahşiş.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رِفْد"]
+      },
+      {
+        "madde": "rifd",
+        "metin": "✅اَلرَّفْدُ [er-refd]✅❌ (rânın fethi ve fânın sükûnuyla)❌✅ Masdardır, bağışlamak manâsına;✅❌ yukâlu: رَفَدْتُهُ أَرْفُدَهُ رَفْدًا مِنَ الْبَابِ الثَّانِي ❌✅Ve yardım etmek manâsına da gelir;✅❌ yukâlu: رَفَدْتُهُ أَيْ أَعَنْتُهُ ❌✅Ve رَفْدٌ [refd] ve رِفْدٌ [rifd]✅❌ (rânın fethi ve kesriyle)❌✅ Şol kadehtir ki büyük ola.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رِفْد"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Rifd",
+        "sayfa": 595,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["رِفْد"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "رَفَدَ",
+      "metin": "(رَفَدَ) الرَّاءُ وَالْفَاءُ وَالدَّالُ أَصْلٌ وَاحِدٌ مُطَّرِدٌ مُنْقَاسٌ، وَهُوَ الْمُعَاوَنَةُ وَالْمُظَاهَرَةُ بِالْعَطَاءِ وَغَيْرِهِ. فَالرَّفْدُ مَصْدَرُ رَفَدَهُ يَرْفِدُهُ، إِذَا أَعْطَاهُ. وَالِاسْمُ الرِّفْدُ. وَجَاءَ فِي الْحَدِيثِ: &quot; وَيَكُونُ الْفَيْءُ رِفْدًا &quot;، أَيْ يَكُونُ صِلَاتٍ لَا يُوضَعُ مَوَاضِعَهُ. وَيُقَالُ: ارْتَفَدْتَ مِنْ فُلَانٍ: أَصَبْتُ مِنْ كَسْبِهِ. وَأُرْفِدْتُ الْمَالَ: اكْتَسَبْتَهُ. وَالرَّافِدُ: الْمُعَيَّنُ، وَالْمُرْفِدُ أَيْضًا. وَرَفَدَ بَنُو فُلَانٍ فُلَانًا، إِذَا سَوَّدُوهُ عَلَيْهِمْ وَعَظَّمُوهُ، وَهُوَ مُرَفَّدٌ. وَالرَّافِدَانِ: دِجْلَةُ وَالْفُرَاتُ. قَالَ الْفَرَزْدَقُ:\nبَعَثْتَ عَلَى الْعِرَاقِ وَرَافِدَيْهِ ... فَزَارِيًّا أَحَذَّ يَدِ الْقَمِيصِ\nوَتَرَافَدُوا، إِذَا تَعَاوَنُوا عَلَيْهِ، وَالرِّفَادَةُ: شَيْءٌ كَانَتْ قُرَيْشٌ تُرَافِدُ بِهِ فِي الْجَاهِلِيَّةِ، يُخْرِجُ كُلُّ إِنْسَانٍ شَيْئًا، ثُمَّ يَشْتَرُونَ بِهِ لِلْحَاجِّ طَعَامًا وَزَبِيبًا وَشَرَابًا. وَالرَّوَافِدُ: خَشَبُ السَّقْفِ; وَهُوَ مِنَ الْبَابِ; لِأَنَّهُ يُرَفَّدُ بِهَا السَّقْفُ. قَالَ:\nرَوَافِدُهُ أَكْرَمُ الرَّافِدَاتِ ... بَخٍ لَكَ بَخٍّ لِبَحْرٍ خِضَمْ\nوَالْمَرْفَدُ: الْعُظَّامَةُ الَّتِي تُعَظِّمُ بِهَا الرَّسْحَاءَ عَجِيزَتَهَا. وَمِنَ الْبَابِ الرِّفْدُ، وَهُوَ الْقَدَحُ الضَّخْمُ; وَهُوَ الرَّفْدُ وَالْمِرْفَدُ أَيْضًا.\nوَيُقَالُ الْمِرْفَدُ: الْإِنَاءُ الَّذِي يُقْرَى فِيهِ. وَالرَّفُودُ: النَّاقَةُ تَمْلَأُ الرِّفْدَ، وَهُوَ الْقَدْحُ الضَّخْمُ، فِي حَلْبَةٍ وَاحِدَةٍ. وَالرُّفَيْدَاتُ: قَوْمٌ مِنَ الْعَرَبِ.",
+      "baslik_tr": "✅Refede (رَفَدَ)✅",
+      "metin_tr": "✅(Refede) Râ, fâ ve dâl harfleri muttarid ve munkas (kaideye muvafık ve kıyas kabul eden) bir asıl üzere olup, atâ (vermek) ve gayrı ile muavenet ve muzaherete (yardım ve destek olmaya) delâlet eder. Binâenaleyh \"er-refd\" (الرَّفْدُ), bir kimseye atiyye verdiği vakit istimal olunan \"refedehu yerfiduhu\" (رَفَدَهُ يَرْفِدُهُ) fiilinin masdarıdır; isim olarak ise \"er-rifd\" (الرِّفْدُ) denir. Hadis-i şerifte «وَيَكُونُ الْفَيْءُ رِفْدًا» (Fey', rifd olur) buyurulmuştur; yani yerli yerine vaz' olunmayıp gelişigüzel bahşiş ve atiyye (sılât) kabilinden dağıtılır demektir. \"İrtefedtü min fulânin\" (ارْتَفَدْتُ مِنْ فُلَانٍ): Fülan kimsenin kesbinden (kazancından) nasibdar oldum, manasında istimal olunur. \"Ürfidtü'l-mâle\" (أُرْفِدْتُ الْمَالَ): Mal iktisab eyledim, demektir. \"er-Râfid\" (الرَّافِدُ) ve kezâ \"el-mürfid\" (الْمُرْفِدُ) yardımcı ve muîn manasınadır. Fülan kabile fülan kimseyi kendilerine seyyid (reis) ittihaz edip ta'zim eyledikleri vakit \"refede benû fulânin fulânen\" (رَفَدَ بَنُو فُلَانٍ فُلَانًا) tabir olunur; ol kimseye dahi \"müreffed\" (مُرَفَّدٌ) ıtlak olunur. \"er-Râfidân\" (الرَّافِدَانِ): Dicle ve Fırat nehirleridir. ✅❌Şair Ferezdak bu hususta şöyle demiştir: «بَعَثْتَ عَلَى الْعِرَاقِ وَرَافِدَيْهِ ... فَزَارِيًّا أَحَذَّ يَدِ الْقَمِيصِ» (Irak üzerine ve onun iki râfidi olan Dicle ile Fırat havzasına, gömleğinin kolu kısa kesilmiş [eli hafif/hırsız] bir Fezârî'yi vali gönderdin). Bir hususta birbirlerine muavenet eylediklerinde \"terâfedû\" (تَرَافَدُوا) denilir. \"er-Rifâde\" (الرِّفَادَةُ): Câhiliye devrinde Kureyş'in aralarında yardımlaşarak icra ettikleri bir âdettir ki, her şahıs malından bir miktar çıkarıp verir, bilâhare bununla hüccâc (hacılar) için taam, kuru üzüm ve şerbet (içecek) mübayaa ederlerdi. \"er-Revâfid\" (الرَّوَافِدُ): Sakf (tavan/çatı) ağaçları ve mertekleridir; bu dahi mezkûr asıldandır, zira tavan bunlarla desteklenip takviye olunur. Şair bu manada şöyle demiştir: «رَوَافِدُهُ أَكْرَمُ الرَّافِدَاتِ ... بَخٍ لَكَ بَخٍّ لِبَحْرٍ خِضَمْ» (Onun destekleri/mertekleri desteklerin en kerîmidir; aşk olsun sana, aşk olsun uçsuz bucaksız engin bir denize!). \"el-Merfed\" (الْمَرْفَدُ): Kalçası zayıf ve etsiz olan kadının (reshâ) kalçasını büyük göstermek için bağladığı dolgu/yastıktır. Mezkûr babdan olarak \"er-rifd\" (الرِّفْدُ): Büyük kadeh/çanak manasınadır; buna \"er-refd\" (الرَّفْدُ) ve \"el-mirfed\" (الْمِرْفَدُ) dahi denir. Kezâ \"el-mirfed\" (الْمِرْفَدُ): İçinde misafire ikram (kırâ) olunan kaptır, denilmiştir. \"er-Refûd\" (الرَّفُودُ): Bir sağımda büyük çanağı (rifdi) sütle dolduran dişi devedir. \"er-Rüfeydât\" (الرُّفَيْدَاتُ): Arab'dan bir kavim ve kabilenin adıdır.❌"
+    }
+  ],
+  "cebel": {
+    "fasil": "الراء والفاء",
+    "baslik": "رفد",
+    "mihveri": "دَعْم وإمساك بلطف لما يمكن أن يتسيب كما تَحبِس الرفادة السَرْج أو الراكب أي تمسكه وتثبته، وكما يَحْبِس خشبُ السقف ما فوقه، وكما يحبسُ الرِفدُ اللبنَ الكثير فلا يتبدد. ومنه \"رَفده (ضرب): دعمه برفادة، وأعانه، وكل ما أمسك شيئًا فقد رَفَده. ورَفَده كذلك: أعطاه، وأرفده: أعانه، وأعطاه \" (تزويد). وتقول \"عَمَدتُ الحائط وأسندتُه ورَفَدته \"بمعنى. ومنه \"المِرْفَد -بالكسر: العُظّامة تُعَظِّم بها الرَسْحاء رِدْفها، والرِفادة كوسادة: خِرْقة يُرْفَد بها الجْرح وغيره \" (يُمْسَك بها ليلتئم) ومنه \"الرافد: الذي يَلى المَلِكَ ويَخْلُفه إذا غاب \" (يَدْعَمه بأن ينوب عنه ويحمل عبئه ويضبط له الأمور عند غيابه)، وفي قوله تعالى: {وَأُتْبِعُوا فِي هَذِهِ لَعْنَةً وَيَوْمَ الْقِيَامَةِ بِئْسَ الرِّفْدُ الْمَرْفُودُ} قال: ابن قتيبة ص 209 \"الرِفْد: العطية: رَفَدْته: أعطيته وأعنته. كما يقول بئس العطاء المعطَى \"اهـ فَدَعَمَتْ لعنةُ الآخرة لعنة الدنيا وبئس ما لَقُوا -ونعوذ بالله من سوء المصير. (2/830)",
+    "tam_metin": "{وَأُتْبِعُوا فِي هَذِهِ لَعْنَةً وَيَوْمَ الْقِيَامَةِ بِئْسَ الرِّفْدُ الْمَرْفُودُ} [هود: 99].\n\"الرِفَادة -كوِسادة: دِعَامة السرج والرَحْل وغيرهما، والروافد: خَشَب السقف. والمِرْفد -كمِرْفَق، والرَِفْد -بالفتح والكسر: القَدَح العظيم الضخم الذي يُقْرَى فيه الضيف \".\n° المعنى المحوري\nدَعْم وإمساك بلطف لما يمكن أن يتسيب كما تَحبِس الرفادة السَرْج أو الراكب أي تمسكه وتثبته، وكما يَحْبِس خشبُ السقف ما فوقه، وكما يحبسُ الرِفدُ اللبنَ الكثير فلا يتبدد. ومنه \"رَفده (ضرب): دعمه برفادة، وأعانه، وكل ما أمسك شيئًا فقد رَفَده. ورَفَده كذلك: أعطاه، وأرفده: أعانه، وأعطاه \" (تزويد). وتقول \"عَمَدتُ الحائط وأسندتُه ورَفَدته \"بمعنى. ومنه \"المِرْفَد -بالكسر: العُظّامة تُعَظِّم بها الرَسْحاء رِدْفها، والرِفادة كوسادة: خِرْقة يُرْفَد بها الجْرح وغيره \" (يُمْسَك بها ليلتئم) ومنه \"الرافد: الذي يَلى المَلِكَ ويَخْلُفه إذا غاب \" (يَدْعَمه بأن ينوب عنه ويحمل عبئه ويضبط له الأمور عند غيابه)، وفي قوله تعالى: {وَأُتْبِعُوا فِي هَذِهِ لَعْنَةً وَيَوْمَ الْقِيَامَةِ بِئْسَ الرِّفْدُ الْمَرْفُودُ} قال: ابن قتيبة ص 209 \"الرِفْد: العطية: رَفَدْته: أعطيته وأعنته. كما يقول بئس العطاء المعطَى \"اهـ فَدَعَمَتْ لعنةُ الآخرة لعنة الدنيا وبئس ما لَقُوا -ونعوذ بالله من سوء المصير.\n(2/830)",
+    "fasil_ozeti": "° معنى الفصل المعجمي (رف) : الامتداد أو الطرَفية مع رقة أو رخاوة كما في الرفرف: المتهدل من غصون الشجر -في (رفف)، ورقة القلب -في (رأف)، وفي ضعف العظام والمدر الذي يَرْفَتّ من أقل ضغط -في (رفت) وفي حال صدور الرفث من التسيب والليونة وذهاب الجِدّ الصرامة -في (رفث)، وفي لطف ما يُدْعم به السرج والرحْل والسقف وعجيزة الرسحاء ونفع ذلك كله -في (رفد)، وفي المسافة (= الظرفية) مع الخفة المتيحة للرفع (والخفة رقة) -في (رفع)، وفي قرب الشيء من المتناول -في (رفق).",
+    "mihveri_tr": "✅Dağılıp salıverilmesi muhtemel olan bir şeyi lütuf ve rıfk ile destekleyip tutmaktır; tıpkı \"rifâde\"nin (eyer altlığı/yastığının) eyeri veya biniciyi tutup tesbit etmesi, sakf (tavan) ağaçlarının fevkindeki yükü tutması ve \"rifd\" (büyük çanak) denilen kabın kesîr (bol) sütü zayi etmeyip muhafaza etmesi gibi. Bu asıldan olarak: \"Refedehu\" (رَفَدَهُ - darabe babından): Onu bir rifâde ile destekledi ve ona muavenet eyledi, manasınadır; bir şeyi tutan her şey onu \"refd\" etmiş (desteklemiş) olur. Kezâ \"refedehu\": Ona atiyye verdi; \"erfedehu\": Ona yardım etti ve verdi (tezvîd/azık ve imdat sağlama) demektir. \"Amedtü'l-hâita ve esnedtühü ve refedtühü\" (عَمَدْتُ الْحَائِطَ وَأَسْنَدْتُهُ وَرَفَدْتُهُ - Duvarı direkledim, dayadım ve destekledim) tabirleri aynı manada istimal olunur. Kezâ bu babdandır: \"el-Mirfed\" (الْمِرْفَد - kesre ile): Kalçası zayıf kadının (reshâ) kalçasını büyük göstermek için bağladığı dolgu/yastıktır. \"er-Rifâde\" (الرِّفَادَة) ise yastık gibi olup, yaranın ve gayrısının (iyileşip bitişmesi için tutulup sarıldığı) bez parçası (sargı/kompres) demektir. Yine bu asıldan olarak \"er-Râfid\" (الرَّافِد): Melikin (hükümdarın) yakınında bulunup gıyabında onun yerine geçen (halefi olan) kimsedir; zira onun yerine niyabet edip yükünü yüklenmek ve gıyabında umûrunu zabt u rabt eylemek suretiyle onu destekler. Hak Teâlâ'nın {وَأُتْبِعُوا فِي هَذِهِ لَعْنَةً وَيَوْمَ الْقِيَامَةِ بِئْسَ الرِّفْدُ الْمَرْفُودُ} (Hûd, 11/99: \"Onlar hem bu dünyada hem de kıyamet gününde bir lânetle takip edildiler; bu verilen bağış/destek ne kadar kötüdür!\") kavl-i şerifine gelince; İbn Kuteybe (s. 209) şöyle demiştir: «er-Rifd: Atiyye (bağış) demektir; \"refedtühü\": ona verdim ve yardım ettim, manasınadır. Nitekim \"verilen bağış ne kötüdür\" buyurulmuştur» (sözü burada nihayet buldu). Böylece âhiret lâneti dünya lânetini desteklemiş (ona eklenmiş) oldu; karşılaştıkları âkıbet ne kötüdür! Akıbetin şerrinden Allah'a sığınırız. (2/830)✅"
+  },
+  "zemahseri": {
+    "hakikat": "رفده وأرفده: أعانه بعطاء أو قول أو غير ذلك. وفلان نعم الرافد، إذا حلّ به الوافد. ورافده وترافدوا. وهو كثير الأرفاد والمرافد. وعظيم الرفد والمرفد. قال:\nرفدت ذوي الأحساب منهم مرافدي ... وذا الذحل حتى عاد حراً سنيدها\nدعيها. واسترفدته فأرفدني، وارتفدت منه: أصبت من رفده، وارتفدت مالاً: اكتسبته. قال الطرماح:\nعجباً ما عجبت للجامع الما ... ل يباهي به ويرتفده\nويضيع الذي قد أوجبه الل ... هـ عليه فليس يعتهده\nيتعهده. وملأ رفده ومرفده وهو قدح ضخم. وناقة رفود: تملؤه في حلبة.",
+    "mecaz": "هذا النهر له رافدان: نهران يمدّانه. وقيل لدجلة والفرات: الرافدان لذلك. وفلان يمدّ البرية رافداه: يداه. ورفد الجدار: دعمه. قال:\nتفرّعت من هاشم منزلاً ... جسيم العماد أمين الدّعم\nروافده أكرم الرافدات ... بخ لك بخ لبحر خضم\nمن تفرع القوم إذا تزوّج سيدة منهم. وهو رفادة صدق لي ورفيدة صدق: عون. ومدّ فلان بأرفادي: نصرني وأعانني. قال:\nإذا خطرت حولي سلامان بالقنا ... ومدّ بأرفادي عديّ الأراقم\nوهريق رفد فلان إذا قتل، كما يقال: صفرت وطابه، وكفئت جفنته. ورفّدوا فلاناً ورفلوه: سوّدوه لأنه إذا ساد رفد ورفل.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "45910",
+      "arapca": [
+        "آزَرَ",
+        "نَاجَدَ",
+        "ظَاهَرَ2",
+        "ضافَرَ",
+        "أَجارَ",
+        "ألْجَأَ",
+        "أَغَاثَ",
+        "سَاعَفَ",
+        "أَسْعَفَ",
+        "شَايَعَ",
+        "نَجَدَ2",
+        "أَنْجَدَ",
+        "أَنْجَى",
+        "أنْقَذَ",
+        "حَمَى1",
+        "وَازَرَ",
+        "وَقَى",
+        "مالَأَ",
+        "عَاضَدَ",
+        "عَضَدَ",
+        "عَاوَنَ",
+        "أَيَّدَ",
+        "نَاصَرَ",
+        "خَلَّصَ",
+        "خَلَّصَ على",
+        "نَصَرَ",
+        "حَفَزَ",
+        "صَانَ",
+        "سانَدَ",
+        "سَاعَدَ",
+        "دَعَّمَ",
+        "شَجَّعَ",
+        "أَعَانَ",
+        "كَانَفَ",
+        "رَفَدَ1",
+        "رَفَدَ1 على",
+        "أَمَدَّ"
+      ],
+      "ingilizce": [],
+      "tanim": "أسرع في إجابة كائن حي ما في حالة طارئة وتقديم ما يحتاج إليه لإخراجه من تلك الحال بأقل الأضرار الممكنة",
+      "misal": "_ محمدٌ أخاه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "45916",
+      "arapca": [
+        "أَنَالَ2",
+        "ناوَلَ",
+        "نَوَّلَ",
+        "أَهْدَى1",
+        "زَوَّدَ",
+        "جَهَّزَ",
+        "أَجَازَ",
+        "خَوَّلَ",
+        "تَبَرَّعَ ب",
+        "نَفَحَ",
+        "وَهَبَ",
+        "بَذَلَ",
+        "مَنَحَ",
+        "قَدَّمَ",
+        "قَدَّمَ ل",
+        "أَعْطى",
+        "رَفَدَ1",
+        "رَفَدَ1 على",
+        "أَمَدَّ"
+      ],
+      "ingilizce": [],
+      "tanim": "منح الشخص المقدرة والمكانة للحصول على شيء ما فكان سبباً في ملكيته لذلك المحصول",
+      "misal": "_الفائزَ جائزةً لحصوله على المركز الأول",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46033",
+      "arapca": [
+        "تَحْصِينٌ",
+        "مُؤَازَرَةٌ",
+        "مُعَاوَنَةٌ",
+        "مُنَاصَرَةٌ",
+        "مُسَانَدَةٌ",
+        "دَعْمٌ",
+        "سَنَدٌ1",
+        "غَوْثٌ",
+        "مَدَدٌ",
+        "إِجَارَةٌ2",
+        "عَوْنٌ",
+        "إِنْقَاذٌ",
+        "مَعُونَةٌ",
+        "مُسَاعَدَةٌ",
+        "إِعَانَةٌ",
+        "إِجَارَةٌ1",
+        "رِفْدٌ",
+        "تَدْعِيمٌ",
+        "إِسْعَافٌ",
+        "نَجْدَةٌ",
+        "تَعْزِيزٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية تقديم المساعدة والعون بهدف منح الطرف الآخر القوة والمتانة سواء مادياً أو معنوياً",
+      "misal": "قامت الوكالة ب_ العائلات الفقيرة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46040",
+      "arapca": [
+        "ناوَلَ",
+        "أَنَالَ1",
+        "جَدا",
+        "أَهْدَى1",
+        "أَجَازَ",
+        "تَصَدَّقَ",
+        "تَصَدَّقَ ب",
+        "خَوَّلَ",
+        "تَبَرَّعَ ب",
+        "أَنْعَمَ",
+        "أَنْعَمَ عَلَى",
+        "أَنْعَمَ فِي",
+        "أَنْعَمَ لِ",
+        "نَفَحَ",
+        "أَرْفَدَ",
+        "أَحْسنَ",
+        "أَحْسنَ إلى",
+        "أَحْسنَ ب",
+        "وَهَبَ",
+        "حَبَا2",
+        "بَذَلَ",
+        "مَنَحَ",
+        "أَعْطى",
+        "أكْرَمَ",
+        "رَفَدَ1",
+        "رَفَدَ1 على",
+        "أَمَدَّ"
+      ],
+      "ingilizce": [],
+      "tanim": "أعطى شخصاً شيء ما وجعله في منصب المسؤلية والملكية لذلك الشيء",
+      "misal": "_عليٌ على المحتاجين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46080",
+      "arapca": [
+        "عَطَاً",
+        "نَدَىً",
+        "صَفَدَ",
+        "مَوْهِبَةٌ",
+        "هِبَةٌ",
+        "حِبَاءٌ",
+        "إِحْسَانٌ",
+        "مَنٌّ",
+        "بِرٌّ",
+        "تَبَرُّعٌ",
+        "غَنِيمَةٌ",
+        "أَصْفَادٌ",
+        "كَرَمٌ",
+        "تَقْدِمَةٌ",
+        "مَكْرَمَةٌ",
+        "مَكْرُمَةٌ",
+        "زَكَاةٌ",
+        "صَدَقَةٌ",
+        "صَنِيعَةٌ",
+        "صَنِيعٌ",
+        "صُنْعٌ",
+        "مِنْحَةٌ",
+        "مَعْرُوفٌ",
+        "مُكَافَأَةٌ",
+        "صِلَةٌ",
+        "هَدِيَّةٌ",
+        "فَضْلٌ",
+        "حَسَنَةٌ",
+        "جَائِزَةٌ",
+        "عَطِيَّةٌ",
+        "عَطَاءٌ1",
+        "مِنَّةٌ",
+        "رِفْدٌ",
+        "نَائِلَةٌ",
+        "نَوَالٌ",
+        "نَافِلَةٌ",
+        "نِعْمَةٌ",
+        "نَعْمَاءُ",
+        "إِنْعَامٌ",
+        "نِحْلَةٌ1",
+        "شَكْمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "العطاء على سبيل الجزاء والمكافأَة وبدون انتظار مقابل",
+      "misal": "من يقوم ب_ بدون مقابل فله خير جزاء عند الله عز وجل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46432",
+      "arapca": [
+        "كِمَادَةٌ",
+        "قِمَاطٌ",
+        "طَوْقٌ",
+        "ضِمَادَةٌ",
+        "ضِمَادٌ",
+        "لِفَافَةٌ",
+        "مِلْفَافٌ",
+        "رِباطٌ1",
+        "وُشَاحٌ",
+        "وِشَاحٌ",
+        "عُصْبَةٌ",
+        "عِصَابَةٌ",
+        "رِفَادَةٌ",
+        "شَرِيطٌ",
+        "خِرْقَةٌ",
+        "شَاشٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "قماشه تُلَفّ حول شيء معيّن بسبب جُرحٍ أو غيره",
+      "misal": "رَبَطَ المُمرِّض _ حول جُرح المُصاب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47785",
+      "arapca": [
+        "تَضَافَرَ على",
+        "تَسَاعَدَ في",
+        "تَسانَدَ",
+        "تَسانَدَ إلى",
+        "تَناصَرَ",
+        "تَرَافَدَ",
+        "تَعَاضَدَ",
+        "تَآزَرَ",
+        "تَضَامَنَ",
+        "تَعَاوَنَ",
+        "تَكاتَفَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عأوَن وساعَدَ بعضهم بعضاً في أمر ما",
+      "misal": "_ أبناء القرية في إطفاء الحريق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48496",
+      "arapca": ["جَائِزٌ", "عَتَبَةٌ", "رَافِدَةٌ"],
+      "ingilizce": [],
+      "tanim": "الخشبة بين حائطَين تُوضَع عليها أَطرافُ عوارِض السَّقف",
+      "misal": "صَمَّمَ النجّار ال_ لتثبيتها بالسَّقف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51397",
+      "arapca": ["مَأْصِرٌ", "عارِضَةٌ", "مَانِعٌ", "عَائِقٌ", "حَاجِزٌ", "رَافِدَةٌ"],
+      "ingilizce": [],
+      "tanim": "ا الحد الذي يفصل الشيء إلى قسمين أو يوقف مسار عمل ما",
+      "misal": "نَصَبَ الْمُتَظاهِرونَ _ في مُنْتَصَفِ الطَّريقِ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52112",
+      "arapca": [
+        "مُؤَازَرَةٌ",
+        "مُعَاوَنَةٌ",
+        "مُسَانَدَةٌ",
+        "دَعْمٌ",
+        "سَنَدٌ1",
+        "إِغَاثَةٌ",
+        "غَوْثٌ",
+        "مَدَدٌ",
+        "عَوْنٌ",
+        "تَأْيِيدٌ",
+        "إِنْقَاذٌ",
+        "مَعُونَةٌ",
+        "مُسَاعَدَةٌ",
+        "إِعَانَةٌ",
+        "رَفْدٌ",
+        "رِفْدٌ",
+        "إِسْعَافٌ",
+        "نَجْدَةٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية تقديم للآخرين ما يحتاجونه",
+      "misal": "قَدَّمَ لَهُ _ مَالِيَّةً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52520",
+      "arapca": ["رَفَدَ1", "رَفَدَ1 على"],
+      "ingilizce": [],
+      "tanim": "وضع دِّعَامَةُ للسَّرْج والرَّحْلِ على ظهر دابته",
+      "misal": "",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52966",
+      "arapca": ["رِفْدٌ"],
+      "ingilizce": [],
+      "tanim": "العَطاء والمَعونة ومُساعدة الآخرين",
+      "misal": "يقومُ أحمد بِ_ السّائل والمُحتاج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53490",
+      "arapca": ["ضِلْعٌ", "ضِلَعٌ", "رَافِدَةٌ"],
+      "ingilizce": [],
+      "tanim": "عملية تكوين مستوي أو قضيب يشكل جزء من شكل هندسي",
+      "misal": "",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54077",
+      "arapca": ["تَبَرَّعَ ب", "وَهَبَ", "مَنَحَ", "أَعْطى", "أَسْهَمَ", "أَسْهَمَ في", "رَفَدَ1", "رَفَدَ1 على"],
+      "ingilizce": [],
+      "tanim": "نقل شخص ملكيته في مال معين إلى شخص آخر يقبله بإرادة حرة دون مقابل",
+      "misal": "_ الغنيّ ببعض ماله لجاره المحتاج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54146",
+      "arapca": ["ضِمَادَةٌ", "رِفَادَةٌ", "فَلْكَةٌ"],
+      "ingilizce": [],
+      "tanim": "هي قطعة مستديرة توضع حول شيء لربطه",
+      "misal": "قامَ بوضع ال_ حول الفرس لإبقائه مكانه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "293776",
+      "arapca": ["رَافِدٌ"],
+      "ingilizce": [],
+      "tanim": "مجرى مائي أو نهر يصب في نهر أكبر أو بحيرة",
+      "misal": "يعتبر نهر كاجيرا الرافد الرئيسي لبحيرة فيكتوريا",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293505", "مجرى مائي"]
+      ]
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "misal": "Ajans (vekâlet), fukara ailelere ___ icra eyledi.",
+      "tanim": "Diğer tarafa maddî veya manevî cihetten kuvvet ve metanet bahşetmek maksadıyla muavenet ve imdat takdimi keyfiyeti."
+    },
+    {
+      "misal": "Ali, muhtaçlar üzerine ___ eyledi.",
+      "tanim": "Bir kimseye bir şey ihsan edip onu ol şeyin mesuliyet ve mülkiyet makamına tayin etmek."
+    },
+    {
+      "misal": "Mukabele beklemeksizin ___ icra eden kimse için Allah Azze ve Celle indinde hayırlı bir mükâfat vardır.",
+      "tanim": "Mukabele beklemeksizin, ceza ve mükâfat tarikiyle vaki olan atâ (bağış)."
+    },
+    {
+      "misal": "Hastabakıcı, mecruhun yarası etrafına ___ bağladı.",
+      "tanim": "Yara veya gayrı bir sebep dolayısıyla muayyen bir uzvun etrafına sarılan kumaş parçası (sargı)."
+    },
+    {
+      "misal": "Karye (köy) ahalisi yangını itfa hususunda ___.",
+      "tanim": "Bir emirde (işte) birbirlerine muavenet ve yardımda bulunmak."
+    },
+    {
+      "misal": "Marangoz, tavana tesbit etmek üzere ___ tasmim (tasarım) eyledi.",
+      "tanim": "İki duvar arasına konulup üzerine tavan kirişlerinin uçları yerleştirilen ağaç (ana kiriş/mertek)."
+    },
+    {
+      "misal": "Nümayişçiler, tarîkin (yolun) ortasına ___ nasb ettiler.",
+      "tanim": "Bir şeyi iki kısma tefrik eden veya bir amel ve hareketin seyrini tevkif eden (durduran) had ve mania."
+    },
+    {
+      "misal": "Ona malî ___ takdim eyledi.",
+      "tanim": "Âharın (başkalarının) muhtaç oldukları şeyleri takdim ve tedarik etme keyfiyeti."
+    },
+    {
+      "misal": "Ahmed, sâile (dilenene) ve muhtaca ___ icra etmektedir.",
+      "tanim": "Atâ, meûnet (yardım) ve âhara muavenet etmek."
+    },
+    {
+      "tanim": "Bir şekl-i hendesînin (geometrik şeklin) cüz'ünü teşkil eden bir müstevî (düzlem) veya çubuk teşkili ameliyesi."
+    },
+    {
+      "misal": "Atı yerinde ibka etmek için etrafına ___ vaz' eyledi.",
+      "tanim": "Bir şeyi rabt etmek (bağlamak) üzere etrafına vaz' olunan müdevver (yuvarlak) parça (halka/kayış)."
+    },
+    {
+      "misal": "Kagera Nehri, Victoria Gölü'nün başlıca râfidi (kolu) addolunur.",
+      "tanim": "Daha büyük bir nehre veya bir göle mansab olan (dökülen) su mecrası veya nehir (nehir kolu)."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "رافد",
+      "tur": "noun",
+      "baslik": "رَافِد • (rāfid) m",
+      "anlam": ["tributary"],
+      "okunus": ["rāfid"],
+      "ipa": ["/raː.fid/"],
+      "anlam_tr": ["bir nehre dökülen kol (tâbi nehir)"]
+    },
+    {
+      "madde": "استرفد",
+      "tur": "verb",
+      "baslik": "اِسْتَرْفَدَ • (istarfada) X (non-past يَسْتَرْفِدُ (yastarfidu), verbal noun اِسْتِرْفَاد (istirfād))",
+      "anlam": ["to ask (someone) for help or support"],
+      "okunus": ["istarfada"],
+      "ipa": ["/is.tar.fa.da/"],
+      "anlam_tr": ["bir kimseden muavenet (yardım) veya te'yid (destek) taleb etmek"]
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 2,
+    "ilk": "11:99:8:2",
+    "tur": {
+      "N": 2
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "PASS": 1,
+      "PCPL": 1
+    },
+    "lemmalar": {
+      "رِّفْد": 1,
+      "مَرْفُود": 1
+    },
+    "bicimler": {
+      "رِّفْدُ": 1,
+      "مَرْفُودُ": 1
+    },
+    "morfoloji_gecis": 2
+  },
+  "kelimeler": [
+    {
+      "lemma": "رِفْد",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "ٱلرِّفْدُ",
+          "ilk": "11:99",
+          "adet": 1,
+          "tr": "ihsan"
+        }
+      ],
+      "tr": "ihsan",
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 1
+    },
+    {
+      "lemma": "مَرْفُود",
+      "hal": "isim",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "ٱلْمَرْفُودُ",
+          "ilk": "11:99",
+          "adet": 1,
+          "tr": "bağışlanan"
+        }
+      ],
+      "tr": "bağışlanan",
+      "bab_no": "I",
+      "nasil": "ism-i mef‘ûl · sülâsî · maf'ûl",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      1,
+      "fi'l",
+      "semâî aday",
+      "رِفْد",
+      "rifd",
+      "İsmdir, atâ ve bahşîşe ve sıla ve câizeye denir",
+      "lugat",
+      "Kur'ân · Kamus"
+    ],
+    [
+      "masdar · bâb X",
+      0,
+      "istif'āl",
+      "kıyâsî",
+      "اِسْتِرْفَاد",
+      "istirfād",
+      "Yardım istemek",
+      "lugat",
+      "Vikisözlük: masdar (bâb X): to ask (someone) for help or support · Kamus"
+    ],
+    [
+      "ism-i fâil · sülâsî",
+      0,
+      "fâ'il",
+      "kıyâsî",
+      "رَافِد",
+      "rāfid",
+      "ve Esâmî-i ricâldendir",
+      "lugat",
+      "Vikisözlük: tributary · Kamus"
+    ],
+    ["ism-i mef‘ûl · sülâsî", 0, "maf'ûl", "kıyâsî", "مَرْفُود", "marfūd", "bağışlanan", "kuran", "Kur'ân"],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "رِفْد",
+      "rifd",
+      "İsmdir, atâ ve bahşîşe ve sıla ve câizeye denir",
+      "lugat",
+      "Kur'ân · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "رِفْد",
+      "rifd",
+      "İsmdir, atâ ve bahşîşe ve sıla ve câizeye denir",
+      "lugat",
+      "Kur'ân · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "support.v.01",
+    "orta": "verb.social",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "support.v.01",
+    "dayanak_tanim": "give moral or psychological support, aid, or courage to",
+    "dayanak_karsilik": "ask  for help or support"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 13,
+      "merkez_kok": "فوق",
+      "merkez_mana": "Fevk: üst, yukarı (zarf)",
+      "boy": 63
+    },
+    "ince": {
+      "kume": 79,
+      "merkez_kok": "سول",
+      "merkez_mana": "Sevl: istemek, dilenmek; mes'ele",
+      "boy": 17
+    }
+  },
+  "muhassas": {
+    "kitap": "الإبل",
+    "bab": "صفات العقب",
+    "kok_gecis": 25.0,
+    "kitapta_gecis": 8.0,
+    "zenginlesme": 4.91
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "هذا النهر له رافدان: نهران يمدّانه. وقيل لدجلة والفرات: الرافدان لذلك. وفلان يمدّ البرية رافداه: يداه. ورفد الجدار: دعمه. قال:",
+        "prototipe_benzerlik": 0.799,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تفرّعت من هاشم منزلاً ... جسيم العماد أمين الدّعم",
+        "prototipe_benzerlik": 0.905,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "روافده أكرم الرافدات ... بخ لك بخ لبحر خضم",
+        "prototipe_benzerlik": 0.912,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "من تفرع القوم إذا تزوّج سيدة منهم. وهو رفادة صدق لي ورفيدة صدق: عون. ومدّ فلان بأرفادي: نصرني وأعانني. قال:",
+        "prototipe_benzerlik": 0.395,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "إذا خطرت حولي سلامان بالقنا ... ومدّ بأرفادي عديّ الأراقم",
+        "prototipe_benzerlik": 0.431,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وهريق رفد فلان إذا قتل، كما يقال: صفرت وطابه، وكفئت جفنته. ورفّدوا فلاناً ورفلوه: سوّدوه لأنه إذا ساد رفد ورفل.",
+        "prototipe_benzerlik": 0.344,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.631
+  }
+}

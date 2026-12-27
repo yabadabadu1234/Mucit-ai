@@ -1,0 +1,978 @@
+{
+  "kok": "نبش",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ن",
+    "fasil": "نب",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "نَبَشَ",
+      "metin": "(نَبَشَ) النُّونُ وَالْبَاءُ وَالشِّينُ أَصْلٌ وَكَلِمَةٌ وَاحِدَةٌ تَدُلُّ عَلَى إِبْرَازِ شَيْءٍ مَسْتُورٍ. وَنَبَشَ الْقَبْرَ، وَهُوَ نَبَّاشٌ يَنْبُشُهُ. وَمِنْ قِيَاسِهِ أَنَابِيشُ الْكَلَأِ:\nالْقِطَاعُ الْمُتَفَرِّقَةُ تَبْرُزُ عَلَى وَجْهِ الْأَرْضِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "نبش الأرض عمّا تحتها نبشاً، ومنه: نبش القبر.",
+    "mecaz": "هو ينبش الأسرار. قال:\nمهلاً بنى عمّنا مهلاً موالينا ... لا تبشوا بيننا ما كان مدفوناً\nوهو ينبش لعياله ويحترش إذا استخرج رزقهم من هنا وهنا واحتال. وانتبش العروق من الأرض: استخرجها. قال الكميت:\nموتهنّ انتباشهنّ من الأر ... ض ويحيين ما سكنّ القبورا\nأي ما دامت العروق تحت الأرض كانت حيّةً فإذا نبشت ماتت.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46424",
+      "arapca": [
+        "تَعَقُّبٌ",
+        "تَتَبَّعَ",
+        "فَتَّشَ",
+        "فَتَّشَ على",
+        "فَتَّشَ عن",
+        "فَتَّشَ في",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "نَقَّبَ",
+        "نَقَّبَ عن",
+        "نَقَّبَ في",
+        "نَقَرَ",
+        "نَقَرَ على",
+        "نَقَرَ عن",
+        "نَقَرَ في",
+        "نَقَّرَ",
+        "نَقَّرَ على",
+        "نَقَّرَ عن",
+        "نَقَّرَ في",
+        "اِسْتَقْصَى",
+        "اِسْتَقْصَى عن",
+        "اِسْتَقْصَى في",
+        "تَقَصَّى",
+        "تَقَصَّى عن",
+        "تَقَصَّى في",
+        "تَحَرَّى",
+        "تَحَرَّى عن",
+        "تَحَرَّى في",
+        "تَعَقَّبَ",
+        "فَحَصَ",
+        "فَحَصَ عن",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في"
+      ],
+      "ingilizce": [],
+      "tanim": "قام باتباع خطوات ممنهجة ومنظمة نحو توضيح ظاهرة أو حل مشكلة. وتختلف الأساليب ساليب والتقنيات المتبعة وفقاً لطبيعة المشكلة والظروف المحيطة بها.",
+      "misal": "_ الباحث الجنائي عن آثار تدل على قاتل الفتاة ميناس",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46435",
+      "arapca": [
+        "رَازَ",
+        "فَتَّشَ",
+        "فَتَّشَ على",
+        "فَتَّشَ عن",
+        "فَتَّشَ في",
+        "فَلَى",
+        "سَبَرَ",
+        "اِخْتَبَرَ",
+        "دَرَى",
+        "دَرَى ب",
+        "اِبْتَلَى",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "نَقَّبَ",
+        "نَقَّبَ عن",
+        "نَقَّبَ في",
+        "قَاسَى",
+        "قَاسَى من",
+        "اِسْتَقْصَى",
+        "اِسْتَقْصَى عن",
+        "اِسْتَقْصَى في",
+        "تَقَصَّى",
+        "تَقَصَّى عن",
+        "تَقَصَّى في",
+        "قَاسَ2",
+        "قَاسَ1",
+        "اِمْتَحَنَ",
+        "خَبَرَ",
+        "تَحَرَّى",
+        "تَحَرَّى عن",
+        "تَحَرَّى في",
+        "مَنَا",
+        "عَايَرَ",
+        "فَحَصَ",
+        "فَحَصَ عن",
+        "عَلِمَ",
+        "عَلِمَ ب",
+        "عَرَفَ",
+        "عَرَفَ ب",
+        "طَلَبَ",
+        "مارَسَ",
+        "جَرَّبَ",
+        "بَلَا",
+        "خَبِرَ"
+      ],
+      "ingilizce": [],
+      "tanim": "اتبع أساليب مختلفة استقصاء عن المعرفة والحقائق",
+      "misal": "_ الباحث فعالية مركباته الكيميائية كمضاد حيوي ضد البكتيريا",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46513",
+      "arapca": [
+        "تَتَبَّعَ",
+        "فَتَّشَ",
+        "فَتَّشَ على",
+        "فَتَّشَ عن",
+        "فَتَّشَ في",
+        "فَلَى",
+        "اِسْتَنْبَأَ",
+        "اِسْتَنْبَأَ عن",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "نَقَّبَ",
+        "نَقَّبَ عن",
+        "نَقَّبَ في",
+        "نَقَرَ",
+        "نَقَرَ على",
+        "نَقَرَ عن",
+        "نَقَرَ في",
+        "اِسْتَقْصَى",
+        "اِسْتَقْصَى عن",
+        "اِسْتَقْصَى في",
+        "تَقَصَّى",
+        "تَقَصَّى عن",
+        "تَقَصَّى في",
+        "تَحَرَّى",
+        "تَحَرَّى عن",
+        "تَحَرَّى في",
+        "تَعَقَّبَ",
+        "فَحَصَ",
+        "فَحَصَ عن",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في",
+        "طَلَبَ",
+        "تَفَحَّصَ",
+        "تَفَحَّصَ عن"
+      ],
+      "ingilizce": [],
+      "tanim": "تابع أمر ما بحثاً جامعاً م يتعلق به من معلومات للتوصل لحقيقة بخصوصه",
+      "misal": "_ الشرطي أثر السارق من خلال استخدام كلب مدرب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46958",
+      "arapca": [
+        "فَتَّشَ",
+        "فَتَّشَ على",
+        "فَتَّشَ عن",
+        "فَتَّشَ في",
+        "اِسْتَفْهَمَ",
+        "اِسْتَفْهَمَ عن",
+        "سَأَلَ",
+        "اِسْتَخْبَرَ",
+        "اِسْتَنْبَأَ",
+        "اِسْتَنْبَأَ عن",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "اِسْتَقْصَى",
+        "اِسْتَقْصَى عن",
+        "اِسْتَقْصَى في",
+        "اِسْتَوْضَحَ",
+        "اِسْتَوْضَحَ عن",
+        "تَحَرَّى",
+        "تَحَرَّى عن",
+        "تَحَرَّى في",
+        "اِسْتَعْلَمَ",
+        "اِسْتَعْلَمَ عن",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في"
+      ],
+      "ingilizce": [],
+      "tanim": "بحث عن معلومات بخصوص أمر ما",
+      "misal": "_ المدير عن الطالب الذي كسر شباك غرفته بعد انتهاء الدوام",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47643",
+      "arapca": [
+        "لَحَدَ",
+        "لَحَدَ في",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "نَحَتَ",
+        "نَحَتَ في",
+        "نَحَتَ من",
+        "نَقَّبَ",
+        "نَقَّبَ عن",
+        "نَقَّبَ في",
+        "نَقَرَ",
+        "نَقَرَ على",
+        "نَقَرَ عن",
+        "نَقَرَ في",
+        "نَقَشَ",
+        "نَقَّشَ",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية عملية إخراج التراب من بقعة ما من الأرض للحصول على فراغ فيها",
+      "misal": "_ نسيم بئراً في أرضه ليسقي مزروعاته",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47713",
+      "arapca": [
+        "تَتَبَّعَ",
+        "فَتَّشَ",
+        "فَتَّشَ على",
+        "فَتَّشَ عن",
+        "فَتَّشَ في",
+        "اِسْتَنْبَأَ",
+        "اِسْتَنْبَأَ عن",
+        "نَبَشَ",
+        "نَبَشَ عن",
+        "نَشَدَ",
+        "نَقَّبَ",
+        "نَقَّبَ عن",
+        "نَقَّبَ في",
+        "نَقَرَ",
+        "نَقَرَ على",
+        "نَقَرَ عن",
+        "نَقَرَ في",
+        "نَقَّرَ",
+        "نَقَّرَ على",
+        "نَقَّرَ عن",
+        "نَقَّرَ في",
+        "اِسْتَقْصَى",
+        "اِسْتَقْصَى عن",
+        "اِسْتَقْصَى في",
+        "تَقَصَّى",
+        "تَقَصَّى عن",
+        "تَقَصَّى في",
+        "تَحَرَّى",
+        "تَحَرَّى عن",
+        "تَحَرَّى في",
+        "تَعَقَّبَ",
+        "فَحَصَ",
+        "فَحَصَ عن",
+        "بَحَثَ",
+        "بَحَثَ عن",
+        "بَحَثَ في",
+        "اِفْتَقَدَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية السؤال حول أمر ما للتعرّف عليه والبحث بحثا شاملًا بوسائل مختلفة",
+      "misal": "_ عن الأمر قبل البِدْء بالمشروع",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52450",
+      "arapca": ["نَبَشَ", "نَبَشَ عن", "نَقَشَ", "نَكَشَ", "عَزَقَ"],
+      "ingilizce": [],
+      "tanim": "أثار شيئاً مستورا أو خامداً وأعاده للنقاش",
+      "misal": "_ الباحثون الأرض بحثاً عن النفط",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53615",
+      "arapca": ["تَثْقِيبٌ", "تَجْوِيفٌ", "بَحْثٌ", "تَنْقِيبٌ", "حَفْرٌ", "نَقْبٌ", "نَبْشٌ"],
+      "ingilizce": ["prospecting"],
+      "tanim": "عملية الحفر في الأرض لأعماق معينة للبحث عن المعادن والبترول",
+      "misal": "أجرى العلماء عملية _ عن الذهب في المنجم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49980",
+      "arapca": ["كنْبوش"],
+      "ingilizce": [],
+      "tanim": "قطعة القماش التي توضع تحت سرج الفرس على ظهره",
+      "misal": "قامَ بوضع ال_ على ظهر الفرس",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "نبش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نَبَشَ • (nabaša) I (non-past يَنْبُشُ (yanbušu), verbal noun نَبْش (nabš))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to disinter, to dig up, to claw up, to unearth"],
+      "okunus": ["nabaša"]
+    },
+    {
+      "madde": "نبش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نَبَّشَ • (nabbaša) II (non-past يُنَبِّشُ (yunabbišu), verbal noun تَنْبِيش (tanbīš))",
+      "anlam": ["to scavenge, to rifle"],
+      "okunus": ["nabbaša"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "نبش",
+      "tur": "noun",
+      "etim_no": "3",
+      "baslik": "نَبْش • (nabš) m",
+      "anlam": ["verbal noun of نَبَشَ (nabaša) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["نَبَشَ"],
+      "okunus": ["nabš"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "نبش",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "نبش (form I)\n# نَبَشُّ (nabaššu) /na.baʃ.ʃu/: first-person plural non-past active indicative of بَشَّ (bašša)\n# نَبَشَّ (nabašša) /na.baʃ.ʃa/: first-person plural non-past active subjunctive/jussive of بَشَّ (bašša)\n# نَبَشِّ (nabašši) /na.baʃ.ʃi/: first-person plural non-past active jussive of بَشَّ (bašša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabaššu", "bašša", "nabašša"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "نباش",
+      "tur": "noun",
+      "baslik": "نَبَّاش • (nabbāš) m (plural نَبَّاشُون (nabbāšūn), feminine نَبَّاشَة (nabbāša))",
+      "etim_sablon": [
+        ["ar-occupational noun", "Occupational noun"],
+        ["ar-root", "ن ب ش (n b š)"]
+      ],
+      "anlam": ["gravedigger, scavenger, who digs up"],
+      "okunus": ["nabbāš"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أنبوش",
+      "tur": "noun",
+      "baslik": "أُنْبُوش • (ʔunbūš) m (plural أَنَابِيش (ʔanābīš))",
+      "anlam": ["the lower part of a plant that is drawn out from the earth"],
+      "etiket": ["archaic"],
+      "okunus": ["ʔunbūš"]
+    },
+    {
+      "madde": "نبشتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشتن (form I)\n# نَبَشْتُنَّ (nabaštunna) /na.baʃ.tun.na/: second-person feminine plural past active of نَبَشَ (nabaša)\n# نُبِشْتُنَّ (nubištunna) /nu.biʃ.tun.na/: second-person feminine plural past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabaštunna", "nabaša", "nubištunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشتن (form II)\n# نَبَّشْتُنَّ (nabbaštunna) /nab.baʃ.tun.na/: second-person feminine plural past active of نَبَّشَ (nabbaša)\n# نُبِّشْتُنَّ (nubbištunna) /nub.biʃ.tun.na/: second-person feminine plural past passive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbaštunna", "nabbaša", "nubbištunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشت (form I)\n# نَبَشْتُ (nabaštu) /na.baʃ.tu/: first-person singular past active of نَبَشَ (nabaša)\n# نَبَشْتَ (nabašta) /na.baʃ.ta/: second-person masculine singular past active of نَبَشَ (nabaša)\n# نَبَشْتِ (nabašti) /na.baʃ.ti/: second-person feminine singular past active of نَبَشَ (nabaša)\n# نَبَشَتْ (nabašat) /na.ba.ʃat/: third-person feminine singular past active of نَبَشَ (nabaša)\n# نُبِشْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabaštu", "nabaša", "nabašta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشت (form II)\n# نَبَّشْتُ (nabbaštu) /nab.baʃ.tu/: first-person singular past active of نَبَّشَ (nabbaša)\n# نَبَّشْتَ (nabbašta) /nab.baʃ.ta/: second-person masculine singular past active of نَبَّشَ (nabbaša)\n# نَبَّشْتِ (nabbašti) /nab.baʃ.ti/: second-person feminine singular past active of نَبَّشَ (nabbaša)\n# نَبَّشَتْ (nabbašat) /nab.ba.ʃat/: third-person feminine singular past active of نَبَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbaštu", "nabbaša", "nabbašta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشتما (form I)\n# نَبَشْتُمَا (nabaštumā) /na.baʃ.tu.maː/: second-person dual past active of نَبَشَ (nabaša)\n# نُبِشْتُمَا (nubištumā) /nu.biʃ.tu.maː/: second-person dual past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabaštumā", "nabaša", "nubištumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشتما (form II)\n# نَبَّشْتُمَا (nabbaštumā) /nab.baʃ.tu.maː/: second-person dual past active of نَبَّشَ (nabbaša)\n# نُبِّشْتُمَا (nubbištumā) /nub.biʃ.tu.maː/: second-person dual past passive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbaštumā", "nabbaša", "nubbištumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشا (form I)\n# نَبَشَا (nabašā) /na.ba.ʃaː/: third-person masculine dual past active of نَبَشَ (nabaša)\n# نُبِشَا (nubišā) /nu.bi.ʃaː/: third-person masculine dual past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabašā", "nabaša", "nubišā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشا (form II)\n# نَبَّشَا (nabbašā) /nab.ba.ʃaː/: third-person masculine dual past active of نَبَّشَ (nabbaša)\n# نُبِّشَا (nubbišā) /nub.bi.ʃaː/: third-person masculine dual past passive of نَبَّشَ (nabbaša)\n# نَبِّشَا (nabbišā) /nab.bi.ʃaː/: second-person dual imperative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbašā", "nabbaša", "nubbišā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشنا (form I)\n# نَبَشْنَا (nabašnā) /na.baʃ.naː/: first-person plural past active of نَبَشَ (nabaša)\n# نُبِشْنَا (nubišnā) /nu.biʃ.naː/: first-person plural past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabašnā", "nabaša", "nubišnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشنا (form II)\n# نَبَّشْنَا (nabbašnā) /nab.baʃ.naː/: first-person plural past active of نَبَّشَ (nabbaša)\n# نُبِّشْنَا (nubbišnā) /nub.biʃ.naː/: first-person plural past passive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbašnā", "nabbaša", "nubbišnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشتا (form I)\n# نَبَشَتَا (nabašatā) /na.ba.ʃa.taː/: third-person feminine dual past active of نَبَشَ (nabaša)\n# نُبِشَتَا (nubišatā) /nu.bi.ʃa.taː/: third-person feminine dual past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabašatā", "nabaša", "nubišatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشتا (form II)\n# نَبَّشَتَا (nabbašatā) /nab.ba.ʃa.taː/: third-person feminine dual past active of نَبَّشَ (nabbaša)\n# نُبِّشَتَا (nubbišatā) /nub.bi.ʃa.taː/: third-person feminine dual past passive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbašatā", "nabbaša", "nubbišatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشتم (form I)\n# نَبَشْتُمْ (nabaštum) /na.baʃ.tum/: second-person masculine plural past active of نَبَشَ (nabaša)\n# نُبِشْتُمْ (nubištum) /nu.biʃ.tum/: second-person masculine plural past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabaštum", "nabaša", "nubištum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشتم (form II)\n# نَبَّشْتُمْ (nabbaštum) /nab.baʃ.tum/: second-person masculine plural past active of نَبَّشَ (nabbaša)\n# نُبِّشْتُمْ (nubbištum) /nub.biʃ.tum/: second-person masculine plural past passive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbaštum", "nabbaša", "nubbištum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشوا (form I)\n# نَبَشُوا (nabašū) /na.ba.ʃuː/: third-person masculine plural past active of نَبَشَ (nabaša)\n# نُبِشُوا (nubišū) /nu.bi.ʃuː/: third-person masculine plural past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabašū", "nabaša", "nubišū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشوا (form II)\n# نَبَّشُوا (nabbašū) /nab.ba.ʃuː/: third-person masculine plural past active of نَبَّشَ (nabbaša)\n# نُبِّشُوا (nubbišū) /nub.bi.ʃuː/: third-person masculine plural past passive of نَبَّشَ (nabbaša)\n# نَبِّشُوا (nabbišū) /nab.bi.ʃuː/: second-person masculine plural imperative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbašū", "nabbaša", "nubbišū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنبش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أنبش (form I)\n# أَنْبُشُ (ʔanbušu) /ʔan.bu.ʃu/: first-person singular non-past active indicative of نَبَشَ (nabaša)\n# أُنْبَشُ (ʔunbašu) /ʔun.ba.ʃu/: first-person singular non-past passive indicative of نَبَشَ (nabaša)\n# أَنْبُشَ (ʔanbuša) /ʔan.bu.ʃa/: first-person singular non-past active subjunctive of نَبَشَ (nabaša)\n# أُنْبَشَ (ʔunbaša) /ʔun.ba.ʃa/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔanbušu", "nabaša", "ʔunbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنبش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أنبش (form II)\n# أُنَبِّشُ (ʔunabbišu) /ʔu.nab.bi.ʃu/: first-person singular non-past active indicative of نَبَّشَ (nabbaša)\n# أُنَبَّشُ (ʔunabbašu) /ʔu.nab.ba.ʃu/: first-person singular non-past passive indicative of نَبَّشَ (nabbaša)\n# أُنَبِّشَ (ʔunabbiša) /ʔu.nab.bi.ʃa/: first-person singular non-past active subjunctive of نَبَّشَ (nabbaša)\n# أُنَبَّشَ (ʔunabbaša) /ʔu.nab.ba.ʃa/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔunabbišu", "nabbaša", "ʔunabbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نبشن (form I)\n# نَبَشْنَ (nabašna) /na.baʃ.na/: third-person feminine plural past active of نَبَشَ (nabaša)\n# نُبِشْنَ (nubišna) /nu.biʃ.na/: third-person feminine plural past passive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nabašna", "nabaša", "nubišna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نبشن (form II)\n# نَبَّشْنَ (nabbašna) /nab.baʃ.na/: third-person feminine plural past active of نَبَّشَ (nabbaša)\n# نُبِّشْنَ (nubbišna) /nub.biʃ.na/: third-person feminine plural past passive of نَبَّشَ (nabbaša)\n# نَبِّشْنَ (nabbišna) /nab.biʃ.na/: second-person feminine plural imperative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbašna", "nabbaša", "nubbišna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبش (form I)\n# تَنْبُشُ (tanbušu) /tan.bu.ʃu/: inflection of نَبَشَ (nabaša):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنْبَشُ (tunbašu) /tun.ba.ʃu/: inflection of نَبَشَ (nabaša):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَنْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušu", "nabaša", "tunbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبش (form II)\n# تُنَبِّشُ (tunabbišu) /tu.nab.bi.ʃu/: inflection of نَبَّشَ (nabbaša):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنَبَّشُ (tunabbašu) /tu.nab.ba.ʃu/: inflection of نَبَّشَ (nabbaša):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišu", "nabbaša", "tunabbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشان (form I)\n# تَنْبُشَانِ (tanbušāni) /tan.bu.ʃaː.ni/: inflection of نَبَشَ (nabaša):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنْبَشَانِ (tunbašāni) /tun.ba.ʃaː.ni/: inflection of نَبَشَ (nabaša):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušāni", "nabaša", "tunbašāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشان (form II)\n# تُنَبِّشَانِ (tunabbišāni) /tu.nab.bi.ʃaː.ni/: inflection of نَبَّشَ (nabbaša):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنَبَّشَانِ (tunabbašāni) /tu.nab.ba.ʃaː.ni/: inflection of نَبَّشَ (nabbaša):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišāni", "nabbaša", "tunabbašāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبشان (form I)\n# يَنْبُشَانِ (yanbušāni) /jan.bu.ʃaː.ni/: third-person masculine dual non-past active indicative of نَبَشَ (nabaša)\n# يُنْبَشَانِ (yunbašāni) /jun.ba.ʃaː.ni/: third-person masculine dual non-past passive indicative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušāni", "nabaša", "yunbašāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبشان (form II)\n# يُنَبِّشَانِ (yunabbišāni) /ju.nab.bi.ʃaː.ni/: third-person masculine dual non-past active indicative of نَبَّشَ (nabbaša)\n# يُنَبَّشَانِ (yunabbašāni) /ju.nab.ba.ʃaː.ni/: third-person masculine dual non-past passive indicative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišāni", "nabbaša", "yunabbašāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشين (form I)\n# تَنْبُشِينَ (tanbušīna) /tan.bu.ʃiː.na/: second-person feminine singular non-past active indicative of نَبَشَ (nabaša)\n# تُنْبَشِينَ (tunbašīna) /tun.ba.ʃiː.na/: second-person feminine singular non-past passive indicative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušīna", "nabaša", "tunbašīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشين (form II)\n# تُنَبِّشِينَ (tunabbišīna) /tu.nab.bi.ʃiː.na/: second-person feminine singular non-past active indicative of نَبَّشَ (nabbaša)\n# تُنَبَّشِينَ (tunabbašīna) /tu.nab.ba.ʃiː.na/: second-person feminine singular non-past passive indicative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišīna", "nabbaša", "tunabbašīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبش (form I)\n# يَنْبُشُ (yanbušu) /jan.bu.ʃu/: third-person masculine singular non-past active indicative of نَبَشَ (nabaša)\n# يُنْبَشُ (yunbašu) /jun.ba.ʃu/: third-person masculine singular non-past passive indicative of نَبَشَ (nabaša)\n# يَنْبُشَ (yanbuša) /jan.bu.ʃa/: third-person masculine singular non-past active subjunctive of نَبَشَ (nabaša)\n# يُنْبَشَ (yunbaša) /jun.ba.ʃa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušu", "nabaša", "yunbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبش (form II)\n# يُنَبِّشُ (yunabbišu) /ju.nab.bi.ʃu/: third-person masculine singular non-past active indicative of نَبَّشَ (nabbaša)\n# يُنَبَّشُ (yunabbašu) /ju.nab.ba.ʃu/: third-person masculine singular non-past passive indicative of نَبَّشَ (nabbaša)\n# يُنَبِّشَ (yunabbiša) /ju.nab.bi.ʃa/: third-person masculine singular non-past active subjunctive of نَبَّشَ (nabbaša)\n# يُنَبَّشَ (yunabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišu", "nabbaša", "yunabbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننبش",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ننبش (form I)\n# نَنْبُشُ (nanbušu) /nan.bu.ʃu/: first-person plural non-past active indicative of نَبَشَ (nabaša)\n# نُنْبَشُ (nunbašu) /nun.ba.ʃu/: first-person plural non-past passive indicative of نَبَشَ (nabaša)\n# نَنْبُشَ (nanbuša) /nan.bu.ʃa/: first-person plural non-past active subjunctive of نَبَشَ (nabaša)\n# نُنْبَشَ (nunbaša) /nun.ba.ʃa/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nanbušu", "nabaša", "nunbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننبش",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ننبش (form II)\n# نُنَبِّشُ (nunabbišu) /nu.nab.bi.ʃu/: first-person plural non-past active indicative of نَبَّشَ (nabbaša)\n# نُنَبَّشُ (nunabbašu) /nu.nab.ba.ʃu/: first-person plural non-past passive indicative of نَبَّشَ (nabbaša)\n# نُنَبِّشَ (nunabbiša) /nu.nab.bi.ʃa/: first-person plural non-past active subjunctive of نَبَّشَ (nabbaša)\n# نُنَبَّشَ (nunabbaša) /nu.nab.ba.ʃa/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nunabbišu", "nabbaša", "nunabbašu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشن (form I)\n# تَنْبُشْنَ (tanbušna) /tan.buʃ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَبَشَ (nabaša)\n# تُنْبَشْنَ (tunbašna) /tun.baʃ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušna", "nabaša", "tunbašna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشن (form II)\n# تُنَبِّشْنَ (tunabbišna) /tu.nab.biʃ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَبَّشَ (nabbaša)\n# تُنَبَّشْنَ (tunabbašna) /tu.nab.baʃ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišna", "nabbaša", "tunabbašna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشون (form I)\n# تَنْبُشُونَ (tanbušūna) /tan.bu.ʃuː.na/: second-person masculine plural non-past active indicative of نَبَشَ (nabaša)\n# تُنْبَشُونَ (tunbašūna) /tun.ba.ʃuː.na/: second-person masculine plural non-past passive indicative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušūna", "nabaša", "tunbašūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشون (form II)\n# تُنَبِّشُونَ (tunabbišūna) /tu.nab.bi.ʃuː.na/: second-person masculine plural non-past active indicative of نَبَّشَ (nabbaša)\n# تُنَبَّشُونَ (tunabbašūna) /tu.nab.ba.ʃuː.na/: second-person masculine plural non-past passive indicative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišūna", "nabbaša", "tunabbašūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبشن (form I)\n# يَنْبُشْنَ (yanbušna) /jan.buʃ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَبَشَ (nabaša)\n# يُنْبَشْنَ (yunbašna) /jun.baʃ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušna", "nabaša", "yunbašna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبشن (form II)\n# يُنَبِّشْنَ (yunabbišna) /ju.nab.biʃ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَبَّشَ (nabbaša)\n# يُنَبَّشْنَ (yunabbašna) /ju.nab.baʃ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišna", "nabbaša", "yunabbašna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبشا (form I)\n# يَنْبُشَا (yanbušā) /jan.bu.ʃaː/: third-person masculine dual non-past active subjunctive/jussive of نَبَشَ (nabaša)\n# يُنْبَشَا (yunbašā) /jun.ba.ʃaː/: third-person masculine dual non-past passive subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušā", "nabaša", "yunbašā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبشا (form II)\n# يُنَبِّشَا (yunabbišā) /ju.nab.bi.ʃaː/: third-person masculine dual non-past active subjunctive/jussive of نَبَّشَ (nabbaša)\n# يُنَبَّشَا (yunabbašā) /ju.nab.ba.ʃaː/: third-person masculine dual non-past passive subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišā", "nabbaša", "yunabbašā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشا (form I)\n# تَنْبُشَا (tanbušā) /tan.bu.ʃaː/: inflection of نَبَشَ (nabaša):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُنْبَشَا (tunbašā) /tun.ba.ʃaː/: inflection of نَبَشَ (nabaša):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušā", "nabaša", "tunbašā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشا (form II)\n# تُنَبِّشَا (tunabbišā) /tu.nab.bi.ʃaː/: inflection of نَبَّشَ (nabbaša):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُنَبَّشَا (tunabbašā) /tu.nab.ba.ʃaː/: inflection of نَبَّشَ (nabbaša):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišā", "nabbaša", "tunabbašā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشي (form I)\n# تَنْبُشِي (tanbušī) /tan.bu.ʃiː/: second-person feminine singular non-past active subjunctive/jussive of نَبَشَ (nabaša)\n# تُنْبَشِي (tunbašī) /tun.ba.ʃiː/: second-person feminine singular non-past passive subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušī", "nabaša", "tunbašī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشي (form II)\n# تُنَبِّشِي (tunabbišī) /tu.nab.bi.ʃiː/: second-person feminine singular non-past active subjunctive/jussive of نَبَّشَ (nabbaša)\n# تُنَبَّشِي (tunabbašī) /tu.nab.ba.ʃiː/: second-person feminine singular non-past passive subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišī", "nabbaša", "tunabbašī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبشون (form I)\n# يَنْبُشُونَ (yanbušūna) /jan.bu.ʃuː.na/: third-person masculine plural non-past active indicative of نَبَشَ (nabaša)\n# يُنْبَشُونَ (yunbašūna) /jun.ba.ʃuː.na/: third-person masculine plural non-past passive indicative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušūna", "nabaša", "yunbašūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبشون (form II)\n# يُنَبِّشُونَ (yunabbišūna) /ju.nab.bi.ʃuː.na/: third-person masculine plural non-past active indicative of نَبَّشَ (nabbaša)\n# يُنَبَّشُونَ (yunabbašūna) /ju.nab.ba.ʃuː.na/: third-person masculine plural non-past passive indicative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišūna", "nabbaša", "yunabbašūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنبشوا (form I)\n# تَنْبُشُوا (tanbušū) /tan.bu.ʃuː/: second-person masculine plural non-past active subjunctive/jussive of نَبَشَ (nabaša)\n# تُنْبَشُوا (tunbašū) /tun.ba.ʃuː/: second-person masculine plural non-past passive subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanbušū", "nabaša", "tunbašū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنبشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنبشوا (form II)\n# تُنَبِّشُوا (tunabbišū) /tu.nab.bi.ʃuː/: second-person masculine plural non-past active subjunctive/jussive of نَبَّشَ (nabbaša)\n# تُنَبَّشُوا (tunabbašū) /tu.nab.ba.ʃuː/: second-person masculine plural non-past passive subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunabbišū", "nabbaša", "tunabbašū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انبشي",
+      "tur": "verb",
+      "baslik": "اُنْبُشِي • (unbušī) (form I) /un.bu.ʃiː/\n# second-person feminine singular imperative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unbušī", "nabaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انبشا",
+      "tur": "verb",
+      "baslik": "اُنْبُشَا • (unbušā) (form I) /un.bu.ʃaː/\n# second-person dual imperative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unbušā", "nabaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انبشوا",
+      "tur": "verb",
+      "baslik": "اُنْبُشُوا • (unbušū) (form I) /un.bu.ʃuː/\n# second-person masculine plural imperative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unbušū", "nabaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انبش",
+      "tur": "verb",
+      "baslik": "اُنْبُشْ • (unbuš) (form I) /un.buʃ/\n# second-person masculine singular imperative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unbuš", "nabaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "انبشن",
+      "tur": "verb",
+      "baslik": "اُنْبُشْنَ • (unbušna) (form I) /un.buʃ.na/\n# second-person feminine plural imperative of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["unbušna", "nabaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نبشي",
+      "tur": "verb",
+      "baslik": "نَبِّشِي • (nabbišī) (form II) /nab.bi.ʃiː/\n# second-person feminine singular imperative of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nabbišī", "nabbaša"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ينبشوا (form I)\n# يَنْبُشُوا (yanbušū) /jan.bu.ʃuː/: third-person masculine plural non-past active subjunctive/jussive of نَبَشَ (nabaša)\n# يُنْبَشُوا (yunbašū) /jun.ba.ʃuː/: third-person masculine plural non-past passive subjunctive/jussive of نَبَشَ (nabaša)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yanbušū", "nabaša", "yunbašū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينبشوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ينبشوا (form II)\n# يُنَبِّشُوا (yunabbišū) /ju.nab.bi.ʃuː/: third-person masculine plural non-past active subjunctive/jussive of نَبَّشَ (nabbaša)\n# يُنَبَّشُوا (yunabbašū) /ju.nab.ba.ʃuː/: third-person masculine plural non-past passive subjunctive/jussive of نَبَّشَ (nabbaša)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunabbišū", "nabbaša", "yunabbašū"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Occupational noun from the root ن ب ش (n b š).",
+      "kognatlar": [
+        ["ن ب ش", "Appendix:Arabic roots/ن ب ش"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "prospect.v.01",
+    "orta": "verb.perception",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "prospect.v.01",
+    "dayanak_tanim": "search for something desirable",
+    "dayanak_karsilik": "prospecting"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 9,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 283
+    },
+    "ince": {
+      "kume": 51,
+      "merkez_kok": "بحث",
+      "merkez_mana": "Bahs: araştırmak, incelemek",
+      "boy": 20
+    }
+  },
+  "muhassas": {
+    "kitap": "السباع",
+    "bab": "الذئاب إرادة إناث الذئاب",
+    "kok_gecis": 8.0,
+    "kitapta_gecis": 1.0,
+    "zenginlesme": 14.5
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "هو ينبش الأسرار. قال:",
+        "prototipe_benzerlik": 0.319,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "مهلاً بنى عمّنا مهلاً موالينا ... لا تبشوا بيننا ما كان مدفوناً",
+        "prototipe_benzerlik": 0.4,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وهو ينبش لعياله ويحترش إذا استخرج رزقهم من هنا وهنا واحتال. وانتبش العروق من الأرض: استخرجها. قال الكميت:",
+        "prototipe_benzerlik": 0.57,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "موتهنّ انتباشهنّ من الأر ... ض ويحيين ما سكنّ القبورا",
+        "prototipe_benzerlik": 0.261,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أي ما دامت العروق تحت الأرض كانت حيّةً فإذا نبشت ماتت.",
+        "prototipe_benzerlik": 0.438,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.398
+  }
+}

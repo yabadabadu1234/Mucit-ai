@@ -1,0 +1,590 @@
+{
+  "kok": "وجر",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "misâl",
+  "ses": {
+    "harf": "و",
+    "fasil": "جر",
+    "mahrec": "cevfiyye",
+    "bolge": "dudak ve cevf"
+  },
+  "mekayis": [
+    {
+      "baslik": "وَجَرَ",
+      "metin": "(وَجَرَ) الْوَاوُ وَالْجِيمُ وَالرَّاءُ كَلِمَةٌ تَدُلُّ عَلَى جِنْسٍ مِنَ السَّقْيِ. وَوَجَرْتُ الصَّبِيَّ الدَّوَاءَ وَأَوْجَرْتُهُ. وَيَسْتَعِيرُونَهُ فَيَقُولُونَ، أَوْجَرْتُهُ الرُّمْحَ، إِذَا طَعَنْتَهُ فِي صَدْرِهِ. وَالْوِجَارُ، سَرَبُ الضَّبُعِ، لِأَنَّهَا تَغِيبُ فِيهِ كَمَا يَغِيبُ الْمَشْرُوبُ فِي الْحَلْقِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "الضّبع في وجارها. ووجرته الدواء. وأوجرته بالميجرة وهو الوجور. وتوجّرته أنا. وإنّي من هذا الأمر لأوجر: لخائف. وإن فلانة\nلوجراء. قال الشماخ:\nتقول ابنتي أصبحت شيخاً ومن أكن ... له لدةً يصبح من الشيب أوجرا",
+    "mecaz": "أوجرته الرّمح. قال:\nأوجرته الرمح شرراً ثم قلت له ... هذي المروءة لا لعب الزحاليق",
+    "mecaz_var": true
+  },
+  "vikisozluk": [
+    {
+      "madde": "أجر",
+      "tur": "verb",
+      "etim_no": "8",
+      "baslik": "أجر (form I)\n# أَجِرُ (ʔajiru) /ʔa.d͡ʒi.ru/: first-person singular non-past active indicative of وَجَرَ (wajara)\n# أَجِرَ (ʔajira) /ʔa.d͡ʒi.ra/: first-person singular non-past active subjunctive of وَجَرَ (wajara)\n# أَجِرْ (ʔajir) /ʔa.d͡ʒir/: first-person singular non-past active jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔajiru", "wajara", "ʔajira"]
+    },
+    {
+      "madde": "جر",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "جِرْ • (jir) (form I) /d͡ʒir/\n# second-person masculine singular imperative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jir", "wajara"]
+    },
+    {
+      "madde": "تجر",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "تجر (form I)\n# تَجِرُ (tajiru) /ta.d͡ʒi.ru/: inflection of وَجَرَ (wajara):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَجِرَ (tajira) /ta.d͡ʒi.ra/: inflection of وَجَرَ (wajara):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَجِرْ (t",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajiru", "wajara", "tajira"]
+    },
+    {
+      "madde": "جري",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "جِرِي • (jirī) (form I) /d͡ʒi.riː/\n# second-person feminine singular imperative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jirī", "wajara"]
+    },
+    {
+      "madde": "يجر",
+      "tur": "verb",
+      "etim_no": "8",
+      "baslik": "يجر (form I)\n# يَجِرُ (yajiru) /ja.d͡ʒi.ru/: third-person masculine singular non-past active indicative of وَجَرَ (wajara)\n# يَجِرَ (yajira) /ja.d͡ʒi.ra/: third-person masculine singular non-past active subjunctive of وَجَرَ (wajara)\n# يَجِرْ (yajir) /ja.d͡ʒir/: third-person masculine singular non-past active jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajiru", "wajara", "yajira"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أوجر",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "أوجر (form I)\n# أُوجَرُ (ʔūjaru) /ʔuː.d͡ʒa.ru/: first-person singular non-past passive indicative of وَجَرَ (wajara)\n# أُوجَرَ (ʔūjara) /ʔuː.d͡ʒa.ra/: first-person singular non-past passive subjunctive of وَجَرَ (wajara)\n# أُوجَرْ (ʔūjar) /ʔuː.d͡ʒar/: first-person singular non-past passive jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔūjaru", "wajara", "ʔūjara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تجري",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "تَجِرِي • (tajirī) (form I) /ta.d͡ʒi.riː/\n# second-person feminine singular non-past active subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirī", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تجرين",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "تَجِرِينَ • (tajirīna) (form I) /ta.d͡ʒi.riː.na/\n# second-person feminine singular non-past active indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirīna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نجر",
+      "tur": "verb",
+      "etim_no": "8",
+      "baslik": "نجر (form I)\n# نَجِرُ (najiru) /na.d͡ʒi.ru/: first-person plural non-past active indicative of وَجَرَ (wajara)\n# نَجِرَ (najira) /na.d͡ʒi.ra/: first-person plural non-past active subjunctive of وَجَرَ (wajara)\n# نَجِرْ (najir) /na.d͡ʒir/: first-person plural non-past active jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["najiru", "wajara", "najira"]
+    },
+    {
+      "madde": "تجرون",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "تَجِرُونَ • (tajirūna) (form I) /ta.d͡ʒi.ruː.na/\n# second-person masculine plural non-past active indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirūna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تجروا",
+      "tur": "verb",
+      "etim_no": "7",
+      "baslik": "تَجِرُوا • (tajirū) (form I) /ta.d͡ʒi.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirū", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "جروا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "جِرُوا • (jirū) (form I) /d͡ʒi.ruː/\n# second-person masculine plural imperative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jirū", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يجرون",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "يَجِرُونَ • (yajirūna) (form I) /ja.d͡ʒi.ruː.na/\n# third-person masculine plural non-past active indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajirūna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يجروا",
+      "tur": "verb",
+      "etim_no": "6",
+      "baslik": "يَجِرُوا • (yajirū) (form I) /ja.d͡ʒi.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajirū", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تجرن",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "تَجِرْنَ • (tajirna) (form I) /ta.d͡ʒir.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "جرن",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "جِرْنَ • (jirna) (form I) /d͡ʒir.na/\n# second-person feminine plural imperative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jirna", "wajara"]
+    },
+    {
+      "madde": "يجرن",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "يَجِرْنَ • (yajirna) (form I) /ja.d͡ʒir.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajirna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجر",
+      "tur": "verb",
+      "baslik": "وَجَرَ • (wajara) I (non-past يَجِرُ (yajiru), verbal noun وَجْر (wajr))",
+      "anlam": [
+        "to make take in orally, to put into the mouth of",
+        "to give someone to understand that he is disagreeable, to let swallow a bitter pill"
+      ],
+      "etiket": ["figuratively", "obsolete"],
+      "okunus": ["wajara"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "وجر",
+      "tur": "noun",
+      "baslik": "وَجْر • (wajr) m",
+      "anlam": ["verbal noun of وَجَرَ (wajara) (form I)"],
+      "etiket": ["form-of", "noun-from-verb", "obsolete"],
+      "form_of": ["وَجَرَ"],
+      "okunus": ["wajr"]
+    },
+    {
+      "madde": "وجر",
+      "tur": "noun",
+      "baslik": "وَجْر • (wajr) m",
+      "anlam": ["cave, grotto in the mountain"],
+      "etiket": ["obsolete"],
+      "okunus": ["wajr"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "وجر",
+      "tur": "noun",
+      "baslik": "وُجُر • (wujur) pl",
+      "anlam": ["plural of وِجَار (wijār)"],
+      "etiket": ["form-of", "obsolete", "plural"],
+      "form_of": ["وِجَار"],
+      "okunus": ["wujur"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "وجار",
+      "tur": "noun",
+      "baslik": "وِجَار • (wijār) m (plural وُجُر (wujur) or أَوْجِرَة (ʔawjira))",
+      "anlam": ["kennel, den, lair"],
+      "okunus": ["wijār"]
+    },
+    {
+      "madde": "وجرة",
+      "tur": "noun",
+      "baslik": "وَجْرَة or وَجَرَة • (wajra or wajara) f (plural أَوْجَار (ʔawjār))",
+      "anlam": ["pitfall, a hole that one digs out so beasts fall in that one wants to catch"],
+      "okunus": ["wajra", "wajara"]
+    },
+    {
+      "madde": "ميجار",
+      "tur": "noun",
+      "baslik": "مِيجَار • (mījār) f (plural مَوَاجِير (mawājīr))",
+      "anlam": ["club to play with a ball, racquet etc."],
+      "okunus": ["mījār"]
+    },
+    {
+      "madde": "وجور",
+      "tur": "noun",
+      "baslik": "وَجُور or وُجُور • (wajūr or wujūr) m",
+      "anlam": ["medicament that one puts into the mouth", "bitter pill"],
+      "etiket": ["figuratively", "obsolete"],
+      "okunus": ["wajūr", "wujūr"]
+    },
+    {
+      "madde": "تجران",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تَجِرَانِ • (tajirāni) (form I) /ta.d͡ʒi.raː.ni/\n# inflection of وَجَرَ (wajara):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirāni", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يجران",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يَجِرَانِ • (yajirāni) (form I) /ja.d͡ʒi.raː.ni/\n# third-person masculine dual non-past active indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajirāni", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تجرا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تَجِرَا • (tajirā) (form I) /ta.d͡ʒi.raː/\n# inflection of وَجَرَ (wajara):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tajirā", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يجرا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يَجِرَا • (yajirā) (form I) /ja.d͡ʒi.raː/\n# third-person masculine dual non-past active subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yajirā", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُوجَرَا • (tūjarā) (form I) /tuː.d͡ʒa.raː/\n# inflection of وَجَرَ (wajara):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarā", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "توجر (form I)\n# تُوجَرُ (tūjaru) /tuː.d͡ʒa.ru/: inflection of وَجَرَ (wajara):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تُوجَرَ (tūjara) /tuː.d͡ʒa.ra/: inflection of وَجَرَ (wajara):\n## second-person masculine singular non-past passive subjunctive\n## third-person feminine singular non-past passive subjunctive\n# ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjaru", "wajara", "tūjara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُوجَرُوا • (tūjarū) (form I) /tuː.d͡ʒa.ruː/\n# second-person masculine plural non-past passive subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarū", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجرن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُوجَرْنَ • (tūjarna) (form I) /tuː.d͡ʒar.na/\n# second-person feminine plural non-past passive indicative/subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "جرا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "جِرَا • (jirā) (form I) /d͡ʒi.raː/\n# second-person dual imperative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["jirā", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرتما",
+      "tur": "verb",
+      "baslik": "وجرتما (form I)\n# وَجَرْتُمَا (wajartumā) /wa.d͡ʒar.tu.maː/: second-person dual past active of وَجَرَ (wajara)\n# وُجِرْتُمَا (wujirtumā) /wu.d͡ʒir.tu.maː/: second-person dual past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajartumā", "wajara", "wujirtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرتا",
+      "tur": "verb",
+      "baslik": "وجرتا (form I)\n# وَجَرَتَا (wajaratā) /wa.d͡ʒa.ra.taː/: third-person feminine dual past active of وَجَرَ (wajara)\n# وُجِرَتَا (wujiratā) /wu.d͡ʒi.ra.taː/: third-person feminine dual past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajaratā", "wajara", "wujiratā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرا",
+      "tur": "verb",
+      "baslik": "وجرا (form I)\n# وَجَرَا (wajarā) /wa.d͡ʒa.raː/: third-person masculine dual past active of وَجَرَ (wajara)\n# وُجِرَا (wujirā) /wu.d͡ʒi.raː/: third-person masculine dual past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajarā", "wajara", "wujirā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجروا",
+      "tur": "verb",
+      "baslik": "وجروا (form I)\n# وَجَرُوا (wajarū) /wa.d͡ʒa.ruː/: third-person masculine plural past active of وَجَرَ (wajara)\n# وُجِرُوا (wujirū) /wu.d͡ʒi.ruː/: third-person masculine plural past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajarū", "wajara", "wujirū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرت",
+      "tur": "verb",
+      "baslik": "وجرت (form I)\n# وَجَرْتُ (wajartu) /wa.d͡ʒar.tu/: first-person singular past active of وَجَرَ (wajara)\n# وَجَرْتَ (wajarta) /wa.d͡ʒar.ta/: second-person masculine singular past active of وَجَرَ (wajara)\n# وَجَرْتِ (wajarti) /wa.d͡ʒar.ti/: second-person feminine singular past active of وَجَرَ (wajara)\n# وَجَرَتْ (wajarat) /wa.d͡ʒa.rat/: third-person feminine singular past active of وَجَرَ (wajara)\n",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajartu", "wajara", "wajarta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرتن",
+      "tur": "verb",
+      "baslik": "وجرتن (form I)\n# وَجَرْتُنَّ (wajartunna) /wa.d͡ʒar.tun.na/: second-person feminine plural past active of وَجَرَ (wajara)\n# وُجِرْتُنَّ (wujirtunna) /wu.d͡ʒir.tun.na/: second-person feminine plural past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajartunna", "wajara", "wujirtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجرين",
+      "tur": "verb",
+      "baslik": "تُوجَرِينَ • (tūjarīna) (form I) /tuː.d͡ʒa.riː.na/\n# second-person feminine singular non-past passive indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarīna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجر",
+      "tur": "verb",
+      "baslik": "يوجر (form I)\n# يُوجَرُ (yūjaru) /juː.d͡ʒa.ru/: third-person masculine singular non-past passive indicative of وَجَرَ (wajara)\n# يُوجَرَ (yūjara) /juː.d͡ʒa.ra/: third-person masculine singular non-past passive subjunctive of وَجَرَ (wajara)\n# يُوجَرْ (yūjar) /juː.d͡ʒar/: third-person masculine singular non-past passive jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjaru", "wajara", "yūjara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرن",
+      "tur": "verb",
+      "baslik": "وجرن (form I)\n# وَجَرْنَ (wajarna) /wa.d͡ʒar.na/: third-person feminine plural past active of وَجَرَ (wajara)\n# وُجِرْنَ (wujirna) /wu.d͡ʒir.na/: third-person feminine plural past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajarna", "wajara", "wujirna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرنا",
+      "tur": "verb",
+      "baslik": "وجرنا (form I)\n# وَجَرْنَا (wajarnā) /wa.d͡ʒar.naː/: first-person plural past active of وَجَرَ (wajara)\n# وُجِرْنَا (wujirnā) /wu.d͡ʒir.naː/: first-person plural past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajarnā", "wajara", "wujirnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجران",
+      "tur": "verb",
+      "baslik": "تُوجَرَانِ • (tūjarāni) (form I) /tuː.d͡ʒa.raː.ni/\n# inflection of وَجَرَ (wajara):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarāni", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "وجرتم",
+      "tur": "verb",
+      "baslik": "وجرتم (form I)\n# وَجَرْتُمْ (wajartum) /wa.d͡ʒar.tum/: second-person masculine plural past active of وَجَرَ (wajara)\n# وُجِرْتُمْ (wujirtum) /wu.d͡ʒir.tum/: second-person masculine plural past passive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wajartum", "wajara", "wujirtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نوجر",
+      "tur": "verb",
+      "baslik": "نوجر (form I)\n# نُوجَرُ (nūjaru) /nuː.d͡ʒa.ru/: first-person plural non-past passive indicative of وَجَرَ (wajara)\n# نُوجَرَ (nūjara) /nuː.d͡ʒa.ra/: first-person plural non-past passive subjunctive of وَجَرَ (wajara)\n# نُوجَرْ (nūjar) /nuː.d͡ʒar/: first-person plural non-past passive jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nūjaru", "wajara", "nūjara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجران",
+      "tur": "verb",
+      "baslik": "يُوجَرَانِ • (yūjarāni) (form I) /juː.d͡ʒa.raː.ni/\n# third-person masculine dual non-past passive indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjarāni", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجرون",
+      "tur": "verb",
+      "baslik": "تُوجَرُونَ • (tūjarūna) (form I) /tuː.d͡ʒa.ruː.na/\n# second-person masculine plural non-past passive indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarūna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجرون",
+      "tur": "verb",
+      "baslik": "يُوجَرُونَ • (yūjarūna) (form I) /juː.d͡ʒa.ruː.na/\n# third-person masculine plural non-past passive indicative of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjarūna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجروا",
+      "tur": "verb",
+      "baslik": "يُوجَرُوا • (yūjarū) (form I) /juː.d͡ʒa.ruː/\n# third-person masculine plural non-past passive subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjarū", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجرن",
+      "tur": "verb",
+      "baslik": "يُوجَرْنَ • (yūjarna) (form I) /juː.d͡ʒar.na/\n# third-person feminine plural non-past passive indicative/subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjarna", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يوجرا",
+      "tur": "verb",
+      "baslik": "يُوجَرَا • (yūjarā) (form I) /juː.d͡ʒa.raː/\n# third-person masculine dual non-past passive subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yūjarā", "wajara"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "توجري",
+      "tur": "verb",
+      "baslik": "تُوجَرِي • (tūjarī) (form I) /tuː.d͡ʒa.riː/\n# second-person feminine singular non-past passive subjunctive/jussive of وَجَرَ (wajara)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tūjarī", "wajara"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "tr_ek": {
+    "واجر": "ücret, karşılık"
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "event.n.01",
+    "orta": "noun.act",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "pull.n.01",
+    "dayanak_tanim": "the act of pulling; applying force to move something toward or with you",
+    "synset_sayisi": 19
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 2,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 452
+    },
+    "orta": {
+      "kume": 4,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 393
+    },
+    "ince": {
+      "kume": 24,
+      "merkez_kok": "دلج",
+      "merkez_mana": "lair of wild animals, cavern, subterranean dwelling",
+      "boy": 16
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "chase.v.01",
+    "commercialize.v.02",
+    "control.v.02",
+    "drag.v.01",
+    "draw.v.16",
+    "lodge.v.01",
+    "lodge.v.02",
+    "melt.v.01",
+    "permit.v.01",
+    "pull.v.01",
+    "run.v.01",
+    "run.v.06",
+    "scat.v.01",
+    "train.v.02",
+    "transferred_property.n.01"
+  ],
+  "muhassas": {
+    "kitap": "السباع",
+    "bab": "الذئاب إرادة إناث الذئاب",
+    "kok_gecis": 122.3,
+    "kitapta_gecis": 6.0,
+    "zenginlesme": 5.69
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أوجرته الرّمح. قال:",
+        "prototipe_benzerlik": 0.56,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أوجرته الرمح شرراً ثم قلت له ... هذي المروءة لا لعب الزحاليق",
+        "prototipe_benzerlik": 0.555,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.557
+  }
+}

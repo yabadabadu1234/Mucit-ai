@@ -1,0 +1,954 @@
+{
+  "kok": "وخم",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "misâl",
+  "ses": {
+    "harf": "و",
+    "fasil": "خم",
+    "mahrec": "cevfiyye",
+    "bolge": "dudak ve cevf"
+  },
+  "mekayis": [
+    {
+      "baslik": "وَخَمَ",
+      "metin": "(وَخَمَ) الْوَاوُ وَالْخَاءُ وَالْمِيمُ: كَلِمَةٌ وَاحِدَةٌ، هِيَ الْوَخِمُ: الْوَبِيُّ مِنَ الشَّيْءِ. وَاسْتَوْخَمْتُ الْبِلَادَ، وَبِلَادٌ وَخِْمَةٌ وَوَخِيمَةٌ: لَا تُوَافِقُ سَاكِنَهَا. وَرَجُلٌ وَخِمٌ وَوَخِيمٌ: ثَقِيلٌ. وَالتُّخَمَةُ مِنْ هَذَا، وَالتَّاءُ فِي الْأَصْلِ وَاوٌ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "شيء وخمٌ ووخم ووخيمٌ، وقد وخُمَ وخامةً، واستوخمته وتوخّمته، وكلأٌ متوخّم. قال:\nإلى كلإ مستوبل متوخّم\nوأوخمه الطّعام فوخم واتّخم، وأصابته التخمة.",
+    "mecaz_var": false
+  },
+  "vikisozluk": [
+    {
+      "madde": "تخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخِمَ • (taḵima) I (non-past يَتْخَمُ (yatḵamu), verbal noun تَخَم (taḵam))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["rebracketing", "تُخْمَة (tuḵma, “indigestion”)"]
+      ],
+      "anlam": ["to suffer indigestion, to be troubled with glut"],
+      "okunus": ["taḵima"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تخم",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "تَخَم • (taḵam) m",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["rebracketing", "تُخْمَة (tuḵma, “indigestion”)"]
+      ],
+      "anlam": ["verbal noun of تَخِمَ (taḵima) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["تَخِمَ"],
+      "okunus": ["taḵam"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تخم",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "تُخَم • (tuḵam)",
+      "anlam": ["plural of تُخْمَة (tuḵma)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["تُخْمَة"],
+      "okunus": ["tuḵam"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "أتخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أَتْخَمَ • (ʔatḵama) IV (non-past يُتْخِمُ (yutḵimu), verbal noun إِتْخَام (ʔitḵām))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to gorge, to stuff, to cloy"],
+      "okunus": ["ʔatḵama"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تخمة",
+      "tur": "noun",
+      "baslik": "تُخْمَة • (tuḵma) f (plural تُخَم (tuḵam) or تُخْمَات (tuḵmāt))",
+      "anlam": ["indigestion, glut, overload, surfeit, overnutrition (also figuratively)"],
+      "okunus": ["tuḵma"]
+    },
+    {
+      "madde": "اتخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اِتَّخَمَ • (ittaḵama) VIII (non-past يَتَّخِمُ (yattaḵimu), verbal noun اِتِّخَام (ittiḵām))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to suffer indigestion, to be troubled with glut"],
+      "okunus": ["ittaḵama"]
+    },
+    {
+      "madde": "وخم",
+      "tur": "verb",
+      "baslik": "وَخِمَ • (waḵima) I (non-past يَوْخَمُ (yawḵamu), verbal noun وَخَم (waḵam))",
+      "anlam": ["to suffer indigestion, to be troubled with glut"],
+      "okunus": ["waḵima"]
+    },
+    {
+      "madde": "وخم",
+      "tur": "verb",
+      "baslik": "وَخُمَ • (waḵuma) I (non-past يَوْخُمُ (yawḵumu), verbal noun وَخَامَة (waḵāma) or وُخُومَة (wuḵūma) or وُخُوم (wuḵūm))",
+      "anlam": ["to be unhealthy, to be stodgy"],
+      "okunus": ["waḵuma"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "وخم",
+      "tur": "adj",
+      "baslik": "وَخْم or وَخِم • (waḵm or waḵim) (masculine plural أَوْخَام (ʔawḵām) or وِخَام (wiḵām))",
+      "anlam": ["suffering indigestion, troubled with glut", "stodgy, troubling to digestion"],
+      "okunus": ["waḵm", "waḵim"]
+    },
+    {
+      "madde": "وخيم",
+      "tur": "adj",
+      "baslik": "وَخِيم • (waḵīm) (feminine وَخِيمَة (waḵīma), masculine plural أَوْخَام (ʔawḵām) or وِخَام (wiḵām), feminine plural وَخِيمَات (waḵīmāt), elative أَوْخَم (ʔawḵam))",
+      "anlam": ["suffering indigestion, troubled with glut", "stodgy, troubling to digestion", "evil, dire, disastrous"],
+      "okunus": ["waḵīm"],
+      "torunlar": [
+        ["ota", "وخیم", "vahım"],
+        ["fa", "وخیم", "vaxim"]
+      ]
+    },
+    {
+      "madde": "تخمين",
+      "tur": "noun",
+      "etim_no": "3",
+      "baslik": "تُخْمَيْنِ or تَخْمَيْنِ • (tuḵmayni or taḵmayni)",
+      "etim_sablon": [
+        ["nonlemma", "See the etymology of the corresponding lemma form."]
+      ],
+      "anlam": ["dual oblique of تُخْم (tuḵm) and تَخْم (taḵm, “frontier”)"],
+      "etiket": ["dual", "form-of", "oblique"],
+      "form_of": ["تُخْم"],
+      "okunus": ["tuḵmayni", "taḵmayni"],
+      "bag": "asıl madde",
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "توخما (form I)\n# تَوْخَمَا (tawḵamā) /taw.xa.maː/: inflection of وَخِمَ (waḵima):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَوْخُمَا (tawḵumā) /taw.xu.maː/: inflection of وَخُمَ (waḵuma):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamā", "waḵima", "tawḵumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "توخم (form I)\n# تَوْخَمُ (tawḵamu) /taw.xa.mu/: inflection of وَخِمَ (waḵima):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَوْخَمَ (tawḵama) /taw.xa.ma/: inflection of وَخِمَ (waḵima):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَوْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamu", "waḵima", "tawḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "توخموا (form I)\n# تَوْخَمُوا (tawḵamū) /taw.xa.muː/: second-person masculine plural non-past active subjunctive/jussive of وَخِمَ (waḵima)\n# تَوْخُمُوا (tawḵumū) /taw.xu.muː/: second-person masculine plural non-past active subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamū", "waḵima", "tawḵumū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "توخمن (form I)\n# تَوْخَمْنَ (tawḵamna) /taw.xam.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of وَخِمَ (waḵima)\n# تَوْخُمْنَ (tawḵumna) /taw.xum.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamna", "waḵima", "tawḵumna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمت",
+      "tur": "verb",
+      "baslik": "وخمت (form I)\n# وَخِمْتُ (waḵimtu) /wa.xim.tu/: first-person singular past active of وَخِمَ (waḵima)\n# وَخِمْتَ (waḵimta) /wa.xim.ta/: second-person masculine singular past active of وَخِمَ (waḵima)\n# وَخِمْتِ (waḵimti) /wa.xim.ti/: second-person feminine singular past active of وَخِمَ (waḵima)\n# وَخِمَتْ (waḵimat) /wa.xi.mat/: third-person feminine singular past active of وَخِمَ (waḵima)\n# وَخُمْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimtu", "waḵima", "waḵimta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمتما",
+      "tur": "verb",
+      "baslik": "وخمتما (form I)\n# وَخِمْتُمَا (waḵimtumā) /wa.xim.tu.maː/: second-person dual past active of وَخِمَ (waḵima)\n# وَخُمْتُمَا (waḵumtumā) /wa.xum.tu.maː/: second-person dual past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimtumā", "waḵima", "waḵumtumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمتم",
+      "tur": "verb",
+      "baslik": "وخمتم (form I)\n# وَخِمْتُمْ (waḵimtum) /wa.xim.tum/: second-person masculine plural past active of وَخِمَ (waḵima)\n# وَخُمْتُمْ (waḵumtum) /wa.xum.tum/: second-person masculine plural past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimtum", "waḵima", "waḵumtum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمنا",
+      "tur": "verb",
+      "baslik": "وخمنا (form I)\n# وَخِمْنَا (waḵimnā) /wa.xim.naː/: first-person plural past active of وَخِمَ (waḵima)\n# وَخُمْنَا (waḵumnā) /wa.xum.naː/: first-person plural past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimnā", "waḵima", "waḵumnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمن",
+      "tur": "verb",
+      "baslik": "وخمن (form I)\n# وَخِمْنَ (waḵimna) /wa.xim.na/: third-person feminine plural past active of وَخِمَ (waḵima)\n# وَخُمْنَ (waḵumna) /wa.xum.na/: third-person feminine plural past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimna", "waḵima", "waḵumna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمتا",
+      "tur": "verb",
+      "baslik": "وخمتا (form I)\n# وَخِمَتَا (waḵimatā) /wa.xi.ma.taː/: third-person feminine dual past active of وَخِمَ (waḵima)\n# وَخُمَتَا (waḵumatā) /wa.xu.ma.taː/: third-person feminine dual past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimatā", "waḵima", "waḵumatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخموا",
+      "tur": "verb",
+      "baslik": "وخموا (form I)\n# وَخِمُوا (waḵimū) /wa.xi.muː/: third-person masculine plural past active of وَخِمَ (waḵima)\n# وَخُمُوا (waḵumū) /wa.xu.muː/: third-person masculine plural past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimū", "waḵima", "waḵumū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخمين",
+      "tur": "verb",
+      "baslik": "توخمين (form I)\n# تَوْخَمِينَ (tawḵamīna) /taw.xa.miː.na/: second-person feminine singular non-past active indicative of وَخِمَ (waḵima)\n# تَوْخُمِينَ (tawḵumīna) /taw.xu.miː.na/: second-person feminine singular non-past active indicative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamīna", "waḵima", "tawḵumīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أوخم",
+      "tur": "verb",
+      "baslik": "أوخم (form I)\n# أَوْخَمُ (ʔawḵamu) /ʔaw.xa.mu/: first-person singular non-past active indicative of وَخِمَ (waḵima)\n# أَوْخَمَ (ʔawḵama) /ʔaw.xa.ma/: first-person singular non-past active subjunctive of وَخِمَ (waḵima)\n# أَوْخَمْ (ʔawḵam) /ʔaw.xam/: first-person singular non-past active jussive of وَخِمَ (waḵima)\n# أَوْخُمُ (ʔawḵumu) /ʔaw.xu.mu/: first-person singular non-past active indicative of",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔawḵamu", "waḵima", "ʔawḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخما",
+      "tur": "verb",
+      "baslik": "وخما (form I)\n# وَخِمَا (waḵimā) /wa.xi.maː/: third-person masculine dual past active of وَخِمَ (waḵima)\n# وَخُمَا (waḵumā) /wa.xu.maː/: third-person masculine dual past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimā", "waḵima", "waḵumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخمان",
+      "tur": "verb",
+      "baslik": "يوخمان (form I)\n# يَوْخَمَانِ (yawḵamāni) /jaw.xa.maː.ni/: third-person masculine dual non-past active indicative of وَخِمَ (waḵima)\n# يَوْخُمَانِ (yawḵumāni) /jaw.xu.maː.ni/: third-person masculine dual non-past active indicative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamāni", "waḵima", "yawḵumāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخم",
+      "tur": "verb",
+      "baslik": "يوخم (form I)\n# يَوْخَمُ (yawḵamu) /jaw.xa.mu/: third-person masculine singular non-past active indicative of وَخِمَ (waḵima)\n# يَوْخَمَ (yawḵama) /jaw.xa.ma/: third-person masculine singular non-past active subjunctive of وَخِمَ (waḵima)\n# يَوْخَمْ (yawḵam) /jaw.xam/: third-person masculine singular non-past active jussive of وَخِمَ (waḵima)\n# يَوْخُمُ (yawḵumu) /jaw.xu.mu/: third-person masculin",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamu", "waḵima", "yawḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نوخم",
+      "tur": "verb",
+      "baslik": "نوخم (form I)\n# نَوْخَمُ (nawḵamu) /naw.xa.mu/: first-person plural non-past active indicative of وَخِمَ (waḵima)\n# نَوْخَمَ (nawḵama) /naw.xa.ma/: first-person plural non-past active subjunctive of وَخِمَ (waḵima)\n# نَوْخَمْ (nawḵam) /naw.xam/: first-person plural non-past active jussive of وَخِمَ (waḵima)\n# نَوْخُمُ (nawḵumu) /naw.xu.mu/: first-person plural non-past active indicative of وَخُمَ ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nawḵamu", "waḵima", "nawḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخمان",
+      "tur": "verb",
+      "baslik": "توخمان (form I)\n# تَوْخَمَانِ (tawḵamāni) /taw.xa.maː.ni/: inflection of وَخِمَ (waḵima):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَوْخُمَانِ (tawḵumāni) /taw.xu.maː.ni/: inflection of وَخُمَ (waḵuma):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamāni", "waḵima", "tawḵumāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخمون",
+      "tur": "verb",
+      "baslik": "يوخمون (form I)\n# يَوْخَمُونَ (yawḵamūna) /jaw.xa.muː.na/: third-person masculine plural non-past active indicative of وَخِمَ (waḵima)\n# يَوْخُمُونَ (yawḵumūna) /jaw.xu.muː.na/: third-person masculine plural non-past active indicative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamūna", "waḵima", "yawḵumūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخمون",
+      "tur": "verb",
+      "baslik": "توخمون (form I)\n# تَوْخَمُونَ (tawḵamūna) /taw.xa.muː.na/: second-person masculine plural non-past active indicative of وَخِمَ (waḵima)\n# تَوْخُمُونَ (tawḵumūna) /taw.xu.muː.na/: second-person masculine plural non-past active indicative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamūna", "waḵima", "tawḵumūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "وخمتن",
+      "tur": "verb",
+      "baslik": "وخمتن (form I)\n# وَخِمْتُنَّ (waḵimtunna) /wa.xim.tun.na/: second-person feminine plural past active of وَخِمَ (waḵima)\n# وَخُمْتُنَّ (waḵumtunna) /wa.xum.tun.na/: second-person feminine plural past active of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["waḵimtunna", "waḵima", "waḵumtunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخما",
+      "tur": "verb",
+      "baslik": "يوخما (form I)\n# يَوْخَمَا (yawḵamā) /jaw.xa.maː/: third-person masculine dual non-past active subjunctive/jussive of وَخِمَ (waḵima)\n# يَوْخُمَا (yawḵumā) /jaw.xu.maː/: third-person masculine dual non-past active subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamā", "waḵima", "yawḵumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخمن",
+      "tur": "verb",
+      "baslik": "يوخمن (form I)\n# يَوْخَمْنَ (yawḵamna) /jaw.xam.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of وَخِمَ (waḵima)\n# يَوْخُمْنَ (yawḵumna) /jaw.xum.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamna", "waḵima", "yawḵumna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ايخم",
+      "tur": "verb",
+      "baslik": "اِيخَمْ • (īḵam) (form I) /iː.xam/\n# second-person masculine singular imperative of وَخِمَ (waḵima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["īḵam", "waḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ايخما",
+      "tur": "verb",
+      "baslik": "اِيخَمَا • (īḵamā) (form I) /iː.xa.maː/\n# second-person dual imperative of وَخِمَ (waḵima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["īḵamā", "waḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يوخموا",
+      "tur": "verb",
+      "baslik": "يوخموا (form I)\n# يَوْخَمُوا (yawḵamū) /jaw.xa.muː/: third-person masculine plural non-past active subjunctive/jussive of وَخِمَ (waḵima)\n# يَوْخُمُوا (yawḵumū) /jaw.xu.muː/: third-person masculine plural non-past active subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawḵamū", "waḵima", "yawḵumū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ايخمي",
+      "tur": "verb",
+      "baslik": "اِيخَمِي • (īḵamī) (form I) /iː.xa.miː/\n# second-person feminine singular imperative of وَخِمَ (waḵima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["īḵamī", "waḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ايخموا",
+      "tur": "verb",
+      "baslik": "اِيخَمُوا • (īḵamū) (form I) /iː.xa.muː/\n# second-person masculine plural imperative of وَخِمَ (waḵima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["īḵamū", "waḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ايخمن",
+      "tur": "verb",
+      "baslik": "اِيخَمْنَ • (īḵamna) (form I) /iː.xam.na/\n# second-person feminine plural imperative of وَخِمَ (waḵima)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["īḵamna", "waḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "توخمي",
+      "tur": "verb",
+      "baslik": "توخمي (form I)\n# تَوْخَمِي (tawḵamī) /taw.xa.miː/: second-person feminine singular non-past active subjunctive/jussive of وَخِمَ (waḵima)\n# تَوْخُمِي (tawḵumī) /taw.xu.miː/: second-person feminine singular non-past active subjunctive/jussive of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawḵamī", "waḵima", "tawḵumī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اوخما",
+      "tur": "verb",
+      "baslik": "اُوخُمَا • (ūḵumā) (form I) /uː.xu.maː/\n# second-person dual imperative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ūḵumā", "waḵuma"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اوخمي",
+      "tur": "verb",
+      "baslik": "اُوخُمِي • (ūḵumī) (form I) /uː.xu.miː/\n# second-person feminine singular imperative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ūḵumī", "waḵuma"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اوخموا",
+      "tur": "verb",
+      "baslik": "اُوخُمُوا • (ūḵumū) (form I) /uː.xu.muː/\n# second-person masculine plural imperative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ūḵumū", "waḵuma"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اوخمن",
+      "tur": "verb",
+      "baslik": "اُوخُمْنَ • (ūḵumna) (form I) /uː.xum.na/\n# second-person feminine plural imperative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ūḵumna", "waḵuma"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اوخم",
+      "tur": "verb",
+      "baslik": "اُوخُمْ • (ūḵum) (form I) /uː.xum/\n# second-person masculine singular imperative of وَخُمَ (waḵuma)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ūḵum", "waḵuma"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمت",
+      "tur": "verb",
+      "baslik": "أتخمت (form IV)\n# أَتْخَمْتُ (ʔatḵamtu) /ʔat.xam.tu/: first-person singular past active of أَتْخَمَ (ʔatḵama)\n# أَتْخَمْتَ (ʔatḵamta) /ʔat.xam.ta/: second-person masculine singular past active of أَتْخَمَ (ʔatḵama)\n# أَتْخَمْتِ (ʔatḵamti) /ʔat.xam.ti/: second-person feminine singular past active of أَتْخَمَ (ʔatḵama)\n# أَتْخَمَتْ (ʔatḵamat) /ʔat.xa.mat/: third-person feminine singular past active ",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamtu", "ʔatḵama", "ʔatḵamta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمتما",
+      "tur": "verb",
+      "baslik": "أتخمتما (form IV)\n# أَتْخَمْتُمَا (ʔatḵamtumā) /ʔat.xam.tu.maː/: second-person dual past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمْتُمَا (ʔutḵimtumā) /ʔut.xim.tu.maː/: second-person dual past passive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamtumā", "ʔatḵama", "ʔutḵimtumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمتم",
+      "tur": "verb",
+      "baslik": "أتخمتم (form IV)\n# أَتْخَمْتُمْ (ʔatḵamtum) /ʔat.xam.tum/: second-person masculine plural past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمْتُمْ (ʔutḵimtum) /ʔut.xim.tum/: second-person masculine plural past passive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamtum", "ʔatḵama", "ʔutḵimtum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخما",
+      "tur": "verb",
+      "baslik": "أتخما (form IV)\n# أَتْخَمَا (ʔatḵamā) /ʔat.xa.maː/: third-person masculine dual past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمَا (ʔutḵimā) /ʔut.xi.maː/: third-person masculine dual past passive of أَتْخَمَ (ʔatḵama)\n# أَتْخِمَا (ʔatḵimā) /ʔat.xi.maː/: second-person dual imperative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamā", "ʔatḵama", "ʔutḵimā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمتا",
+      "tur": "verb",
+      "baslik": "أتخمتا (form IV)\n# أَتْخَمَتَا (ʔatḵamatā) /ʔat.xa.ma.taː/: third-person feminine dual past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمَتَا (ʔutḵimatā) /ʔut.xi.ma.taː/: third-person feminine dual past passive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamatā", "ʔatḵama", "ʔutḵimatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمنا",
+      "tur": "verb",
+      "baslik": "أتخمنا (form IV)\n# أَتْخَمْنَا (ʔatḵamnā) /ʔat.xam.naː/: first-person plural past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمْنَا (ʔutḵimnā) /ʔut.xim.naː/: first-person plural past passive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamnā", "ʔatḵama", "ʔutḵimnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخموا",
+      "tur": "verb",
+      "baslik": "أتخموا (form IV)\n# أَتْخَمُوا (ʔatḵamū) /ʔat.xa.muː/: third-person masculine plural past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمُوا (ʔutḵimū) /ʔut.xi.muː/: third-person masculine plural past passive of أَتْخَمَ (ʔatḵama)\n# أَتْخِمُوا (ʔatḵimū) /ʔat.xi.muː/: second-person masculine plural imperative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamū", "ʔatḵama", "ʔutḵimū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمتن",
+      "tur": "verb",
+      "baslik": "أتخمتن (form IV)\n# أَتْخَمْتُنَّ (ʔatḵamtunna) /ʔat.xam.tun.na/: second-person feminine plural past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمْتُنَّ (ʔutḵimtunna) /ʔut.xim.tun.na/: second-person feminine plural past passive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamtunna", "ʔatḵama", "ʔutḵimtunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخم (form IV)\n# يُتْخِمُ (yutḵimu) /jut.xi.mu/: third-person masculine singular non-past active indicative of أَتْخَمَ (ʔatḵama)\n# يُتْخَمُ (yutḵamu) /jut.xa.mu/: third-person masculine singular non-past passive indicative of أَتْخَمَ (ʔatḵama)\n# يُتْخِمَ (yutḵima) /jut.xi.ma/: third-person masculine singular non-past active subjunctive of أَتْخَمَ (ʔatḵama)\n# يُتْخَمَ (yutḵama) /jut.xa.ma/: thir",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimu", "ʔatḵama", "yutḵamu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخمان (form IV)\n# يُتْخِمَانِ (yutḵimāni) /jut.xi.maː.ni/: third-person masculine dual non-past active indicative of أَتْخَمَ (ʔatḵama)\n# يُتْخَمَانِ (yutḵamāni) /jut.xa.maː.ni/: third-person masculine dual non-past passive indicative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimāni", "ʔatḵama", "yutḵamāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخما (form IV)\n# تُتْخِمَا (tutḵimā) /tut.xi.maː/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُتْخَمَا (tutḵamā) /tut.xa.maː/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/ju",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimā", "ʔatḵama", "tutḵamā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخمي (form IV)\n# تُتْخِمِي (tutḵimī) /tut.xi.miː/: second-person feminine singular non-past active subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# تُتْخَمِي (tutḵamī) /tut.xa.miː/: second-person feminine singular non-past passive subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimī", "ʔatḵama", "tutḵamī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخموا (form IV)\n# يُتْخِمُوا (yutḵimū) /jut.xi.muː/: third-person masculine plural non-past active subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# يُتْخَمُوا (yutḵamū) /jut.xa.muː/: third-person masculine plural non-past passive subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimū", "ʔatḵama", "yutḵamū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخموا (form IV)\n# تُتْخِمُوا (tutḵimū) /tut.xi.muː/: second-person masculine plural non-past active subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# تُتْخَمُوا (tutḵamū) /tut.xa.muː/: second-person masculine plural non-past passive subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimū", "ʔatḵama", "tutḵamū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخما (form IV)\n# يُتْخِمَا (yutḵimā) /jut.xi.maː/: third-person masculine dual non-past active subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# يُتْخَمَا (yutḵamā) /jut.xa.maː/: third-person masculine dual non-past passive subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimā", "ʔatḵama", "yutḵamā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمي",
+      "tur": "verb",
+      "baslik": "أَتْخِمِي • (ʔatḵimī) (form IV) /ʔat.xi.miː/\n# second-person feminine singular imperative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵimī", "ʔatḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخمن (form IV)\n# تُتْخِمْنَ (tutḵimna) /tut.xim.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# تُتْخَمْنَ (tutḵamna) /tut.xam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimna", "ʔatḵama", "tutḵamna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخم (form IV)\n# تُتْخِمُ (tutḵimu) /tut.xi.mu/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُتْخَمُ (tutḵamu) /tut.xa.mu/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimu", "ʔatḵama", "tutḵamu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخمن",
+      "tur": "verb",
+      "baslik": "أتخمن (form IV)\n# أَتْخَمْنَ (ʔatḵamna) /ʔat.xam.na/: third-person feminine plural past active of أَتْخَمَ (ʔatḵama)\n# أُتْخِمْنَ (ʔutḵimna) /ʔut.xim.na/: third-person feminine plural past passive of أَتْخَمَ (ʔatḵama)\n# أَتْخِمْنَ (ʔatḵimna) /ʔat.xim.na/: second-person feminine plural imperative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔatḵamna", "ʔatḵama", "ʔutḵimna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخمون (form IV)\n# تُتْخِمُونَ (tutḵimūna) /tut.xi.muː.na/: second-person masculine plural non-past active indicative of أَتْخَمَ (ʔatḵama)\n# تُتْخَمُونَ (tutḵamūna) /tut.xa.muː.na/: second-person masculine plural non-past passive indicative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimūna", "ʔatḵama", "tutḵamūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخمان (form IV)\n# تُتْخِمَانِ (tutḵimāni) /tut.xi.maː.ni/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُتْخَمَانِ (tutḵamāni) /tut.xa.maː.ni/: inflection of أَتْخَمَ (ʔatḵama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimāni", "ʔatḵama", "tutḵamāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخمون (form IV)\n# يُتْخِمُونَ (yutḵimūna) /jut.xi.muː.na/: third-person masculine plural non-past active indicative of أَتْخَمَ (ʔatḵama)\n# يُتْخَمُونَ (yutḵamūna) /jut.xa.muː.na/: third-person masculine plural non-past passive indicative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimūna", "ʔatḵama", "yutḵamūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتخمين (form IV)\n# تُتْخِمِينَ (tutḵimīna) /tut.xi.miː.na/: second-person feminine singular non-past active indicative of أَتْخَمَ (ʔatḵama)\n# تُتْخَمِينَ (tutḵamīna) /tut.xa.miː.na/: second-person feminine singular non-past passive indicative of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tutḵimīna", "ʔatḵama", "tutḵamīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتخمن (form IV)\n# يُتْخِمْنَ (yutḵimna) /jut.xim.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَتْخَمَ (ʔatḵama)\n# يُتْخَمْنَ (yutḵamna) /jut.xam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَتْخَمَ (ʔatḵama)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yutḵimna", "ʔatḵama", "yutḵamna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نتخم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نتخم (form IV)\n# نُتْخِمُ (nutḵimu) /nut.xi.mu/: first-person plural non-past active indicative of أَتْخَمَ (ʔatḵama)\n# نُتْخَمُ (nutḵamu) /nut.xa.mu/: first-person plural non-past passive indicative of أَتْخَمَ (ʔatḵama)\n# نُتْخِمَ (nutḵima) /nut.xi.ma/: first-person plural non-past active subjunctive of أَتْخَمَ (ʔatḵama)\n# نُتْخَمَ (nutḵama) /nut.xa.ma/: first-person plural non-past passive sub",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nutḵimu", "ʔatḵama", "nutḵamu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أتخم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أتخم (form VIII)\n# أَتَّخِمُ (ʔattaḵimu) /ʔat.ta.xi.mu/: first-person singular non-past active indicative of اِتَّخَمَ (ittaḵama)\n# أَتَّخِمَ (ʔattaḵima) /ʔat.ta.xi.ma/: first-person singular non-past active subjunctive of اِتَّخَمَ (ittaḵama)\n# أَتَّخِمْ (ʔattaḵim) /ʔat.ta.xim/: first-person singular non-past active jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔattaḵimu", "ittaḵama", "ʔattaḵima"]
+    },
+    {
+      "madde": "يتخم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يتخم (form VIII)\n# يَتَّخِمُ (yattaḵimu) /jat.ta.xi.mu/: third-person masculine singular non-past active indicative of اِتَّخَمَ (ittaḵama)\n# يَتَّخِمَ (yattaḵima) /jat.ta.xi.ma/: third-person masculine singular non-past active subjunctive of اِتَّخَمَ (ittaḵama)\n# يَتَّخِمْ (yattaḵim) /jat.ta.xim/: third-person masculine singular non-past active jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimu", "ittaḵama", "yattaḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يَتَّخِمَانِ • (yattaḵimāni) (form VIII) /jat.ta.xi.maː.ni/\n# third-person masculine dual non-past active indicative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimāni", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمَا • (tattaḵimā) (form VIII) /tat.ta.xi.maː/\n# inflection of اِتَّخَمَ (ittaḵama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimā", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمِي • (tattaḵimī) (form VIII) /tat.ta.xi.miː/\n# second-person feminine singular non-past active subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimī", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يَتَّخِمُوا • (yattaḵimū) (form VIII) /jat.ta.xi.muː/\n# third-person masculine plural non-past active subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimū", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخموا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمُوا • (tattaḵimū) (form VIII) /tat.ta.xi.muː/\n# second-person masculine plural non-past active subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimū", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يَتَّخِمَا • (yattaḵimā) (form VIII) /jat.ta.xi.maː/\n# third-person masculine dual non-past active subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimā", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمْنَ • (tattaḵimna) (form VIII) /tat.ta.xim.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتخم (form VIII)\n# تَتَّخِمُ (tattaḵimu) /tat.ta.xi.mu/: inflection of اِتَّخَمَ (ittaḵama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتَّخِمَ (tattaḵima) /tat.ta.xi.ma/: inflection of اِتَّخَمَ (ittaḵama):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past ",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimu", "ittaḵama", "tattaḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمُونَ • (tattaḵimūna) (form VIII) /tat.ta.xi.muː.na/\n# second-person masculine plural non-past active indicative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimūna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمَانِ • (tattaḵimāni) (form VIII) /tat.ta.xi.maː.ni/\n# inflection of اِتَّخَمَ (ittaḵama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimāni", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يَتَّخِمُونَ • (yattaḵimūna) (form VIII) /jat.ta.xi.muː.na/\n# third-person masculine plural non-past active indicative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimūna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تتخمين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَتَّخِمِينَ • (tattaḵimīna) (form VIII) /tat.ta.xi.miː.na/\n# second-person feminine singular non-past active indicative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tattaḵimīna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يتخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يَتَّخِمْنَ • (yattaḵimna) (form VIII) /jat.ta.xim.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["yattaḵimna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نتخم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نتخم (form VIII)\n# نَتَّخِمُ (nattaḵimu) /nat.ta.xi.mu/: first-person plural non-past active indicative of اِتَّخَمَ (ittaḵama)\n# نَتَّخِمَ (nattaḵima) /nat.ta.xi.ma/: first-person plural non-past active subjunctive of اِتَّخَمَ (ittaḵama)\n# نَتَّخِمْ (nattaḵim) /nat.ta.xim/: first-person plural non-past active jussive of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["nattaḵimu", "ittaḵama", "nattaḵima"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمتما",
+      "tur": "verb",
+      "baslik": "اِتَّخَمْتُمَا • (ittaḵamtumā) (form VIII) /it.ta.xam.tu.maː/\n# second-person dual past active of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamtumā", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمت",
+      "tur": "verb",
+      "baslik": "اتخمت (form VIII)\n# اِتَّخَمْتُ (ittaḵamtu) /it.ta.xam.tu/: first-person singular past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخَمْتَ (ittaḵamta) /it.ta.xam.ta/: second-person masculine singular past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخَمْتِ (ittaḵamti) /it.ta.xam.ti/: second-person feminine singular past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخَمَتْ (ittaḵamat) /it.ta.xa.mat/: third-person femini",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamtu", "ittaḵama", "ittaḵamta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اتخما (form VIII)\n# اِتَّخَمَا (ittaḵamā) /it.ta.xa.maː/: third-person masculine dual past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخِمَا (ittaḵimā) /it.ta.xi.maː/: second-person dual imperative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamā", "ittaḵama", "ittaḵimā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمتم",
+      "tur": "verb",
+      "baslik": "اِتَّخَمْتُمْ • (ittaḵamtum) (form VIII) /it.ta.xam.tum/\n# second-person masculine plural past active of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamtum", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمنا",
+      "tur": "verb",
+      "baslik": "اِتَّخَمْنَا • (ittaḵamnā) (form VIII) /it.ta.xam.naː/\n# first-person plural past active of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamnā", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمتن",
+      "tur": "verb",
+      "baslik": "اِتَّخَمْتُنَّ • (ittaḵamtunna) (form VIII) /it.ta.xam.tun.na/\n# second-person feminine plural past active of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamtunna", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اتخمن (form VIII)\n# اِتَّخَمْنَ (ittaḵamna) /it.ta.xam.na/: third-person feminine plural past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخِمْنَ (ittaḵimna) /it.ta.xim.na/: second-person feminine plural imperative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamna", "ittaḵama", "ittaḵimna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمتا",
+      "tur": "verb",
+      "baslik": "اِتَّخَمَتَا • (ittaḵamatā) (form VIII) /it.ta.xa.ma.taː/\n# third-person feminine dual past active of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamatā", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخمي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اِتَّخِمِي • (ittaḵimī) (form VIII) /it.ta.xi.miː/\n# second-person feminine singular imperative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵimī", "ittaḵama"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اتخموا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اتخموا (form VIII)\n# اِتَّخَمُوا (ittaḵamū) /it.ta.xa.muː/: third-person masculine plural past active of اِتَّخَمَ (ittaḵama)\n# اِتَّخِمُوا (ittaḵimū) /it.ta.xi.muː/: second-person masculine plural imperative of اِتَّخَمَ (ittaḵama)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ittaḵamū", "ittaḵama", "ittaḵimū"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From a corruption of the verb اِتَّخَمَ (ittaḵama) or from a resegmentation of تُخْمَة (tuḵma, “indigestion”).",
+      "kognatlar": [
+        ["اِتَّخَمَ", "اتخم#Arabic"],
+        ["تُخْمَة", "تخمة#Arabic"],
+        ["indigestion", "indigestion"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Causative to تَخِمَ (taḵima, “to suffer indigestion”).",
+      "kognatlar": [
+        ["تَخِمَ", "تخم#Arabic"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "cram.v.04",
+    "orta": "verb.change",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "cram.v.04",
+    "dayanak_tanim": "prepare (students) hastily for an impending exam",
+    "synset_sayisi": 1
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 2,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 452
+    },
+    "orta": {
+      "kume": 4,
+      "merkez_kok": "حنج",
+      "merkez_mana": "",
+      "boy": 393
+    },
+    "ince": {
+      "kume": 12,
+      "merkez_kok": "خمع",
+      "merkez_mana": "to limp, to be lame, to hobble",
+      "boy": 35
+    }
+  },
+  "wordnet": ["cram.v.04"],
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "داء الوجه",
+    "kok_gecis": 50.5,
+    "kitapta_gecis": 10.0,
+    "zenginlesme": 3.81
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

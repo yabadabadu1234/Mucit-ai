@@ -1,0 +1,766 @@
+{
+  "kok": "زحف",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Aktarım",
+  "baz_ayrim": "sürün",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "sürün",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ز",
+    "fasil": "زح",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "anlam": "Zahf: sürünmek, yürümek",
+  "esas_manalar": "ileri atılmak{sürünmek;ordunun yürüyüşü}",
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "ZÂHİFE",
+        "tur": "i.",
+        "koken": "✅Ar. zāḥif ’ten zāḥife✅",
+        "yazilis": "ﺯﺍﺣﻔﻪ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Sürüngen, sürüngenler✅",
+            "misaller": [
+              [
+                "İzzet-i nefissiz kölelerden, zâhifeler gibi yerlerde sürünen mülevves esirlerden nefret ederdi",
+                "Ömer Seyfeddin"
+              ]
+            ]
+          }
+        ],
+        "kelime": ["زَاحِفَة"]
+      },
+      {
+        "madde": "ZAHF",
+        "metin": "✅( ﺯﺣﻒ ) i. (Ar. zaḥf ) 1. Sürünerek yürüme. 2. Emekleme.✅",
+        "arapca": ["زحف"],
+        "eslesme": "arapça yazılış kökle uyuştu · başlık tam",
+        "kelime": ["زَحْف"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "ez-zâhifet",
+        "koken": "❌hânın kesriyle❌",
+        "yazilis": "اَلزَّاحِفَةُ",
+        "okunus": "ez-zâhifet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Vâhidi.✅"
+          }
+        ],
+        "kelime": ["زَاحِفَة"]
+      },
+      {
+        "madde": "zevahif",
+        "koken": "❌zânın fethi ve hânın kesriyle❌",
+        "yazilis": "اَلزَّوَاحِفُ",
+        "okunus": "ez-zevâhif",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Ayağın sürüyen develer.✅"
+          }
+        ],
+        "kelime": ["زَوَاحِف"]
+      },
+      {
+        "madde": "zahf",
+        "metin": "✅اَلزَّحْفُ [ez-zahf]✅❌ (zânın fethi ve hânın sükûnuyla)❌✅ Yürümek, meşy manâsına;✅❌ yukâlu: زَحَفَ إِلَيْهِ زَحْفًا مِنَ الْبَابِ الثَّالِثِ إِذَا مَشَى ve yukâlu: زَحَفَ الدَّبَا قُدْمًا ❌✅Ve دَبَا [debâ]✅❌ dâl-ı mühmelenin fethiyle❌✅ kanadı bitmedik çekirge.Ve قُدُمًا [kudumen]✅❌ kâfın zammıyla❌✅ mukeddemâ manâsınadır. Ve زَحْفٌ [zahf] Şol askerdir ki adüvv cânibine yürür. Ve زَحْفٌ [zahf] Oğlancık sürünmeğe de derler;✅❌ yukâlu: اَلصَّبِيُّ يَزْحَفُ عَلَى الْأَرْضِ قَبْلَ أَنْ يَمْشِيَ ❌✅Ve deve yorulduğundan ayağın sürüyerek gitmeğe dahi derler;✅❌ yukâlu: زَحَفَ الْبَعِيرُ إِذَا أَعْيَا فَجَرَّ فِرْسِنَهُ ❌✅Ve فِرْسِنٌ [firsin]✅❌ fânın ve sînin kesriyle❌✅ deve ayağı, خُفٌّ [huff] manâsına.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["زَحْف"]
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "zahf",
+        "metin": "✅اَلزَّحْفُ [ez-zahf]✅❌ (zânın fethi ve hâ-yı mühmelenin sükûnuyla)❌✅ ve اَلزُّحُوفُ [ez-zuhûf]✅❌ (قُعُودٌ [kuûd] vezninde)❌✅ ve اَلزَّحَفَانُ [ez-zehafân]✅❌ (fetehâtla)❌✅ Yürümek manâsınadır;✅❌ yukâlu: زَحَفَ إِلَيْهِ زَحْفًا وَزُحُوفًا وَزَحَفَانًا مِنَ الْبَابِ الثَّالِثِ إِذَا مَشَى ❌✅Ve kanadı bitmedik çekirge ileri ileri atılarak gitmek manâsınadır;✅❌ yukâlu: زَحَفَ الدَّبَى إِذَا مَشَى قُدُمًا ❌✅Ve زَحْفٌ [zahf] Düşman tarafına doğru çekilip giden askere denir ki tesmiye bil-masdardır;✅❌ yukâlu: شَذَّ عَنِ الزَّحْفِ وَهُوَ جَيْشٌ يَزْحَفُونَ إِلَى الْعَدُوِّ ❌✅Ve زَحْفٌ [zahf] Çocuk sürünüp emekleyerek yürümek manâsınadır;✅❌ yukâlu: زَحَفَ الصَّبِيُّ يَزْحَفُ قَبْلَ أَنْ يَمْشِيَ أَيْ يَدِبُّ ❌✅Ve deve pek yorulmakla tabanını sürüyerek yürüyüp gitmek manâsınadır;✅❌ yukâlu: زَحَفَ الْبَعِيرُ إِذَا أَعْيَا فَجَرَّ فِرْسِنَهُ❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["زَحْف"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Zahf",
+        "sayfa": 618,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["زَحْف"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "زَحَفَ",
+      "metin": "(زَحَفَ) الزَّاءُ وَالْحَاءُ وَالْفَاءُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى الِانْدِفَاعِ وَالْمُضِيِّ قُدُمًا. فَالزَّحْفُ: الْجَمَاعَةُ يَزْحَفُونَ إِلَى الْعَدُوِّ. وَالصَّبِيُّ يَزْحَفُ عَلَى الْأَرْضِ قَبْلَ الْمَشْيِ. وَالْبَعِيرُ إِذَا أَعْيَا فَجَرَّ فِرْسِنَهُ فَهُوَ يَزْحَفُ. وَهِيَ إِبِلٌ زَوَاحِفُ، الْوَاحِدَةُ زَاحِفَةٌ. قَالَ:\nعَلَى زَوَاحِفَ نُزْجِيَهَا مَحَاسِيرِ\nوَيُقَالُ زَحَفَ الدَّبَا، إِذَا مَضَى قُدُمًا. وَالزَّاحِفُ: السَّهْمُ الَّذِي يَقَعُ دُونَ الْغَرَضِ ثُمَّ يَزْحَفُ. وَاللَّهُ أَعْلَمُ بِالصَّوَابِ.\n[بَابُ الزَّاءِ وَالْخَاءِ وَمَا يَثْلُثُهُمَا]",
+      "baslik_tr": "✅Zahafe (زَحَفَ)✅",
+      "metin_tr": "✅(زَحَفَ) Zâ, hâ ve fâ harfleri bir asıldır ki, ileri atılmaya ve öne doğru yürüyüp gitmeye delâlet eder. Nitekim \"ez-zahf\" (الزَّحْفُ), düşmana doğru yürüyen cemaat (ordu) manasındadır. Sabî (küçük çocuk), yürümekten evvel yer üzerinde sürünür (emekler; الصَّبِيُّ يَزْحَفُ عَلَى الْأَرْضِ قَبْلَ الْمَشْيِ). Deve yorulup bitap düştüğünde tabanını (firsenini) sürükler; bu hâlde ona \"yezhafu\" (يَزْحَفُ) denilir. Bu vasıftaki develere \"ibilün zevâhif\" (إِبِلٌ زَوَاحِفُ) tabir olunur ki, müfredi \"zâhife\"dir (زَاحِفَةٌ). Şâir demiştir ki:\n«عَلَى زَوَاحِفَ نُزْجِيَهَا مَحَاسِيرِ»\n(Yorgunluktan bitap düşmüş, ayaklarını sürüyen develer üzerinde onları sevk edip yürütürüz).\nKüçük çekirge sürüsü (ed-debâ) ileri doğru yürüyüp gittiğinde \"zahafe'd-debâ\" (زَحَفَ الدَّبَا) denilir. \"Ez-zâhif\" (الزَّاحِفُ) ise hedefe varmadan evvel yere düşüp bilâhare sürünerek ilerleyen oktur. Doğrusunu en iyi bilen Allah'tır.\n[Zâ, Hâ ve Bunları Üçleyen Harfler Babı]✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الزاي والجيم",
+    "baslik": "زحف",
+    "mihveri": "بُطْء الحركة مع الاحتكاك بالأرض من ثقل أو نحوه. كالحية تزحف على بطنها في الرمل، وكالذي لا يسيح في الأرض، وكالمُعْيى (كما يسمَّى مُثْقَلا) وقد سموا الجيش الكثيف \"زحفًا \", لأن كثافته واتساع المساحة التي يَشْغلها الجنود الكُثر تبدي حركتهم بطيئة {إِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا زَحْفًا} وقد ردّ [قر 7/ 380] والأزهري [ل 29] تسمية الجيش زحفًا إلى الزَحْف على الألية. وليس بشيء. ومن الأصل \"أَزْحَفْتُ القوم: ثَبَتُّ لهم (فلا يتقدمون إلا ببطء) ومزاحف السحاب: حيث وقع قَطْره \" (أي حيث أبطأَتْ جِرْيته فأفرغ ماءه، مع كون مواقعه منبسطة لا يُلْحَظ انتقالها).",
+    "tam_metin": "{إِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا زَحْفًا فَلَا تُوَلُّوهُمُ الْأَدْبَارَ} [الأنفال: 15]\n\"مزاحف الحيات: آثار انسيابها ومواضع مَدَبّها. ورجل زُحَفَة - كهمزة: لا يسيح في الأرض \" (لا يسافر مسافات بعيدة). زحف البعير وأزحف: أعيا فقام (أي وقف) / أعيا فجَرَّ فِرْسِنَه. وكل مُعْيٍ لا حَراك به زَاحِفٌ ومُزْحِف - كمحسن - مهزولًا كان أو سمينًا \".\n° المعنى المحوري\nبُطْء الحركة مع الاحتكاك بالأرض من ثقل أو نحوه. كالحية تزحف على بطنها في الرمل، وكالذي لا يسيح في الأرض، وكالمُعْيى (كما يسمَّى مُثْقَلا) وقد سموا الجيش الكثيف \"زحفًا \", لأن كثافته واتساع المساحة التي يَشْغلها الجنود الكُثر تبدي حركتهم بطيئة {إِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا زَحْفًا} وقد ردّ [قر 7/ 380] والأزهري [ل 29] تسمية الجيش زحفًا إلى الزَحْف على الألية. وليس بشيء. ومن الأصل \"أَزْحَفْتُ القوم: ثَبَتُّ لهم (فلا يتقدمون إلا ببطء) ومزاحف السحاب: حيث وقع قَطْره \" (أي حيث أبطأَتْ جِرْيته فأفرغ ماءه، مع كون مواقعه منبسطة لا يُلْحَظ انتقالها).\n° معنى الفصل المعجمي (زح): الانتقال البطيء مع الاحتكاك بالمقر كما يتمثل في الزحزحة - في (زحح)، وكما في زحف الحيات - في (زحف).\n__________\n= معها عن \"أن الانتقال هنا لا يقيد بالقلة - مع كونه ثقيلًا بطيئًا كما يتبين من إزاحة الحيات الرمل حين زحفها وكذا في زحف الأطفال \".\n(2/882)",
+    "fasil_ozeti": "° معنى الفصل المعجمي (زح): الانتقال البطيء مع الاحتكاك بالمقر كما يتمثل في الزحزحة - في (زحح)، وكما في زحف الحيات - في (زحف). __________ = معها عن \"أن الانتقال هنا لا يقيد بالقلة - مع كونه ثقيلًا بطيئًا كما يتبين من إزاحة الحيات الرمل حين زحفها وكذا في زحف الأطفال \".",
+    "mihveri_tr": "✅Ağırlık veya buna benzer bir sebepten dolayı yere sürtünerek vaki olan hareket batâeti (yavaşlığı). Kumda karnı üzerinde sürünen yılan gibi; yeryüzünde serbestçe dolaşamayan kimse gibi ve yorgunluktan bitap düşmüş (ve bu sebeple \"müskal\" / ağırlaşmış tesmiye olunan) kimse gibi. Araplar kesif (kalabalık) orduyu da \"zahf\" diye tesmiye etmişlerdir; zira ordunun kesafeti ve kesretli askerlerin işgal ettiği sahanın vüs'ati, onların hareketini batî (yavaş) gösterir: {إِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا زَحْفًا} [Enfâl, 8/15] (İnkâr edenlerle toplu bir ordu halinde karşılaştığınız vakit). Kurtubî [7/380] ve Ezherî [L 29], ordunun \"zahf\" diye tesmiye edilmesini kalça/oturak üzerine sürünmeye irca etmişlerdir ki, bu kavil bir şeye müstenid değildir (itibar olunmaz). Yine bu asıldan olarak \"Ezhafetü'l-kavme\" tabiri, \"Onlara karşı sebat ettim (böylece ancak batî bir surette ilerleyebilirler)\" manasında istimal olunur; \"Mezâhifü's-sehâb\" ise \"Bulutun yağmurunun düştüğü mahal\" demektir (yani seyr ü cereyanı yavaşlayıp suyunu boşalttığı, mevakii ise intikali fark olunmayacak derecede düz ve münbasit olduğu yerdir).✅"
+  },
+  "zemahseri": {
+    "hakikat": "زحف إليه وتزحفت. ومشيه زحف وزحوف وزحفان: فيه ثقل حركة. وقال أعشى همدان:\nلمن الظعائن سيرهن تزحف\nوزحفت الحية وكل ماش على بطنه، وهذه مزاحف الحيات. قال أبو العيال الهذلي:\nكأن مزاحف الحيات فيها ... قبيل الصبح آثار السياط\nوالصبي يزحف على الأرض ويتزحف، وأطربه النشيد فزحف عن دسته. وزحف الدبا: مضى قدما. وأرسحتهن نار الزحفتين وهي نار العرفج لأنها سريعة الوقدة والخمدة فلا يبرحن يتقدّمن ويتأخرن زحفاً إليها وعنها. وزحف البعير وأزحف: أعيا حتى جر فرسنه، وناقة زحوف ومزحاف وإبل زواحف وزحف ومزاحيف. وأزحف القوم: زحفت ركابهم. وزحف الشيء: جره جراً ضعيفاً. وزحف العسكر إلى العدو: مشوا إليهم في ثقل لكثرتهم، ولقوهم زحفاً. ومشى الزحف إلى الزحف والزحوف إلى الزحوف. وتزاحف القوم، وزاحفناهم. وأزحف لنا بنو فلان: صاروا زحفاً لقتالنا. ومن أزحف لكم: من يقاتلكم. ورجل زحفة زحلة: رحال إلى قرب وليس بسياح ولا طياح في البلاد. وزحلفه فتزحلف. ولعبوا بالزحلوفة وبالزحاليف.",
+    "mecaz": "أزحفت الريح الشجر حتى زحف: حركته حركة لينة، وأخذت الأغصان تزحف. وسهم زاحف: يقع دون الغرض. وخرجوا يقرون مزاحف السحاب: مصابه ومواقع قطره. وناقة فيها زحاف وهو أن تكون سريعة الحفا. وفي البيت\nزحاف وهو نقص في الأسباب، وبيت مزاحف، وقد زوحف لأنه تنحية عن السلامة وزحلفة عنها. وقال لبيد يصف حماراً:\nوزال النسيل عن زحاليف متنه ... فأصبح ممتد الطريقة قافلاً",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41840",
+      "arapca": ["زِحَافٌ"],
+      "ingilizce": [],
+      "tanim": "وهو التغيير في الأجزاء الثمانية من البيت إذا كان في الصدر أو في الابتِداء أو في الحشو",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293283", "description"]
+      ],
+      "tanim_tr": "Beytin sekiz cüz'ünde; sadrda, ibtidada yahut haşivde vaki olan tağyîr (arûz ilminde zihâf)."
+    },
+    {
+      "id": "47801",
+      "arapca": [
+        "نَمِلَ",
+        "مَذِلَ",
+        "تَسَلَّقَ",
+        "تَسَلَّقَ على",
+        "تَخَدَّرَ",
+        "دَبَّ",
+        "دَبَّ على",
+        "دَبَّ في",
+        "زَحَفَ",
+        "زَحَفَ إلى",
+        "زَحَفَ على",
+        "خَدِرَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عَراه فتورٌ واسْتِرْخاء ولم يستقرّ",
+      "misal": "_تْ قدمُهُ بسبب الوقوف عليها فترةً طويلة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Kendisine bir fütûr ve gevşeklik ârız olup kararsız kalmak.",
+      "misal_tr": "Uzun müddet üzerinde ayakta durması sebebiyle ayağı _ (kesilip gevşedi)."
+    },
+    {
+      "id": "51167",
+      "arapca": ["زَحَّافٌ"],
+      "ingilizce": [],
+      "tanim": "صفة مادية للنبات الذي يمتد على الأسطح",
+      "misal": "زرعت أمي نباتاً _اً بالقرب من السور",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Satıhlar üzerine yayılıp uzanan nebata mahsus maddî sıfat.",
+      "misal_tr": "Validem duvarın yakınına _ (yayılıcı/sürünücü) bir nebat dikti."
+    },
+    {
+      "id": "53174",
+      "arapca": ["زَحْفٌ", "دَبِيبٌ"],
+      "ingilizce": [],
+      "tanim": "عملية سير الكائن على بطنه",
+      "misal": "هرب الحيوان عندما أحس ب_ الأفعى",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Canlının karnı üzerinde yürümesi (sürünmesi) ameliyesi.",
+      "misal_tr": "Hayvan, yılanın _'sını (sürünmesini) hissettiği vakit firar etti."
+    },
+    {
+      "id": "53762",
+      "arapca": ["مِزْلَقَةٌ", "زَحَّافَةٌ", "زُحْلُوقَةٌ", "مِزْلَجَةٌ", "زَلَّاجَةٌ", "مَزْلَقَةٌ"],
+      "ingilizce": [],
+      "tanim": "عْلٌ مَعْدِنِيَّةٌ ذَاتُ شَفَارٍ تُثْبَتُ فِيالحِذَاءِ أَوْ هِيَ جُزْءٌ مِنَ الحِذَاءِ ، تُسْتَعْمَلُ لِلتَّزَلُّجِ عَلَى الجَلِيدِ",
+      "misal": "يعتمد سكّان المناطق القطبيّة على ال_",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Ayakkabıya tesbit edilen yahut ayakkabının bir cüz'ü olan, buz üzerinde kaymak için istimal olunan keskin ağızlı madenî nal (buz pateni bıçağı).",
+      "misal_tr": "Kutup mıntıkalarının sakinleri _'ye (buz patenine) itimat ederler."
+    },
+    {
+      "id": "54467",
+      "arapca": [
+        "دَرَجَ",
+        "دَرَجَ على",
+        "دَرَجَ في",
+        "زَحَفَ",
+        "زَحَفَ إلى",
+        "زَحَفَ على",
+        "سَارَ1",
+        "سَارَ1 إِلَى",
+        "سَارَ1 عَلَى",
+        "سَارَ1 فِي"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل حركة الشخص من مكان إلى آخر",
+      "misal": "_ الطفل نحو أبيه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Şahsın bir mekândan diğer bir mekâna hareket etmesi fiili.",
+      "misal_tr": "Sabî (çocuk) pederine doğru _ (emekledi/süründü)."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "زحافة",
+      "tur": "noun",
+      "baslik": "زَحَّافَة • (zaḥḥāfa) f (plural زَحَّافَات (zaḥḥāfāt))",
+      "etim_sablon": [
+        ["ar-root", "ز ح ف (z ḥ f)"]
+      ],
+      "anlam": [
+        "“crawler” (any creature perceived as crawling, or as evening out the ground)",
+        "reptile",
+        "“crawler” (any creature perceived as crawling, or as evening out the ground)",
+        "ski",
+        "“crawler” (any creature perceived as crawling, or as evening out the ground)",
+        "sled, sleigh",
+        "“crawler” (any creature perceived as crawling, or as evening out the ground)",
+        "snowplow",
+        "“crawler” (any creature perceived as crawling, or as evening out the ground)",
+        "excavator"
+      ],
+      "okunus": ["zaḥḥāfa"],
+      "ipa": ["/zaħ.ħaː.fa/"],
+      "rl": ["جَرَّافَة"],
+      "etimoloji": 0,
+      "anlam_tr": [
+        "“sürüngen / sürünücü” (süründüğü veya yeri düzlediği telakki olunan her türlü mahlûk)",
+        "sürüngen (hayvan)",
+        "“sürüngen / sürünücü” (süründüğü veya yeri düzlediği telakki olunan her türlü mahlûk)",
+        "kayak takımı",
+        "“sürüngen / sürünücü” (süründüğü veya yeri düzlediği telakki olunan her türlü mahlûk)",
+        "kızak",
+        "“sürüngen / sürünücü” (süründüğü veya yeri düzlediği telakki olunan her türlü mahlûk)",
+        "kar küreme makinesi",
+        "“sürüngen / sürünücü” (süründüğü veya yeri düzlediği telakki olunan her türlü mahlûk)",
+        "ekskavatör (kazı makinesi)"
+      ]
+    },
+    {
+      "madde": "زحف",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "زَحَفَ • (zaḥafa) I (non-past يَزْحَفُ (yazḥafu), verbal noun زَحْف (zaḥf))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to creep, to crawl, to grovel", "to advance, to march forward, to “encroach”"],
+      "okunus": ["zaḥafa"],
+      "ipa": ["/za.ħa.fa/"],
+      "anlam_tr": ["sürünmek, emeklemek, yerde sürüklenmek", "ilerlemek, ileri yürüyüşe geçmek, “sirayet / tecavüz etmek”"]
+    },
+    {
+      "madde": "زحف",
+      "tur": "noun",
+      "etim_no": "1.2",
+      "baslik": "زَحْف • (zaḥf) m (plural زُحُوف (zuḥūf))",
+      "anlam": [
+        "verbal noun of زَحَفَ (zaḥafa) (form I)",
+        "creepage, crawling, groveling",
+        "verbal noun of زَحَفَ (zaḥafa) (form I)",
+        "advancement, march forward, encroachment",
+        "infantry unit"
+      ],
+      "okunus": ["zaḥf"],
+      "ipa": ["/zaħf/"],
+      "bag": "müştak",
+      "anlam_tr": [
+        "زَحَفَ (zaḥafa) fiilinin (I. bab) masdarı",
+        "sürünme, emekleme, yerde sürüklenme",
+        "زَحَفَ (zaḥafa) fiilinin (I. bab) masdarı",
+        "ilerleme, ileri yürüyüş, sirayet / tecavüz",
+        "piyade birliği"
+      ]
+    },
+    {
+      "madde": "زواحف",
+      "tur": "noun",
+      "baslik": "زَوَاحِف • (zawāḥif) f pl",
+      "anlam": ["plural of زَاحِفَة (zāḥifa)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["زَاحِفَة"],
+      "okunus": ["zawāḥif"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["زَاحِفَة (zāḥifa) kelimesinin cem'i"]
+    },
+    {
+      "madde": "زاحفة",
+      "tur": "noun",
+      "baslik": "زَاحِفَة • (zāḥifa) f (plural زَوَاحِف (zawāḥif))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-active participle", "active participle"]
+      ],
+      "anlam": ["reptile"],
+      "okunus": ["zāḥifa"],
+      "ipa": ["/zaː.ħi.fa/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["sürüngen"]
+    },
+    {
+      "madde": "زحفت",
+      "tur": "verb",
+      "baslik": "زحفت (form I)\n# زَحَفْتُ (zaḥaftu) /za.ħaf.tu/: first-person singular past active of زَحَفَ (zaḥafa)\n# زَحَفْتَ (zaḥafta) /za.ħaf.ta/: second-person masculine singular past active of زَحَفَ (zaḥafa)\n# زَحَفْتِ (zaḥafti) /za.ħaf.ti/: second-person feminine singular past active of زَحَفَ (zaḥafa)\n# زَحَفَتْ (zaḥafat) /za.ħa.fat/: third-person feminine singular past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥaftu", "zaḥafa", "zaḥafta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفتا",
+      "tur": "verb",
+      "baslik": "زَحَفَتَا • (zaḥafatā) (form I) /za.ħa.fa.taː/\n# third-person feminine dual past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥafatā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفا",
+      "tur": "verb",
+      "baslik": "زَحَفَا • (zaḥafā) (form I) /za.ħa.faː/\n# third-person masculine dual past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥafā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفتما",
+      "tur": "verb",
+      "baslik": "زَحَفْتُمَا • (zaḥaftumā) (form I) /za.ħaf.tu.maː/\n# second-person dual past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥaftumā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفتم",
+      "tur": "verb",
+      "baslik": "زَحَفْتُمْ • (zaḥaftum) (form I) /za.ħaf.tum/\n# second-person masculine plural past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥaftum", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفنا",
+      "tur": "verb",
+      "baslik": "زَحَفْنَا • (zaḥafnā) (form I) /za.ħaf.naː/\n# first-person plural past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥafnā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفوا",
+      "tur": "verb",
+      "baslik": "زَحَفُوا • (zaḥafū) (form I) /za.ħa.fuː/\n# third-person masculine plural past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥafū", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفن",
+      "tur": "verb",
+      "baslik": "زَحَفْنَ • (zaḥafna) (form I) /za.ħaf.na/\n# third-person feminine plural past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥafna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أزحف",
+      "tur": "verb",
+      "baslik": "أزحف (form I)\n# أَزْحَفُ (ʔazḥafu) /ʔaz.ħa.fu/: first-person singular non-past active indicative of زَحَفَ (zaḥafa)\n# أَزْحَفَ (ʔazḥafa) /ʔaz.ħa.fa/: first-person singular non-past active subjunctive of زَحَفَ (zaḥafa)\n# أَزْحَفْ (ʔazḥaf) /ʔaz.ħaf/: first-person singular non-past active jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔazḥafu", "zaḥafa", "ʔazḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "زحفتن",
+      "tur": "verb",
+      "baslik": "زَحَفْتُنَّ • (zaḥaftunna) (form I) /za.ħaf.tun.na/\n# second-person feminine plural past active of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["zaḥaftunna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحف",
+      "tur": "verb",
+      "baslik": "يزحف (form I)\n# يَزْحَفُ (yazḥafu) /jaz.ħa.fu/: third-person masculine singular non-past active indicative of زَحَفَ (zaḥafa)\n# يُزْحَفُ (yuzḥafu) /juz.ħa.fu/: third-person masculine singular non-past passive indicative of زَحَفَ (zaḥafa)\n# يَزْحَفَ (yazḥafa) /jaz.ħa.fa/: third-person masculine singular non-past active subjunctive of زَحَفَ (zaḥafa)\n# يُزْحَفَ (yuzḥafa) /juz.ħa.fa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafu", "zaḥafa", "yuzḥafu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحف",
+      "tur": "verb",
+      "baslik": "تزحف (form I)\n# تَزْحَفُ (tazḥafu) /taz.ħa.fu/: inflection of زَحَفَ (zaḥafa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَزْحَفَ (tazḥafa) /taz.ħa.fa/: inflection of زَحَفَ (zaḥafa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَزْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafu", "zaḥafa", "tazḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحفان",
+      "tur": "verb",
+      "baslik": "يَزْحَفَانِ • (yazḥafāni) (form I) /jaz.ħa.faː.ni/\n# third-person masculine dual non-past active indicative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafāni", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نزحف",
+      "tur": "verb",
+      "baslik": "نزحف (form I)\n# نَزْحَفُ (nazḥafu) /naz.ħa.fu/: first-person plural non-past active indicative of زَحَفَ (zaḥafa)\n# نَزْحَفَ (nazḥafa) /naz.ħa.fa/: first-person plural non-past active subjunctive of زَحَفَ (zaḥafa)\n# نَزْحَفْ (nazḥaf) /naz.ħaf/: first-person plural non-past active jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nazḥafu", "zaḥafa", "nazḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفون",
+      "tur": "verb",
+      "baslik": "تَزْحَفُونَ • (tazḥafūna) (form I) /taz.ħa.fuː.na/\n# second-person masculine plural non-past active indicative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafūna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفن",
+      "tur": "verb",
+      "baslik": "تَزْحَفْنَ • (tazḥafna) (form I) /taz.ħaf.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحفن",
+      "tur": "verb",
+      "baslik": "يَزْحَفْنَ • (yazḥafna) (form I) /jaz.ħaf.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفان",
+      "tur": "verb",
+      "baslik": "تَزْحَفَانِ • (tazḥafāni) (form I) /taz.ħa.faː.ni/\n# inflection of زَحَفَ (zaḥafa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafāni", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفي",
+      "tur": "verb",
+      "baslik": "تَزْحَفِي • (tazḥafī) (form I) /taz.ħa.fiː/\n# second-person feminine singular non-past active subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafī", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحفا",
+      "tur": "verb",
+      "baslik": "يَزْحَفَا • (yazḥafā) (form I) /jaz.ħa.faː/\n# third-person masculine dual non-past active subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفا",
+      "tur": "verb",
+      "baslik": "تَزْحَفَا • (tazḥafā) (form I) /taz.ħa.faː/\n# inflection of زَحَفَ (zaḥafa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ازحف",
+      "tur": "verb",
+      "baslik": "اِزْحَفْ • (izḥaf) (form I) /iz.ħaf/\n# second-person masculine singular imperative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["izḥaf", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفوا",
+      "tur": "verb",
+      "baslik": "تَزْحَفُوا • (tazḥafū) (form I) /taz.ħa.fuː/\n# second-person masculine plural non-past active subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafū", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحفوا",
+      "tur": "verb",
+      "baslik": "يَزْحَفُوا • (yazḥafū) (form I) /jaz.ħa.fuː/\n# third-person masculine plural non-past active subjunctive/jussive of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafū", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ازحفي",
+      "tur": "verb",
+      "baslik": "اِزْحَفِي • (izḥafī) (form I) /iz.ħa.fiː/\n# second-person feminine singular imperative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["izḥafī", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ازحفا",
+      "tur": "verb",
+      "baslik": "اِزْحَفَا • (izḥafā) (form I) /iz.ħa.faː/\n# second-person dual imperative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["izḥafā", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ازحفوا",
+      "tur": "verb",
+      "baslik": "اِزْحَفُوا • (izḥafū) (form I) /iz.ħa.fuː/\n# second-person masculine plural imperative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["izḥafū", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ازحفن",
+      "tur": "verb",
+      "baslik": "اِزْحَفْنَ • (izḥafna) (form I) /iz.ħaf.na/\n# second-person feminine plural imperative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["izḥafna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يزحفون",
+      "tur": "verb",
+      "baslik": "يَزْحَفُونَ • (yazḥafūna) (form I) /jaz.ħa.fuː.na/\n# third-person masculine plural non-past active indicative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yazḥafūna", "zaḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تزحفين",
+      "tur": "verb",
+      "baslik": "تَزْحَفِينَ • (tazḥafīna) (form I) /taz.ħa.fiː.na/\n# second-person feminine singular non-past active indicative of زَحَفَ (zaḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tazḥafīna", "zaḥafa"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From the root ز ح ف (z ḥ f) meaning “to crawl” in the base stem.",
+      "kognatlar": [
+        ["ز ح ف", "Appendix:Arabic roots/ز ح ف"],
+        ["crawl", "crawl#English"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Derived from the feminine form of active participle of the verb زَحَفَ (zaḥafa).",
+      "kognatlar": [
+        ["زَحَفَ", "زحف#Arabic"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "8:15:8:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "زَحْف": 1
+    },
+    "bicimler": {
+      "زَحْفًا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "زَحْف",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "زَحْفًا",
+          "ilk": "8:15",
+          "adet": 1,
+          "tr": "yürüyüş"
+        }
+      ],
+      "tr": "yürüyüş",
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "زَحْف",
+      "zaḥf",
+      "yürüyüş",
+      "kuran",
+      "Vikisözlük: masdar (bâb I): to creep, to crawl, to grovel"
+    ],
+    [
+      "ism-i fâil · sülâsî",
+      1,
+      "fâ'il + müennes",
+      "kıyâsî",
+      "زَاحِفَة",
+      "zāḥifa",
+      "Sürüngen, sürüngenler",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "زَحْف",
+      "zaḥf",
+      "yürüyüş",
+      "kuran",
+      "Vikisözlük: masdar (bâb I): to creep, to crawl, to grovel"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "زَحْف",
+      "zaḥf",
+      "yürüyüş",
+      "kuran",
+      "Vikisözlük: masdar (bâb I): to creep, to crawl, to grovel"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "زَحْف",
+      "zaḥf",
+      "yürüyüş",
+      "kuran",
+      "Vikisözlük: masdar (bâb I): to creep, to crawl, to grovel"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      17,
+      "fevâ'il",
+      "semâî aday",
+      "زَوَاحِف",
+      "zawāḥif",
+      "Ayağın sürüyen develer",
+      "lugat",
+      "Vankulu"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "crawl.v.01",
+    "orta": "verb.motion",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "crawl.v.01",
+    "dayanak_tanim": "move slowly; in the case of people or animals with the body near the ground",
+    "synset_sayisi": 7
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 8,
+      "merkez_kok": "سير",
+      "merkez_mana": "Seyr: gitmek, yürümek; sîre: hayat hikâyesi",
+      "boy": 262
+    },
+    "orta": {
+      "kume": 34,
+      "merkez_kok": "دبب",
+      "merkez_mana": "debbe: sürünmek, hareket / debbe: uğraşmak (?)",
+      "boy": 120
+    },
+    "ince": {
+      "kume": 218,
+      "merkez_kok": "دبب",
+      "merkez_mana": "debbe: sürünmek, hareket / debbe: uğraşmak (?)",
+      "boy": 16
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "chase.v.01",
+    "crawl.v.01",
+    "fawn.v.01",
+    "living_thing.n.01",
+    "reptilian.a.01",
+    "taxonomic_group.n.01"
+  ],
+  "muhassas": {
+    "kitap": "الحشرات",
+    "kok_gecis": 33.0,
+    "kitapta_gecis": 7.0,
+    "zenginlesme": 22.03
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أزحفت الريح الشجر حتى زحف: حركته حركة لينة، وأخذت الأغصان تزحف. وسهم زاحف: يقع دون الغرض. وخرجوا يقرون مزاحف السحاب: مصابه ومواقع قطره. وناقة فيها زحاف وهو أن تكون سريعة الحفا. وفي البيت",
+        "prototipe_benzerlik": 0.615,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "زحاف وهو نقص في الأسباب، وبيت مزاحف، وقد زوحف لأنه تنحية عن السلامة وزحلفة عنها. وقال لبيد يصف حماراً:",
+        "prototipe_benzerlik": 0.644,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وزال النسيل عن زحاليف متنه ... فأصبح ممتد الطريقة قافلاً",
+        "prototipe_benzerlik": 0.535,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.598
+  }
+}

@@ -1,0 +1,914 @@
+{
+  "kok": "قيد",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "ق",
+    "fasil": "قد",
+    "mahrec": "lehaviyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "قَيَدَ",
+      "metin": "(قَيَدَ) الْقَافُ وَالْيَاءُ وَالدَّالُ كَلِمَةٌ وَاحِدَةٌ، وَهِيَ الْقَيْدُ، وَهُوَ مَعْرُوفٌ، ثُمَّ يُسْتَعَارُ فِي كُلِّ شَيْءٍ يُحْبَسُ. يُقَالُ: قَيَّدْتُهُ أُقَيِّدُهُ تَقْيِيدًا. وَيُقَالُ: فَرَسٌ قَيْدُ الْأَوَابِدِ، أَيْ فَكَأَنَّ الْوَحْشَ مِنْ سُرْعَةِ إِدْرَاكِهِ لَهَا مُقَيَّدَةٌ. قَالَ:\nوَقَدْ أَغْتَدِي وَالطَّيْرُ فِي وُكْنَاتِهَا ... بِمُنْجَرِدٍ قَيْدِ الْأَوَابِدِ هَيْكَلِ\nوَالْمُقَيَّدُ: مَوْضِعُ الْقَيْدِ مِنَ الْفَرَسِ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "ظوهرت عليه القيود والأقياد. وقيّده فتقيّد. ومنزل جديب المقيّد. وفرس عبل المقيد، طويل المقلد. ووسم إبله قيد الفرس. قال:\nكوم على أعناقها قيد الفرس ...\nتنجو إذا الليل تدانى والتبس",
+    "mecaz": "فرس قيد الأوابد. وفي الحديث \" أأقيّد جملي \" بمعنى أأؤخذ زوجي. ومقيّدها خدل: مخلخلها. وقيّد الكتاب، وكتاب مقيّد: مشكول. وما على هذا الحرف قيد: شكلةٌ. وناقة مقيدة: كالّة لا تنبعث. وقيّدها الكلال. وقيّده بالإحسان. وتقول: إن قيود الأياد، أوثق الأقياد.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "42744",
+      "arapca": ["المقيّد"],
+      "ingilizce": [],
+      "tanim": "ما قيّد لبعض صفاته",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293264", "Abstract Attribute"]
+      ]
+    },
+    {
+      "id": "45949",
+      "arapca": [
+        "عَصَبَ",
+        "ثَبَّتَ",
+        "زَمَّ",
+        "صَرَّ1",
+        "لَوَى1",
+        "لَوَى ب",
+        "لَوَى على",
+        "لَوَى عن",
+        "أغَلَّ",
+        "شَدَّ2",
+        "شَدَّ2 على",
+        "عَقَلَ",
+        "عَقَلَ عَن",
+        "قَيَّدَ",
+        "شَدَّدَ",
+        "شَدَّدَ على",
+        "أَوْثَقَ",
+        "حَزَمَ",
+        "حَزَمَ في",
+        "رَبَطَ1",
+        "رَبَطَ1 على",
+        "رَبَطَ ل",
+        "عَقَدَ",
+        "عَقَدَ ل",
+        "كَبَّلَ",
+        "صَفَّدَ"
+      ],
+      "ingilizce": [],
+      "tanim": "جمع الأشياء مع بعضها و شدَّها وأحكمَ إمساكه بواسطة شي آخر",
+      "misal": "_الاحتلال الأسير بالقيد",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46093",
+      "arapca": [
+        "تَسْييجٌ",
+        "مَحْبَسَةٌ",
+        "تَطْوِيقٌ",
+        "تَقْيِيدٌ",
+        "مُحَاصَرَةٌ",
+        "إِحَاطَةٌ",
+        "صَفَدَ",
+        "حَظْرٌ",
+        "نِكْلٌ",
+        "غُلٌّ",
+        "غِلٌّ",
+        "أَصْفَادٌ",
+        "مُصَادَرَةٌ",
+        "كَبْلٌ1",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "حَجْزٌ",
+        "حَبْسٌ",
+        "اِعْتِقَالٌ",
+        "رِباطٌ1",
+        "حَصْرٌ",
+        "قَيْدٌ",
+        "مُعتَقَلٌ",
+        "سَجْنٌ",
+        "رَبْطٌ",
+        "مَحْبِسٌ",
+        "اِحْتِجَازٌ",
+        "عِقَالٌ",
+        "أَسْرٌ",
+        "سَبْيٌ",
+        "اِكْتِنَافٌ",
+        "تَوْقيفٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "سلب حرية الآخرين ومنعهم من الحركة أو من مغادرة المكان",
+      "misal": "قام الاحتلال بِ_ عند اعتقال الشباب الفلسطينيين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46167",
+      "arapca": [
+        "مُدَوَّنٌ",
+        "مَغْلُولٌ",
+        "مَأْسُورٌ",
+        "مُسْتَعْبَدٌ",
+        "مَحْبُوسٌ",
+        "مَرْبوطٌ",
+        "عَانٍ",
+        "الْعَانِي",
+        "سَجِينٌ",
+        "مَعْقُولٌ",
+        "عَبْدٌ1",
+        "عَبْدٌ2",
+        "حَبيسٌ",
+        "عَوَانٌ",
+        "أَسِيرٌ",
+        "أَخِيذٌ",
+        "مَسْجُونٌ",
+        "سَبِيٌّ",
+        "مُقَيَّدٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "حالة الشخص إذا مُنع من حريته وقُيّد بمكان لا يبرحه مُجبراً",
+      "misal": "اعتقلت قوات الاحتلال أكثر من أحد عشرة _ من عدة محافظات الضفة الغربية",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46334",
+      "arapca": [
+        "عِصَامٌ",
+        "وِكَاءٌ",
+        "زُنَّارٌ",
+        "حَبْلٌ",
+        "حِزَامٌ",
+        "حَسِيبٌ",
+        "سَيْرٌ2",
+        "غُلٌّ",
+        "كَبْلٌ1",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "طَوْقٌ",
+        "ضِمَادَةٌ",
+        "رِباطٌ1",
+        "قَيْدٌ",
+        "مِنْطَقَةٌ",
+        "صِلَةٌ",
+        "زِمَامٌ",
+        "وُشَاحٌ",
+        "وِشَاحٌ",
+        "عِقَالٌ",
+        "عِصَابَةٌ",
+        "إِزَارٌ",
+        "شِدَادٌ",
+        "نِطَاقٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "قطعة عريضة من قماش أو جلد وما شابههما تلف ا يُ تُلَّف حول شيء معين سواء أكان وَسْط لإنسان أو جُرح أو غيره",
+      "misal": "يُصنع _ من جلدٍ قوي ليتحمَّل الشدّ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46345",
+      "arapca": [
+        "أَسَرَ",
+        "أغَلَّ",
+        "سَبَى",
+        "عَقَلَ",
+        "عَقَلَ عَن",
+        "حَبَسَ",
+        "حَصْرٌ",
+        "قَيَّدَ",
+        "أَوْقَفَ",
+        "سَجَنَ",
+        "أَوْثَقَ",
+        "حَزَمَ",
+        "حَزَمَ في",
+        "رَبَطَ1",
+        "رَبَطَ1 على",
+        "رَبَطَ ل",
+        "اِعْتَقَلَ",
+        "اِحْتَجَزَ",
+        "اِحْتَجَزَ ب",
+        "كَتَّفَ",
+        "كَبَّلَ",
+        "صَفَّدَ",
+        "قَبَصَ"
+      ],
+      "ingilizce": [],
+      "tanim": "سَلَبَ حرّيته وأجبره على المكوث في مكان لِجُرمٍ قامِ به أو تهمة اتُّهِمَ بِها",
+      "misal": "_ الاحتلال الكثير من الشباب الفلسطينيين وزَجَّهم بالسجن",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46409",
+      "arapca": [
+        "نَمَّقَ",
+        "سَطَّرَ",
+        "دَبَّجَ",
+        "نَثَرَ",
+        "نَقَّطَ",
+        "رَقَشَ",
+        "وَشَّى",
+        "حَبَّرَ",
+        "قَيَّدَ",
+        "رَقَّمَ",
+        "سَجَّلَ",
+        "رَسَمَ1",
+        "رَسَمَ1 ب",
+        "رَسَمَ1 على",
+        "صَوَّرَ",
+        "نَظَمَ",
+        "دَوَّنَ",
+        "خَطٌّ",
+        "كَتَبَ",
+        "كَتَبَ إلى",
+        "كَتَبَ في",
+        "كَتَبَ ل"
+      ],
+      "ingilizce": [],
+      "tanim": "ترميز الكلام بحيث يمكن قراءته أو تفسيره",
+      "misal": "_ الخطَّاط عبارات مؤثِّرة بمناسبة يوم الأرض",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46639",
+      "arapca": [
+        "أَسَرَ",
+        "عَصَبَ",
+        "ثَبَّتَ",
+        "صَرَّ1",
+        "أغَلَّ",
+        "غَلَّ2",
+        "غَلَّ في",
+        "فَتَلَ",
+        "شَدَّ2",
+        "شَدَّ2 على",
+        "عَقَلَ",
+        "عَقَلَ عَن",
+        "حَبَسَ",
+        "قَيَّدَ",
+        "عَلَّقَ",
+        "عَلَّقَ على",
+        "أَوْثَقَ",
+        "حَزَمَ",
+        "حَزَمَ في",
+        "رَبَطَ1",
+        "رَبَطَ1 على",
+        "رَبَطَ ل",
+        "عَقَدَ",
+        "عَقَدَ ل",
+        "كَبَّلَ",
+        "غَلَّلَ",
+        "صَفَّدَ"
+      ],
+      "ingilizce": [],
+      "tanim": "وضع القيد على شيء ما فمنعه من الحركة وثبته",
+      "misal": "_ الجندي يدي الشاب لمنعه من مقاومة اعتقاله",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46643",
+      "arapca": [
+        "وُصْلَةٌ",
+        "عُرْوَةٌ",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "اِتِّفَاقِيَّةٌ",
+        "اِئْتِلَافٌ",
+        "مِيثَاقٌ",
+        "رِباطٌ1",
+        "قَيْدٌ",
+        "تَرَابُطٌ",
+        "تَحَالُفٌ",
+        "صِلَةٌ",
+        "قَرَابَةٌ",
+        "عَلَاقَةٌ",
+        "عِلَاقَةٌ2",
+        "رَابِطٌ",
+        "رَابِطَةٌ",
+        "اِتِّصَالٌ",
+        "وَشِيجَةٌ",
+        "عِصَابَةٌ",
+        "آصِرَةٌ",
+        "كونفدراليَّة"
+      ],
+      "ingilizce": [],
+      "tanim": "وصف لشيء يجمع بين شيئين أكثر ويكون مبنياً على أسس معينة",
+      "misal": "كانَ هناك _ بين الدولتين على عدم استخدام السلاح الكيمأويّ في الحروب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46984",
+      "arapca": ["اِرْتَهَنَ", "اِرْتَهَنَ ب", "تَقَيَّدَ", "تَقَيَّدَ ب", "تَقَيَّدَ في", "قَيَّدَ", "تَكَبَّلَ"],
+      "ingilizce": [],
+      "tanim": "عملية إحكام الوثاق على شيء ما وسلبه حريته بواسطة حديد أو نحوه",
+      "misal": "_ المتَّهَم بالقيد بسبب اتِّهامه بالسَّرِقة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47129",
+      "arapca": [
+        "أَلْجَمَ",
+        "شَدَّ2",
+        "شَدَّ2 على",
+        "رَسَنَ",
+        "عَقَلَ",
+        "عَقَلَ عَن",
+        "قَيَّدَ",
+        "أَوْثَقَ",
+        "حَزَمَ",
+        "حَزَمَ في",
+        "رَبَطَ1",
+        "رَبَطَ1 على",
+        "رَبَطَ ل",
+        "كَبَّلَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية رَبَطَ شيء بشيء آخر وإحكامه",
+      "misal": "_ الشُّرطيّ الأصفاد في يدِ المتَّهَم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47428",
+      "arapca": ["عاقَ2", "عاقَ1", "صَدَّ", "قَيَّدَ", "عَرْقَلَ", "صَعَّبَ", "عَقَّدَ", "أَعَاقَ"],
+      "ingilizce": [],
+      "tanim": "أخلَّ بجريان أحداث معينةأدى إلى توقّف العمل أو تأخره",
+      "misal": "_ الاحتلال مسألة تعليم الأسرى في السجون",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47717",
+      "arapca": ["تَقْيِيدٌ", "تَعْيِينٌ", "تَخْصِيصٌ", "تَقْدِيرٌ", "حَصْرٌ", "قَصْرٌ", "تَعْرِيفٌ", "تَحْدِيدٌ"],
+      "ingilizce": [],
+      "tanim": "عملية جمع الأشياء المهمة أو المعنى بها في مجموعة صغيرة و واضحة و وضع عليها علامة تميزها",
+      "misal": "قام نائل ب_ ممتلكاته ليحسب مبلغ الزكاة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48278",
+      "arapca": [
+        "مُدَوَّنٌ",
+        "مَغْلُولٌ",
+        "مَأْسُورٌ",
+        "مَحْصُورٌ",
+        "مَحْبُوسٌ",
+        "مَحْدُودٌ",
+        "مَحْجُوزٌ",
+        "مَرْبوطٌ",
+        "عَانٍ",
+        "الْعَانِي",
+        "سَجِينٌ",
+        "مَعْقُولٌ",
+        "حَبيسٌ",
+        "عَوَانٌ",
+        "أَسِيرٌ",
+        "أَخِيذٌ",
+        "مَسْجُونٌ",
+        "سَبِيٌّ",
+        "مُقَيَّدٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة لشخص مثبت في مكانه و ممنوع من الحركة",
+      "misal": "حجز ال_ في غرفة مظلمة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49022",
+      "arapca": ["عاقَ2", "عاقَ1", "قَيَّدَ", "عَرْقَلَ", "صَعَّبَ", "عَقَّدَ", "أَخَّرَ", "أَعَاقَ"],
+      "ingilizce": [],
+      "tanim": "أخّر إنجاز العمل عن موعده",
+      "misal": "_ه المرض عن العمل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51450",
+      "arapca": ["قَيَّدَ", "حَدَّدَ"],
+      "ingilizce": [],
+      "tanim": "وضع مساحة معينة سواء مادية أو معنوية لشيء ما وألزمه بنطاقها",
+      "misal": "_ت الأم ساعات لعب ابنها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52194",
+      "arapca": ["مُحَدِّدٌ", "مَانِعٌ", "عَائِقٌ", "كَابِحٌ", "مُقَيَّدٌ", "مُقَيِّدٌ"],
+      "ingilizce": [],
+      "tanim": "صفة لكل ما يعرقل انجاز عمل ما",
+      "misal": "وقف المطر _ اً لخروج الأطفال للعب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52910",
+      "arapca": ["حَصَرَ", "قَيَّدَ", "كَبَحَ"],
+      "ingilizce": [],
+      "tanim": "واقعة حرمان الكائن من حرية الحركة ووضعه في حيز مكاني محدد",
+      "misal": "_ المعلم الطالب المشاغب في غرفة الصف ومنعه من الاستراحة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53150",
+      "arapca": ["قَيْدٌ"],
+      "ingilizce": [],
+      "tanim": "وصف لما يحدد حرية الكائن الفزيولوجية والفكرية و يمنعه من توسيع مدى تصرفاته و أفكاره",
+      "misal": "وضع الأب _اً لاستعمال الحاسوب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53425",
+      "arapca": [
+        "تَقْيِيدٌ",
+        "حَجْزٌ",
+        "حَبْسٌ",
+        "اِعْتِقَالٌ",
+        "قَيْدٌ",
+        "سَجْنٌ",
+        "اِحْتِبَاسٌ",
+        "اِحْتِجَازٌ",
+        "أَسْرٌ",
+        "سَبْيٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "حرمان كائن من حريته ومنعه من الحركة و إبقائه في مكان محدد لا يغادره",
+      "misal": "قام الولد ب_ القطة في غرفته ومنعها من الخروج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53519",
+      "arapca": ["مَشْرُوطٌ", "مُحَدَّدٌ", "مُقَرَّرٌ", "مُقَيَّدٌ"],
+      "ingilizce": [],
+      "tanim": "وصف العمل المحدد إنجازه ضمن حدود وقواعد معينة",
+      "misal": "عَقْدٌ _ بِشُرُوطٍ قَاُنونِيَّةٍ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53684",
+      "arapca": ["حَصَرَ", "قَيَّدَ"],
+      "ingilizce": [],
+      "tanim": "وضع حدود ضيقة وقلل مدى الشيء أو الحدث",
+      "misal": "_ نفقته على عياله",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53780",
+      "arapca": ["مِشْبَكٌ", "قَيْدٌ", "إِسَارٌ", "مِرْبَطٌ"],
+      "ingilizce": [],
+      "tanim": "وصف لما يشد ويثبت به الشيء",
+      "misal": "شد الجندي ال_ على يد الشاب المعتقل",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "قيد",
+      "tur": "prep",
+      "etim_no": "2",
+      "baslik": "قَيْدَ • (qayda)",
+      "anlam": ["under", "currently being, in progress, in the stage or process of", "subject to", "bound to, bound by"],
+      "okunus": ["qayda"],
+      "ipa": ["/qaj.da/"]
+    },
+    {
+      "madde": "قيود",
+      "tur": "noun",
+      "baslik": "قُيُود • (quyūd) m pl",
+      "anlam": ["plural of قَيْد (qayd)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["قَيْد"],
+      "okunus": ["quyūd"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أقياد",
+      "tur": "noun",
+      "baslik": "أَقْيَاد • (ʔaqyād) m pl",
+      "anlam": ["plural of قَيْد (qayd)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["قَيْد"],
+      "okunus": ["ʔaqyād"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "قيدت (form II)\n# قَيَّدْتُ (qayyadtu) /qaj.jad.tu/: first-person singular past active of قَيَّدَ (qayyada)\n# قَيَّدْتَ (qayyadta) /qaj.jad.ta/: second-person masculine singular past active of قَيَّدَ (qayyada)\n# قَيَّدْتِ (qayyadti) /qaj.jad.ti/: second-person feminine singular past active of قَيَّدَ (qayyada)\n# قَيَّدَتْ (qayyadat) /qaj.ja.dat/: third-person feminine singular past active of قَيَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadtu", "qayyada", "qayyadta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "قيدوا (form II)\n# قَيَّدُوا (qayyadū) /qaj.ja.duː/: third-person masculine plural past active of قَيَّدَ (qayyada)\n# قُيِّدُوا (quyyidū) /quj.ji.duː/: third-person masculine plural past passive of قَيَّدَ (qayyada)\n# قَيِّدُوا (qayyidū) /qaj.ji.duː/: second-person masculine plural imperative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadū", "qayyada", "quyyidū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "مقيد",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "مُقَيَّد • (muqayyad)",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "zit": ["مُطْلَق"],
+      "anlam": [
+        "passive participle of قَيَّدَ (qayyada)",
+        "restricted, constrained, bound",
+        "handcuffed",
+        "recorded (written down)"
+      ],
+      "etiket": ["form-of", "participle", "passive"],
+      "form_of": ["قَيَّدَ"],
+      "okunus": ["muqayyad"],
+      "ipa": ["/mu.qaj.jad/"],
+      "torunlar": [
+        ["az", "muğayat", ""],
+        ["az", "müqəyyəd", ""],
+        ["kk", "мұқият", "muqıyat"],
+        ["id", "mukayyad", ""],
+        ["id", "muqayyad", ""],
+        ["ota", "مقید", "mukayyed"],
+        ["fa", "مقید", ""]
+      ],
+      "etimoloji": 2
+    },
+    {
+      "madde": "مقيد",
+      "tur": "adj",
+      "etim_no": "2",
+      "baslik": "مُقَيِّد • (muqayyid) (feminine مُقَيِّدَة (muqayyida), masculine plural مُقَيِّدُون (muqayyidūn), feminine plural مُقَيِّدَات (muqayyidāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["restricting, limiting"],
+      "okunus": ["muqayyid"],
+      "ipa": ["/mu.qaj.jid/"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أقيد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أقيد (form II)\n# أُقَيِّدُ (ʔuqayyidu) /ʔu.qaj.ji.du/: first-person singular non-past active indicative of قَيَّدَ (qayyada)\n# أُقَيَّدُ (ʔuqayyadu) /ʔu.qaj.ja.du/: first-person singular non-past passive indicative of قَيَّدَ (qayyada)\n# أُقَيِّدَ (ʔuqayyida) /ʔu.qaj.ji.da/: first-person singular non-past active subjunctive of قَيَّدَ (qayyada)\n# أُقَيَّدَ (ʔuqayyada) /ʔu.qaj.ja.da/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuqayyidu", "qayyada", "ʔuqayyadu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدين (form II)\n# تُقَيِّدِينَ (tuqayyidīna) /tu.qaj.ji.diː.na/: second-person feminine singular non-past active indicative of قَيَّدَ (qayyada)\n# تُقَيَّدِينَ (tuqayyadīna) /tu.qaj.ja.diː.na/: second-person feminine singular non-past passive indicative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidīna", "qayyada", "tuqayyadīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيد (form II)\n# تُقَيِّدُ (tuqayyidu) /tu.qaj.ji.du/: inflection of قَيَّدَ (qayyada):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُقَيَّدُ (tuqayyadu) /tu.qaj.ja.du/: inflection of قَيَّدَ (qayyada):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidu", "qayyada", "tuqayyadu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدان (form II)\n# تُقَيِّدَانِ (tuqayyidāni) /tu.qaj.ji.daː.ni/: inflection of قَيَّدَ (qayyada):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُقَيَّدَانِ (tuqayyadāni) /tu.qaj.ja.daː.ni/: inflection of قَيَّدَ (qayyada):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidāni", "qayyada", "tuqayyadāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدون (form II)\n# تُقَيِّدُونَ (tuqayyidūna) /tu.qaj.ji.duː.na/: second-person masculine plural non-past active indicative of قَيَّدَ (qayyada)\n# تُقَيَّدُونَ (tuqayyadūna) /tu.qaj.ja.duː.na/: second-person masculine plural non-past passive indicative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidūna", "qayyada", "tuqayyadūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يقيد (form II)\n# يُقَيِّدُ (yuqayyidu) /ju.qaj.ji.du/: third-person masculine singular non-past active indicative of قَيَّدَ (qayyada)\n# يُقَيَّدُ (yuqayyadu) /ju.qaj.ja.du/: third-person masculine singular non-past passive indicative of قَيَّدَ (qayyada)\n# يُقَيِّدَ (yuqayyida) /ju.qaj.ji.da/: third-person masculine singular non-past active subjunctive of قَيَّدَ (qayyada)\n# يُقَيَّدَ (yuqayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidu", "qayyada", "yuqayyadu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيدان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يقيدان (form II)\n# يُقَيِّدَانِ (yuqayyidāni) /ju.qaj.ji.daː.ni/: third-person masculine dual non-past active indicative of قَيَّدَ (qayyada)\n# يُقَيَّدَانِ (yuqayyadāni) /ju.qaj.ja.daː.ni/: third-person masculine dual non-past passive indicative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidāni", "qayyada", "yuqayyadāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نقيد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نقيد (form II)\n# نُقَيِّدُ (nuqayyidu) /nu.qaj.ji.du/: first-person plural non-past active indicative of قَيَّدَ (qayyada)\n# نُقَيَّدُ (nuqayyadu) /nu.qaj.ja.du/: first-person plural non-past passive indicative of قَيَّدَ (qayyada)\n# نُقَيِّدَ (nuqayyida) /nu.qaj.ji.da/: first-person plural non-past active subjunctive of قَيَّدَ (qayyada)\n# نُقَيَّدَ (nuqayyada) /nu.qaj.ja.da/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuqayyidu", "qayyada", "nuqayyadu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدي (form II)\n# تُقَيِّدِي (tuqayyidī) /tu.qaj.ji.diː/: second-person feminine singular non-past active subjunctive/jussive of قَيَّدَ (qayyada)\n# تُقَيَّدِي (tuqayyadī) /tu.qaj.ja.diː/: second-person feminine singular non-past passive subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidī", "qayyada", "tuqayyadī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدا (form II)\n# تُقَيِّدَا (tuqayyidā) /tu.qaj.ji.daː/: inflection of قَيَّدَ (qayyada):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُقَيَّدَا (tuqayyadā) /tu.qaj.ja.daː/: inflection of قَيَّدَ (qayyada):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidā", "qayyada", "tuqayyadā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيدا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يقيدا (form II)\n# يُقَيِّدَا (yuqayyidā) /ju.qaj.ji.daː/: third-person masculine dual non-past active subjunctive/jussive of قَيَّدَ (qayyada)\n# يُقَيَّدَا (yuqayyadā) /ju.qaj.ja.daː/: third-person masculine dual non-past passive subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidā", "qayyada", "yuqayyadā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيدون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يقيدون (form II)\n# يُقَيِّدُونَ (yuqayyidūna) /ju.qaj.ji.duː.na/: third-person masculine plural non-past active indicative of قَيَّدَ (qayyada)\n# يُقَيَّدُونَ (yuqayyadūna) /ju.qaj.ja.duː.na/: third-person masculine plural non-past passive indicative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidūna", "qayyada", "yuqayyadūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تقيدوا (form II)\n# تُقَيِّدُوا (tuqayyidū) /tu.qaj.ji.duː/: second-person masculine plural non-past active subjunctive/jussive of قَيَّدَ (qayyada)\n# تُقَيَّدُوا (tuqayyadū) /tu.qaj.ja.duː/: second-person masculine plural non-past passive subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidū", "qayyada", "tuqayyadū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيدوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يقيدوا (form II)\n# يُقَيِّدُوا (yuqayyidū) /ju.qaj.ji.duː/: third-person masculine plural non-past active subjunctive/jussive of قَيَّدَ (qayyada)\n# يُقَيَّدُوا (yuqayyadū) /ju.qaj.ja.duː/: third-person masculine plural non-past passive subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidū", "qayyada", "yuqayyadū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "قيدا (form II)\n# قَيَّدَا (qayyadā) /qaj.ja.daː/: third-person masculine dual past active of قَيَّدَ (qayyada)\n# قُيِّدَا (quyyidā) /quj.ji.daː/: third-person masculine dual past passive of قَيَّدَ (qayyada)\n# قَيِّدَا (qayyidā) /qaj.ji.daː/: second-person dual imperative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadā", "qayyada", "quyyidā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "قيدتا (form II)\n# قَيَّدَتَا (qayyadatā) /qaj.ja.da.taː/: third-person feminine dual past active of قَيَّدَ (qayyada)\n# قُيِّدَتَا (quyyidatā) /quj.ji.da.taː/: third-person feminine dual past passive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadatā", "qayyada", "quyyidatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدتما",
+      "tur": "verb",
+      "baslik": "قيدتما (form II)\n# قَيَّدْتُمَا (qayyadtumā) /qaj.jad.tu.maː/: second-person dual past active of قَيَّدَ (qayyada)\n# قُيِّدْتُمَا (quyyidtumā) /quj.jid.tu.maː/: second-person dual past passive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadtumā", "qayyada", "quyyidtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدنا",
+      "tur": "verb",
+      "baslik": "قيدنا (form II)\n# قَيَّدْنَا (qayyadnā) /qaj.jad.naː/: first-person plural past active of قَيَّدَ (qayyada)\n# قُيِّدْنَا (quyyidnā) /quj.jid.naː/: first-person plural past passive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadnā", "qayyada", "quyyidnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدتم",
+      "tur": "verb",
+      "baslik": "قيدتم (form II)\n# قَيَّدْتُمْ (qayyadtum) /qaj.jad.tum/: second-person masculine plural past active of قَيَّدَ (qayyada)\n# قُيِّدْتُمْ (quyyidtum) /quj.jid.tum/: second-person masculine plural past passive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadtum", "qayyada", "quyyidtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدتن",
+      "tur": "verb",
+      "baslik": "قيدتن (form II)\n# قَيَّدْتُنَّ (qayyadtunna) /qaj.jad.tun.na/: second-person feminine plural past active of قَيَّدَ (qayyada)\n# قُيِّدْتُنَّ (quyyidtunna) /quj.jid.tun.na/: second-person feminine plural past passive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadtunna", "qayyada", "quyyidtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يقيدن",
+      "tur": "verb",
+      "baslik": "يقيدن (form II)\n# يُقَيِّدْنَ (yuqayyidna) /ju.qaj.jid.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of قَيَّدَ (qayyada)\n# يُقَيَّدْنَ (yuqayyadna) /ju.qaj.jad.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuqayyidna", "qayyada", "yuqayyadna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تقيدن",
+      "tur": "verb",
+      "baslik": "تقيدن (form II)\n# تُقَيِّدْنَ (tuqayyidna) /tu.qaj.jid.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of قَيَّدَ (qayyada)\n# تُقَيَّدْنَ (tuqayyadna) /tu.qaj.jad.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuqayyidna", "qayyada", "tuqayyadna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدن",
+      "tur": "verb",
+      "baslik": "قيدن (form II)\n# قَيَّدْنَ (qayyadna) /qaj.jad.na/: third-person feminine plural past active of قَيَّدَ (qayyada)\n# قُيِّدْنَ (quyyidna) /quj.jid.na/: third-person feminine plural past passive of قَيَّدَ (qayyada)\n# قَيِّدْنَ (qayyidna) /qaj.jid.na/: second-person feminine plural imperative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyadna", "qayyada", "quyyidna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "قيدي",
+      "tur": "verb",
+      "baslik": "قَيِّدِي • (qayyidī) (form II) /qaj.ji.diː/\n# second-person feminine singular imperative of قَيَّدَ (qayyada)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["qayyidī", "qayyada"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Derived from the passive participle of قَيَّدَ (qayyada, “to restrict”).",
+      "kognatlar": [
+        ["قَيَّدَ", "قيد#Arabic"],
+        ["restrict", "restrict"]
+      ]
+    },
+    {
+      "metin": "Derived from the active participle of قَيَّدَ (qayyada, “to release”).",
+      "kognatlar": [
+        ["قَيَّدَ", "قيد#Arabic"],
+        ["release", "release"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "record.v.01",
+    "orta": "verb.social",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "enroll.v.01",
+    "dayanak_tanim": "register formally as a participant or member",
+    "synset_sayisi": 31
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 5,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 566
+    },
+    "orta": {
+      "kume": 16,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 311
+    },
+    "ince": {
+      "kume": 99,
+      "merkez_kok": "سجن",
+      "merkez_mana": "Sicn: hapis, bağlama; sicil",
+      "boy": 18
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "artifact.n.01",
+    "bind.v.02",
+    "bind.v.03",
+    "bind.v.04",
+    "change.v.01",
+    "check.v.01",
+    "connect.v.01",
+    "control.v.02",
+    "credit.v.03",
+    "evidence.n.02",
+    "finite.a.01",
+    "group_action.n.01",
+    "indicate.v.03",
+    "limit.v.02",
+    "listed.a.01",
+    "magnitude.n.01",
+    "match.v.01",
+    "observe.v.04",
+    "record.n.07",
+    "record.v.01",
+    "register.v.01",
+    "relationship.n.03",
+    "restrain.v.01",
+    "restrain.v.03",
+    "tie.v.01",
+    "tie_down.v.01"
+  ],
+  "muhassas": {
+    "kitap": "(giriş)",
+    "kok_gecis": 58.8,
+    "kitapta_gecis": 2.5,
+    "zenginlesme": 8.78
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "فرس قيد الأوابد. وفي الحديث \" أأقيّد جملي \" بمعنى أأؤخذ زوجي. ومقيّدها خدل: مخلخلها. وقيّد الكتاب، وكتاب مقيّد: مشكول. وما على هذا الحرف قيد: شكلةٌ. وناقة مقيدة: كالّة لا تنبعث. وقيّدها الكلال. وقيّده بالإحسان. وتقول: إن قيود الأياد، أوثق الأقياد.",
+        "prototipe_benzerlik": 0.925,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.925
+  }
+}

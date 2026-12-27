@@ -1,0 +1,2388 @@
+{
+  "kok": "رتب",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ر",
+    "fasil": "رت",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "hakikat": "رتب الشيء: ثبت ودام. وله عز راتب وترتب. قال الكميت:\nوعمّى عمرو بن الخثارم قوله ... بني من يفاع المجد ما هو ترتب\nكان عمه نسابة فيقول: قوله يرفعني. والصبي يترب الكعب: يقيمه. وقد رتب الكعب رتوباً.\nوتقول: رتب فلان رتوب الكعب، في المقام الصعب. ورتب في الصلاة: انتصب قائماً. ورتب في الأمر حتى كفاه. ورقي في رُتب الدرج ومراتبها. ورتّب الأشياء ورتّب الطلائع في المراتب والمراقب وهي مواضع الرقباء في الجبال. قال الشماخ:\nومرتبة لا يستقال بها الردى ... تلافى بها حلمي عن الجهل حاجز\nوما في عيشه رتب: شدة. وما في أمره رتب ولا عتب إذا كان سهلاً مستقيماً.",
+    "mecaz": "لفلان مرتبة عند السلطان ومنزلة. وهو من أهل المراتب، وهو في أعلى الرتب.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "41357",
+      "arapca": ["تَرْتِيبٌ"],
+      "ingilizce": [],
+      "tanim": "لغةً جعل كلّ شيء في مرتبته",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293215", "process"]
+      ]
+    },
+    {
+      "id": "41358",
+      "arapca": ["تَرْتِيبٌ"],
+      "ingilizce": [],
+      "tanim": "في الاصطلاح هو جعل الأشياء الكثيرة بحيث يطلق عليها اسم الواحد ويكون لبعض أجزائه نسبة الى البعض بالتقدّم والتأخّر",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293215", "process"]
+      ]
+    },
+    {
+      "id": "45935",
+      "arapca": [
+        "رَتَّبَ",
+        "صَحَّحَ",
+        "أَصْلَحَ",
+        "أَصْلَحَ في",
+        "أَصْلَحَ من",
+        "شَذَّبَ",
+        "نَضَّدَ",
+        "قَوَّمَ",
+        "هَذَّبَ",
+        "هَيَّأَ",
+        "عَدَّلَ",
+        "ضَبَطَ",
+        "نَظَّمَ",
+        "نَسَّقَ",
+        "سَوَّى"
+      ],
+      "ingilizce": [],
+      "tanim": "وضع الأشياء في نسق وطريقة معينة",
+      "misal": "_ محمدٌ أزهار الحديقةِ فبدَت رائعةً وجذَّابة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46128",
+      "arapca": [
+        "تَعْظِيمٌ",
+        "حَسَبٌ",
+        "عِزَّةٌ",
+        "عِزٌّ",
+        "سَكِينَةٌ",
+        "سُمُوٌّ",
+        "سَنَاءٌ",
+        "فَخَامَةٌ",
+        "وَقارٌ",
+        "عَظَمَةٌ",
+        "كَرَمٌ",
+        "هَيْبَةٌ",
+        "مَهَابَةٌ",
+        "تَجِلَّةٌ",
+        "جَاهٌ",
+        "تَقْدِيرٌ",
+        "مَكانَةٌ",
+        "سِيَادَةٌ",
+        "شَرَفٌ",
+        "قَدْرٌ",
+        "شَأْنٌ",
+        "اِحْتِرَامٌ",
+        "حُظْوَةٌ",
+        "وَجَاهَةٌ",
+        "عُلُوٌّ",
+        "عَلاءٌ",
+        "أُبَّهَةٌ",
+        "مَجْدٌ",
+        "رِفْعَةٌ",
+        "مَرْتَبَةٌ",
+        "نَزَاهَةٌ",
+        "مَنْزِلَةٌ",
+        "شُمُوخٌ",
+        "شَأْوٌ",
+        "جَلَالٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "عظمة المنزلة والقدر والعلوّ",
+      "misal": "العلماء والأدباء ذوي _ بسبب دورهم في رقيّ المجتمع",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46246",
+      "arapca": [
+        "مِقْدَارٌ",
+        "قُرْبَةٌ",
+        "زُلْفَىً",
+        "زُلْفَةٌ",
+        "جَاهٌ",
+        "مَوْضِعٌ",
+        "مَرْكَزٌ",
+        "مَحَلٌّ",
+        "مَكانَةٌ",
+        "مَوْقِعٌ",
+        "مَنْصِبٌ",
+        "رُتْبَةٌ",
+        "قَدْرٌ",
+        "دَرَجَةٌ",
+        "شَأْنٌ",
+        "مَقَامٌ",
+        "حُظْوَةٌ",
+        "أَثَرَةٌ",
+        "رِفْعَةٌ",
+        "مَرْتَبَةٌ",
+        "مَنْزِلَةٌ",
+        "شَأْوٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "مكان اجتماعي معين يُكسب حامله ميزات وشرف معين في عمله أو محيطه",
+      "misal": "الإنسان الناجح الالشريف له _ كبير في مجتمعه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46271",
+      "arapca": [
+        "مُجَازَاةٌ",
+        "جُعْلٌ",
+        "كِرَاءٌ",
+        "مُرتَّبٌ",
+        "ثَوَابٌ",
+        "إثَابَةٌ",
+        "مَثُوبَةٌ",
+        "جَزَاءٌ",
+        "تَعْويضٌ",
+        "مُكَافَأَةٌ",
+        "مَعاشٌ",
+        "عُقْبَىً",
+        "أُجْرَةٌ",
+        "رَاتِبٌ",
+        "أَجْرٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "كمية من النقود يأخذها الشخص لقاء عمل قدّمه",
+      "misal": "وعد مدير الشركة بصرف _ لجميع الموظفين بعدما حققت الشركة أعلى نسبة ربحِ لها منذ أربع سنوات",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46382",
+      "arapca": ["مُنَسَّقٌ", "مُنَسَّقَةٌ", "مُعَدٌّ", "مُنَظَّمٌ", "مُصَنَّفٌ", "مُرتَّبٌ", "مَنْهَجيٌّ", "نِظَامِيٌّ"],
+      "ingilizce": [],
+      "tanim": "صفة لشيء مخزَّن أو موضوع بصورة منهجية معينة",
+      "misal": "يجب أن تتم تعبئة عبوات العصير بشكل _ لكي تكون ضمن المواصفات المطلوبة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46564",
+      "arapca": [
+        "رَتَّبَ",
+        "أَبْدَعَ",
+        "أَبْدَعَ في",
+        "شَيَّدَ",
+        "رَكَّبَ",
+        "خَلَقَ2",
+        "أَحْدَثَ",
+        "صَنَعَ",
+        "نَصَبَ",
+        "نَصَبَ على",
+        "تَكَوَّنَ",
+        "صَفَّ1",
+        "صَفَّ في",
+        "تَشَكَّلَ",
+        "تَشَكَّلَ ب",
+        "تَشَكَّلَ ل",
+        "تَشَكَّلَ من",
+        "نَشَأَ",
+        "نَشَأَ عن",
+        "نَشَأَ في",
+        "نَشَأَ من",
+        "شَكَّلَ",
+        "أَنْشَأَ",
+        "كَيَّفَ",
+        "فَعَلَ",
+        "أَقامَ",
+        "أَقامَ ب",
+        "أَقامَ في",
+        "أَقامَ ل",
+        "أَسَّسَ"
+      ],
+      "ingilizce": [],
+      "tanim": "صنع وتكوين شيء جديد",
+      "misal": "_ عاهد جهازاً جديداً لمنع الصواعق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46611",
+      "arapca": ["رَتَّبَ", "بَوَّبَ", "نَضَّدَ", "صَنَّفَ", "صَفَّ1", "صَفَّ في", "نَظَّمَ", "نَسَّقَ"],
+      "ingilizce": [],
+      "tanim": "وضعه ضمن نسق معين أو بمنهجية معينة",
+      "misal": "_ المعلم جدولاً يضم كل علامات الطلاب للصف العاشر",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46739",
+      "arapca": [
+        "كِرَاءٌ",
+        "مُرتَّبٌ",
+        "أَتْعَابٌ",
+        "ثَوَابٌ",
+        "عِوَضٌ",
+        "تَعْويضٌ",
+        "دَفْعٌ",
+        "رَسْمٌ",
+        "بَدَلٌ",
+        "مَعاشٌ",
+        "أُجْرَةٌ",
+        "إِجَارَةٌ1",
+        "رَاتِبٌ",
+        "أَجْرٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "وصف للمقابل المادّي الذي يتلقاه شخص نتيجة القيام بعمل",
+      "misal": "كانت _ العامل متدنِيَّة لا تستحق المجهود الذي بَذَلَهُ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46842",
+      "arapca": [
+        "رَتَّبَ",
+        "اِنْضَبَطَ",
+        "صَحَّحَ",
+        "قَوَّمَ",
+        "هَيَّأَ",
+        "وَالَفَ",
+        "عَدَّلَ",
+        "عَايَرَ",
+        "تَآلَفَ",
+        "ضَبَطَ",
+        "صَفَّ1",
+        "صَفَّ في",
+        "نَظَّمَ",
+        "نَسَّقَ",
+        "ضَمَّنَ",
+        "سَوَّى",
+        "غَيَّرَ"
+      ],
+      "ingilizce": [],
+      "tanim": "أحكم ترتيب الشيء وأتقنه بصورة حَسَنة",
+      "misal": "_تْ بَيْتَهَا تَرْتِيباً بَدِيعاً ومتناسِقاً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46883",
+      "arapca": [
+        "رَتَّبَ",
+        "صَحَّحَ",
+        "أَصْلَحَ",
+        "أَصْلَحَ في",
+        "أَصْلَحَ من",
+        "اِسْتَوَى",
+        "اِسْتَوَى عَلَى",
+        "شَذَّبَ",
+        "نَضَّدَ",
+        "اِسْتَقَامَ",
+        "قَوَّمَ",
+        "هَذَّبَ",
+        "هَيَّأَ",
+        "اِعْتَدَلَ",
+        "اِعْتَدَلَ في",
+        "عَدَّلَ",
+        "ضَبَطَ",
+        "نَظَّمَ",
+        "مَهَّدَ",
+        "مَهَّدَ ل",
+        "نَسَّقَ",
+        "سَوَّى"
+      ],
+      "ingilizce": [],
+      "tanim": "وضع الأشياء ضمن نسق معين منتظم مع بعضها البعض",
+      "misal": "_ المزارع حديقة الزهور فأصبحت تبدو أجمل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46960",
+      "arapca": [
+        "رَتَّبَ",
+        "بَوَّبَ",
+        "نَضَّدَ",
+        "قَسَّمَ",
+        "قَسَّمَ على",
+        "صَنَّفَ",
+        "فَصَّلَ",
+        "صَفَّ1",
+        "صَفَّ في",
+        "نَظَّمَ",
+        "نَسَّقَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية وضع الأشياء في مجموعات مختلفة حسب معايير معينة واشتراكها في صفات ما",
+      "misal": "_ت شذى ملفاتها حسب حداثة تاريخ طباعتها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47037",
+      "arapca": [
+        "لَوْنٌ",
+        "جِنْسٌ",
+        "طَائِفَةٌ",
+        "فِئَةٌ",
+        "صَنْفٌ",
+        "صِنْفٌ",
+        "ضَرْبٌ",
+        "نَوْعٌ",
+        "نُوعٌ",
+        "عُنْصُرٌ",
+        "طَبَقَةٌ",
+        "فَرِيقٌ",
+        "شَكْلٌ1",
+        "عِرْقٌ",
+        "مَرْتَبَةٌ",
+        "نَمَطٌ",
+        "فَنٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "المجموعة من الأشياء أو الكائنات التي تصنف معاً لامتلاكها صفات مشتركة",
+      "misal": "الكائنات التي تنتمي لل _ ذاتها لها طريقة خاصة للتواصل فيما بينها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47683",
+      "arapca": ["زُلْفَىً", "مَكانَةٌ", "مَوْقِعٌ", "مَرْتَبَةٌ", "مَنْزِلَةٌ"],
+      "ingilizce": [],
+      "tanim": "رفعةُ الشأَن وعُلُوّ الدرجة",
+      "misal": "اِحَتَلَّ _ عَالِيَةً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47693",
+      "arapca": ["رَتَّبَ", "صَفَّفَ", "رَصَفَ", "صَفَّ1", "صَفَّ في", "نَظَّمَ", "نَسَقَ"],
+      "ingilizce": [],
+      "tanim": "عملية ضَمَّ الأشياء بَعْضَهُا إلى بَعْضٍ بِنِظامٍ وعلى هيئة محددة وفق نسق معين",
+      "misal": "_ الطلاب في طوابير لإنشاد السلام الوطني",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47918",
+      "arapca": [
+        "رَتَّبَ",
+        "صَفَّفَ",
+        "بَوَّبَ",
+        "نَضَّدَ",
+        "رَصَّ",
+        "رَصَفَ",
+        "سَرَّحَ",
+        "صَنَّفَ",
+        "صَفَّ1",
+        "صَفَّ في",
+        "نَظَّمَ",
+        "نَسَّقَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل وضع الأشياء وتنظيمها بشكل مُسْتَوِي ومستقيم",
+      "misal": "_ علي كتبه في مكتبة المنزل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48280",
+      "arapca": ["مُدَبَّرٌ", "مُهَيَّأٌ", "مُنَسَّقٌ", "مُنَسَّقَةٌ", "مُعَدٌّ", "مُنَظَّمٌ", "مَرسُومٌ", "مُرتَّبٌ"],
+      "ingilizce": [],
+      "tanim": "ما كانَ مُنظَّماً ومُعَدَّاً بشكلٍ صحيح",
+      "misal": "كانَ كُلُّ شيءٍ في الاحتفال _ وجاهز للتقديم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48694",
+      "arapca": ["رَتَّبَ", "صَنَّفَ", "نَوَّعَ", "نَسَّقَ"],
+      "ingilizce": [],
+      "tanim": "ما كان على نظام واحد وبشكل مرتّب",
+      "misal": "_ البائع الزهور في باقةٍ لبيعها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48718",
+      "arapca": ["مُسْتَمِرٌّ", "مُنْتَظِمٌ", "رَتيبٌ", "أَزَليٌّ", "رَاسِخٌ", "ثَابِتٌ", "بَاقٍ", "دائِمٌ", "مُسْتَقِرٌّ"],
+      "ingilizce": [],
+      "tanim": "صفة لشيء مستقر على حاله لا يتغير",
+      "misal": "يطمح كل الشخص بالحصول على عمل _",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48749",
+      "arapca": [
+        "نِيَافَةٌ",
+        "تَكَبُّرٌ",
+        "حَسَبٌ",
+        "عِزَّةٌ",
+        "عِزٌّ",
+        "سُمُوٌّ",
+        "سَنَاءٌ",
+        "سُؤْدَدٌ",
+        "سُؤْدُدٌ",
+        "فَخَامَةٌ",
+        "غُرُورٌ",
+        "عَظَمَةٌ",
+        "كَرَمٌ",
+        "جَاهٌ",
+        "مَكانَةٌ",
+        "سِيَادَةٌ",
+        "شَرَفٌ",
+        "قَدْرٌ",
+        "شَأْنٌ",
+        "خُيَلَاءُ",
+        "حُظْوَةٌ",
+        "وَجَاهَةٌ",
+        "عُلُوٌّ",
+        "عَلاءٌ",
+        "عُتُوٌّ",
+        "أُبَّهَةٌ",
+        "كِبْرِيَاءُ",
+        "مَجْدٌ",
+        "رِفْعَةٌ",
+        "مَرْتَبَةٌ",
+        "نَزَاهَةٌ",
+        "مَنْزِلَةٌ",
+        "شُمُوخٌ",
+        "عُلْوٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "القدر الكبير والمكانة الرفيعة العالية",
+      "misal": "أبو نزار رجل ذو _ و نفوذ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48775",
+      "arapca": [
+        "جِعَالةٌ",
+        "مُرتَّبٌ",
+        "تَعْرِيفَةٌ",
+        "عُمْلَةٌ",
+        "مَعاشٌ",
+        "أُجْرَةٌ",
+        "إِجَارَةٌ1",
+        "رَاتِبٌ",
+        "نَوْلٌ",
+        "أَجْرٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "المقابل المادّي الذي يتلقاه طرف أو أكثر نتيجة القيام بعمل",
+      "misal": "يَِتعبُ ويشقى العامل طوال النهار من اجل الحصول على _",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48796",
+      "arapca": ["تَرْتِيبٌ", "تَنْسِيقٌ", "تَنْظِيمٌ", "تَهْذِيبٌ"],
+      "ingilizce": [],
+      "tanim": "اتباع خطوات معينة لإنجاز عمل أو لوضع الأشياء",
+      "misal": "عمل كريم على _ دخول المدعوين لموقع الحفل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49081",
+      "arapca": ["نِظَامٌ", "تَرْتِيبٌ", "تَشْكِيلَةٌ"],
+      "ingilizce": [],
+      "tanim": "عدد من الأشياء المجتمعة على شيء واحد بالرغم من اختلاف صفاتها ومميزاتها",
+      "misal": "دَخَلَتِ الفِرْقَةُ الرِّيَاضِيَّةُ ب_ جَدِيدَةٍ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49310",
+      "arapca": ["رَتيبٌ", "مُمِلٌّ", "مُضْجِرٌ"],
+      "ingilizce": [],
+      "tanim": "صفة العمل المتكرر بكثرة حيث لا يحتوي على التغيير أو التجديد فيه مما يخلق ضيقاً في النفس",
+      "misal": "كانً العمل _اً فلم أتشجّع على الاستمرار فيه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50041",
+      "arapca": ["رُتْبَةٌ"],
+      "ingilizce": [],
+      "tanim": "منزلة أو مكانة الشخص أو الشيء حسب جهة معينة إما في تصنيف أو منصب وغيرها.",
+      "misal": "عُين أحمد في الجيش ب_ ملازم أول.",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50569",
+      "arapca": ["رُتْبَةٌ"],
+      "ingilizce": [],
+      "tanim": "إحدى طبقات التصنيف حيت تجمع مجموعة من الكائنات المشتركة في صفات معينة مع بعضها البعض",
+      "misal": "يُعتبر الثعبان من _ الحرشفيّات",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50638",
+      "arapca": ["تَصْنِيفٌ", "تَرْتِيبٌ", "تَنْسِيقٌ"],
+      "ingilizce": [],
+      "tanim": "وضع الأشياء بطريقة منظمة وبشكل جميل وفق نسق محدد",
+      "misal": "انتهت الطالبات من _ مكتبة المدرسة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50705",
+      "arapca": ["رُوتِينِيٌّ", "رَتيبٌ"],
+      "ingilizce": [],
+      "tanim": "شيء ثابِتٌ عَلَى حالَةٍ واحِدَةٍ يتكرر بشكل مستمر دون تغير",
+      "misal": "يشعر باسم بالملل من قضاء يوم _ كباقي الأيام",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50759",
+      "arapca": ["رُتْبَةٌ", "دَرَجَةٌ"],
+      "ingilizce": [],
+      "tanim": "المكان الاعتباري الذي يحتله شخص ما بين الناس أو في وظيفة معينة",
+      "misal": "احتلَّ _ عاليةً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51396",
+      "arapca": ["رَتَّبَ", "رَكَّبَ", "صَنَّفَ", "نَسَّقَ", "جَمَّعَ"],
+      "ingilizce": [],
+      "tanim": "عَمِلَ على تنظيم الاشياء بطريقة معينة",
+      "misal": "_ الأعمال في المؤتمر",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51436",
+      "arapca": ["دَرَجَةٌ", "مَرْتَبَةٌ"],
+      "ingilizce": [],
+      "tanim": "منزلة ومكانة يحتلها الشخص",
+      "misal": "كانَ سامي ذو _ عالية بين قومِه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51841",
+      "arapca": ["تَنْظِيْفٌ", "تَرْتِيبٌ"],
+      "ingilizce": [],
+      "tanim": "عملية إزالة الأوساخ عن الموجود المادي باستخدام مواد مطهرة وغيرها",
+      "misal": "يعتبر ال_ من الأشياء التي لا بد من أن يتحلى بها كل فرد.",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51947",
+      "arapca": ["رُتَبٌ"],
+      "ingilizce": [],
+      "tanim": "درجة من درجات الشرف التي تمنحها الدولة للشخص الذي تود تكريمه",
+      "misal": "قررت الوزارة رفع _ الموظفين المتميزين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52119",
+      "arapca": [
+        "مَرْكَزٌ",
+        "مَكانَةٌ",
+        "مَنْصِبٌ",
+        "رُتْبَةٌ",
+        "دَرَجَةٌ",
+        "مَقَامٌ",
+        "مَرْتَبَةٌ",
+        "مَنْزِلَةٌ",
+        "وَظِيفَةٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "الموضع الاعتباري الذي يحتله شخص ما في عمل أو جماعة والذي يعبر عن مكانته في المجتمع",
+      "misal": "يسعى أحمد جاهداً لتحسين _",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52129",
+      "arapca": ["رَتَّبَ", "صَفَّفَ", "ضَبَطَ", "صَفَّ1", "صَفَّ في", "نَظَّمَ", "نَسَقَ"],
+      "ingilizce": [],
+      "tanim": "عملية وضع الأشياء أو الأشخاص في أماكن محددة وفق نهج ونسق محدد",
+      "misal": "_ المعلم تلاميذه في صفوف استعداداً لركوب حافلات الرحلة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52195",
+      "arapca": [
+        "رَتَّبَ",
+        "هَايَأَ",
+        "جَهَّزَ",
+        "لَاءَمَ",
+        "هَيَّأَ",
+        "عَبَّأَ",
+        "أَعَدَّ",
+        "حَضَّرَ",
+        "حَضَّرَ ل",
+        "كَيَّفَ",
+        "أَتَاحَ"
+      ],
+      "ingilizce": [],
+      "tanim": "الاستعداد لحدث جديد أو مفاجئ",
+      "misal": "_ت خولة حديقة منزلها لإقامة حفلة عيد ميلاد ابنتها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52345",
+      "arapca": ["تَنْضِيدٌ", "تَرْتِيبٌ"],
+      "ingilizce": [],
+      "tanim": "عملية وضع الأشياء في تنظيم ونسق معين",
+      "misal": "قام َبِ_ الأثاث في غرفة الضّيوف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52370",
+      "arapca": ["مُهَيَّأٌ", "مُنَسَّقٌ", "مُنَسَّقَةٌ", "مُعَدٌّ", "نَظِيفٌ", "مُنَظَّمٌ", "مُرتَّبٌ", "مُقَرَّرٌ"],
+      "ingilizce": [],
+      "tanim": "صفة للشيء إذا وضع بطريقة جميلة و منظمة",
+      "misal": "ترك الطلاب المكان _اً قبل رحيلهم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53004",
+      "arapca": ["مُهَيَّأٌ", "مُنَسَّقٌ", "مُنَسَّقَةٌ", "مُعَدٌّ", "مُرتَّبٌ", "مُكَيَّفٌ"],
+      "ingilizce": [],
+      "tanim": "حالة المكان إذا تَمَّ ضَبْطُ هَوَائِهِ حَسَبَ دَرَجَةٍ مِئَوِيَّةٍ مُعَيَّنَةٍ يحُاَفِظُ عَلَيْهَا",
+      "misal": "كان الفندق _اً لحفل الزفاف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53068",
+      "arapca": ["رَتَّبَ", "هَنْدَمَ"],
+      "ingilizce": [],
+      "tanim": "إصلاح الشيء والتحسين من مظهره وأحواله حتى يبدو بوضعٍ حسن",
+      "misal": "_تْ سعاد غرفتها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53342",
+      "arapca": ["رَتْبٌ"],
+      "ingilizce": [],
+      "tanim": "المسافة التي تفصل إصبعي الخنصر والبنصر وإصبعي البنصر والوسطى",
+      "misal": "جرح تامر يده في _ أصابعه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53587",
+      "arapca": ["مَرْكَزٌ", "مَنْصِبٌ", "مَرْتَبَةٌ", "مَنْزِلَةٌ"],
+      "ingilizce": [],
+      "tanim": "وصف للدرجة الاجتماعية التي يحتلها شخص ما",
+      "misal": "اِحَتَلَّ _اً عَالِيَةً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53652",
+      "arapca": ["تَرْتِيبٌ", "تَنَاسُقٌ"],
+      "ingilizce": [],
+      "tanim": "وصف لانتظام الأشياء حسب قوانين وقواعد معينة",
+      "misal": "قامَ بِ_ الزهور مزهريةٍ جميلة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303019875",
+      "arapca": ["اِرْتَبَكَ", "اِرْتَبَكَ في"],
+      "ingilizce": [],
+      "tanim": "ارتبك الشَّخصُ:- تحيَّر واضطرب وتتعتع في كلامه ارتبك الخطيبُ - بدا مُرتبكًا عندما سُئل عن صحّة ما نُسِب إليه \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000514", "confusion"]
+      ],
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "راتب",
+      "tur": "adj",
+      "baslik": "رَاتِب • (rātib) (feminine رَاتِبَة (rātiba))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["monotonous, dull, humdrum", "featureless, monotone, routine", "trivial"],
+      "okunus": ["rātib"],
+      "ipa": ["/raː.tib/"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "راتب",
+      "tur": "noun",
+      "baslik": "رَاتِب • (rātib) m (plural رَوَاتِب (rawātib))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["salary, pay, wages, emolument, stipend", "supererogatory acts of devotion (i.e., above the call of duty)"],
+      "okunus": ["rātib"],
+      "ipa": ["/raː.tib/"],
+      "torunlar": [
+        ["fa", "راتب", "râteb"]
+      ],
+      "etimoloji": 0
+    },
+    {
+      "madde": "رواتب",
+      "tur": "noun",
+      "baslik": "رَوَاتِب • (rawātib) m pl",
+      "anlam": ["plural of رَاتِب (rātib)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["رَاتِب"],
+      "okunus": ["rawātib"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتب",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "رَتَبَ • (rataba) I (non-past يَرْتُبُ (yartubu), verbal noun رُتُوب (rutūb) or رَتَابَة (ratāba) or رَتْب (ratb))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to be or become firm, solid or stable",
+        "to be or become stationary or motionless (of a thing)",
+        "to stand upright (of a person)",
+        "to erect (e.g. a column)"
+      ],
+      "etiket": ["transitive"],
+      "okunus": ["rataba"],
+      "ipa": ["/ra.ta.ba/"]
+    },
+    {
+      "madde": "رتب",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "رَتَبَ • (rataba) I (non-past يَرْتُبُ (yartubu), verbal noun رَتْب (ratb) or رُتُوب (rutūb))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to stay, to remain, to dwell (somewhere)", "to stand firm"],
+      "okunus": ["rataba"],
+      "ipa": ["/ra.ta.ba/"]
+    },
+    {
+      "madde": "رتب",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "رَتَّبَ • (rattaba) II (non-past يُرَتِّبُ (yurattibu), verbal noun تَرْتِيب (tartīb))",
+      "anlam": [
+        "to make constant, firm, steady, steadfast, stable, fixed, fast, settled, established and stationary, or motionless; to fix (to make fixed and unmoving)",
+        "to consolidate",
+        "to arrange, to array, to order (to prescribe a particular order for)",
+        "to determine, to regulate",
+        "to set aside, to earmark",
+        "to cause to result, to derive",
+        "to set",
+        "to decorate or dress (a shop window)",
+        "to compose, to put together (words)",
+        "to draw omens, one after another"
+      ],
+      "okunus": ["rattaba"],
+      "ipa": ["/rat.ta.ba/"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "رتب",
+      "tur": "noun",
+      "etim_no": "1.3",
+      "baslik": "رَتْب • (ratb) m",
+      "anlam": ["verbal noun of رَتَبَ (rataba) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["رَتَبَ"],
+      "okunus": ["ratb"],
+      "ipa": ["/ratb/"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "رتب",
+      "tur": "noun",
+      "etim_no": "1.4",
+      "baslik": "رُتَب • (rutab) f pl",
+      "anlam": ["plural of رُتْبَة (rutba)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["رُتْبَة"],
+      "okunus": ["rutab"],
+      "ipa": ["/ru.tab/"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "ترتيب",
+      "tur": "noun",
+      "baslik": "تَرْتِيب • (tartīb) m (plural تَرْتِيبَات (tartībāt))",
+      "etim_sablon": [
+        ["ar-verbal noun", "Verbal noun"]
+      ],
+      "anlam": [
+        "verbal noun of رَتَّبَ (rattaba, “to arrange, to put in order”) (form II)",
+        "order, arrangement, array",
+        "sequence, succession",
+        "make-up, setup",
+        "method, plan, system",
+        "layout (of a complex, e.g. houses)",
+        "organization",
+        "preparation, arrangement, provision, measure, step",
+        "precept, prescription",
+        "layer, row",
+        "rite of administering a sacrament"
+      ],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["رَتَّبَ"],
+      "okunus": ["tartīb"],
+      "ipa": ["/tar.tiːb/"],
+      "torunlar": [
+        ["az", "tərtib", ""],
+        ["ba", "тәртип", "tärtip"],
+        ["kk", "тәртіп", "tärtip"],
+        ["ky", "тартип", "tartip"],
+        ["id", "tertib", ""],
+        ["ota", "ترتیب", "tertib"],
+        ["fa", "ترتیب", "tartib"],
+        ["so", "tartiib", ""],
+        ["sw", "taratibu", ""],
+        ["tk", "tertip", ""],
+        ["ug", "تەرتىپ", "tertip"],
+        ["uz", "tartib", ""]
+      ],
+      "etimoloji": 3
+    },
+    {
+      "madde": "ترتيبي",
+      "tur": "adj",
+      "baslik": "تَرْتِيبِيّ • (tartībiyy) (feminine تَرْتِيبِيَّة (tartībiyya), masculine plural تَرْتِيبِيُّون (tartībiyyūn), feminine plural تَرْتِيبِيَّات (tartībiyyāt))",
+      "anlam": ["ordinal"],
+      "etiket": ["ordinal"],
+      "okunus": ["tartībiyy"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "رتبة",
+      "tur": "noun",
+      "baslik": "رُتْبَة • (rutba) f (plural رُتَب (rutab) or رُتَبَات (rutabāt))",
+      "anlam": [
+        "step",
+        "grade, degree, condition",
+        "rank, dignity, position, status, station, standing, office",
+        "order (regular arrangement of items)",
+        "order",
+        "ceremony"
+      ],
+      "okunus": ["rutba"],
+      "ipa": ["/rut.ba/"],
+      "torunlar": [
+        ["az", "rütbə", ""],
+        ["kmr", "ritbe", ""],
+        ["fa", "رتبه", "rutba /rotbe"],
+        ["ota", "رتبه", "rütbe"]
+      ]
+    },
+    {
+      "madde": "ترتيبات",
+      "tur": "noun",
+      "baslik": "تَرْتِيبَات • (tartībāt) m pl",
+      "anlam": ["plural of تَرْتِيب (tartīb)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["تَرْتِيب"],
+      "okunus": ["tartībāt"],
+      "ipa": ["/tar.tiː.baːt/"],
+      "torunlar": [
+        ["az", "tərtibat", ""],
+        ["ota", "ترتیبات", "tertîbât"],
+        ["uz", "tartibot", ""]
+      ],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبات",
+      "tur": "noun",
+      "baslik": "رُتَبَات • (rutabāt) f pl",
+      "anlam": ["plural of رُتْبَة (rutba)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["رُتْبَة"],
+      "okunus": ["rutabāt"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مرتب",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "مُرَتِّب • (murattib) m (plural مُرَتِّبُون (murattibūn), feminine مُرَتِّبَة (murattiba))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["arranger, consolidator", "typesetter, compositor"],
+      "okunus": ["murattib"],
+      "etimoloji": 5
+    },
+    {
+      "madde": "مرتب",
+      "tur": "adj",
+      "etim_no": "2",
+      "baslik": "مُرَتَّب • (murattab) (feminine مُرَتَّبَة (murattaba), masculine plural مُرَتَّبُون (murattabūn), feminine plural مُرَتَّبَات (murattabāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["arranged, consolidated", "regular", "ready"],
+      "okunus": ["murattab"],
+      "etimoloji": 6
+    },
+    {
+      "madde": "مرتب",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "مُرَتَّب • (murattab) m (plural مُرَتَّبَات (murattabāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["salary, wages", "regular supplies"],
+      "etiket": ["in-plural"],
+      "okunus": ["murattab"],
+      "etimoloji": 6
+    },
+    {
+      "madde": "رتيب",
+      "tur": "adj",
+      "baslik": "رَتِيب • (ratīb) (feminine رَتِيبَة (ratība))",
+      "anlam": ["monotonous, dull"],
+      "okunus": ["ratīb"]
+    },
+    {
+      "madde": "رتوب",
+      "tur": "noun",
+      "baslik": "رُتُوب • (rutūb) m",
+      "anlam": ["verbal noun of رَتَبَ (rataba) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["رَتَبَ"],
+      "okunus": ["rutūb"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "مرتبة",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "مَرْتَبَة • (martaba) f (plural مَرَاتِب (marātib) or مَرْتَبَات (martabāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["step", "rank, degree", "mattress"],
+      "okunus": ["martaba"],
+      "ipa": ["/mar.ta.ba/"],
+      "torunlar": [
+        ["az", "mərtəbə", ""],
+        ["ba", "мәртәбә", "märtäbä"],
+        ["ff", "martaba", ""],
+        ["kk", "мәртебе", "märtebe"],
+        ["xco", "mrtbh", ""],
+        ["ms", "martabat", ""],
+        ["kmr", "mertebe", ""],
+        ["ota", "مرتبه", "mertebe"],
+        ["ps", "مرتبه", "martaba"],
+        ["fa", "مرتبه", "martabe"],
+        ["sdh", "مەرتەبە", "mertebe"],
+        ["tt", "мәртәбә", "märtäbä"],
+        ["tk", "mertebe", ""],
+        ["ug", "مەرتىۋە", "mertiwe"],
+        ["uz", "martaba", ""],
+        ["tg", "маротиба", "marotiba"],
+        ["uz", "marotaba", ""]
+      ]
+    },
+    {
+      "madde": "مرتبة",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "مُرَتِّبَة • (murattiba) f (plural مُرَتِّبَات (murattibāt), masculine مُرَتِّب (murattib))",
+      "anlam": ["female equivalent of مُرَتِّب (murattib)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["مُرَتِّب"],
+      "okunus": ["murattiba"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "مرتبة",
+      "tur": "adj",
+      "etim_no": "3",
+      "baslik": "مُرَتَّبَة • (murattaba)",
+      "anlam": ["feminine singular of مُرَتَّب (murattab)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["مُرَتَّب"],
+      "okunus": ["murattaba"],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "ترتيبية",
+      "tur": "adj",
+      "baslik": "تَرْتِيبِيَّة • (tartībiyya)",
+      "anlam": ["feminine singular of تَرْتِيبِيّ (tartībiyy)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["تَرْتِيبِيّ"],
+      "okunus": ["tartībiyya"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "راتبة",
+      "tur": "adj",
+      "baslik": "رَاتِبَة • (rātiba)",
+      "anlam": ["feminine singular of رَاتِب (rātib)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["رَاتِب"],
+      "okunus": ["rātiba"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتيبة",
+      "tur": "adj",
+      "baslik": "رَتِيبَة • (ratība)",
+      "anlam": ["feminine singular of رَتِيب (ratīb)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["رَتِيب"],
+      "okunus": ["ratība"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتب (form I)\n# يَرْتُبُ (yartubu) /jar.tu.bu/: third-person masculine singular non-past active indicative of رَتَبَ (rataba)\n# يُرْتَبُ (yurtabu) /jur.ta.bu/: third-person masculine singular non-past passive indicative of رَتَبَ (rataba)\n# يَرْتُبَ (yartuba) /jar.tu.ba/: third-person masculine singular non-past active subjunctive of رَتَبَ (rataba)\n# يُرْتَبَ (yurtaba) /jur.ta.ba/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubu", "rataba", "yurtabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتب (form II)\n# يُرَتِّبُ (yurattibu) /ju.rat.ti.bu/: third-person masculine singular non-past active indicative of رَتَّبَ (rattaba)\n# يُرَتَّبُ (yurattabu) /ju.rat.ta.bu/: third-person masculine singular non-past passive indicative of رَتَّبَ (rattaba)\n# يُرَتِّبَ (yurattiba) /ju.rat.ti.ba/: third-person masculine singular non-past active subjunctive of رَتَّبَ (rattaba)\n# يُرَتَّبَ (yurattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibu", "rattaba", "yurattabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "مرتبون",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "مُرَتِّبُون • (murattibūn) m pl",
+      "anlam": ["plural of مُرَتِّب (murattib)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مُرَتِّب"],
+      "okunus": ["murattibūn"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مرتبون",
+      "tur": "adj",
+      "etim_no": "2",
+      "baslik": "مُرَتَّبُون • (murattabūn)",
+      "anlam": ["masculine plural of مُرَتَّب (murattab)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["مُرَتَّب"],
+      "okunus": ["murattabūn"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مرتبات",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "مُرَتَّبَات • (murattabāt) m pl",
+      "anlam": ["plural of مُرَتَّب (murattab)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مُرَتَّب"],
+      "okunus": ["murattabāt"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مرتبات",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "مُرَتِّبَات • (murattibāt) f pl",
+      "anlam": ["plural of مُرَتِّبَة (murattiba)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مُرَتِّبَة"],
+      "okunus": ["murattibāt"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتيبيون",
+      "tur": "adj",
+      "baslik": "تَرْتِيبِيُّون • (tartībiyyūn)",
+      "anlam": ["masculine plural of تَرْتِيبِيّ (tartībiyy)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["تَرْتِيبِيّ"],
+      "okunus": ["tartībiyyūn"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبت (form I)\n# رَتَبْتُ (ratabtu) /ra.tab.tu/: first-person singular past active of رَتَبَ (rataba)\n# رَتَبْتَ (ratabta) /ra.tab.ta/: second-person masculine singular past active of رَتَبَ (rataba)\n# رَتَبْتِ (ratabti) /ra.tab.ti/: second-person feminine singular past active of رَتَبَ (rataba)\n# رَتَبَتْ (ratabat) /ra.ta.bat/: third-person feminine singular past active of رَتَبَ (rataba)\n# رُتِبْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabtu", "rataba", "ratabta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبت (form II)\n# رَتَّبْتُ (rattabtu) /rat.tab.tu/: first-person singular past active of رَتَّبَ (rattaba)\n# رَتَّبْتَ (rattabta) /rat.tab.ta/: second-person masculine singular past active of رَتَّبَ (rattaba)\n# رَتَّبْتِ (rattabti) /rat.tab.ti/: second-person feminine singular past active of رَتَّبَ (rattaba)\n# رَتَّبَتْ (rattabat) /rat.ta.bat/: third-person feminine singular past active of رَتَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabtu", "rattaba", "rattabta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَرَتَّبَ • (tarattaba) V (non-past يَتَرَتَّبُ (yatarattabu), verbal noun تَرَتُّب (tarattub))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to be subordinate",
+        "to derive, to follow logically",
+        "to be caused by, to result from",
+        "to be or become organized or arranged (in a particular manner)",
+        "to be erected (of a statue)",
+        "to be set aside (for a specific purpose)",
+        "to fall in line"
+      ],
+      "okunus": ["tarattaba"]
+    },
+    {
+      "madde": "ترتب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتب (form I)\n# تَرْتُبُ (tartubu) /tar.tu.bu/: inflection of رَتَبَ (rataba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُرْتَبُ (turtabu) /tur.ta.bu/: inflection of رَتَبَ (rataba):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَرْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubu", "rataba", "turtabu"]
+    },
+    {
+      "madde": "ترتب",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتب (form II)\n# تُرَتِّبُ (turattibu) /tu.rat.ti.bu/: inflection of رَتَّبَ (rattaba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُرَتَّبُ (turattabu) /tu.rat.ta.bu/: inflection of رَتَّبَ (rattaba):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibu", "rattaba", "turattabu"]
+    },
+    {
+      "madde": "ترتب",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "تَرْتَبْ • (tartab) (form VIII) /tar.tab/\n# inflection of اِرْتَابَ (irtāba):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tartab", "irtāba"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "ارتب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اُرْتُبْ • (urtub) (form I) /ur.tub/\n# second-person masculine singular imperative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["urtub", "rataba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبين (form I)\n# تَرْتُبِينَ (tartubīna) /tar.tu.biː.na/: second-person feminine singular non-past active indicative of رَتَبَ (rataba)\n# تُرْتَبِينَ (turtabīna) /tur.ta.biː.na/: second-person feminine singular non-past passive indicative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubīna", "rataba", "turtabīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبين (form II)\n# تُرَتِّبِينَ (turattibīna) /tu.rat.ti.biː.na/: second-person feminine singular non-past active indicative of رَتَّبَ (rattaba)\n# تُرَتَّبِينَ (turattabīna) /tu.rat.ta.biː.na/: second-person feminine singular non-past passive indicative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibīna", "rattaba", "turattabīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبي (form I)\n# تَرْتُبِي (tartubī) /tar.tu.biː/: second-person feminine singular non-past active subjunctive/jussive of رَتَبَ (rataba)\n# تُرْتَبِي (turtabī) /tur.ta.biː/: second-person feminine singular non-past passive subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubī", "rataba", "turtabī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبي (form II)\n# تُرَتِّبِي (turattibī) /tu.rat.ti.biː/: second-person feminine singular non-past active subjunctive/jussive of رَتَّبَ (rattaba)\n# تُرَتَّبِي (turattabī) /tu.rat.ta.biː/: second-person feminine singular non-past passive subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibī", "rattaba", "turattabī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ارتبي",
+      "tur": "verb",
+      "baslik": "اُرْتُبِي • (urtubī) (form I) /ur.tu.biː/\n# second-person feminine singular imperative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["urtubī", "rataba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبي",
+      "tur": "verb",
+      "baslik": "رَتِّبِي • (rattibī) (form II) /rat.ti.biː/\n# second-person feminine singular imperative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattibī", "rattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتب",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "أَرْتَبَ • (ʔartaba) IV (non-past يُرْتِبُ (yurtibu), verbal noun إِرْتَاب (ʔirtāb))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to cause to be steady, balanced, fixed, firm, stationary",
+        "to cause one's ankles to be raised, to stand on the balls of one's feet, to balance, to make firm one's footing"
+      ],
+      "okunus": ["ʔartaba"]
+    },
+    {
+      "madde": "أرتب",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "أرتب (form I)\n# أَرْتُبُ (ʔartubu) /ʔar.tu.bu/: first-person singular non-past active indicative of رَتَبَ (rataba)\n# أُرْتَبُ (ʔurtabu) /ʔur.ta.bu/: first-person singular non-past passive indicative of رَتَبَ (rataba)\n# أَرْتُبَ (ʔartuba) /ʔar.tu.ba/: first-person singular non-past active subjunctive of رَتَبَ (rataba)\n# أُرْتَبَ (ʔurtaba) /ʔur.ta.ba/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔartubu", "rataba", "ʔurtabu"]
+    },
+    {
+      "madde": "أرتب",
+      "tur": "verb",
+      "etim_no": "1.3",
+      "baslik": "أرتب (form II)\n# أُرَتِّبُ (ʔurattibu) /ʔu.rat.ti.bu/: first-person singular non-past active indicative of رَتَّبَ (rattaba)\n# أُرَتَّبُ (ʔurattabu) /ʔu.rat.ta.bu/: first-person singular non-past passive indicative of رَتَّبَ (rattaba)\n# أُرَتِّبَ (ʔurattiba) /ʔu.rat.ti.ba/: first-person singular non-past active subjunctive of رَتَّبَ (rattaba)\n# أُرَتَّبَ (ʔurattaba) /ʔu.rat.ta.ba/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔurattibu", "rattaba", "ʔurattabu"]
+    },
+    {
+      "madde": "أرتب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَرْتَبْ • (ʔartab) (form VIII) /ʔar.tab/\n# first-person singular non-past active jussive of اِرْتَابَ (irtāba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔartab", "irtāba"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "رتبنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبنا (form I)\n# رَتَبْنَا (ratabnā) /ra.tab.naː/: first-person plural past active of رَتَبَ (rataba)\n# رُتِبْنَا (rutibnā) /ru.tib.naː/: first-person plural past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabnā", "rataba", "rutibnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبنا (form II)\n# رَتَّبْنَا (rattabnā) /rat.tab.naː/: first-person plural past active of رَتَّبَ (rattaba)\n# رُتِّبْنَا (ruttibnā) /rut.tib.naː/: first-person plural past passive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabnā", "rattaba", "ruttibnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نرتب",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نرتب (form I)\n# نَرْتُبُ (nartubu) /nar.tu.bu/: first-person plural non-past active indicative of رَتَبَ (rataba)\n# نُرْتَبُ (nurtabu) /nur.ta.bu/: first-person plural non-past passive indicative of رَتَبَ (rataba)\n# نَرْتُبَ (nartuba) /nar.tu.ba/: first-person plural non-past active subjunctive of رَتَبَ (rataba)\n# نُرْتَبَ (nurtaba) /nur.ta.ba/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nartubu", "rataba", "nurtabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نرتب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نرتب (form II)\n# نُرَتِّبُ (nurattibu) /nu.rat.ti.bu/: first-person plural non-past active indicative of رَتَّبَ (rattaba)\n# نُرَتَّبُ (nurattabu) /nu.rat.ta.bu/: first-person plural non-past passive indicative of رَتَّبَ (rattaba)\n# نُرَتِّبَ (nurattiba) /nu.rat.ti.ba/: first-person plural non-past active subjunctive of رَتَّبَ (rattaba)\n# نُرَتَّبَ (nurattaba) /nu.rat.ta.ba/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nurattibu", "rattaba", "nurattabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبتم (form I)\n# رَتَبْتُمْ (ratabtum) /ra.tab.tum/: second-person masculine plural past active of رَتَبَ (rataba)\n# رُتِبْتُمْ (rutibtum) /ru.tib.tum/: second-person masculine plural past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabtum", "rataba", "rutibtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبتم (form II)\n# رَتَّبْتُمْ (rattabtum) /rat.tab.tum/: second-person masculine plural past active of رَتَّبَ (rattaba)\n# رُتِّبْتُمْ (ruttibtum) /rut.tib.tum/: second-person masculine plural past passive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabtum", "rattaba", "ruttibtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبون (form I)\n# تَرْتُبُونَ (tartubūna) /tar.tu.buː.na/: second-person masculine plural non-past active indicative of رَتَبَ (rataba)\n# تُرْتَبُونَ (turtabūna) /tur.ta.buː.na/: second-person masculine plural non-past passive indicative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubūna", "rataba", "turtabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبون (form II)\n# تُرَتِّبُونَ (turattibūna) /tu.rat.ti.buː.na/: second-person masculine plural non-past active indicative of رَتَّبَ (rattaba)\n# تُرَتَّبُونَ (turattabūna) /tu.rat.ta.buː.na/: second-person masculine plural non-past passive indicative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibūna", "rattaba", "turattabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبوا (form I)\n# تَرْتُبُوا (tartubū) /tar.tu.buː/: second-person masculine plural non-past active subjunctive/jussive of رَتَبَ (rataba)\n# تُرْتَبُوا (turtabū) /tur.ta.buː/: second-person masculine plural non-past passive subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubū", "rataba", "turtabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبوا (form II)\n# تُرَتِّبُوا (turattibū) /tu.rat.ti.buː/: second-person masculine plural non-past active subjunctive/jussive of رَتَّبَ (rattaba)\n# تُرَتَّبُوا (turattabū) /tu.rat.ta.buː/: second-person masculine plural non-past passive subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibū", "rattaba", "turattabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ارتبوا",
+      "tur": "verb",
+      "baslik": "اُرْتُبُوا • (urtubū) (form I) /ur.tu.buː/\n# second-person masculine plural imperative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["urtubū", "rataba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبوا (form I)\n# رَتَبُوا (ratabū) /ra.ta.buː/: third-person masculine plural past active of رَتَبَ (rataba)\n# رُتِبُوا (rutibū) /ru.ti.buː/: third-person masculine plural past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabū", "rataba", "rutibū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبوا (form II)\n# رَتَّبُوا (rattabū) /rat.ta.buː/: third-person masculine plural past active of رَتَّبَ (rattaba)\n# رُتِّبُوا (ruttibū) /rut.ti.buː/: third-person masculine plural past passive of رَتَّبَ (rattaba)\n# رَتِّبُوا (rattibū) /rat.ti.buː/: second-person masculine plural imperative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabū", "rattaba", "ruttibū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتبون (form I)\n# يَرْتُبُونَ (yartubūna) /jar.tu.buː.na/: third-person masculine plural non-past active indicative of رَتَبَ (rataba)\n# يُرْتَبُونَ (yurtabūna) /jur.ta.buː.na/: third-person masculine plural non-past passive indicative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubūna", "rataba", "yurtabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتبون (form II)\n# يُرَتِّبُونَ (yurattibūna) /ju.rat.ti.buː.na/: third-person masculine plural non-past active indicative of رَتَّبَ (rattaba)\n# يُرَتَّبُونَ (yurattabūna) /ju.rat.ta.buː.na/: third-person masculine plural non-past passive indicative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibūna", "rattaba", "yurattabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتبوا (form I)\n# يَرْتُبُوا (yartubū) /jar.tu.buː/: third-person masculine plural non-past active subjunctive/jussive of رَتَبَ (rataba)\n# يُرْتَبُوا (yurtabū) /jur.ta.buː/: third-person masculine plural non-past passive subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubū", "rataba", "yurtabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتبوا (form II)\n# يُرَتِّبُوا (yurattibū) /ju.rat.ti.buː/: third-person masculine plural non-past active subjunctive/jussive of رَتَّبَ (rattaba)\n# يُرَتَّبُوا (yurattabū) /ju.rat.ta.buː/: third-person masculine plural non-past passive subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibū", "rattaba", "yurattabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبتن (form I)\n# رَتَبْتُنَّ (ratabtunna) /ra.tab.tun.na/: second-person feminine plural past active of رَتَبَ (rataba)\n# رُتِبْتُنَّ (rutibtunna) /ru.tib.tun.na/: second-person feminine plural past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabtunna", "rataba", "rutibtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبتن (form II)\n# رَتَّبْتُنَّ (rattabtunna) /rat.tab.tun.na/: second-person feminine plural past active of رَتَّبَ (rattaba)\n# رُتِّبْتُنَّ (ruttibtunna) /rut.tib.tun.na/: second-person feminine plural past passive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabtunna", "rattaba", "ruttibtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبن (form I)\n# تَرْتُبْنَ (tartubna) /tar.tub.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of رَتَبَ (rataba)\n# تُرْتَبْنَ (turtabna) /tur.tab.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubna", "rataba", "turtabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبن (form II)\n# تُرَتِّبْنَ (turattibna) /tu.rat.tib.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of رَتَّبَ (rattaba)\n# تُرَتَّبْنَ (turattabna) /tu.rat.tab.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibna", "rattaba", "turattabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ارتبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اُرْتُبْنَ • (urtubna) (form I) /ur.tub.na/\n# second-person feminine plural imperative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["urtubna", "rataba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبن (form I)\n# رَتَبْنَ (ratabna) /ra.tab.na/: third-person feminine plural past active of رَتَبَ (rataba)\n# رُتِبْنَ (rutibna) /ru.tib.na/: third-person feminine plural past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabna", "rataba", "rutibna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبن (form II)\n# رَتَّبْنَ (rattabna) /rat.tab.na/: third-person feminine plural past active of رَتَّبَ (rattaba)\n# رُتِّبْنَ (ruttibna) /rut.tib.na/: third-person feminine plural past passive of رَتَّبَ (rattaba)\n# رَتِّبْنَ (rattibna) /rat.tib.na/: second-person feminine plural imperative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabna", "rattaba", "ruttibna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتبن (form I)\n# يَرْتُبْنَ (yartubna) /jar.tub.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of رَتَبَ (rataba)\n# يُرْتَبْنَ (yurtabna) /jur.tab.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubna", "rataba", "yurtabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتبن (form II)\n# يُرَتِّبْنَ (yurattibna) /ju.rat.tib.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of رَتَّبَ (rattaba)\n# يُرَتَّبْنَ (yurattabna) /ju.rat.tab.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibna", "rattaba", "yurattabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "مراتب",
+      "tur": "noun",
+      "baslik": "مَرَاتِب • (marātib) pl",
+      "anlam": ["plural of مَرْتَبَة (martaba)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مَرْتَبَة"],
+      "okunus": ["marātib"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتبان (form I)\n# يَرْتُبَانِ (yartubāni) /jar.tu.baː.ni/: third-person masculine dual non-past active indicative of رَتَبَ (rataba)\n# يُرْتَبَانِ (yurtabāni) /jur.ta.baː.ni/: third-person masculine dual non-past passive indicative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubāni", "rataba", "yurtabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتبان (form II)\n# يُرَتِّبَانِ (yurattibāni) /ju.rat.ti.baː.ni/: third-person masculine dual non-past active indicative of رَتَّبَ (rattaba)\n# يُرَتَّبَانِ (yurattabāni) /ju.rat.ta.baː.ni/: third-person masculine dual non-past passive indicative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibāni", "rattaba", "yurattabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبا (form I)\n# تَرْتُبَا (tartubā) /tar.tu.baː/: inflection of رَتَبَ (rataba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُرْتَبَا (turtabā) /tur.ta.baː/: inflection of رَتَبَ (rataba):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubā", "rataba", "turtabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "ترتبا (form II)\n# تُرَتِّبَا (turattibā) /tu.rat.ti.baː/: inflection of رَتَّبَ (rattaba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُرَتَّبَا (turattabā) /tu.rat.ta.baː/: inflection of رَتَّبَ (rattaba):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibā", "rattaba", "turattabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ترتبان (form I)\n# تَرْتُبَانِ (tartubāni) /tar.tu.baː.ni/: inflection of رَتَبَ (rataba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُرْتَبَانِ (turtabāni) /tur.ta.baː.ni/: inflection of رَتَبَ (rataba):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tartubāni", "rataba", "turtabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبان (form II)\n# تُرَتِّبَانِ (turattibāni) /tu.rat.ti.baː.ni/: inflection of رَتَّبَ (rattaba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُرَتَّبَانِ (turattabāni) /tu.rat.ta.baː.ni/: inflection of رَتَّبَ (rattaba):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["turattibāni", "rattaba", "turattabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يرتبا (form I)\n# يَرْتُبَا (yartubā) /jar.tu.baː/: third-person masculine dual non-past active subjunctive/jussive of رَتَبَ (rataba)\n# يُرْتَبَا (yurtabā) /jur.ta.baː/: third-person masculine dual non-past passive subjunctive/jussive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yartubā", "rataba", "yurtabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتبا (form II)\n# يُرَتِّبَا (yurattibā) /ju.rat.ti.baː/: third-person masculine dual non-past active subjunctive/jussive of رَتَّبَ (rattaba)\n# يُرَتَّبَا (yurattabā) /ju.rat.ta.baː/: third-person masculine dual non-past passive subjunctive/jussive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yurattibā", "rattaba", "yurattabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتاب",
+      "tur": "verb",
+      "baslik": "أرتاب (form VIII)\n# أَرْتَابُ (ʔartābu) /ʔar.taː.bu/: first-person singular non-past active indicative of اِرْتَابَ (irtāba)\n# أَرْتَابَ (ʔartāba) /ʔar.taː.ba/: first-person singular non-past active subjunctive of اِرْتَابَ (irtāba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔartābu", "irtāba", "ʔartāba"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبا (form I)\n# رَتَبَا (ratabā) /ra.ta.baː/: third-person masculine dual past active of رَتَبَ (rataba)\n# رُتِبَا (rutibā) /ru.ti.baː/: third-person masculine dual past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabā", "rataba", "rutibā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبا (form II)\n# رَتَّبَا (rattabā) /rat.ta.baː/: third-person masculine dual past active of رَتَّبَ (rattaba)\n# رُتِّبَا (ruttibā) /rut.ti.baː/: third-person masculine dual past passive of رَتَّبَ (rattaba)\n# رَتِّبَا (rattibā) /rat.ti.baː/: second-person dual imperative of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabā", "rattaba", "ruttibā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبتما (form I)\n# رَتَبْتُمَا (ratabtumā) /ra.tab.tu.maː/: second-person dual past active of رَتَبَ (rataba)\n# رُتِبْتُمَا (rutibtumā) /ru.tib.tu.maː/: second-person dual past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabtumā", "rataba", "rutibtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبتما (form II)\n# رَتَّبْتُمَا (rattabtumā) /rat.tab.tu.maː/: second-person dual past active of رَتَّبَ (rattaba)\n# رُتِّبْتُمَا (ruttibtumā) /rut.tib.tu.maː/: second-person dual past passive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabtumā", "rattaba", "ruttibtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "رتبتا (form I)\n# رَتَبَتَا (ratabatā) /ra.ta.ba.taː/: third-person feminine dual past active of رَتَبَ (rataba)\n# رُتِبَتَا (rutibatā) /ru.ti.ba.taː/: third-person feminine dual past passive of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ratabatā", "rataba", "rutibatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "رتبتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "رتبتا (form II)\n# رَتَّبَتَا (rattabatā) /rat.ta.ba.taː/: third-person feminine dual past active of رَتَّبَ (rattaba)\n# رُتِّبَتَا (ruttibatā) /rut.ti.ba.taː/: third-person feminine dual past passive of رَتَّبَ (rattaba)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["rattabatā", "rattaba", "ruttibatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ارتبا",
+      "tur": "verb",
+      "baslik": "اُرْتُبَا • (urtubā) (form I) /ur.tu.baː/\n# second-person dual imperative of رَتَبَ (rataba)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["urtubā", "rataba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبك",
+      "tur": "verb",
+      "baslik": "أرتبك (form VIII)\n# أَرْتَبِكُ (ʔartabiku) /ʔar.ta.bi.ku/: first-person singular non-past active indicative of اِرْتَبَكَ (irtabaka)\n# أَرْتَبِكَ (ʔartabika) /ʔar.ta.bi.ka/: first-person singular non-past active subjunctive of اِرْتَبَكَ (irtabaka)\n# أَرْتَبِكْ (ʔartabik) /ʔar.ta.bik/: first-person singular non-past active jussive of اِرْتَبَكَ (irtabaka)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["ʔartabiku", "irtabaka", "ʔartabika"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "ارتابا",
+      "tur": "verb",
+      "baslik": "اِرْتَابَا • (irtābā) (form VIII) /ir.taː.baː/\n# inflection of اِرْتَابَ (irtāba):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["irtābā", "irtāba"],
+      "etimoloji": 1,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "ارتابي",
+      "tur": "verb",
+      "baslik": "اِرْتَابِي • (irtābī) (form VIII) /ir.taː.biː/\n# second-person feminine singular imperative of اِرْتَابَ (irtāba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["irtābī", "irtāba"],
+      "etimoloji": 1,
+      "bag": "kelime"
+    },
+    {
+      "madde": "ارتب",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "اِرْتَبْ • (irtab) (form VIII) /ir.tab/\n# second-person masculine singular imperative of اِرْتَابَ (irtāba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["irtab", "irtāba"],
+      "etimoloji": 1,
+      "bag": "kelime"
+    },
+    {
+      "madde": "ارتبكن",
+      "tur": "verb",
+      "baslik": "ارتبكن (form VIII)\n# اِرْتَبَكْنَ (irtabakna) /ir.ta.bak.na/: third-person feminine plural past active of اِرْتَبَكَ (irtabaka)\n# اِرْتَبِكْنَ (irtabikna) /ir.ta.bik.na/: second-person feminine plural imperative of اِرْتَبَكَ (irtabaka)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["irtabakna", "irtabaka", "irtabikna"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "ارتبنا",
+      "tur": "verb",
+      "baslik": "اِرْتَبْنَا • (irtabnā) (form VIII) /ir.tab.naː/\n# first-person plural past active of اِرْتَابَ (irtāba)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["irtabnā", "irtāba"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "ترتبك",
+      "tur": "verb",
+      "baslik": "ترتبك (form VIII)\n# تَرْتَبِكُ (tartabiku) /tar.ta.bi.ku/: inflection of اِرْتَبَكَ (irtabaka):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَرْتَبِكَ (tartabika) /tar.ta.bi.ka/: inflection of اِرْتَبَكَ (irtabaka):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tartabiku", "irtabaka", "tartabika"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "ترتبكن",
+      "tur": "verb",
+      "baslik": "تَرْتَبِكْنَ • (tartabikna) (form VIII) /tar.ta.bik.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of اِرْتَبَكَ (irtabaka)",
+      "etiket": ["form-viii", "no-gloss"],
+      "okunus": ["tartabikna", "irtabaka"],
+      "etimoloji": 1,
+      "bag": "ek"
+    },
+    {
+      "madde": "يرتب",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتب (form IV)\n# يُرْتِبُ (yurtibu) /jur.ti.bu/: third-person masculine singular non-past active indicative of أَرْتَبَ (ʔartaba)\n# يُرْتَبُ (yurtabu) /jur.ta.bu/: third-person masculine singular non-past passive indicative of أَرْتَبَ (ʔartaba)\n# يُرْتِبَ (yurtiba) /jur.ti.ba/: third-person masculine singular non-past active subjunctive of أَرْتَبَ (ʔartaba)\n# يُرْتَبَ (yurtaba) /jur.ta.ba/: thir",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibu", "ʔartaba", "yurtabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتب",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "ترتب (form IV)\n# تُرْتِبُ (turtibu) /tur.ti.bu/: inflection of أَرْتَبَ (ʔartaba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُرْتَبُ (turtabu) /tur.ta.bu/: inflection of أَرْتَبَ (ʔartaba):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibu", "ʔartaba", "turtabu"]
+    },
+    {
+      "madde": "ترتبين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبين (form IV)\n# تُرْتِبِينَ (turtibīna) /tur.ti.biː.na/: second-person feminine singular non-past active indicative of أَرْتَبَ (ʔartaba)\n# تُرْتَبِينَ (turtabīna) /tur.ta.biː.na/: second-person feminine singular non-past passive indicative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibīna", "ʔartaba", "turtabīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبي",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبي (form IV)\n# تُرْتِبِي (turtibī) /tur.ti.biː/: second-person feminine singular non-past active subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# تُرْتَبِي (turtabī) /tur.ta.biː/: second-person feminine singular non-past passive subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibī", "ʔartaba", "turtabī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نرتب",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "نرتب (form IV)\n# نُرْتِبُ (nurtibu) /nur.ti.bu/: first-person plural non-past active indicative of أَرْتَبَ (ʔartaba)\n# نُرْتَبُ (nurtabu) /nur.ta.bu/: first-person plural non-past passive indicative of أَرْتَبَ (ʔartaba)\n# نُرْتِبَ (nurtiba) /nur.ti.ba/: first-person plural non-past active subjunctive of أَرْتَبَ (ʔartaba)\n# نُرْتَبَ (nurtaba) /nur.ta.ba/: first-person plural non-past passive sub",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nurtibu", "ʔartaba", "nurtabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبون (form IV)\n# تُرْتِبُونَ (turtibūna) /tur.ti.buː.na/: second-person masculine plural non-past active indicative of أَرْتَبَ (ʔartaba)\n# تُرْتَبُونَ (turtabūna) /tur.ta.buː.na/: second-person masculine plural non-past passive indicative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibūna", "ʔartaba", "turtabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبوا (form IV)\n# تُرْتِبُوا (turtibū) /tur.ti.buː/: second-person masculine plural non-past active subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# تُرْتَبُوا (turtabū) /tur.ta.buː/: second-person masculine plural non-past passive subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibū", "ʔartaba", "turtabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتبون (form IV)\n# يُرْتِبُونَ (yurtibūna) /jur.ti.buː.na/: third-person masculine plural non-past active indicative of أَرْتَبَ (ʔartaba)\n# يُرْتَبُونَ (yurtabūna) /jur.ta.buː.na/: third-person masculine plural non-past passive indicative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibūna", "ʔartaba", "yurtabūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتبوا (form IV)\n# يُرْتِبُوا (yurtibū) /jur.ti.buː/: third-person masculine plural non-past active subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# يُرْتَبُوا (yurtabū) /jur.ta.buː/: third-person masculine plural non-past passive subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibū", "ʔartaba", "yurtabū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "ترتبن (form IV)\n# تُرْتِبْنَ (turtibna) /tur.tib.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# تُرْتَبْنَ (turtabna) /tur.tab.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibna", "ʔartaba", "turtabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يرتبن (form IV)\n# يُرْتِبْنَ (yurtibna) /jur.tib.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# يُرْتَبْنَ (yurtabna) /jur.tab.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibna", "ʔartaba", "yurtabna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبت",
+      "tur": "verb",
+      "baslik": "أرتبت (form IV)\n# أَرْتَبْتُ (ʔartabtu) /ʔar.tab.tu/: first-person singular past active of أَرْتَبَ (ʔartaba)\n# أَرْتَبْتَ (ʔartabta) /ʔar.tab.ta/: second-person masculine singular past active of أَرْتَبَ (ʔartaba)\n# أَرْتَبْتِ (ʔartabti) /ʔar.tab.ti/: second-person feminine singular past active of أَرْتَبَ (ʔartaba)\n# أَرْتَبَتْ (ʔartabat) /ʔar.ta.bat/: third-person feminine singular past active ",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabtu", "ʔartaba", "ʔartabta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبا",
+      "tur": "verb",
+      "baslik": "أرتبا (form IV)\n# أَرْتَبَا (ʔartabā) /ʔar.ta.baː/: third-person masculine dual past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبَا (ʔurtibā) /ʔur.ti.baː/: third-person masculine dual past passive of أَرْتَبَ (ʔartaba)\n# أَرْتِبَا (ʔartibā) /ʔar.ti.baː/: second-person dual imperative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabā", "ʔartaba", "ʔurtibā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبتما",
+      "tur": "verb",
+      "baslik": "أرتبتما (form IV)\n# أَرْتَبْتُمَا (ʔartabtumā) /ʔar.tab.tu.maː/: second-person dual past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبْتُمَا (ʔurtibtumā) /ʔur.tib.tu.maː/: second-person dual past passive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabtumā", "ʔartaba", "ʔurtibtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبنا",
+      "tur": "verb",
+      "baslik": "أرتبنا (form IV)\n# أَرْتَبْنَا (ʔartabnā) /ʔar.tab.naː/: first-person plural past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبْنَا (ʔurtibnā) /ʔur.tib.naː/: first-person plural past passive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabnā", "ʔartaba", "ʔurtibnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبتا",
+      "tur": "verb",
+      "baslik": "أرتبتا (form IV)\n# أَرْتَبَتَا (ʔartabatā) /ʔar.ta.ba.taː/: third-person feminine dual past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبَتَا (ʔurtibatā) /ʔur.ti.ba.taː/: third-person feminine dual past passive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabatā", "ʔartaba", "ʔurtibatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتبان (form IV)\n# يُرْتِبَانِ (yurtibāni) /jur.ti.baː.ni/: third-person masculine dual non-past active indicative of أَرْتَبَ (ʔartaba)\n# يُرْتَبَانِ (yurtabāni) /jur.ta.baː.ni/: third-person masculine dual non-past passive indicative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibāni", "ʔartaba", "yurtabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبتم",
+      "tur": "verb",
+      "baslik": "أرتبتم (form IV)\n# أَرْتَبْتُمْ (ʔartabtum) /ʔar.tab.tum/: second-person masculine plural past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبْتُمْ (ʔurtibtum) /ʔur.tib.tum/: second-person masculine plural past passive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabtum", "ʔartaba", "ʔurtibtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبوا",
+      "tur": "verb",
+      "baslik": "أرتبوا (form IV)\n# أَرْتَبُوا (ʔartabū) /ʔar.ta.buː/: third-person masculine plural past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبُوا (ʔurtibū) /ʔur.ti.buː/: third-person masculine plural past passive of أَرْتَبَ (ʔartaba)\n# أَرْتِبُوا (ʔartibū) /ʔar.ti.buː/: second-person masculine plural imperative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabū", "ʔartaba", "ʔurtibū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبن",
+      "tur": "verb",
+      "baslik": "أرتبن (form IV)\n# أَرْتَبْنَ (ʔartabna) /ʔar.tab.na/: third-person feminine plural past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبْنَ (ʔurtibna) /ʔur.tib.na/: third-person feminine plural past passive of أَرْتَبَ (ʔartaba)\n# أَرْتِبْنَ (ʔartibna) /ʔar.tib.na/: second-person feminine plural imperative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabna", "ʔartaba", "ʔurtibna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبتن",
+      "tur": "verb",
+      "baslik": "أرتبتن (form IV)\n# أَرْتَبْتُنَّ (ʔartabtunna) /ʔar.tab.tun.na/: second-person feminine plural past active of أَرْتَبَ (ʔartaba)\n# أُرْتِبْتُنَّ (ʔurtibtunna) /ʔur.tib.tun.na/: second-person feminine plural past passive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartabtunna", "ʔartaba", "ʔurtibtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبا (form IV)\n# تُرْتِبَا (turtibā) /tur.ti.baː/: inflection of أَرْتَبَ (ʔartaba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُرْتَبَا (turtabā) /tur.ta.baː/: inflection of أَرْتَبَ (ʔartaba):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/ju",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibā", "ʔartaba", "turtabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "ترتبان (form IV)\n# تُرْتِبَانِ (turtibāni) /tur.ti.baː.ni/: inflection of أَرْتَبَ (ʔartaba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُرْتَبَانِ (turtabāni) /tur.ta.baː.ni/: inflection of أَرْتَبَ (ʔartaba):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["turtibāni", "ʔartaba", "turtabāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يرتبا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يرتبا (form IV)\n# يُرْتِبَا (yurtibā) /jur.ti.baː/: third-person masculine dual non-past active subjunctive/jussive of أَرْتَبَ (ʔartaba)\n# يُرْتَبَا (yurtabā) /jur.ta.baː/: third-person masculine dual non-past passive subjunctive/jussive of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yurtibā", "ʔartaba", "yurtabā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أرتبي",
+      "tur": "verb",
+      "baslik": "أَرْتِبِي • (ʔartibī) (form IV) /ʔar.ti.biː/\n# second-person feminine singular imperative of أَرْتَبَ (ʔartaba)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔartibī", "ʔartaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبي",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تَرَتَّبِي • (tarattabī) (form V) /ta.rat.ta.biː/\n# second-person feminine singular imperative of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabī", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبوا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تَرَتَّبُوا • (tarattabū) (form V) /ta.rat.ta.buː/\n# inflection of تَرَتَّبَ (tarattaba):\n## third-person masculine plural past active\n## second-person masculine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabū", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبن",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "تَرَتَّبْنَ • (tarattabna) (form V) /ta.rat.tab.na/\n# inflection of تَرَتَّبَ (tarattaba):\n## third-person feminine plural past active\n## second-person feminine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَرَتَّبَا • (tarattabā) (form V) /ta.rat.ta.baː/\n# inflection of تَرَتَّبَ (tarattaba):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبت",
+      "tur": "verb",
+      "baslik": "ترتبت (form V)\n# تَرَتَّبْتُ (tarattabtu) /ta.rat.tab.tu/: first-person singular past active of تَرَتَّبَ (tarattaba)\n# تَرَتَّبْتَ (tarattabta) /ta.rat.tab.ta/: second-person masculine singular past active of تَرَتَّبَ (tarattaba)\n# تَرَتَّبْتِ (tarattabti) /ta.rat.tab.ti/: second-person feminine singular past active of تَرَتَّبَ (tarattaba)\n# تَرَتَّبَتْ (tarattabat) /ta.rat.ta.bat/: third-perso",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabtu", "tarattaba", "tarattabta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أترتب",
+      "tur": "verb",
+      "baslik": "أترتب (form V)\n# أَتَرَتَّبُ (ʔatarattabu) /ʔa.ta.rat.ta.bu/: first-person singular non-past active indicative of تَرَتَّبَ (tarattaba)\n# أَتَرَتَّبَ (ʔatarattaba) /ʔa.ta.rat.ta.ba/: first-person singular non-past active subjunctive of تَرَتَّبَ (tarattaba)\n# أَتَرَتَّبْ (ʔatarattab) /ʔa.ta.rat.tab/: first-person singular non-past active jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔatarattabu", "tarattaba", "ʔatarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبين",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبِينَ • (tatarattabīna) (form V) /ta.ta.rat.ta.biː.na/\n# second-person feminine singular non-past active indicative of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabīna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبنا",
+      "tur": "verb",
+      "baslik": "تَرَتَّبْنَا • (tarattabnā) (form V) /ta.rat.tab.naː/\n# first-person plural past active of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabnā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبتن",
+      "tur": "verb",
+      "baslik": "تَرَتَّبْتُنَّ • (tarattabtunna) (form V) /ta.rat.tab.tun.na/\n# second-person feminine plural past active of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabtunna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبتا",
+      "tur": "verb",
+      "baslik": "تَرَتَّبَتَا • (tarattabatā) (form V) /ta.rat.ta.ba.taː/\n# third-person feminine dual past active of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabatā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبتما",
+      "tur": "verb",
+      "baslik": "تَرَتَّبْتُمَا • (tarattabtumā) (form V) /ta.rat.tab.tu.maː/\n# second-person dual past active of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabtumā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبان",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبَانِ • (tatarattabāni) (form V) /ta.ta.rat.ta.baː.ni/\n# inflection of تَرَتَّبَ (tarattaba):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabāni", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتب",
+      "tur": "verb",
+      "baslik": "تترتب (form V)\n# تَتَرَتَّبُ (tatarattabu) /ta.ta.rat.ta.bu/: inflection of تَرَتَّبَ (tarattaba):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتَرَتَّبَ (tatarattaba) /ta.ta.rat.ta.ba/: inflection of تَرَتَّبَ (tarattaba):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine sing",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabu", "tarattaba", "tatarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "ترتبتم",
+      "tur": "verb",
+      "baslik": "تَرَتَّبْتُمْ • (tarattabtum) (form V) /ta.rat.tab.tum/\n# second-person masculine plural past active of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tarattabtum", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتب",
+      "tur": "verb",
+      "baslik": "يترتب (form V)\n# يَتَرَتَّبُ (yatarattabu) /ja.ta.rat.ta.bu/: third-person masculine singular non-past active indicative of تَرَتَّبَ (tarattaba)\n# يُتَرَتَّبُ (yutarattabu) /ju.ta.rat.ta.bu/: third-person masculine singular non-past passive indicative of تَرَتَّبَ (tarattaba)\n# يَتَرَتَّبَ (yatarattaba) /ja.ta.rat.ta.ba/: third-person masculine singular non-past active subjunctive of تَرَتَّبَ (t",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabu", "tarattaba", "yutarattabu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتبان",
+      "tur": "verb",
+      "baslik": "يَتَرَتَّبَانِ • (yatarattabāni) (form V) /ja.ta.rat.ta.baː.ni/\n# third-person masculine dual non-past active indicative of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabāni", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبن",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبْنَ • (tatarattabna) (form V) /ta.ta.rat.tab.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبون",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبُونَ • (tatarattabūna) (form V) /ta.ta.rat.ta.buː.na/\n# second-person masculine plural non-past active indicative of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabūna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبي",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبِي • (tatarattabī) (form V) /ta.ta.rat.ta.biː/\n# second-person feminine singular non-past active subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabī", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبوا",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبُوا • (tatarattabū) (form V) /ta.ta.rat.ta.buː/\n# second-person masculine plural non-past active subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabū", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتبن",
+      "tur": "verb",
+      "baslik": "يَتَرَتَّبْنَ • (yatarattabna) (form V) /ja.ta.rat.tab.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتبون",
+      "tur": "verb",
+      "baslik": "يَتَرَتَّبُونَ • (yatarattabūna) (form V) /ja.ta.rat.ta.buː.na/\n# third-person masculine plural non-past active indicative of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabūna", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تترتبا",
+      "tur": "verb",
+      "baslik": "تَتَرَتَّبَا • (tatarattabā) (form V) /ta.ta.rat.ta.baː/\n# inflection of تَرَتَّبَ (tarattaba):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tatarattabā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نترتب",
+      "tur": "verb",
+      "baslik": "نترتب (form V)\n# نَتَرَتَّبُ (natarattabu) /na.ta.rat.ta.bu/: first-person plural non-past active indicative of تَرَتَّبَ (tarattaba)\n# نَتَرَتَّبَ (natarattaba) /na.ta.rat.ta.ba/: first-person plural non-past active subjunctive of تَرَتَّبَ (tarattaba)\n# نَتَرَتَّبْ (natarattab) /na.ta.rat.tab/: first-person plural non-past active jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["natarattabu", "tarattaba", "natarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتبا",
+      "tur": "verb",
+      "baslik": "يَتَرَتَّبَا • (yatarattabā) (form V) /ja.ta.rat.ta.baː/\n# third-person masculine dual non-past active subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabā", "tarattaba"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يترتبوا",
+      "tur": "verb",
+      "baslik": "يَتَرَتَّبُوا • (yatarattabū) (form V) /ja.ta.rat.ta.buː/\n# third-person masculine plural non-past active subjunctive/jussive of تَرَتَّبَ (tarattaba)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yatarattabū", "tarattaba"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Derived from the active participle of رَتَبَ (rataba, “to be constant, firm, steady, motionless; to stand upright”).",
+      "kognatlar": [
+        ["رَتَبَ", "رتب#Arabic"],
+        ["constant", "constant"],
+        ["firm", "firm"],
+        ["steady", "steady"],
+        ["motionless", "motionless"],
+        ["stand", "stand"],
+        ["upright", "upright"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Verbal noun of رَتَّبَ (rattaba, “to arrange, to put in order”).",
+      "kognatlar": [
+        ["رَتَّبَ", "رتب#Arabic"],
+        ["arrange", "arrange"],
+        ["put", "put"],
+        ["order", "order"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic تَرْتِيب (tartīb)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic ترتيبي\nFrom تَرْتِيب (tartīb, “order”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["تَرْتِيب", "ترتيب#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["order", "order"],
+        ["تَرْتِيب", "ترتيب#Arabic"],
+        ["order", "order"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Derived from the active participle of رَتَّبَ (rattaba, “to arrange, to fix a salary for”).",
+      "kognatlar": [
+        ["رَتَّبَ", "رتب#Arabic"],
+        ["arrange", "arrange"],
+        ["fix", "fix"],
+        ["salary", "salary"]
+      ]
+    },
+    {
+      "metin": "Derived from the passive participle of رَتَّبَ (rattaba, “to arrange, to fix a salary for”).",
+      "kognatlar": [
+        ["رَتَّبَ", "رتب#Arabic"],
+        ["arrange", "arrange"],
+        ["fix", "fix"],
+        ["salary", "salary"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "MRTB",
+    "kok_maddesi": "Back to library EtymArab MRTB مرتب BP – • HDAL • © SG | 15Feb2021 √MRTB “root” ▪ MRTB_1 ‘…’ ↗ … ▪ MRTB_2 ‘…’ ↗ … ▪ … – ▪ … ▪ … ▪ … ▪ … – – Sources ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;",
+    "kelime_maddeleri": [],
+    "yer_tutucu": true
+  },
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "cognition.n.01",
+    "orta": "noun.cognition",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "category.n.02",
+    "dayanak_tanim": "a general concept that marks divisions or coordinations in a conceptual scheme",
+    "synset_sayisi": 51
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 8,
+      "merkez_kok": "عبء",
+      "merkez_mana": "Ta'bi'e: hazırlamak, donatmak; ibâ': yük",
+      "boy": 121
+    },
+    "ince": {
+      "kume": 35,
+      "merkez_kok": "حصل",
+      "merkez_mana": "Hasl: elde etmek, sonuçlanmak; hâsıl",
+      "boy": 37
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "act.v.02",
+    "adjust.v.01",
+    "arrange.v.01",
+    "arrange.v.02",
+    "arrange.v.07",
+    "cause.v.01",
+    "classification.n.02",
+    "classify.v.01",
+    "clean.v.01",
+    "cleanse.v.01",
+    "construct.v.01",
+    "content.n.05",
+    "degree.n.01",
+    "degree.n.02",
+    "dispose.v.03",
+    "do.v.03",
+    "fix.v.12",
+    "form.v.01",
+    "get_the_better_of.v.01",
+    "groom.v.03",
+    "make.v.01",
+    "ordain.v.02",
+    "order.v.05",
+    "ordering.n.01",
+    "organize.v.02",
+    "pack.v.01",
+    "perform.v.01",
+    "placement.n.01",
+    "plant.v.01",
+    "process.n.02",
+    "put.v.01",
+    "rate.v.01",
+    "reduce.v.01",
+    "roll.v.12",
+    "settle.v.11",
+    "shape.v.02",
+    "shape.v.03",
+    "status.n.01",
+    "structure.n.03",
+    "suffice.v.01",
+    "taxonomic_group.n.01",
+    "tidy.v.01",
+    "transferred_property.n.01"
+  ],
+  "muhassas": {
+    "kitap": "(giriş)",
+    "kok_gecis": 45.0,
+    "kitapta_gecis": 3.0,
+    "zenginlesme": 13.76
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "لفلان مرتبة عند السلطان ومنزلة. وهو من أهل المراتب، وهو في أعلى الرتب.",
+        "prototipe_benzerlik": 0.358,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.358
+  }
+}

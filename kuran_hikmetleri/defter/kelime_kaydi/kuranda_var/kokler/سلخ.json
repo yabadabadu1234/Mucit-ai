@@ -1,0 +1,997 @@
+{
+  "kok": "سلخ",
+  "tur": "fiil",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["kuran-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Temas",
+  "baz_ayrim": "derisini yüz",
+  "tur_kuran": {
+    "fiil": 3,
+    "isim": 0
+  },
+  "fiil": "derisini yüz",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "kural",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "س",
+    "fasil": "سل",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "anlam": "Selh: derisini yüzmek; sülh",
+  "esas_manalar": "bir şeyi derisinden çıkarmak, yüzmek{çekip çıkarmak{ayın çıkması}}",
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "SELH",
+        "tur": "i.",
+        "koken": "✅Ar. selḫ✅",
+        "yazilis": "ﺳﻠﺦ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kesilmiş hayvanın derisini yüzme, soyma, çıkarma✅"
+          },
+          {
+            "no": 2,
+            "etiket": "edeb.",
+            "tanim": "✅Başkasına âit bir şiiri, anlamına dokunmadan sâdece kelime değiştirmek sûretiyle kendine mal etme, sâhiplenme✅",
+            "misaller": [
+              ["Yarı yoldan ziyâde yerden uzak / Yarı yoldan ziyâde mâha yakın", ""],
+              ["Zemîne ırak âsumâna yakın", ""],
+              [
+                "mısrâını -tevârüt ve tesâdüf kabîlinden- okşadığını burada kaydetmeyi lüzumlu gördük",
+                "Kemal E. Kürkçüoğlu"
+              ],
+              ["ilmam", ""],
+              ["selh", ""],
+              ["deri yüzmek", ""],
+              [
+                "anlamına geldiğine göre yapılan işin eskilerce nasıl telakkî edildiğini anlamak güç olmasa gerek",
+                "Mehmet Çavuşoğlu"
+              ]
+            ]
+          },
+          {
+            "no": 3,
+            "tanim": "✅Her Arabî ayın son günü✅",
+            "misaller": [
+              ["Selh-i muharrem.", ""],
+              ["Selh-i ramazan.", ""]
+            ]
+          }
+        ],
+        "kelime": ["سَلْخ"]
+      },
+      {
+        "madde": "İNSİLÂH",
+        "tur": "i.",
+        "koken": "✅Ar. selḫ “hayvanın derisini yüzmek, soymak, çıkarmak”tan insilāḫ✅",
+        "yazilis": "ﺍﻧﺴﻼﺥ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Soyulup çıkarılma, soyulma✅",
+            "misaller": [
+              ["Kâbe-i kûyunda uşşâkın görüp ihrâm-bend / Kisve-i atlastan eyler arş-ı a’lâ insilâh", "Leskofçalı Gālib"]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅(Hayvanın) Derisi yüzülme✅"
+          }
+        ],
+        "kelime": ["اِنْسِلَاخ"]
+      },
+      {
+        "madde": "İNSİLÂH",
+        "metin": "✅( ﺍﻧﺴﻼﺥ ) i. (Ar. selḫ “hayvanın derisini yüzmek, soymak, çıkarmak”tan insilāḫ ) 1. Soyulup çıkarılma, soyulma: Kâbe-i kûyunda uşşâkın görüp ihrâm-bend / Kisve-i atlastan eyler arş-ı a’lâ insilâh (Leskofçalı Gālib). 2. (Hayvanın) Derisi yüzülme.✅",
+        "arapca": ["انسلاخ"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "selh",
+        "koken": "❌sînin fethi ve lâmın sükûnuyla❌",
+        "yazilis": "اَلسَّلْخُ",
+        "okunus": "es-selh",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Mezbûhun derisini yüzüp çıkarmak manâsınadır;✅❌ yukâlu: سَلَخَ الشَّاةَ سَلْخًا مِنَ الْبَابِ اْلأَوَّلِ وَالثَّالِثِ إِذَا كَشَطَ جِلْدَهَا ❌✅Ve insân arkasından libâsını soymakta dahi istimâl olunur;✅❌ yukâlu: سَلَخَتِ الْمَرْأَةُ دِرْعَهَا إِذَا نَزَعَتْ وَمِنْهُ سَلَخَ اللهُ النَّهَارَ مِنَ اللَّيْلِ أَيِ اسْتَلَّهُ ❌✅Yanî “Hak taâlâ nehârı leylden sıyırıp çıkardı.” Ve سَلْخٌ [selh] Ay âhir olmak manâsına istimâl olunur;✅❌ yukâlu: سَلَخَ الشَّهْرَ إِذَا مَضَى ❌✅Ve ayı âhire yetiştirmek, yanî ayın âhirine vâsıl olmak manâsına müstameldir;✅❌ yukâlu: سَلَخَ فُلاَنٌ شَهْرَهُ أَيْ أَمْضَاهُ وَصَارَ فِي آخِرِهِ ❌✅Ve nebât sararıp kurumağa başladıktan sonra yine yeşerip tâzelenmek manâsına müstameldir;✅❌ yukâlu: سَلَخَ النَّبَاتُ إِذَا اخْضَرَّ بَعْدَ الْهَيْجِ ❌✅Ve yılan kavlamak manâsınadır;✅❌ yukâlu: سَلَخَتِ الْحَيَّةُ إِذَا انْسَرَى عَنْ سَلْخَتِهَا ❌✅Burada müellif fileynin birini müennes ve birini müzekker îrâdı حَيَّةٌ [hayyet] lafzının tenîs ve tezkîrine mebnîdir.✅",
+            "misaller": [
+              ["سَلَخَ الشَّاةَ سَلْخًا مِنَ الْبَابِ اْلأَوَّلِ وَالثَّالِثِ إِذَا كَشَطَ جِلْدَهَا", ""],
+              [
+                "سَلَخَتِ الْمَرْأَةُ دِرْعَهَا إِذَا نَزَعَتْ وَمِنْهُ سَلَخَ اللهُ النَّهَارَ مِنَ اللَّيْلِ أَيِ اسْتَلَّهُ",
+                ""
+              ],
+              ["سَلَخَ الشَّهْرَ إِذَا مَضَى", ""],
+              ["سَلَخَ فُلاَنٌ شَهْرَهُ أَيْ أَمْضَاهُ وَصَارَ فِي آخِرِهِ", ""],
+              ["سَلَخَ النَّبَاتُ إِذَا اخْضَرَّ بَعْدَ الْهَيْجِ", ""],
+              ["سَلَخَتِ الْحَيَّةُ إِذَا انْسَرَى عَنْ سَلْخَتِهَا", ""]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅سَلْخٌ [selh] Ayın âhir gününe ıtlâk olunur ki tesmiye bil-masdardır yâhûd bi-manâ mefûldür.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅mezbûhtan yüzülüp tulum çıkartılan deriye denir.✅"
+          }
+        ],
+        "kelime": ["سَلْخ"]
+      },
+      {
+        "madde": "insilah",
+        "koken": "❌إِنْفِعَالٌ [infiâl] vezninde❌",
+        "yazilis": "اَلْإِنْسِلاَخُ",
+        "okunus": "el-insilâh",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Zebîhanın derisi yüzülüp çıkarılmak manâsınadır. Bu münâsebetle سَلْخٌ [selh] gibi, ay âhir olmak manâsına istimâl olur;✅❌ yukâlu: إِنْسَلَخَ الشَّهْرُ إِذَا مَضَى ❌✅Ve gündüz geceden sıyrılıp çıkmak manâsına müstameldir;✅❌ yukâlu: سَلَخَ اللهُ النَّهَارَ مِنَ اللَّيْلِ فَانْسَلَخَ❌",
+            "misaller": [
+              ["إِنْسَلَخَ الشَّهْرُ إِذَا مَضَى", ""],
+              ["سَلَخَ اللهُ النَّهَارَ مِنَ اللَّيْلِ فَانْسَلَخَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِنْسِلَاخ"]
+      },
+      {
+        "madde": "salih",
+        "metin": "✅اَلسَّالِخُ [es-sâlih] Şol uyuz illetine ıtlâk olunur ki isâbet eylediği devenin derisi soyulup çıkar ola. Ve سَالِخٌ [sâlih] Siyâh yılana denir ki pek iri olur, beher sene kavulduğu için ıtlâk olunmuştur, Müennesinde أَسْوَدَةٌ [esvedet] denir, سَالِخَةٌ [sâlihat] ile sıfatlanmaz;✅❌ yukâlu: أَسْوَدُ سَالِخٌ وَأَسْوَدَانِ سَالِخٌ يَعْنِى لاَ تُثَنَّى فِي الصِّفَةِ وَيُقَالُ أَسَاوِدُ سَالِخَةٌ وَسَوَالِخُ وَسُلَّخٌ كَرُكَّعٍ وَسُلَّخَةٌ بِالْهَاءِ❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "selh",
+        "koken": "❌sînin fethiyle ve lâmın sükûnuyla❌",
+        "yazilis": "اَلسَّلْخُ",
+        "okunus": "es-selh",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Deri soymağa derler;✅❌ yukâlu: سَلَخْتُ جِلْدُ الشَّاةِ أَسْلُخُ وَأَسْلَخُ سَلْخًا مِنَ الْبَابِ الْأَوَّلِ وَالثَّالِثِ ❌✅Ve سَلْخٌ [selh] Ayı âhir etmeğe de derler;✅❌ yukâlu: سَلَخْتُ الشَّهْرَ إِذَا أَمْضَيْتَهُ وَصِرْتَ فِي آخِرِهِ❌",
+            "misaller": [
+              ["سَلَخْتُ جِلْدُ الشَّاةِ أَسْلُخُ وَأَسْلَخُ سَلْخًا مِنَ الْبَابِ الْأَوَّلِ وَالثَّالِثِ", ""],
+              ["سَلَخْتُ الشَّهْرَ إِذَا أَمْضَيْتَهُ وَصِرْتَ فِي آخِرِهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["سَلْخ"]
+      },
+      {
+        "madde": "insilah",
+        "koken": "❌hemzenin kesriyle❌",
+        "yazilis": "اَلْإِنْسِلَاخُ",
+        "okunus": "el-insilâh",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesne bir nesneden sıyrılıp çıkmak;✅❌ yukâlu: إِنْسَلَخَ الشَّهْرُ مِنْ سَنَةٍ وَالرَّجُلُ مِنْ ثِيَابِهِ وَالْحَيَّةُ مِنْ قِشْرِهَا وَالنَّهَارُ مِنَ اللَّيْلِ❌",
+            "misaller": [
+              [
+                "إِنْسَلَخَ الشَّهْرُ مِنْ سَنَةٍ وَالرَّجُلُ مِنْ ثِيَابِهِ وَالْحَيَّةُ مِنْ قِشْرِهَا وَالنَّهَارُ مِنَ اللَّيْلِ",
+                ""
+              ]
+            ]
+          }
+        ],
+        "kelime": ["اِنْسِلَاخ"]
+      },
+      {
+        "madde": "salih",
+        "metin": "✅اَلسَّالِخُ [es-sâlih] Karayılan;✅❌ yukâlu: أَسْوَدُ سَالِخٌ بِلَا إِضَافَةٍ ❌✅Yanî bu sıfat tarîkiyle zikr olunur, izâfet tarîkiyle zikr olunmaz, zîrâ her yıl derisin سَلْخٌ [selh] etmeden hâlî olmaz; müennesinde أَسْوَدَةٌ [esvedet] derler سَالِخَةٌ [sâlihat] ile sıfatlanmaz.✅",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "selh",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Deri yüzme✅"
+          }
+        ],
+        "kelime": ["سَلْخ"]
+      },
+      {
+        "madde": "selhhâne",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kesim yeri, mezbaha, salhane✅"
+          }
+        ],
+        "kelime": ["سَلْخ"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "سَلَخَ",
+      "metin": "(سَلَخَ) السِّينُ وَاللَّامُ وَالْخَاءُ أَصْلٌ وَاحِدٌ، وَهُوَ إِخْرَاجُ الشَّيْءِ عَنْ جِلْدِهِ. ثُمَّ يُحْمَلُ عَلَيْهِ. وَالْأَصْلُ سَلَخْتُ جِلْدَةَ الشَّاةِ سَلْخًا. وَالسِّلْخُ: جِلْدُ الْحَيَّةِ تَنْسَلِخُ. وَيُقَالُ أَسْوَدٌ سَالِخٌ لِأَنَّهُ يَسْلَخُ جِلْدَهُ كُلَّ عَامٍ فِيمَا يُقَالُ. وَحَكَى بَعْضُهُمْ سَلَخَتِ الْمَرْأَةُ دِرْعَهَا: نَزَعَتْهُ. وَمِنْ قِيَاسِ الْبَابِ: سَلَخْتُ الشَّهْرَ، إِذَا صِرْتَ فِي آخِرِ يَوْمِهِ. وَهَذَا مَجَازٌ. وَانْسَلَخَ الشَّهْرُ، وَانْسَلَخَ النَّهَارُ مِنَ اللَّيْلِ الْمُقْبِلِ. وَمِنَ الْبَابِ نَخْلَةٌ مِسْلَاخٌ، وَهِيَ الَّتِي تَنْثُرُ بُسْرَهَا أَخْضَرَ.",
+      "baslik_tr": "✅Seleha (سَلَخَ)✅",
+      "metin_tr": "✅(سَلَخَ) Sîn, lâm ve hâ harfleri tek bir asla delâlet eder ki o da bir şeyi derisinden (cildinden) çıkarmaktır. Sonra diğer manalar bu asla hamledilir. Bu bâbın aslı «سَلَخْتُ جِلْدَةَ الشَّاةِ سَلْخًا» (Koyunun derisini yüzdüm) tabiridir. «السِّلْخُ» (es-Silh), yılanın sıyrılıp çıkardığı derisidir (kavıdır). Rivayete göre her sene derisini değiştirdiği için «أَسْوَدٌ سَالِخٌ» (Esved-i sâlih: deri değiştiren siyah yılan) denilir. Bazı lügat âlimleri «سَلَخَتِ الْمَرْأَةُ دِرْعَهَا» (Kadın gömleğini/zırhını çıkardı) ifadesini «نَزَعَتْهُ» (onu çıkarıp attı) manasında nakletmişlerdir. Bu bâbın kıyasından olarak «سَلَخْتُ الشَّهْرَ» denilir ki ayın son gününe vasıl olduğun vakit istimal olunur; bu ise mecazdır. Keza «انْسَلَخَ الشَّهْرُ» (Ay çıktı/sona erdi) ve «انْسَلَخَ النَّهَارُ مِنَ اللَّيْلِ الْمُقْبِلِ» (Gündüz, yaklaşan geceden sıyrılıp çıktı) tabirleri de böyledir. Bu bâbdan «نَخْلَةٌ مِسْلَاخٌ» (Mislâh hurma ağacı) tabiri vardır ki koruğunu (olgunlaşmamış hurmasını) henüz yeşil iken döken hurma ağacına denir.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "السين واللام",
+    "baslik": "سلخ",
+    "mihveri": "نَزْع ما هو ملتصق محيط بظاهر الشيء فينكشف الشيء: كسلخ الجلد عن الشاة، وتجريد قضيب القوس من نحو القِشر. ومنه: \"المِسْلاخ: النخلة التي ينتثر بُسْرها وهو أخضر \". ومن مجازه: {نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا فَانْسَلَخَ مِنْهَا} [الأعراف: 175] , (2/1056) {وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ} [يس: 37] ذلك أن الظُلْمةَ أعمُّ، وهي الأصل، وضوءُ النهار بقعة طارئة {فَإِذَا هُمْ مُظْلِمُونَ} [يس: 37]: و \"سلَخْنا الشهرَ: خرجنا منه فسلخنا كلَّ لياليه عن أنفسنا [ل] {فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ} [التوبة: 5]. ومن الأصل المذكور استعمل في انفصال المتلابسين وخلوص أحدهما من الآخر. ومنه: \"سَلِيخ العَرْفَج (العَرفج: نبت تحليته في ل): ما ضخُم من يبيسه/ ما ليس فيه مرعى، إنما هو خشب يابس (تجرد مما يراد رعيه منه). وسليخة البان: دُهْنُ ثَمَره قبل أن يربَّب بأفاويه الطِيب \" (يُستخرج من الثمر بجهد).",
+    "tam_metin": "{فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدْتُمُوهُمْ} [التوبة: 5]\n\"سَلَخَ الإهاب (نصر وفتح): كشطه. وسَلَخَت الحية (فتح - قاصر)، وكذا كل دابة تنسري من جلدتها كاليُسْروع. السِلْخ - بالكسر: الجلد. وشاة سليخ: كُشط عنها جلدُها لا يزال ذلك اسمَها حتي يؤكلَ منها. والسَليخةُ: قضيب القوس إذا جُرَّدَت من لحائها \".\n° المعنى المحوري\nنَزْع ما هو ملتصق محيط بظاهر الشيء فينكشف الشيء: كسلخ الجلد عن الشاة، وتجريد قضيب القوس من نحو القِشر. ومنه: \"المِسْلاخ: النخلة التي ينتثر بُسْرها وهو أخضر \".\nومن مجازه: {نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا فَانْسَلَخَ مِنْهَا} [الأعراف: 175] ,\n(2/1056)\n{وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ} [يس: 37] ذلك أن الظُلْمةَ أعمُّ، وهي الأصل، وضوءُ النهار بقعة طارئة {فَإِذَا هُمْ مُظْلِمُونَ} [يس: 37]: و \"سلَخْنا الشهرَ: خرجنا منه فسلخنا كلَّ لياليه عن أنفسنا [ل] {فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ} [التوبة: 5].\nومن الأصل المذكور استعمل في انفصال المتلابسين وخلوص أحدهما من الآخر. ومنه: \"سَلِيخ العَرْفَج (العَرفج: نبت تحليته في ل): ما ضخُم من يبيسه/ ما ليس فيه مرعى، إنما هو خشب يابس (تجرد مما يراد رعيه منه). وسليخة البان: دُهْنُ ثَمَره قبل أن يربَّب بأفاويه الطِيب \" (يُستخرج من الثمر بجهد).",
+    "fasil_ozeti": "° معنى الفصل المعجمي (سل): هو انسحاب الشيء ممتدًّا من أثناء أو فيها",
+    "mihveri_tr": "✅Bir şeyin zahirini ihata edip ona mülâsık (yapışık) olan şeyi sıyırıp çıkarmak ve böylece o şeyin münkeşif (açığa çıkmış) olmasıdır: koyundan deriyi yüzmek ve yay çubuğunu kabuk nev'inden şeylerden tecrid etmek (soymak) gibi. Bundan me'huz olarak «المِسْلاخ» (Mislâh): koruğu henüz yeşil iken dökülen hurma ağacıdır. Mecazî istimalinden olarak: {نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا فَانْسَلَخَ مِنْهَا} [A'râf: 175] (Kendisine âyetlerimizi verdiğimiz hâlde onlardan sıyrılıp çıkan kimsenin haberi), (2/1056) {وَآيَةٌ لَهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النَّهَارَ} [Yâsîn: 37] (Gece de onlar için bir alâmettir; biz ondan gündüzü sıyırıp çıkarırız). Zira zulmet daha umumî olup asıldır; gündüzün ziyası ise ârızî bir leke/tabakadır: {فَإِذَا هُمْ مُظْلِمُونَ} [Yâsîn: 37] (Derken onlar karanlıkta kalıverirler). Ve «سلَخْنا الشهرَ» (Ayı sıyırdık): ondan çıktık, böylece onun bütün gecelerini üzerimizden sıyırıp attık [Lisânü'l-Arab]: {فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ} [Tevbe: 5] (Haram aylar çıkıp sona erdiğinde). Mezkûr asıldan hareketle, birbirine karışıp mülâbese etmiş (içiçe geçmiş) iki şeyin infisali (ayrılması) ve birinin diğerinden hâlis olup kurtulması manasında istimal olunmuştur. Bundan olarak: «سَلِيخ العَرْفَج» (Arfec [tarifi Lisânü'l-Arab'da mezkûr bir nebat]: onun kurusundan irileşmiş olanı / kendisinde otlanacak bir şey bulunmayan, ancak kuru odundan ibaret kalan kısmı; yani otlanılması murad olunan kısmından tecerrüd etmiş hâli). Ve «سليخة البان» (Bân ağacı selîhası): güzel kokulu baharatlarla terbiye edilmeden evvel semeresinden (cehd ü gayretle) istihraç olunan yağıdır.✅"
+  },
+  "zemahseri": {
+    "hakikat": "سلخ الشاة، وكشط مسلاخها: إهابها، وأعطاني مسلوخة: شاة سلخ جلدها. وأرق من سلخ الحية ومسلاخها. وأسود سالخ. وانسلخ جلده وتسلخ.",
+    "mecaz": "سلخنا الشهر، وانسلخ الشهر. قال:\nإذا ما سلخت الشهر أهلكت مثله ... كفى قاتلاً سلخى الشهور وإهلالي\nوسلخ الله النهار من الليل وانسلخ منه. وسلخت عنها درعها. وسلخ الحرّ والجرب جلده. وفلان حمار في مسلاخ إنسان.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46198",
+      "arapca": [
+        "تَصَرَّمَ",
+        "زَرَقَ2",
+        "زَرَقَ مِنْ",
+        "اِنْصَرَفَ",
+        "اِنْصَرَفَ إلى",
+        "اِنْصَرَفَ عن",
+        "اِنْصَرَمَ",
+        "فاتَ",
+        "فاتَ في",
+        "اِنْسَلَخَ",
+        "اِنْسَلَخَ عن",
+        "اِنْسَلَخَ من",
+        "أَدْبَرَ",
+        "اِنْقَرَضَ",
+        "اِنْقَرَضَ عن",
+        "اِنْقَضَى",
+        "وَلَّىَ",
+        "وَلَّىَ على",
+        "وَلَّىَ عن",
+        "أَفِلَ",
+        "سَلَفَ",
+        "ذَهَبَ",
+        "ذَهَبَ إلى",
+        "ذَهَبَ ب",
+        "ذَهَبَ على",
+        "ذَهَبَ عن",
+        "ذَهَبَ في",
+        "تَوَلَّى",
+        "تَوَلَّى عن",
+        "مَرَّ1",
+        "مَرَّ1 ب",
+        "مَرَّ1 على",
+        "مَرَّ1 في",
+        "مَضَى1",
+        "مَضَى1 على",
+        "مَضَى1 في"
+      ],
+      "ingilizce": [],
+      "tanim": "انتهى الحدث ليصبح جزء من الزمن الماضي",
+      "misal": "_ عصر الهواتف الثابتة ليحل محلها عصر الهواتف النقالة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46888",
+      "arapca": [
+        "اِسْتَأْصَلَ",
+        "أَزَالَ",
+        "اِجْتَثَّ",
+        "فَصَمَ",
+        "سَلَخَ",
+        "خَلَعَ1",
+        "اِنْتَزَعَ",
+        "قَلَعَ",
+        "اِقْتَلَعَ",
+        "نَزَعَ1",
+        "نَزَعَ إلى1",
+        "فَصْلٌ",
+        "فَصَلَ2",
+        "فَصَلَ في",
+        "قَطَعَ",
+        "قَطَعَ ب"
+      ],
+      "ingilizce": [],
+      "tanim": "انتزع شيء ما من أصله الذي كان ملازماً له أو ملتصقاً به",
+      "misal": "_ خالدٌ الزيتونة من مكانها ليزرعها في مكانٍ آخر",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48430",
+      "arapca": ["سَحَجَ", "سَلَخَ", "بَرَدَ", "نَجَرَ", "قَشَرَ", "حَكَّ", "تَأَكَّلَ", "بَرَى1", "كَشَطَ"],
+      "ingilizce": [],
+      "tanim": "أزال جزئاً من المادة بالنحت المستمر أو الحك بأداة مخصصة",
+      "misal": "أصبحت ملائمة وذات سمك جيد بعد أن _ النجّار الزائد منها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51822",
+      "arapca": ["سَحَجَ", "سَلَخَ", "قَشَّرَ", "قَشَرَ", "كَشَطَ"],
+      "ingilizce": [],
+      "tanim": "إزالة الطبقة الخارجية للشيء",
+      "misal": "_ت أمي قشرة البرتقالة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52880",
+      "arapca": ["سَلَخَ", "خَلَعَ1", "نَتَفَ"],
+      "ingilizce": [],
+      "tanim": "أزل شيئاً من مكان وجوده كلياً في وقت سريع وببذل قوة في ذلك",
+      "misal": "_ الولد قشرة الموزة قبل أن يأكلها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "177951",
+      "arapca": ["مَسْلَخٌ", "مَذْبَحٌ", "مَجْزَرٌ"],
+      "ingilizce": ["Slaughterhouse", "Butchery"],
+      "tanim": "منشط خصص لذبح وسلخ البهائم",
+      "misal": "يمتلك أبي مسلخ للأضاحي في كل عيد يفتح أبوابه",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293188", "مُجَمَّعٌ | مَنْشَطٌ"]
+      ]
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Bir beyte kastedip her bir lafzın yerine aynı manaya delâlet eden başka bir lafız koymaktır; mesela şairin «دَعْ المكارِم لا ترحَل لِبُغيِتِها وَاقعُد فإنّك أنت الطَّاعِم الكاسي» (Mekârimi bırak, onu elde etmek için sefere çıkma; otur, zira yiyen ve giyinen sensin) kavline mukabil «ذَرْ المآثر لا تُظهر لمطلبها واجْلس فإنّك أنت الآكِل اللابِس» demek gibidir."
+    },
+    {
+      "tanim": "Hadisenin hitam bulup geçmiş zamanın bir cüz'ü hâline gelmesi.",
+      "misal": "Sabit telefonlar devri _ (sona erip geçti) ve yerini seyyar telefonlar devrine bıraktı."
+    },
+    {
+      "tanim": "Bir şeyi kendisine mülâzım veya mülâsık (yapışık) olduğu aslından çekip koparmak.",
+      "misal": "Hâlid, zeytin ağacını başka bir mahalle dikmek için yerinden _ (söküp çıkardı)."
+    },
+    {
+      "tanim": "Mütemadiyen yontmak veya mahsus bir aletle kazımak suretiyle maddeden bir cüz'ü izale etmek.",
+      "misal": "Marangoz fazlasını _ (yontup çıkardıktan) sonra münasip ve güzel bir kalınlığa kavuştu."
+    },
+    {
+      "tanim": "Bir şeyin haricî tabakasını (kabuğunu) izale etmek.",
+      "misal": "Validem portakalın kabuğunu _ (soydu)."
+    },
+    {
+      "tanim": "Bir şeyi bulunduğu mahalden süratle ve kuvvet sarf ederek külliyen izale etmek.",
+      "misal": "Çocuk muzu yemeden evvel kabuğunu _ (sıyırıp soydu)."
+    },
+    {
+      "tanim": "Hayvanların zebhi (kesimi) ve derilerinin yüzülmesi için tahsis edilmiş mahal/tesis.",
+      "misal": "Pederim kurbanlıklar için her bayram kapılarını açan bir salhâneye (mezbahaya) maliktir."
+    },
+    {
+      "tanim": "Sanatı deri yüzmek olan kimse; hayvan derisi yüzücüsü (sellâh)."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "مسلخ",
+      "tur": "noun",
+      "baslik": "مَسْلَخ • (maslaḵ) m (plural مَسَالِخ (masāliḵ))",
+      "etim_sablon": [
+        ["ar-noun of place", "Noun of place"],
+        ["ar-root", "س ل خ (s l ḵ)"]
+      ],
+      "anlam": ["abattoir; slaughterhouse"],
+      "okunus": ["maslaḵ"],
+      "ipa": ["/mas.lax/"],
+      "etimoloji": 0,
+      "anlam_tr": ["salhâne; mezbaha"]
+    },
+    {
+      "madde": "سلخ",
+      "tur": "verb",
+      "baslik": "سَلَخَ • (salaḵa) I (non-past يَسْلَخُ (yaslaḵu), verbal noun سَلْخ (salḵ))",
+      "etim_sablon": [
+        ["ar-root", "س ل خ (s l ḵ)"],
+        ["cog", "Hebrew שָׁלַח (šālaḥ)"],
+        ["cog", "Classical Syriac ܫܠܚ (šlaḥ)"]
+      ],
+      "anlam": ["to strip", "to flay"],
+      "okunus": ["salaḵa"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["soymak, sıyırmak", "derisini yüzmek"]
+    },
+    {
+      "madde": "سلخ",
+      "tur": "noun",
+      "baslik": "سَلْخ • (salḵ) m",
+      "etim_sablon": [
+        ["ar-root", "س ل خ (s l ḵ)"],
+        ["cog", "Hebrew שָׁלַח (šālaḥ)"],
+        ["cog", "Classical Syriac ܫܠܚ (šlaḥ)"]
+      ],
+      "anlam": ["verbal noun of سَلَخَ (salaḵa) (form I)", "the act of stripping"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["سَلَخَ"],
+      "okunus": ["salḵ"],
+      "etimoloji": 1,
+      "anlam_tr": ["سَلَخَ (salaḵa) fiilinin (I. bâb) masdarı", "soyma, sıyırma veya deri yüzme fiili"]
+    },
+    {
+      "madde": "سلخ",
+      "tur": "noun",
+      "baslik": "سِلْخ • (silḵ) m (plural أَسْلَاخ (ʔaslāḵ) or سُلُوخ (sulūḵ))",
+      "etim_sablon": [
+        ["ar-root", "س ل خ (s l ḵ)"],
+        ["cog", "Hebrew שָׁלַח (šālaḥ)"],
+        ["cog", "Classical Syriac ܫܠܚ (šlaḥ)"]
+      ],
+      "anlam": ["hide, skin"],
+      "okunus": ["silḵ"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["post, deri, cilt"]
+    },
+    {
+      "madde": "يسلخ",
+      "tur": "verb",
+      "baslik": "يسلخ (form I)\n# يَسْلَخُ (yaslaḵu) /jas.la.xu/: third-person masculine singular non-past active indicative of سَلَخَ (salaḵa)\n# يُسْلَخُ (yuslaḵu) /jus.la.xu/: third-person masculine singular non-past passive indicative of سَلَخَ (salaḵa)\n# يَسْلَخَ (yaslaḵa) /jas.la.xa/: third-person masculine singular non-past active subjunctive of سَلَخَ (salaḵa)\n# يُسْلَخَ (yuslaḵa) /jus.la.xa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵu", "salaḵa", "yuslaḵu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلخت",
+      "tur": "verb",
+      "baslik": "سلخت (form I)\n# سَلَخْتُ (salaḵtu) /sa.lax.tu/: first-person singular past active of سَلَخَ (salaḵa)\n# سَلَخْتَ (salaḵta) /sa.lax.ta/: second-person masculine singular past active of سَلَخَ (salaḵa)\n# سَلَخْتِ (salaḵti) /sa.lax.ti/: second-person feminine singular past active of سَلَخَ (salaḵa)\n# سَلَخَتْ (salaḵat) /sa.la.xat/: third-person feminine singular past active of سَلَخَ (salaḵa)\n# سُلِخْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵtu", "salaḵa", "salaḵta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخ",
+      "tur": "verb",
+      "baslik": "تسلخ (form I)\n# تَسْلَخُ (taslaḵu) /tas.la.xu/: inflection of سَلَخَ (salaḵa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُسْلَخُ (tuslaḵu) /tus.la.xu/: inflection of سَلَخَ (salaḵa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَسْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵu", "salaḵa", "tuslaḵu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسلخ",
+      "tur": "verb",
+      "baslik": "اِسْلَخْ • (islaḵ) (form I) /is.lax/\n# second-person masculine singular imperative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["islaḵ", "salaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخين",
+      "tur": "verb",
+      "baslik": "تسلخين (form I)\n# تَسْلَخِينَ (taslaḵīna) /tas.la.xiː.na/: second-person feminine singular non-past active indicative of سَلَخَ (salaḵa)\n# تُسْلَخِينَ (tuslaḵīna) /tus.la.xiː.na/: second-person feminine singular non-past passive indicative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵīna", "salaḵa", "tuslaḵīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخي",
+      "tur": "verb",
+      "baslik": "تسلخي (form I)\n# تَسْلَخِي (taslaḵī) /tas.la.xiː/: second-person feminine singular non-past active subjunctive/jussive of سَلَخَ (salaḵa)\n# تُسْلَخِي (tuslaḵī) /tus.la.xiː/: second-person feminine singular non-past passive subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵī", "salaḵa", "tuslaḵī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسلخي",
+      "tur": "verb",
+      "baslik": "اِسْلَخِي • (islaḵī) (form I) /is.la.xiː/\n# second-person feminine singular imperative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["islaḵī", "salaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أسلخ",
+      "tur": "verb",
+      "baslik": "أسلخ (form I)\n# أَسْلَخُ (ʔaslaḵu) /ʔas.la.xu/: first-person singular non-past active indicative of سَلَخَ (salaḵa)\n# أُسْلَخُ (ʔuslaḵu) /ʔus.la.xu/: first-person singular non-past passive indicative of سَلَخَ (salaḵa)\n# أَسْلَخَ (ʔaslaḵa) /ʔas.la.xa/: first-person singular non-past active subjunctive of سَلَخَ (salaḵa)\n# أُسْلَخَ (ʔuslaḵa) /ʔus.la.xa/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaslaḵu", "salaḵa", "ʔuslaḵu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلخنا",
+      "tur": "verb",
+      "baslik": "سلخنا (form I)\n# سَلَخْنَا (salaḵnā) /sa.lax.naː/: first-person plural past active of سَلَخَ (salaḵa)\n# سُلِخْنَا (suliḵnā) /su.lix.naː/: first-person plural past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵnā", "salaḵa", "suliḵnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نسلخ",
+      "tur": "verb",
+      "baslik": "نسلخ (form I)\n# نَسْلَخُ (naslaḵu) /nas.la.xu/: first-person plural non-past active indicative of سَلَخَ (salaḵa)\n# نُسْلَخُ (nuslaḵu) /nus.la.xu/: first-person plural non-past passive indicative of سَلَخَ (salaḵa)\n# نَسْلَخَ (naslaḵa) /nas.la.xa/: first-person plural non-past active subjunctive of سَلَخَ (salaḵa)\n# نُسْلَخَ (nuslaḵa) /nus.la.xa/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naslaḵu", "salaḵa", "nuslaḵu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلختم",
+      "tur": "verb",
+      "baslik": "سلختم (form I)\n# سَلَخْتُمْ (salaḵtum) /sa.lax.tum/: second-person masculine plural past active of سَلَخَ (salaḵa)\n# سُلِخْتُمْ (suliḵtum) /su.lix.tum/: second-person masculine plural past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵtum", "salaḵa", "suliḵtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخون",
+      "tur": "verb",
+      "baslik": "تسلخون (form I)\n# تَسْلَخُونَ (taslaḵūna) /tas.la.xuː.na/: second-person masculine plural non-past active indicative of سَلَخَ (salaḵa)\n# تُسْلَخُونَ (tuslaḵūna) /tus.la.xuː.na/: second-person masculine plural non-past passive indicative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵūna", "salaḵa", "tuslaḵūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخوا",
+      "tur": "verb",
+      "baslik": "تسلخوا (form I)\n# تَسْلَخُوا (taslaḵū) /tas.la.xuː/: second-person masculine plural non-past active subjunctive/jussive of سَلَخَ (salaḵa)\n# تُسْلَخُوا (tuslaḵū) /tus.la.xuː/: second-person masculine plural non-past passive subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵū", "salaḵa", "tuslaḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسلخوا",
+      "tur": "verb",
+      "baslik": "اِسْلَخُوا • (islaḵū) (form I) /is.la.xuː/\n# second-person masculine plural imperative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["islaḵū", "salaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلخوا",
+      "tur": "verb",
+      "baslik": "سلخوا (form I)\n# سَلَخُوا (salaḵū) /sa.la.xuː/: third-person masculine plural past active of سَلَخَ (salaḵa)\n# سُلِخُوا (suliḵū) /su.li.xuː/: third-person masculine plural past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵū", "salaḵa", "suliḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسلخون",
+      "tur": "verb",
+      "baslik": "يسلخون (form I)\n# يَسْلَخُونَ (yaslaḵūna) /jas.la.xuː.na/: third-person masculine plural non-past active indicative of سَلَخَ (salaḵa)\n# يُسْلَخُونَ (yuslaḵūna) /jus.la.xuː.na/: third-person masculine plural non-past passive indicative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵūna", "salaḵa", "yuslaḵūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسلخوا",
+      "tur": "verb",
+      "baslik": "يسلخوا (form I)\n# يَسْلَخُوا (yaslaḵū) /jas.la.xuː/: third-person masculine plural non-past active subjunctive/jussive of سَلَخَ (salaḵa)\n# يُسْلَخُوا (yuslaḵū) /jus.la.xuː/: third-person masculine plural non-past passive subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵū", "salaḵa", "yuslaḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلختن",
+      "tur": "verb",
+      "baslik": "سلختن (form I)\n# سَلَخْتُنَّ (salaḵtunna) /sa.lax.tun.na/: second-person feminine plural past active of سَلَخَ (salaḵa)\n# سُلِخْتُنَّ (suliḵtunna) /su.lix.tun.na/: second-person feminine plural past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵtunna", "salaḵa", "suliḵtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخن",
+      "tur": "verb",
+      "baslik": "تسلخن (form I)\n# تَسْلَخْنَ (taslaḵna) /tas.lax.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of سَلَخَ (salaḵa)\n# تُسْلَخْنَ (tuslaḵna) /tus.lax.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵna", "salaḵa", "tuslaḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسلخن",
+      "tur": "verb",
+      "baslik": "اِسْلَخْنَ • (islaḵna) (form I) /is.lax.na/\n# second-person feminine plural imperative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["islaḵna", "salaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلخن",
+      "tur": "verb",
+      "baslik": "سلخن (form I)\n# سَلَخْنَ (salaḵna) /sa.lax.na/: third-person feminine plural past active of سَلَخَ (salaḵa)\n# سُلِخْنَ (suliḵna) /su.lix.na/: third-person feminine plural past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵna", "salaḵa", "suliḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسلخن",
+      "tur": "verb",
+      "baslik": "يسلخن (form I)\n# يَسْلَخْنَ (yaslaḵna) /jas.lax.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of سَلَخَ (salaḵa)\n# يُسْلَخْنَ (yuslaḵna) /jus.lax.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵna", "salaḵa", "yuslaḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سليخة",
+      "tur": "noun",
+      "baslik": "سَلِيخَة • (salīḵa) f",
+      "etim_sablon": [
+        ["ar-root", "س ل خ (s l ḵ)"],
+        ["cog", "Old South Arabian 𐩪𐩡𐩭𐩩 (s¹lḫt)"],
+        ["cog", "Neo-Babylonian 𒋆𒃻𒇷𒄩𒌈 (/⁠šalīḫātu⁠/)"],
+        ["cog", "Latin serichatum"],
+        ["cog", "Classical Syriac ܡܫܠܚܬܐ (mǝšallaḥṯā)"],
+        ["cog", "Classical Syriac ܣܠܝܟܗ (salīḵā)"]
+      ],
+      "anlam": ["cassia, Cinnamomum cassia syn. Cinnamomum aromaticum"],
+      "okunus": ["salīḵa"],
+      "ipa": ["/sa.liː.xa/"],
+      "torunlar": [
+        ["gez", "ሰሊካ", "sälika"],
+        ["gez", "ሰሊክ", "sälik"],
+        ["gez", "ሰሊኆት", "säliḫot"],
+        ["gez", "ሰሊሖት", "säliḥot"]
+      ],
+      "etimoloji": 3,
+      "anlam_tr": ["selîha (Çin tarçını), Cinnamomum cassia (eşanl. Cinnamomum aromaticum)"]
+    },
+    {
+      "madde": "انسلخ",
+      "tur": "verb",
+      "baslik": "اِنْسَلَخَ • (insalaḵa) VII (non-past يَنْسَلِخُ (yansaliḵu), verbal noun اِنْسِلَاخ (insilāḵ))",
+      "anlam": ["to cast off, to slough, to become stripped of, to become detached", "to end, to pass"],
+      "okunus": ["insalaḵa"],
+      "ipa": ["/in.sa.la.xa/"],
+      "anlam_tr": ["derisini/kavını atmak, soyulmak, tecerrüd etmek, ayrılmak", "sona ermek, geçip gitmek"]
+    },
+    {
+      "madde": "سلختا",
+      "tur": "verb",
+      "baslik": "سلختا (form I)\n# سَلَخَتَا (salaḵatā) /sa.la.xa.taː/: third-person feminine dual past active of سَلَخَ (salaḵa)\n# سُلِخَتَا (suliḵatā) /su.li.xa.taː/: third-person feminine dual past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵatā", "salaḵa", "suliḵatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلخا",
+      "tur": "verb",
+      "baslik": "سلخا (form I)\n# سَلَخَا (salaḵā) /sa.la.xaː/: third-person masculine dual past active of سَلَخَ (salaḵa)\n# سُلِخَا (suliḵā) /su.li.xaː/: third-person masculine dual past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵā", "salaḵa", "suliḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلختما",
+      "tur": "verb",
+      "baslik": "سلختما (form I)\n# سَلَخْتُمَا (salaḵtumā) /sa.lax.tu.maː/: second-person dual past active of سَلَخَ (salaḵa)\n# سُلِخْتُمَا (suliḵtumā) /su.lix.tu.maː/: second-person dual past passive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["salaḵtumā", "salaḵa", "suliḵtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسلخان",
+      "tur": "verb",
+      "baslik": "يسلخان (form I)\n# يَسْلَخَانِ (yaslaḵāni) /jas.la.xaː.ni/: third-person masculine dual non-past active indicative of سَلَخَ (salaḵa)\n# يُسْلَخَانِ (yuslaḵāni) /jus.la.xaː.ni/: third-person masculine dual non-past passive indicative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵāni", "salaḵa", "yuslaḵāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسلخا",
+      "tur": "verb",
+      "baslik": "يسلخا (form I)\n# يَسْلَخَا (yaslaḵā) /jas.la.xaː/: third-person masculine dual non-past active subjunctive/jussive of سَلَخَ (salaḵa)\n# يُسْلَخَا (yuslaḵā) /jus.la.xaː/: third-person masculine dual non-past passive subjunctive/jussive of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaslaḵā", "salaḵa", "yuslaḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسلخا",
+      "tur": "verb",
+      "baslik": "اِسْلَخَا • (islaḵā) (form I) /is.la.xaː/\n# second-person dual imperative of سَلَخَ (salaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["islaḵā", "salaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخان",
+      "tur": "verb",
+      "baslik": "تسلخان (form I)\n# تَسْلَخَانِ (taslaḵāni) /tas.la.xaː.ni/: inflection of سَلَخَ (salaḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُسْلَخَانِ (tuslaḵāni) /tus.la.xaː.ni/: inflection of سَلَخَ (salaḵa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵāni", "salaḵa", "tuslaḵāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسلخا",
+      "tur": "verb",
+      "baslik": "تسلخا (form I)\n# تَسْلَخَا (taslaḵā) /tas.la.xaː/: inflection of سَلَخَ (salaḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُسْلَخَا (tuslaḵā) /tus.la.xaː/: inflection of سَلَخَ (salaḵa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taslaḵā", "salaḵa", "tuslaḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنسلخ",
+      "tur": "verb",
+      "baslik": "أنسلخ (form VII)\n# أَنْسَلِخُ (ʔansaliḵu) /ʔan.sa.li.xu/: first-person singular non-past active indicative of اِنْسَلَخَ (insalaḵa)\n# أَنْسَلِخَ (ʔansaliḵa) /ʔan.sa.li.xa/: first-person singular non-past active subjunctive of اِنْسَلَخَ (insalaḵa)\n# أَنْسَلِخْ (ʔansaliḵ) /ʔan.sa.lix/: first-person singular non-past active jussive of اِنْسَلَخَ (insalaḵa)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["ʔansaliḵu", "insalaḵa", "ʔansaliḵa"],
+      "etimoloji": 2,
+      "bag": "kelime"
+    },
+    {
+      "madde": "انسلخا",
+      "tur": "verb",
+      "baslik": "انسلخا (form VII)\n# اِنْسَلَخَا (insalaḵā) /in.sa.la.xaː/: third-person masculine dual past active of اِنْسَلَخَ (insalaḵa)\n# اِنْسَلِخَا (insaliḵā) /in.sa.li.xaː/: second-person dual imperative of اِنْسَلَخَ (insalaḵa)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["insalaḵā", "insalaḵa", "insaliḵā"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "انسلخنا",
+      "tur": "verb",
+      "baslik": "اِنْسَلَخْنَا • (insalaḵnā) (form VII) /in.sa.lax.naː/\n# first-person plural past active of اِنْسَلَخَ (insalaḵa)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["insalaḵnā", "insalaḵa"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "انسلخي",
+      "tur": "verb",
+      "baslik": "اِنْسَلِخِي • (insaliḵī) (form VII) /in.sa.li.xiː/\n# second-person feminine singular imperative of اِنْسَلَخَ (insalaḵa)",
+      "etiket": ["form-vii", "no-gloss"],
+      "okunus": ["insaliḵī", "insalaḵa"],
+      "etimoloji": 2,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Noun of place from the root س ل خ (s l ḵ).",
+      "kognatlar": [
+        ["س ل خ", "Appendix:Arabic roots/س ل خ"]
+      ]
+    },
+    {
+      "metin": "From the root س ل خ (s l ḵ). Compare Hebrew שָׁלַח (šālaḥ) and Classical Syriac ܫܠܚ (šlaḥ).",
+      "kognatlar": [
+        ["س ل خ", "Appendix:Arabic roots/س ل خ"],
+        ["שָׁלַח", "שלח#Hebrew"],
+        ["ܫܠܚ", "ܫܠܚ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "From the root س ل خ (s l ḵ); a wanderwort with potential for a native Arabian Peninsula origin, Old South Arabian 𐩪𐩡𐩭𐩩 (s¹lḫt), Neo-Babylonian 𒋆𒃻𒇷𒄩𒌈 (/⁠šalīḫātu⁠/) (attested once as plural), Latin serichatum reported by Plin. nat. hist. XII 99. Classical Syriac ܡܫܠܚܬܐ (mǝšallaḥṯā) is apparently learnedly formed after Arabic, Classical Syriac ܣܠܝܟܗ (salīḵā) is only found in Bar Hebraeus and apparently a logogram of Arabic.",
+      "kognatlar": [
+        ["س ل خ", "Appendix:Arabic roots/س ل خ"],
+        ["𐩪𐩡𐩭𐩩", "𐩪𐩡𐩭𐩩#Old_South_Arabian"],
+        ["𒋆𒃻𒇷𒄩𒌈", "𒋆𒃻𒇷𒄩𒌈#Akkadian"],
+        ["serichatum", "serichatum#Latin"],
+        ["ܡܫܠܚܬܐ", "ܡܫܠܚܬܐ#Classical_Syriac"],
+        ["ܣܠܝܟܗ", "ܣܠܝܟܗ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    }
+  ],
+  "etymarab": {
+    "latin": "SLḪ",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye Dönüş EtymArab SLḪ سلخ BP – • HDAL • © SG | 5 Şubat 2022 √SLḪ “kök” ❌✅▪ SLḪ_1 ↗ salaḫa ( a u , salḫ ) ‘derisini yüzmek, soymak, kavını atmak; soyunmak’✅❌ ▪ SLḪ_2 ‘…’ ↗ …❌✅ ▪ SLḪ_ ‘…’ ↗ … ♦ Klasik Arapçada semantik değer tayfı (BAH2008'e göre): ‘bir hayvanın derisini veya postunu yüzmek, çekip çıkarmak; kemiklerini ayıklamak, kurtarmak/çıkarmak; (aylar hakkında) geçip gitmek, münkazi olmak’ ▪ SLḪ_1 : Ehret1989 #21'e göre, Arapçada ↗ salla ‘yavaşça çekip çıkarmak’ fiilinde mahfuz olan iki harfli (sünâî) Ön-Proto-Sâmîce ↗* SL ‘çekip çıkarmak veya sıyırmak’ kökünden »uzatıcı pekiştirmeli« * ‑ḫ ekiyle teşkil edilmiş bir tevsî (genişleme)dir. Aynı esastan neş'et eden diğer tevsîler arasında ↗ salaʔa , ↗ salaba , ↗ salata , ↗ salaḥa , ↗ saliʕa , ↗ salafa , ↗ salaqa yer alır. ▪ SLḪ_2 : ‘…’ ↗ slḫ … … …✅❌ – – Kaynaklar ; meta ; gramer ; İngilizce ; kavram ; tarih ; kökteşler ; tartışma ; Batı ; türevler ;❌",
+    "temiz": "✅▪ SLḪ_1 ↗ salaḫa ( a u , salḫ ) ‘to skin, flay, throw off the slough; to undress’ ▪ SLḪ_ ‘…’ ↗ … ♦ Semantic value spectrum in ClassAr (accord. to BAH2008): ‘to strip off the hide, or skin, of an animal, to pull off; to bone, to extricate; (of months) to pass away, to depart’ ▪ SLḪ_1 : Accord. to Ehret1989 #21 an extension in »extendative fortative« * ‑ḫ from a 2-rad. pre-protSem root ↗* SL ‘to draw out or off’, preserved in Ar ↗ salla ‘to draw out slowly’. Other extensions from the same basis would include ↗ salaʔa , ↗ salaba , ↗ salata , ↗ salaḥa , ↗ saliʕa , ↗ salafa , ↗ salaqa . ▪ SLḪ_2 : ‘…’ ↗ slḫ … … … –✅",
+    "anlam_tayfi_en": "to strip off the hide, or skin, of an animal, to pull off; to bone, to extricate; (of months) to pass away, to depart"
+  },
+  "kuran": {
+    "gecis": 3,
+    "ilk": "7:175:7:2",
+    "tur": {
+      "V": 3
+    },
+    "bab": {
+      "VII": 2
+    },
+    "zaman_kip": {
+      "PERF": 2,
+      "IMPF": 1
+    },
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "ٱنسَلَخَ": 2,
+      "نَسْلَخُ": 1
+    },
+    "bicimler": {
+      "ٱنسَلَخَ": 2,
+      "نَسْلَخُ": 1
+    },
+    "morfoloji_gecis": 3
+  },
+  "kelimeler": [
+    {
+      "lemma": "انسَلَخَ",
+      "hal": "fiil",
+      "bab": "infe'ale",
+      "bicimler": [
+        {
+          "kelime": "فَٱنسَلَخَ",
+          "zaman": "Mâzî",
+          "ilk": "7:175",
+          "adet": 1,
+          "tr": "soyundu"
+        },
+        {
+          "kelime": "ٱنسَلَخَ",
+          "zaman": "Mâzî",
+          "ilk": "9:5",
+          "adet": 1,
+          "tr": "soyundu"
+        }
+      ],
+      "tr": "soyundu",
+      "bab_no": "VII",
+      "nasil": "bâb VII (infe'ale): infiâl: kendiliğinden oluş",
+      "adet": 2
+    },
+    {
+      "lemma": "نَسْلَخُ",
+      "hal": "fiil",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "نَسْلَخُ",
+          "zaman": "Muzâri",
+          "ilk": "36:37",
+          "adet": 1,
+          "tr": "soyarız"
+        }
+      ],
+      "tr": "soyarız",
+      "bab_no": "I",
+      "nasil": "bâb I (fe'ale): sülâsî mücerred: baz fiilin kendisi",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "سَلْخ",
+      "salḫ",
+      "Deri yüzme",
+      "lugat",
+      "Vikisözlük: verbal noun of سَلَخَ (salaḵa) (form I) · Luggat"
+    ],
+    [
+      "masdar · bâb VII",
+      0,
+      "infi'āl",
+      "kıyâsî",
+      "اِنْسِلَاخ",
+      "insilāḫ",
+      "Soyulup çıkarılma, soyulma",
+      "lugat",
+      "Vikisözlük: masdar (bâb VII): to cast off, to slough, to become stripped of, to become detached · Kubbealtı"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "سَلْخ",
+      "salḫ",
+      "Deri yüzme",
+      "lugat",
+      "Vikisözlük: verbal noun of سَلَخَ (salaḵa) (form I) · Luggat"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "سَلْخ",
+      "salḫ",
+      "Deri yüzme",
+      "lugat",
+      "Vikisözlük: verbal noun of سَلَخَ (salaḵa) (form I) · Luggat"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "سَلْخ",
+      "salḫ",
+      "Deri yüzme",
+      "lugat",
+      "Vikisözlük: verbal noun of سَلَخَ (salaḵa) (form I) · Luggat"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "incise.v.01",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "scratch.v.02",
+    "dayanak_tanim": "cut the surface of; wear away the surface of",
+    "synset_sayisi": 3
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 19,
+      "merkez_kok": "جنب",
+      "merkez_mana": "Cenb: yan, yanbaşı; cünüp",
+      "boy": 209
+    },
+    "ince": {
+      "kume": 122,
+      "merkez_kok": "قلع",
+      "merkez_mana": "Kal': sökmek, kökünden koparmak",
+      "boy": 51
+    }
+  },
+  "wordnet": ["deprive.v.01", "scratch.v.02", "shed.v.04"],
+  "muhassas": {
+    "kitap": "الحشرات",
+    "kok_gecis": 62.0,
+    "kitapta_gecis": 7.0,
+    "zenginlesme": 11.72
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "سلخنا الشهر، وانسلخ الشهر. قال:",
+        "prototipe_benzerlik": 0.304,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "إذا ما سلخت الشهر أهلكت مثله ... كفى قاتلاً سلخى الشهور وإهلالي",
+        "prototipe_benzerlik": 0.362,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وسلخ الله النهار من الليل وانسلخ منه. وسلخت عنها درعها. وسلخ الحرّ والجرب جلده. وفلان حمار في مسلاخ إنسان.",
+        "prototipe_benzerlik": 0.542,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.402
+  },
+  "tr_ek": {
+    "فانسلخ": "soyundu"
+  }
+}

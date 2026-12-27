@@ -1,0 +1,806 @@
+{
+  "kok": "ءدد",
+  "tur": "isim",
+  "tur_guven": "orta",
+  "tur_dayanak": ["isimden-fiil"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "sayı ol",
+  "fiil_kaynak": "ad",
+  "fiil_guven": "kontrol",
+  "sinif": "muzâ‘af",
+  "ses": {
+    "harf": "ء",
+    "fasil": "دد",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "ed: sayı, ölçü (?) / edd: sayma, hesap",
+  "anlam_ihtimal": ["ed: sayı, ölçü (?)", "edd: sayma, hesap"],
+  "anlam_varlik": "varlığı meçhul",
+  "esas_manalar": "sayı, sayma{ölçü, hesap}|büyük belâ, felâket{ayıp ve çirkin iş}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "idd",
+        "koken": "❌hemzenin kesri ve dâlın teşdîdiyle❌",
+        "yazilis": "اَلْإِدُّ",
+        "okunus": "el-idd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْإِدَّةُ [el-iddet] (hâ ile) Aceb manâsınadır ki murâd acîb olan nesnedir, Türkîde tanak tabîr olunur.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅haddi mütecâviz fazî ve kabîh nesneye denir;✅❌ yukâlu: جَاءَ بِإِدٍّ وَإِدَّةٍ أَيْ عَجَبٍ وَكَذَا أَمْرٍ فَظِيعٍ ❌✅Ve âfet ve dâhiyeye denir.✅",
+            "misaller": [
+              ["جَاءَ بِإِدٍّ وَإِدَّةٍ أَيْ عَجَبٍ وَكَذَا أَمْرٍ فَظِيعٍ", ""]
+            ]
+          },
+          {
+            "no": 3,
+            "tanim": "✅akl kabûl eylemeyecek münker nesneye denir. Cemi إِدَادٌ [idâd] gelir✅❌ hemzenin kesriyle ve ❌✅إِدَدٌ [ided] gelir✅❌, عِنَبٌ [ineb] vezninde.❌"
+          },
+          {
+            "no": 4,
+            "tanim": "✅إِدٌّ [idd] Kahr ve galebe ve zor ve kuvvet manâlarınadır.✅"
+          }
+        ],
+        "kelime": ["إِدّ"]
+      },
+      {
+        "madde": "idd",
+        "metin": "✅اَلْإِدُّ [el-idd]✅❌ (hemzenin kesri ve dâlın teşdîdiyle)❌✅ ve اَلْإِدَّةُ [el-iddet] (hâ ile) Aceb manâsınadır ki murâd acîb olan nesnedir, Türkîde tanak tabîr olunur. Ve haddi mütecâviz fazî ve kabîh nesneye denir;✅❌ yukâlu: جَاءَ بِإِدٍّ وَإِدَّةٍ أَيْ عَجَبٍ وَكَذَا أَمْرٍ فَظِيعٍ ❌✅Ve âfet ve dâhiyeye denir. Ve akl kabûl eylemeyecek münker nesneye denir. Cemi إِدَادٌ [idâd] gelir✅❌ hemzenin kesriyle ve ❌✅إِدَدٌ [ided] gelir✅❌, عِنَبٌ [ineb] vezninde.❌✅ Ve إِدٌّ [idd] Kahr ve galebe ve zor ve kuvvet manâlarınadır.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["إِدّ"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "idd",
+        "koken": "❌hemzenin kesriyle❌",
+        "yazilis": "اَلْإِدُّ",
+        "okunus": "el-idd",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْإِدَّةُ [el-iddet] Kezâlik belâ dâhiye manâsına;✅❌ ve minhu kavluhu taâlâ: ﴿لَقَدْ جِئْتُمْ شَيْئًا إِدًّا﴾ (مريم 89)❌"
+          }
+        ],
+        "kelime": ["إِدّ"]
+      },
+      {
+        "madde": "idd",
+        "metin": "✅اَلْإِدُّ [el-idd]✅❌ (hemzenin kesriyle)❌✅ ve اَلْإِدَّةُ [el-iddet] Kezâlik belâ dâhiye manâsına;✅❌ ve minhu kavluhu taâlâ: ﴿لَقَدْ جِئْتُمْ شَيْئًا إِدًّا﴾ (مريم 89)❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["إِدّ"]
+      },
+      {
+        "madde": "add",
+        "metin": "✅اَلْآدُّ [el-âdd]✅❌ (hemzenin meddiyle alâ-vezni فَاعِلٌ [fâil])❌✅ Bi-manâhu.✅",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  },
+  "cebel": {
+    "fasil": "الخاء والنون",
+    "baslik": "أدد",
+    "mihveri": "ضغط عظيم مع امتداد: كأَدَد الطريق: ما يمتد منه ويستقم ويكثر عليه المرور. فهو منضغط شديد من كثرة الوطء، وواضح، لأنه متصل بين ما حوله، من كثرة السير عليه. ومتن القوس لا ينحنى إلا من ضغط شديد. ومَدُّ الحبلِ يكون بشَدّه، والشدُّ يجعله يَدِقّ ويتوَتّر كالمضغوط مع كونه ممتدًّا. ومن ذلك قولهم: \"أدَّ في الأرض: ذَهَب/ نَدَّ \"فهذا ابتعاد وهو من الامتداد، ووراءه نفورٌ وغَضَب أو نحوه مما هو من باب الضَغْط والتَوَتر. أما الاستعمالات الصوتية المذكورة، فالراجح أنها من ضغط إصدار الصوت كما هو واضح في الهدير، أو مما هو كالضغط الداخلي والتوتر كما في حالة الحنين. ونعود إلى الأصل فنقول إن منه: \"الأَدّ -بالفتح: الغلبة والقوة (القوة تضغط وتقهر). قال: {نضون عني شِدّةً وأَدّا} والإدّ: الأمر العظيم الشدة. أدّه الأمر: (2/618) دَهاه. وقد أدَّته داهية {لَقَدْ جِئْتُمْ شَيْئًا إِدًّا}: منكرًا عظيمًا -[قر 11/ 156، وابن قتيبة 276] وقد جعله الراغب من الجلَبة. وهذا مَسْخ للمعنى الذي تقول الآيات التالية عنه. {تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ مِنْهُ وَتَنْشَقُّ الْأَرْضُ وَتَخِرُّ الْجِبَالُ هَدًّا} [مريم: 90].",
+    "tam_metin": "{لَقَدْ جِئْتُمْ شَيْئًا إِدًّا} [مريم: 89]\n\"أَدَدُ الطريق: دَرَرُه -بالتحريك فيهما. (أي مَتْنُه ومَدْرَجَتُه الممتدّة) والأَدُّ: صَوْتُ الوطء. وأَدَّ الحَبْلَ: مَدّه. والأَدِيد: الجَلَبة. وأَدُّ الناقة -بالفتح: حَنينُها ومَدُّها لصوتها. وأَدَّ البعيرُ: هدر.\nوقال البحتري في وصف الذئب: {ومتن كمتن القوس أَعْوج مُنْأَد \"}\n° المعنى المحوري\nضغط عظيم مع امتداد: كأَدَد الطريق: ما يمتد منه ويستقم ويكثر عليه المرور. فهو منضغط شديد من كثرة الوطء، وواضح، لأنه متصل بين ما حوله، من كثرة السير عليه. ومتن القوس لا ينحنى إلا من ضغط شديد. ومَدُّ الحبلِ يكون بشَدّه، والشدُّ يجعله يَدِقّ ويتوَتّر كالمضغوط مع كونه ممتدًّا. ومن ذلك قولهم: \"أدَّ في الأرض: ذَهَب/ نَدَّ \"فهذا ابتعاد وهو من الامتداد، ووراءه نفورٌ وغَضَب أو نحوه مما هو من باب الضَغْط والتَوَتر. أما الاستعمالات الصوتية المذكورة، فالراجح أنها من ضغط إصدار الصوت كما هو واضح في الهدير، أو مما هو كالضغط الداخلي والتوتر كما في حالة الحنين.\nونعود إلى الأصل فنقول إن منه: \"الأَدّ -بالفتح: الغلبة والقوة (القوة تضغط وتقهر). قال: {نضون عني شِدّةً وأَدّا} والإدّ: الأمر العظيم الشدة. أدّه الأمر:\n(2/618)\nدَهاه. وقد أدَّته داهية {لَقَدْ جِئْتُمْ شَيْئًا إِدًّا}: منكرًا عظيمًا -[قر 11/ 156، وابن قتيبة 276] وقد جعله الراغب من الجلَبة. وهذا مَسْخ للمعنى الذي تقول الآيات التالية عنه. {تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ مِنْهُ وَتَنْشَقُّ الْأَرْضُ وَتَخِرُّ الْجِبَالُ هَدًّا} [مريم: 90].",
+    "fasil_ozeti": "° معنى الفصل المعجمي (خن) : التخلخل الممتد في الباطن -كما يتمثل في فراغ جوف السفينة وفراغ الغُرْلة -في (خنن)، وفي ضعف قوة إبصار العين وانتقاص الشيء -في (خون)، وفي الأثناء التي زخرت بالغازات المنتنة -في (خنز)، وفي الأثناء التي احتفظت بذلك النتن وزادت عليه قبح المنظر -في (خنزر)، وفي الفراغ الذي رجع فيه جسم الأنف وإليه الإبهام -في (خنس)، والتجوف الذي يسده أو يعترضه غليظ صلب -في (خنق).",
+    "mihveri_tr": "✅İmtidad ile birlikte büyük bir tazyik ve baskı: Nitekim «ededu't-tarîk» yolun uzayıp istikamet üzere olan ve üzerinden çokça geçilen kısmıdır; çokça çiğnenmekten ötürü sıkışmış, pekşmiş ve etrafındakilerle muttasıl olması ile üzerinde çok yürünmesi sebebiyle aşikâr hale gelmiştir. Yayın sırtı da ancak şiddetli bir tazyik ile bükülür. İpin uzatılması da onu germekle olur; germek ise onu uzamış olmakla beraber sıkışmış gibi inceltip gerginleştirir. Bundan dolayı Arapların «edde fi'l-arz: gitti / ürküp kaçtı» sözü de böyledir; bu bir uzaklaşmadır ki imtidad (uzama) manasındandır ve bunun arkasında nefret, gazab yahut tazyik ve tevettür (gerginlik) babından bir hal vardır. Zikredilen savtî (sese müteallik) istimallere gelince, racih olan görüşe göre bunlar gök gürültüsü gibi ses çıkarmanın tazyikinden yahut deve iniltisi/hanîni misali dahilî bir tazyik ve tevettürden neşet eder. Asıl manaya dönersek deriz ki: Fetha ile «el-Edd» galebe ve kuvvettir (kuvvet tazyik eder ve kahreder). ✅❌Şair şöyle demiştir: {Benden şiddet ve edd (baskı/kuvvet) giderdiler}. «El-İdd» ise şiddeti azîm olan emir demektir. «Eddehü'l-emru» (2/618) iş ona galebe çaldı, başına dert oldu demektir; ona bir musibet/dâhiye isabet etti. {لَقَدْ جِئْتُمْ شَيْئًا إِدًّا} [Meryem: 89] «Hakikaten pek münker ve azîm bir şey getirdiniz» [Kurtobî 11/156 ve İbn Kuteybe 276]. Râgıb ise bunu gürültü ve şamatadan saymıştır ki bu, sonraki ayetlerin beyan ettiği manayı bozmaktır: {تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ مِنْهُ وَتَنْشَقُّ الْأَرْضُ وَتَخِرُّ الْجِبَالُ هَدًّا} «Neredeyse gökler ondan çatlayacak, yer yarılacak ve dağlar yıkılıp çökecektir» [Meryem: 90].❌"
+  },
+  "zemahseri": {
+    "hakikat": "بقيت منه في داهية إده، ولقيت منه كل شده.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "45911",
+      "arapca": [
+        "أَتَمَّ",
+        "أَنْجَزَ",
+        "أَكْمَلَ",
+        "نَفَّذَ",
+        "أَنْهَى",
+        "حَقَّقَ",
+        "حَقَّقَ في",
+        "أَمْضى 1",
+        "أَدَّى",
+        "أَدَّى إلى",
+        "أَدَّى ب"
+      ],
+      "ingilizce": [],
+      "tanim": "قام بإنجاز آخر جزء من العمل وأوصله للكمال",
+      "misal": "_خالدٌ ما وَعَد",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46760",
+      "arapca": [
+        "أَتَمَّ",
+        "اِسْتَتَمَّ",
+        "طَبَّقَ",
+        "أَفْرَغَ",
+        "خَتَمَ",
+        "خَتَمَ على",
+        "خَتَمَ ل",
+        "اِخْتَتَمَ",
+        "نَجَزَ",
+        "أَنْجَزَ",
+        "نَزَحَ",
+        "نَزَحَ إلى",
+        "نَزَحَ عن",
+        "اِسْتَنْفَدَ",
+        "أَنْفَذَ",
+        "اِسْتَهْلَكَ",
+        "سَدَّ1",
+        "أَكْمَلَ",
+        "اِنْطَبَقَ",
+        "اِنْطَبَقَ على",
+        "نَفَّذَ",
+        "أَنْهَى",
+        "اِنْتَهَى",
+        "اِنْتَهَى إلى",
+        "اِنْتَهَى ب",
+        "اِنْتَهَى عن",
+        "اِنْتَهَى من",
+        "حَقَّقَ",
+        "حَقَّقَ في",
+        "أَمْضى 1",
+        "تَمَّ",
+        "عَمِلَ",
+        "عَمِلَ ب",
+        "عَمِلَ على",
+        "عَمِلَ في",
+        "عَمِلَ ل",
+        "فَعَلَ",
+        "أغْلَقَ",
+        "أَدَّى",
+        "أَدَّى إلى",
+        "أَدَّى ب",
+        "أَجْرَى",
+        "كَمَّلَ",
+        "اِسْتَكْمَلَ"
+      ],
+      "ingilizce": [],
+      "tanim": "قامَ بالعمل وَوَصَل الى نهايته",
+      "misal": "_ العمّال بناء المنزل الجديد",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50912",
+      "arapca": ["دَفَعَ", "دَفَعَ عن", "أَدَّى", "أَدَّى إلى", "أَدَّى ب"],
+      "ingilizce": [],
+      "tanim": "تسبب في نتيجة ما أو بحدوث شيء ما",
+      "misal": "لم يحترم الطالب معلمه في الحصة مما _ بالمعلم أن يقوم بطرده",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Bir şeye veya bir fiile karşı hoşnutsuzluk, ret, adem-i kabul ve kerih görme izhar etmek.",
+      "misal": "Haberi kerih gördü (_) ve ondan hoşlanmadı."
+    },
+    {
+      "tanim": "İşin son kısmını icra edip onu kemal mertebesine ulaştırmak.",
+      "misal": "Halid vadettiği şeyi kemaliyle yerine getirdi (_)."
+    },
+    {
+      "tanim": "Zihnin fehim ve idrak istidadına, yüksek muvazene kudretine ve hüsn-ü tasarrufa bağlı mücerred vasıf.",
+      "misal": "O, vakar ve temkin (_) sahibi, ufku geniş bir kimsedir."
+    },
+    {
+      "tanim": "Mekruha ve sair musibetlere karşı sabırlı, kavi, şiddetli ve aklıselim sahibi kimse.",
+      "misal": "Talebenin hatalarını hoşgören vakarlı (_) muallimi severim."
+    },
+    {
+      "tanim": "Bir cihete meyledip artık müstakim kalmamak.",
+      "misal": "Demir çubuk ısı kaynağına yaklaştırılınca eğildi (_)."
+    },
+    {
+      "tanim": "Bir işe girişmeden evvel teenni ile hareket edip beklemek.",
+      "misal": "Teenni ve gevşekliğe (_) bel bağlarsanız işinizden hiçbir şey başaramazsınız."
+    },
+    {
+      "tanim": "Azamet ve hürmetle davranmak; aklın itidali ve mantıkî tefekkür kudretiyle temayüz etmek.",
+      "misal": "Filistin halkı, müstevliye mukavemet kudretinde sair milletlere faik bir vakar ve sebat (_) ile temayüz eder."
+    },
+    {
+      "tanim": "Hadiseyi nihayetine erdirip tamamlanma ve tahakkuk derecesine ulaştırmak.",
+      "misal": "Yazdan beri icrasına başladığı projeyi itmam (_) etti."
+    },
+    {
+      "tanim": "Nizasız, harbsiz ve korkusuz, selamet içinde yaşama fiilinin masdarı.",
+      "misal": "Kişinin emniyet ve selamet (_) içinde yaşaması ne güzeldir."
+    },
+    {
+      "tanim": "Temennüd ve kesalet (tembellik) sebebiyle bir işi yapmaktan kasten geri kalmak.",
+      "misal": "İşleri ifadan geri durmak (_) mürüvvetin azlığındandır."
+    },
+    {
+      "tanim": "Muayyen bir işin icrasında ittiba olunan menhec veya usulün vasfı.",
+      "misal": "Bir gün onun gibi olabilmek ümidiyle işteki eda ve usulünü (_) daima mürakabe ederdim."
+    },
+    {
+      "tanim": "Nefsi zapt etmek ve işlerin icrasında acele etmemek.",
+      "misal": "Beldemizin şeyhi vakar ve teenni (_) ile muttasıftır."
+    },
+    {
+      "tanim": "Bir kimseye bilahare kendisine iade etmek üzere mal veya menfaat vermek.",
+      "misal": "Muhammed, bir ticarî dükkân satın alması için arkadaşına malı ödünç verdi (_)."
+    },
+    {
+      "tanim": "İşi icra edip nihayetine erdirmek.",
+      "misal": "Amelenin çalışmasıyla yeni evin inşası itmam edildi (_)."
+    },
+    {
+      "tanim": "Bir kimseye şahsî olarak yahut kanuna müracaatla bir fiil isnad edip ona kanunî ceza tertip etmek.",
+      "misal": "Kardeşine zulüm ve düşmanlıkla isnatta bulundu (_)."
+    },
+    {
+      "tanim": "Kanunen mucib-i ceza olan bir cinayeti irtikâp etmekle yapılan ittihamın vasfı.",
+      "misal": "Ümmü Ahmed, evinin mahzenindeki buğday mahsulünü çaldıkları gerekçesiyle komşularının çocukları aleyhine polise şikâyette (_) bulundu."
+    },
+    {
+      "tanim": "Hakları ve borçları sahiplerine reddetme ameliyesi.",
+      "misal": "Tacir, üzerine terettüp eden taksitlerin edasını (_) yaptı."
+    },
+    {
+      "tanim": "Bir kimsenin diğerine muayyen bir müddet faydalanıp sonra iade etmek üzere bir şey vermesi.",
+      "misal": "Kardeşim, ihtiyacını gidermesi için arkadaşına bir miktar mal ödünç verdi (_)."
+    },
+    {
+      "tanim": "Kavislenip bükülmek ve bir kısmı diğer kısmına yanaşıp yumulmak.",
+      "misal": "Çubuk hararete maruz kalınca eğrilip büküldü (_)."
+    },
+    {
+      "tanim": "Bir işten dolayı onu ayıplamak ve fiilini garipsemek.",
+      "misal": "İçki içmesini ayıpladı ve yadırgadı (_)."
+    },
+    {
+      "tanim": "Bir neticeye veya bir şeyin vukuuna sebebiyet vermek.",
+      "misal": "Talebe derste muallimine hürmet göstermedi; bu da muallimin onu dersten çıkarmasına sebep oldu (_)."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "متدين",
+      "tur": "adj",
+      "baslik": "مُتَدَيِّن • (mutadayyin) (feminine مُتَدَيِّنَة (mutadayyina), masculine plural مُتَدَيِّنُون (mutadayyinūn), feminine plural مُتَدَيِّنَات (mutadayyināt))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["religious", "devout, pious", "God-fearing"],
+      "okunus": ["mutadayyin"],
+      "ipa": ["/mu.ta.daj.jin/"],
+      "torunlar": [
+        ["arz", "متدين", "mutadayyin"],
+        ["az", "mütədəyyin", ""],
+        ["ota", "متدین", "mütedeyyin"],
+        ["fa", "متدین", ""]
+      ],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["mütedeyyin, dindar", "salih, takva sahibi", "Allah'tan korkan, müttaki"]
+    },
+    {
+      "madde": "أيد",
+      "tur": "adj",
+      "etim_no": "3",
+      "baslik": "أَيِّد • (ʔayyid) (masculine plural أَيِّدُون (ʔayyidūn))",
+      "anlam": ["strong"],
+      "okunus": ["ʔayyid"],
+      "bag": "müştak",
+      "anlam_tr": ["kavi, güçlü"]
+    },
+    {
+      "madde": "أدى",
+      "tur": "verb",
+      "baslik": "أَدَّى • (ʔaddā) II (non-past يُؤَدِّي (yuʔaddī), verbal noun تَأْدِيَة (taʔdiya) or أَدَاء (ʔadāʔ))",
+      "etim_sablon": [
+        ["cog", "Sabaean 𐩱𐩵𐩥 (ʾdw, “to give, to grant”)"]
+      ],
+      "anlam": [
+        "to bring, to convey, to deliver",
+        "to pay, to discharge",
+        "to perform, to fulfill, to accomplish",
+        "to cause, to produce",
+        "to lead, to direct, to guide",
+        "to contribute, to lead, to tend",
+        "to take (a test, an oath)",
+        "misconstruction of أَوْدَى (ʔawdā)"
+      ],
+      "etiket": ["alt-of", "misconstruction"],
+      "okunus": ["ʔaddā"],
+      "ipa": ["/ʔad.daː/"],
+      "torunlar": [
+        ["arz", "إدى", "ʔidda"],
+        ["arz", "أدى", "ʔadda"],
+        ["acw", "أدى", "ʔadda"],
+        ["mt", "idda", ""],
+        ["ary", "ادى", "edda"],
+        ["aeb", "اِدَّى", "eddə"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": [
+        "getirmek, nakletmek, ulaştırmak",
+        "ödemek, ifa etmek, borcunu eda etmek",
+        "icra etmek, yerine getirmek, ikmal etmek",
+        "sebebiyet vermek, husule getirmek",
+        "yol açmak, sevk etmek, rehberlik etmek",
+        "katkıda bulunmak, götürmek, meyletmek",
+        "almak / girmek (imtihan, yemin vb.)",
+        "أَوْدَى (ʔawdā) fiilinin yanlış istimali"
+      ]
+    },
+    {
+      "madde": "تأدية",
+      "tur": "noun",
+      "baslik": "تَأْدِيَة • (taʔdiya) f",
+      "anlam": ["verbal noun of أَدَّى (ʔaddā) (form II)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["أَدَّى"],
+      "okunus": ["taʔdiya"],
+      "bag": "müştak",
+      "anlam_tr": ["أَدَّى (ʔaddā) fiilinin (II. bab / tefil babı) masdarı"]
+    },
+    {
+      "madde": "تؤد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تؤد (form I)\n# تَؤُدْ (taʔud) /ta.ʔud/: inflection of آدَ (ʔāda):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُؤَدْ (tuʔad) /tu.ʔad/: inflection of آدَ (ʔāda):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔud", "ʔāda", "tuʔad"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "أد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أُدْ • (ʔud) (form I) /ʔud/\n# second-person masculine singular imperative of آدَ (ʔāda)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔud", "ʔāda"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "أؤد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أؤد (form I)\n# أَؤُدْ (ʔaʔud) /ʔa.ʔud/: first-person singular non-past active jussive of آدَ (ʔāda)\n# أُؤَدْ (ʔuʔad) /ʔu.ʔad/: first-person singular non-past passive jussive of آدَ (ʔāda)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaʔud", "ʔāda", "ʔuʔad"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "أدون",
+      "tur": "adj",
+      "etim_no": "1.1",
+      "baslik": "أَدْوَن • (ʔadwan)",
+      "esanlamli": ["أَدْنَى"],
+      "anlam": ["elative degree of دُون (dūn, “low”): lesser"],
+      "etiket": ["nonstandard"],
+      "okunus": ["ʔadwan"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["دُون (dūn, “aşağı”) kelimesinin ism-i tafdili: daha aşağı, daha dûn"]
+    },
+    {
+      "madde": "أود",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "أود (form I)\n# أَوَدُّ (ʔawaddu) /ʔa.wad.du/: first-person singular non-past active indicative of وَدَّ (wadda)\n# أُوَدُّ (ʔuwaddu) /ʔu.wad.du/: first-person singular non-past passive indicative of وَدَّ (wadda)\n# أَوَدَّ (ʔawadda) /ʔa.wad.da/: first-person singular non-past active subjunctive/jussive of وَدَّ (wadda)\n# أُوَدَّ (ʔuwadda) /ʔu.wad.da/: first-person singular non-past passive subjunct",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔawaddu", "wadda", "ʔuwaddu"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "أداء",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "أَدَاء • (ʔadāʔ) m",
+      "etim_sablon": [
+        ["ar-verbal noun", "Verbal noun"]
+      ],
+      "anlam": ["performance", "execution"],
+      "okunus": ["ʔadāʔ"],
+      "ipa": ["/ʔa.daːʔ/"],
+      "torunlar": [
+        ["ota", "ادا", "eda"],
+        ["fa", "ادا", "adâ"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 4,
+      "anlam_tr": ["eda, icra", "ifâ, tatbik"]
+    },
+    {
+      "madde": "إد",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "إِدّ • (ʔidd)",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["outrageous, heinous"],
+      "okunus": ["ʔidd"],
+      "ipa": ["/ʔidd/"],
+      "anlam_tr": ["azîm ve münker, pek çirkin, şenî"]
+    },
+    {
+      "madde": "إد",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "إِدْ • (ʔid) (form I) /ʔid/\n# second-person masculine singular imperative of آدَ (ʔāda)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔid", "ʔāda"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "أئد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أَئِدْ • (ʔaʔid) (form I) /ʔa.ʔid/\n# first-person singular non-past active jussive of آدَ (ʔāda)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaʔid", "ʔāda"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "تئد",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَئِدْ • (taʔid) (form I) /ta.ʔid/\n# inflection of آدَ (ʔāda):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taʔid", "ʔāda"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "إيد",
+      "tur": "verb",
+      "baslik": "إِيدَ • (ʔīda) (form I) /ʔiː.da/\n# third-person masculine singular past passive of آدَ (ʔāda)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔīda", "ʔāda"],
+      "bag": "müştak",
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Derived from the active participle of تَدَيَّنَ (tadayyana, “to be religious”).",
+      "kognatlar": [
+        ["تَدَيَّنَ", "تدين#Arabic"],
+        ["religious", "religious"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Cognate to Sabaean 𐩱𐩵𐩥 (ʾdw, “to give, to grant”). See the root entry for further relations.",
+      "kognatlar": [
+        ["𐩱𐩵𐩥", "𐩱𐩵𐩥#Sabaean"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Verbal noun of أَدَّى (ʔaddā).",
+      "kognatlar": [
+        ["أَدَّى", "أدى#Arabic"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "ʔDː (ʔDD)",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye Dön | EtymArab | ʔDː (ʔDD) أدّ/أدد | BP – • HDAL • © SG | 7 Mart 2023 | √ʔDː (ʔDD) “kök” ▪ ʔDː (ʔDD)_1 ‘...’ ↗ ... ▪ ʔDː (ʔDD)_2 ‘...’ ↗ ... ▪ ʔDː (ʔDD)_3 ‘...’ ↗ ... ❌✅♦ Klasik Arapçada (BAH2008'e göre) semantik değer yelpazesi: ‘münker/menfur şey, meşakkat, musibet, felaket; başına gelmek, müptela etmek; yüz kızartıcı’ ▪ ...✅❌ – . . – – Kaynaklar ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;❌",
+    "temiz": "❌▪ ʔDː (ʔDD)_1 ‘...’ ↗ ... ▪ ʔDː (ʔDD)_2 ‘...’ ↗ ... ▪ ʔDː (ʔDD)_3 ‘...’ ↗ ... ❌✅♦ Semantic value spectrum in ClassAr (acc. to BAH2008): ‘abomination, hardship, disaster, affliction; to befall, afflict; shameful’ –✅",
+    "anlam_tayfi_en": "abomination, hardship, disaster, affliction; to befall, afflict; shameful"
+  },
+  "ek_lugat": {
+    "kirp": {
+      "maddeler": [
+        {
+          "eser": "تاج العروس من جواهر القاموس",
+          "sayfa": "V07P380"
+        },
+        {
+          "eser": "الصحاح تاج اللغة وصحاح العربية",
+          "sayfa": "V02P440"
+        },
+        {
+          "eser": "المعجم الاشتقاقي المؤصل (محمد حسن جبل)",
+          "sayfa": null
+        }
+      ],
+      "kod": [
+        {
+          "madde": 1,
+          "tur": "adlandirma",
+          "bas": "قَالَ ابْن دُريد: أَحسب أَن الْهمزَة",
+          "son": "أَقِّتَت وأُرِّخَ الكِتَابُ."
+        },
+        {
+          "madde": 1,
+          "tur": "adlandirma",
+          "bas": "قَالَ الأَزهريّ: وَكَانَ لقريش صَنَمٌ",
+          "son": "أُدّ، وَهِي لُغة."
+        },
+        {
+          "madde": 3,
+          "tur": "gecis",
+          "bas": "° المعنى المحوري ضغط عظيم مع امتداد:",
+          "son": "أما الاستعمالات الصوتية المذكورة، فالراجح أنها من ضغط إصدار الصوت كما هو واضح في الهدير، أو مما هو كالضغط الداخلي والتوتر كما في حالة الحنين."
+        },
+        {
+          "madde": 3,
+          "tur": "gecis",
+          "bas": "ونعود إلى الأصل فنقول إن منه:",
+          "son": "وهذا مَسْخ للمعنى الذي تقول الآيات التالية عنه."
+        }
+      ],
+      "kirpma": [
+        {
+          "madde": 1,
+          "tur": "adlandirma",
+          "bas": "قَالَ ابْن دُريد: أَحسب أَن الْهمزَة",
+          "son": "أَقِّتَت وأُرِّخَ الكِتَابُ.",
+          "eser": "تاج العروس من جواهر القاموس",
+          "sayfa": "V07P380",
+          "metin": "قَالَ ابْن دُريد: أَحسب أَن الْهمزَة فِي أُدَ واوٌ، لأَنّه من الوُدّ، أَي الحُبّ، فأَبدلت الواوُ همزَة، كَمَا قَالُوا أَقِّتَت وأُرِّخَ الكِتَابُ."
+        },
+        {
+          "madde": 1,
+          "tur": "adlandirma",
+          "bas": "قَالَ الأَزهريّ: وَكَانَ لقريش صَنَمٌ",
+          "son": "أُدّ، وَهِي لُغة.",
+          "eser": "تاج العروس من جواهر القاموس",
+          "sayfa": "V07P380",
+          "metin": "قَالَ الأَزهريّ: وَكَانَ لقريش صَنَمٌ يَدعُونهُ وُدًّا، وَمِنْهُم من يَقُول ﴿أُدّ، وَهِي لُغة."
+        },
+        {
+          "madde": 3,
+          "tur": "gecis",
+          "bas": "° المعنى المحوري ضغط عظيم مع امتداد:",
+          "son": "أما الاستعمالات الصوتية المذكورة، فالراجح أنها من ضغط إصدار الصوت كما هو واضح في الهدير، أو مما هو كالضغط الداخلي والتوتر كما في حالة الحنين.",
+          "eser": "المعجم الاشتقاقي المؤصل (محمد حسن جبل)",
+          "sayfa": null,
+          "metin": "° المعنى المحوري\nضغط عظيم مع امتداد: كأَدَد الطريق: ما يمتد منه ويستقم ويكثر عليه المرور. فهو منضغط شديد من كثرة الوطء، وواضح، لأنه متصل بين ما حوله، من كثرة السير عليه. ومتن القوس لا ينحنى إلا من ضغط شديد. ومَدُّ الحبلِ يكون بشَدّه، والشدُّ يجعله يَدِقّ ويتوَتّر كالمضغوط مع كونه ممتدًّا. ومن ذلك قولهم: \"أدَّ في الأرض: ذَهَب/ نَدَّ \"فهذا ابتعاد وهو من الامتداد، ووراءه نفورٌ وغَضَب أو نحوه مما هو من باب الضَغْط والتَوَتر. أما الاستعمالات الصوتية المذكورة، فالراجح أنها من ضغط إصدار الصوت كما هو واضح في الهدير، أو مما هو كالضغط الداخلي والتوتر كما في حالة الحنين."
+        },
+        {
+          "madde": 3,
+          "tur": "gecis",
+          "bas": "ونعود إلى الأصل فنقول إن منه:",
+          "son": "وهذا مَسْخ للمعنى الذي تقول الآيات التالية عنه.",
+          "eser": "المعجم الاشتقاقي المؤصل (محمد حسن جبل)",
+          "sayfa": null,
+          "metin": "ونعود إلى الأصل فنقول إن منه: \"الأَدّ -بالفتح: الغلبة والقوة (القوة تضغط وتقهر). قال: {نضون عني شِدّةً وأَدّا} والإدّ: الأمر العظيم الشدة. أدّه الأمر:\n(2/618)\nدَهاه. وقد أدَّته داهية {لَقَدْ جِئْتُمْ شَيْئًا إِدًّا}: منكرًا عظيمًا -[قر 11/ 156، وابن قتيبة 276] وقد جعله الراغب من الجلَبة. وهذا مَسْخ للمعنى الذي تقول الآيات التالية عنه."
+        }
+      ]
+    }
+  },
+  "kuran": {
+    "gecis": 1,
+    "ilk": "19:89:4:1",
+    "tur": {
+      "ADJ": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "إِدّ": 1
+    },
+    "bicimler": {
+      "إِدًّا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "إِدّ",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "إِدًّا",
+          "ilk": "19:89",
+          "adet": 1,
+          "tr": "çirkin şey"
+        }
+      ],
+      "tr": "çirkin şey",
+      "nasil": "cem‘-i mükesser (aday) · af'ul ; cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      1,
+      "fi'l",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ],
+    [
+      "masdar · sülâsî mücerred",
+      4,
+      "fi'al",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      11,
+      "fi'al",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      7,
+      "fi'al",
+      "semâî aday",
+      "إِدّ",
+      "ʾidd",
+      "Aceb",
+      "lugat",
+      "Vikisözlük: outrageous, heinous · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "event.n.01",
+    "orta": "noun.act",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "performance.n.03",
+    "dayanak_tanim": "the act of performing; of doing something successfully; using knowledge as distinguished from merely possessing it",
+    "synset_sayisi": 55
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 13,
+      "merkez_kok": "فوق",
+      "merkez_mana": "Fevk: üst, yukarı (zarf)",
+      "boy": 63
+    },
+    "ince": {
+      "kume": 77,
+      "merkez_kok": "حصف",
+      "merkez_mana": "of sense, sober, realistic",
+      "boy": 31
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "act.v.02",
+    "affirm.v.02",
+    "affirm.v.03",
+    "assist.v.02",
+    "authorize.v.01",
+    "behave.v.02",
+    "bring.v.01",
+    "bring.v.04",
+    "bring.v.05",
+    "carry_through.v.01",
+    "cause.v.01",
+    "collocate_with.v.01",
+    "conduct.v.01",
+    "confirm.v.01",
+    "defray.v.01",
+    "die.v.01",
+    "digest.v.03",
+    "do.v.03",
+    "effect.v.01",
+    "execute.v.01",
+    "execute.v.02",
+    "follow_through.v.02",
+    "function.v.01",
+    "hold.v.10",
+    "lead.v.01",
+    "lend.v.01",
+    "make.v.01",
+    "meet.v.04",
+    "move.v.15",
+    "operation.n.08",
+    "pay.v.11",
+    "pay_up.v.01",
+    "perform.v.01",
+    "perform.v.02",
+    "perform.v.03",
+    "permit.v.01",
+    "proceed.v.04",
+    "produce.v.03",
+    "reason.v.01",
+    "reason.v.03",
+    "religious_person.n.01",
+    "satisfy.v.01",
+    "sing.v.02",
+    "social_event.n.01",
+    "sound.v.02",
+    "spatial_property.n.01",
+    "subscribe.v.05",
+    "suffer.v.02",
+    "suffice.v.01",
+    "support.v.01",
+    "sustain.v.04",
+    "travel.v.01"
+  ],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "نعوت الأرضين في الجدب وقلة الخصب",
+    "kok_gecis": 23.1,
+    "kitapta_gecis": 3.9,
+    "zenginlesme": 1.37
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

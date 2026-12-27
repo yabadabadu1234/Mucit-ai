@@ -1,0 +1,503 @@
+{
+  "kok": "شقي",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "nâkıs",
+  "ses": {
+    "harf": "ش",
+    "fasil": "شق",
+    "mahrec": "şeceriyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "vikisozluk": [
+    {
+      "madde": "يشق",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "يشق (form I)\n# يَشْقَ (yašqa) /jaʃ.qa/: third-person masculine singular non-past active jussive of شَقِيَ (šaqiya)\n# يُشْقَ (yušqa) /juʃ.qa/: third-person masculine singular non-past passive jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqa", "šaqiya", "yušqa"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشق",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "تشق (form I)\n# تَشْقَ (tašqa) /taʃ.qa/: inflection of شَقِيَ (šaqiya):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُشْقَ (tušqa) /tuʃ.qa/: inflection of شَقِيَ (šaqiya):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqa", "šaqiya", "tušqa"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شوقي",
+      "tur": "name",
+      "etim_no": "1",
+      "baslik": "شَوْقِيّ • (šawqiyy) m (feminine شَوْقِيَّة (šawqiyya))",
+      "anlam": [
+        "a male given name, Shawqi, meaning “desirous, longing”, feminine equivalent شَوْقِيَّة (šawqiyya)",
+        "a surname, Shawqi"
+      ],
+      "okunus": ["šawqiyy"],
+      "ipa": ["/ʃaw.qijj/"],
+      "torunlar": [
+        ["az", "Şövqi", ""],
+        ["ota", "شوقی", "Şevkî"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "أشق",
+      "tur": "verb",
+      "etim_no": "7",
+      "baslik": "أشق (form I)\n# أَشْقَ (ʔašqa) /ʔaʃ.qa/: first-person singular non-past active jussive of شَقِيَ (šaqiya)\n# أُشْقَ (ʔušqa) /ʔuʃ.qa/: first-person singular non-past passive jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔašqa", "šaqiya", "ʔušqa"]
+    },
+    {
+      "madde": "يشقى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يشقى (form I)\n# يَشْقَى (yašqā) /jaʃ.qaː/: third-person masculine singular non-past active indicative/subjunctive of شَقِيَ (šaqiya)\n# يُشْقَى (yušqā) /juʃ.qaː/: third-person masculine singular non-past passive indicative/subjunctive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqā", "šaqiya", "yušqā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شوقية",
+      "tur": "name",
+      "baslik": "شَوْقِيَّة • (šawqiyya) f (masculine شَوْقِيّ (šawqiyy))",
+      "etim_sablon": [
+        ["af", "شَوْق (šawq) + ـِيّ (-iyy)"]
+      ],
+      "anlam": ["a female given name, Shawqiyya, meaning “desirous, longing”, masculine equivalent شَوْقِيّ (šawqiyy)"],
+      "okunus": ["šawqiyya"],
+      "ipa": ["/ʃaw.qij.ja/"],
+      "torunlar": [
+        ["az", "Şövqiyyə", ""],
+        ["ota", "شَوْقِیَّه", "Şevkiyye"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشق",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "اِشْقَ • (išqa) (form I) /iʃ.qa/\n# second-person masculine singular imperative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išqa", "šaqiya"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "أشقى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "أشقى (form I)\n# أَشْقَى (ʔašqā) /ʔaʃ.qaː/: first-person singular non-past active indicative/subjunctive of شَقِيَ (šaqiya)\n# أُشْقَى (ʔušqā) /ʔuʃ.qaː/: first-person singular non-past passive indicative/subjunctive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss", "transitive"],
+      "okunus": ["ʔašqā", "šaqiya", "ʔušqā"]
+    },
+    {
+      "madde": "تشقي",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تشقي (form I)\n# تَشْقَيْ (tašqay) /taʃ.qaj/: second-person feminine singular non-past active subjunctive/jussive of شَقِيَ (šaqiya)\n# تُشْقَيْ (tušqay) /tuʃ.qaj/: second-person feminine singular non-past passive subjunctive/jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqay", "šaqiya", "tušqay"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقين",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تشقين (form I)\n# تَشْقَيْنَ (tašqayna) /taʃ.qaj.na/: inflection of شَقِيَ (šaqiya):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُشْقَيْنَ (tušqayna) /tuʃ.qaj.na/: inflection of شَقِيَ (šaqiya):\n## second-person feminine singular/plural non-past passive indicative\n## second-person feminine plural non-pa",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqayna", "šaqiya", "tušqayna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقيان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تشقيان (form I)\n# تَشْقَيَانِ (tašqayāni) /taʃ.qa.jaː.ni/: inflection of شَقِيَ (šaqiya):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُشْقَيَانِ (tušqayāni) /tuʃ.qa.jaː.ni/: inflection of شَقِيَ (šaqiya):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqayāni", "šaqiya", "tušqayāni"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "يشقيان",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يشقيان (form I)\n# يَشْقَيَانِ (yašqayāni) /jaʃ.qa.jaː.ni/: third-person masculine dual non-past active indicative of شَقِيَ (šaqiya)\n# يُشْقَيَانِ (yušqayāni) /juʃ.qa.jaː.ni/: third-person masculine dual non-past passive indicative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqayāni", "šaqiya", "yušqayāni"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تشقى (form I)\n# تَشْقَى (tašqā) /taʃ.qaː/: inflection of شَقِيَ (šaqiya):\n## second-person masculine singular non-past active indicative/subjunctive\n## third-person feminine singular non-past active indicative/subjunctive\n# تُشْقَى (tušqā) /tuʃ.qaː/: inflection of شَقِيَ (šaqiya):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqā", "šaqiya", "tušqā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "يشقون",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "يشقون (form I)\n# يَشْقَوْنَ (yašqawna) /jaʃ.qaw.na/: third-person masculine plural non-past active indicative of شَقِيَ (šaqiya)\n# يُشْقَوْنَ (yušqawna) /juʃ.qaw.na/: third-person masculine plural non-past passive indicative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqawna", "šaqiya", "yušqawna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "يشقين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يشقين (form I)\n# يَشْقَيْنَ (yašqayna) /jaʃ.qaj.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of شَقِيَ (šaqiya)\n# يُشْقَيْنَ (yušqayna) /juʃ.qaj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqayna", "šaqiya", "yušqayna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقيا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تشقيا (form I)\n# تَشْقَيَا (tašqayā) /taʃ.qa.jaː/: inflection of شَقِيَ (šaqiya):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُشْقَيَا (tušqayā) /tuʃ.qa.jaː/: inflection of شَقِيَ (šaqiya):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqayā", "šaqiya", "tušqayā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "نشقى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "نشقى (form I)\n# نَشْقَى (našqā) /naʃ.qaː/: first-person plural non-past active indicative/subjunctive of شَقِيَ (šaqiya)\n# نُشْقَى (nušqā) /nuʃ.qaː/: first-person plural non-past passive indicative/subjunctive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["našqā", "šaqiya", "nušqā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقون",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تشقون (form I)\n# تَشْقَوْنَ (tašqawna) /taʃ.qaw.na/: second-person masculine plural non-past active indicative of شَقِيَ (šaqiya)\n# تُشْقَوْنَ (tušqawna) /tuʃ.qaw.na/: second-person masculine plural non-past passive indicative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqawna", "šaqiya", "tušqawna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "يشقيا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يشقيا (form I)\n# يَشْقَيَا (yašqayā) /jaʃ.qa.jaː/: third-person masculine dual non-past active subjunctive/jussive of شَقِيَ (šaqiya)\n# يُشْقَيَا (yušqayā) /juʃ.qa.jaː/: third-person masculine dual non-past passive subjunctive/jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqayā", "šaqiya", "yušqayā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "يشقوا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "يشقوا (form I)\n# يَشْقَوْا (yašqaw) /jaʃ.qaw/: third-person masculine plural non-past active subjunctive/jussive of شَقِيَ (šaqiya)\n# يُشْقَوْا (yušqaw) /juʃ.qaw/: third-person masculine plural non-past passive subjunctive/jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašqaw", "šaqiya", "yušqaw"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "تشقوا",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تشقوا (form I)\n# تَشْقَوْا (tašqaw) /taʃ.qaw/: second-person masculine plural non-past active subjunctive/jussive of شَقِيَ (šaqiya)\n# تُشْقَوْا (tušqaw) /tuʃ.qaw/: second-person masculine plural non-past passive subjunctive/jussive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašqaw", "šaqiya", "tušqaw"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "شقوا (form I)\n# شَقُوا (šaqū) /ʃa.quː/: third-person masculine plural past active of شَقِيَ (šaqiya)\n# شُقُوا (šuqū) /ʃu.quː/: third-person masculine plural past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqū", "šaqiya", "šuqū"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيا (form I)\n# شَقِيَا (šaqiyā) /ʃa.qi.jaː/: third-person masculine dual past active of شَقِيَ (šaqiya)\n# شُقِيَا (šuqiyā) /ʃu.qi.jaː/: third-person masculine dual past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqiyā", "šaqiya", "šuqiyā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيت (form I)\n# شَقِيتُ (šaqītu) /ʃa.qiː.tu/: first-person singular past active of شَقِيَ (šaqiya)\n# شَقِيتَ (šaqīta) /ʃa.qiː.ta/: second-person masculine singular past active of شَقِيَ (šaqiya)\n# شَقِيتِ (šaqīti) /ʃa.qiː.ti/: second-person feminine singular past active of شَقِيَ (šaqiya)\n# شَقِيَتْ (šaqiyat) /ʃa.qi.jat/: third-person feminine singular past active of شَقِيَ (šaqiya)\n# شُقِيتُ (šuq",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqītu", "šaqiya", "šaqīta"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيتما (form I)\n# شَقِيتُمَا (šaqītumā) /ʃa.qiː.tu.maː/: second-person dual past active of شَقِيَ (šaqiya)\n# شُقِيتُمَا (šuqītumā) /ʃu.qiː.tu.maː/: second-person dual past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqītumā", "šaqiya", "šuqītumā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقينا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقينا (form I)\n# شَقِينَا (šaqīnā) /ʃa.qiː.naː/: first-person plural past active of شَقِيَ (šaqiya)\n# شُقِينَا (šuqīnā) /ʃu.qiː.naː/: first-person plural past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqīnā", "šaqiya", "šuqīnā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيتا (form I)\n# شَقِيَتَا (šaqiyatā) /ʃa.qi.ja.taː/: third-person feminine dual past active of شَقِيَ (šaqiya)\n# شُقِيَتَا (šuqiyatā) /ʃu.qi.ja.taː/: third-person feminine dual past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqiyatā", "šaqiya", "šuqiyatā"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيتن (form I)\n# شَقِيتُنَّ (šaqītunna) /ʃa.qiː.tun.na/: second-person feminine plural past active of شَقِيَ (šaqiya)\n# شُقِيتُنَّ (šuqītunna) /ʃu.qiː.tun.na/: second-person feminine plural past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqītunna", "šaqiya", "šuqītunna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقيتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقيتم (form I)\n# شَقِيتُمْ (šaqītum) /ʃa.qiː.tum/: second-person masculine plural past active of شَقِيَ (šaqiya)\n# شُقِيتُمْ (šuqītum) /ʃu.qiː.tum/: second-person masculine plural past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqītum", "šaqiya", "šuqītum"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "شقين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شقين (form I)\n# شَقِينَ (šaqīna) /ʃa.qiː.na/: third-person feminine plural past active of شَقِيَ (šaqiya)\n# شُقِينَ (šuqīna) /ʃu.qiː.na/: third-person feminine plural past passive of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šaqīna", "šaqiya", "šuqīna"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "اشقي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "اِشْقَيْ • (išqay) (form I) /iʃ.qaj/\n# second-person feminine singular imperative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išqay", "šaqiya"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "اشقوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "اِشْقَوْا • (išqaw) (form I) /iʃ.qaw/\n# second-person masculine plural imperative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išqaw", "šaqiya"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "اشقيا",
+      "tur": "verb",
+      "baslik": "اِشْقَيَا • (išqayā) (form I) /iʃ.qa.jaː/\n# second-person dual imperative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išqayā", "šaqiya"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "اشقين",
+      "tur": "verb",
+      "baslik": "اِشْقَيْنَ • (išqayna) (form I) /iʃ.qaj.na/\n# second-person feminine plural imperative of شَقِيَ (šaqiya)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išqayna", "šaqiya"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "باشقي",
+      "tur": "adj",
+      "baslik": "بَاشَقِيّ or بَاشِقِيّ • (bāšaqiyy or bāšiqiyy) (feminine بَاشَقِيَّة (bāšaqiyya) or بَاشِقِيَّة (bāšiqiyya), masculine plural بَاشَقِيُّون (bāšaqiyyūn) or بَاشِقِيُّون (bāšiqiyyūn), feminine plural بَاشَقِيَّات (bāšaqiyyāt) or بَاشِقِيَّات (bāšiqiyyāt))",
+      "anlam": ["hawk, falcon"],
+      "etiket": ["relational"],
+      "okunus": ["bāšaqiyy", "bāšiqiyy"],
+      "ipa": ["/baː.ʃa.qijj/", "/baː.ʃi.qijj/"],
+      "etimoloji": 4,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "باشقية",
+      "tur": "noun",
+      "baslik": "بَاشِقِيَّة • (bāšiqiyya) f (plural بَاشِقِيَّات (bāšiqiyyāt))",
+      "etim_sablon": [
+        ["cog", "English hawkweed"]
+      ],
+      "esanlamli": ["صَقْرِيَّة"],
+      "anlam": ["hawkweed"],
+      "okunus": ["bāšiqiyya"],
+      "ipa": ["/baː.ʃi.qij.ja/"],
+      "etimoloji": 5,
+      "bag": "belirsiz"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Etymology tree\nArabic شَوْق (šawq)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic شوقي\nFrom شَوْق (šawq) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["شَوْق", "شوق#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["شَوْق", "شوق#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Female equivalent of شَوْقِيّ (šawqiyy), itself derived from شَوْق (šawq) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["شَوْقِيّ", "شوقي#Arabic"],
+        ["شَوْق", "شوق#Arabic"],
+        ["ـِيّ", "ي#Arabic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic بَاشِق / بَاشَق (bāšiq / bāšaq)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic باشقي\nFrom بَاشِق / بَاشَق (bāšiq / bāšaq, “falcon, hawk”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["بَاشِق", "باشق#Arabic"],
+        ["بَاشَق", "باشق#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["بَاشِق", "بَاشِق"],
+        ["بَاشَق", "بَاشَق"],
+        ["بَاشِق", "باشق#Arabic"],
+        ["بَاشَق", "باشق#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Feminine inflection of بَاشِقِيّ (bāšiqiyy, “of a hawk or falcon”), nisba of بَاشِق (bāšiq, “hawk, falcon”). Compare English hawkweed.",
+      "kognatlar": [
+        ["بَاشِقِيّ", "باشقي#Arabic"],
+        ["nisba", "nisba"],
+        ["بَاشِق", "باشق#Arabic"],
+        ["hawkweed", "hawkweed#English"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i merre · bâb II", "taf'īl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb II", "mufa''al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb III", "mufā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IV", "muf'al + müennes", "r3"],
+    ["ism-i merre · bâb V", "tafa''ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb V", "mutafa''al + müennes", "r3"],
+    ["ism-i merre · bâb VI", "tafā'ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb VI", "mutafā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VII", "munfa'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb X", "mustaf'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["sıfat-ı müşebbehe", "fa'al + müennes", "r3"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'al + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fi'al + tâ (tekili)", "r3"],
+    ["cem‘-i mükesser (aday)", "fu'alā'", "r5"],
+    ["cem‘-i mükesser (aday)", "fe'âil", "r5"]
+  ],
+  "mana": {
+    "ince": "person.n.01",
+    "orta": "noun.person",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "bad_person.n.01",
+    "dayanak_tanim": "a person who does harm to others",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 24,
+      "merkez_kok": "نسر",
+      "merkez_mana": "Nesr: kartal",
+      "boy": 48
+    },
+    "ince": {
+      "kume": 145,
+      "merkez_kok": "ضون",
+      "merkez_mana": "male wild cat",
+      "boy": 3
+    }
+  },
+  "wordnet": ["bad_person.n.01", "curse.v.03"],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "الجبال وما فيها",
+    "kok_gecis": 20.6,
+    "kitapta_gecis": 4.7,
+    "zenginlesme": 1.84
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "ontoloji": [
+    {
+      "id": "303029592",
+      "arapca": ["شَقِيَ", "شَقِيَ في"],
+      "ingilizce": [],
+      "tanim": "شقِي في حياته:- تعب واشتدّ عَناؤُه، تعس وساءت حالُه، عكسه سعِد إنّ الشقيَّ بكلّ حبلٍ يُخنق - ذو العقل يشقى في النعيم بعقله ... وأخو الجهالة بالشّقاوة ينعمِ - <فَمِنْهُمْ شَقِيٌّ وَسَعِيدٌ> هود/ 105 \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000534", "mood process"]
+      ],
+      "bag": "belirsiz"
+    }
+  ]
+}

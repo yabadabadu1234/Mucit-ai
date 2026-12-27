@@ -1,0 +1,773 @@
+{
+  "kok": "فرز",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ف",
+    "fasil": "فر",
+    "mahrec": "şefeviyye",
+    "bolge": "dudak ve cevf"
+  },
+  "mekayis": [
+    {
+      "baslik": "فَرَزَ",
+      "metin": "(فَرَزَ) الْفَاءُ وَالرَّاءُ وَالزَّاءُ أُصَيْلٌ يَدُلُّ عَلَى عَزْلِ الشَّيْءِ عَنْ غَيْرِهِ. يُقَالُ: فَرَزْتُ الشَّيْءَ فَرْزًا، وَهُوَ مَفْرُوزٌ، وَالْقِطْعَةُ فِرْزَةٌ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "فرز له من ماله نصيباً وأفرزه، وقد أفرز له نصيب من الدار. وأفرزت فلاناً بشيء إذا أفردته به ولم تشرك معه فيه أحداً. وفرز الشيء من الشيء: فصله. وتكلّم بكلام فارز: فيصلٍ. وفارز شريكه: قاطعه وفارقه، وتفارزا الشركة.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "46923",
+      "arapca": ["قِسْمَةٌ", "تَجْزِئَةٌ", "تَفْرِيقٌ", "تَوْزِيعٌ", "تَفْرِيزٌ", "تَحْصِيصٌ", "تَقْسِيمٌ"],
+      "ingilizce": [],
+      "tanim": "عملية توزيع الأشياء إلى أجزائها الأصغر منها",
+      "misal": "لَمْ يَكُنْ _ العَمَلِ بَيْنَهُمْ عادِلاً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46924",
+      "arapca": ["عَزْلٌ", "تَصْنِيفٌ", "تَفْرِيقٌ", "تَمْيِيزٌ", "تَنْحِيَةٌ", "فَرْزٌ"],
+      "ingilizce": [],
+      "tanim": "عملية فصل الأشياء عن بعضها البعض والتفريق بينهم بناءً على معيار معين",
+      "misal": "قام المعلِّم بِ_ الطلاب المجتهدون لاستثنائِهِم من دروس التقوية",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48526",
+      "arapca": [
+        "أَفْرَدَ",
+        "فَرَزَ",
+        "اِفْتَرَقَ",
+        "اِنْفَصَلَ",
+        "اِنْفَصَلَ عَنْ",
+        "عَزَلَ",
+        "مَيَّزَ",
+        "فَصَلَ2",
+        "فَصَلَ في",
+        "فَرَّقَ"
+      ],
+      "ingilizce": [],
+      "tanim": "جعل مسافة أو اعتبار مايحول بين شيئين أو يبعدهما عن بعضهما البعض",
+      "misal": "_ المعلم بين الطالب المجتهد والكسول",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48774",
+      "arapca": ["فَارِزَةٌ", "شَوْلَةٌ", "فَاصِلَةٌ"],
+      "ingilizce": [],
+      "tanim": "الفاصِلٌ بَيْنَ جملتين أَمْرَيْنِ",
+      "misal": "وَضَعَ ال_ بَيْنَ الجُمْلَتَيْنِ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48926",
+      "arapca": ["فَرَزَ", "مَيَّزَ", "أوْضَحَ", "أوْضَحَ عن", "شَخَّصَ"],
+      "ingilizce": [],
+      "tanim": "وضع للشيء علامة فارقة تجعله مختلفاً عن غيره",
+      "misal": "_ المحقق سبب الحريق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49223",
+      "arapca": ["مَفْرَزَةٌ", "فِرْقَةٌ"],
+      "ingilizce": [],
+      "tanim": "جماعة من الناس يجتمعون حول هدف معيّن فيكون بينهم رابطاً مشتركاً",
+      "misal": "قام باختيار ال_ الموسيقيّة على أساس الكفاءة والمهارة في الأداء",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51265",
+      "arapca": ["فَرَّزَ"],
+      "ingilizce": [],
+      "tanim": "إحداث شقوق وخدوش في الشيء فيصبح سطحه خشناً",
+      "misal": "_ القط جذع الشجرة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52547",
+      "arapca": ["فَرَزَ", "اِنْتَقَى", "عَزَلَ"],
+      "ingilizce": [],
+      "tanim": "اختار شيئا محددا من مجموعة من الاشياء بناءً على مواصفات و وضعه جانباً",
+      "misal": "_ت غادة العدس قبل طهيه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303041101",
+      "arapca": ["فَرَّازٌ"],
+      "ingilizce": [],
+      "tanim": "من يفرز الرسائل فرَّاز خطابات \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454119131", "Postmasters and Mail Superintendent"]
+      ]
+    },
+    {
+      "id": "303041102",
+      "arapca": ["فَرَّازٌ"],
+      "ingilizce": [],
+      "tanim": "عامل تفريز المعادن وفَرْطها",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454514035", "Milling and Planing Machine Setter, Operator, and Tender, Metal and Plastic"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "فرز",
+      "tur": "verb",
+      "baslik": "فَرَزَ • (faraza) I (non-past يَفْرِزُ (yafrizu), verbal noun فَرْز (farz))",
+      "esanlamli": ["صَنَّفَ", "رَتَّبَ"],
+      "anlam": [
+        "to set apart, separate, detach, isolate (something)",
+        "to sort, classify, arrange (something)",
+        "to secrete, discharge, excrete"
+      ],
+      "okunus": ["faraza"]
+    },
+    {
+      "madde": "فرز",
+      "tur": "noun",
+      "baslik": "فَرْز • (farz) m",
+      "esanlamli": ["تَرْتِيب"],
+      "anlam": [
+        "sorting and classifying (a group of objects or people)",
+        "screening, examination",
+        "excretion, discharge",
+        "triaging (of medical patients)",
+        "sorting of information (in either ascending or descending order)",
+        "sorting (of sediments)"
+      ],
+      "okunus": ["farz"],
+      "dr": ["فَرْز سَرِيع", "فَرْز فُقّاعِيّ", "فَرْز مَكْتَبِيّ"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "إفراز",
+      "tur": "noun",
+      "baslik": "إِفْرَاز • (ʔifrāz) m (plural إِفْرَازَات (ʔifrāzāt))",
+      "anlam": ["verbal noun of أَفْرَزَ (ʔafraza) (form IV)", "secretion, discharge", "sorting, classing, classification"],
+      "etiket": ["form-of", "noun-from-verb", "uncountable"],
+      "form_of": ["أَفْرَزَ"],
+      "okunus": ["ʔifrāz"],
+      "ipa": ["/ʔif.raːz/"],
+      "torunlar": [
+        ["az", "ifraz", ""],
+        ["fa", "افراز", "efrâz"],
+        ["ota", "افراز", "ifrâz"]
+      ]
+    },
+    {
+      "madde": "فرزن",
+      "tur": "verb",
+      "baslik": "فرزن (form I)\n# فَرَزْنَ (farazna) /fa.raz.na/: third-person feminine plural past active of فَرَزَ (faraza)\n# فُرِزْنَ (furizna) /fu.riz.na/: third-person feminine plural past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["farazna", "faraza", "furizna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرز",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أَفْرَزَ • (ʔafraza) IV (non-past يُفْرِزُ (yufrizu), verbal noun إِفْرَاز (ʔifrāz))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to secrete, to excrete"],
+      "okunus": ["ʔafraza"],
+      "ipa": ["/ʔaf.ra.za/"]
+    },
+    {
+      "madde": "أفرز",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أفرز (form I)\n# أَفْرِزُ (ʔafrizu) /ʔaf.ri.zu/: first-person singular non-past active indicative of فَرَزَ (faraza)\n# أُفْرَزُ (ʔufrazu) /ʔuf.ra.zu/: first-person singular non-past passive indicative of فَرَزَ (faraza)\n# أَفْرِزَ (ʔafriza) /ʔaf.ri.za/: first-person singular non-past active subjunctive of فَرَزَ (faraza)\n# أُفْرَزَ (ʔufraza) /ʔuf.ra.za/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔafrizu", "faraza", "ʔufrazu"]
+    },
+    {
+      "madde": "يفرز",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرز (form I)\n# يَفْرِزُ (yafrizu) /jaf.ri.zu/: third-person masculine singular non-past active indicative of فَرَزَ (faraza)\n# يُفْرَزُ (yufrazu) /juf.ra.zu/: third-person masculine singular non-past passive indicative of فَرَزَ (faraza)\n# يَفْرِزَ (yafriza) /jaf.ri.za/: third-person masculine singular non-past active subjunctive of فَرَزَ (faraza)\n# يُفْرَزَ (yufraza) /juf.ra.za/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizu", "faraza", "yufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فارزة",
+      "tur": "noun",
+      "baslik": "فَارِزَة • (fāriza) f (plural فَارِزَات (fārizāt) or فَوارِز (fawāriz))",
+      "esanlamli": ["فَاصِلَة"],
+      "anlam": ["comma"],
+      "okunus": ["fāriza"],
+      "ipa": ["/faː.ri.za/"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تفرزين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزين (form I)\n# تَفْرِزِينَ (tafrizīna) /taf.ri.ziː.na/: second-person feminine singular non-past active indicative of فَرَزَ (faraza)\n# تُفْرَزِينَ (tufrazīna) /tuf.ra.ziː.na/: second-person feminine singular non-past passive indicative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizīna", "faraza", "tufrazīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرز",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرز (form I)\n# تَفْرِزُ (tafrizu) /taf.ri.zu/: inflection of فَرَزَ (faraza):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُفْرَزُ (tufrazu) /tuf.ra.zu/: inflection of فَرَزَ (faraza):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَفْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizu", "faraza", "tufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزان (form I)\n# تَفْرِزَانِ (tafrizāni) /taf.ri.zaː.ni/: inflection of فَرَزَ (faraza):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُفْرَزَانِ (tufrazāni) /tuf.ra.zaː.ni/: inflection of فَرَزَ (faraza):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizāni", "faraza", "tufrazāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرزان (form I)\n# يَفْرِزَانِ (yafrizāni) /jaf.ri.zaː.ni/: third-person masculine dual non-past active indicative of فَرَزَ (faraza)\n# يُفْرَزَانِ (yufrazāni) /juf.ra.zaː.ni/: third-person masculine dual non-past passive indicative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizāni", "faraza", "yufrazāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزون (form I)\n# تَفْرِزُونَ (tafrizūna) /taf.ri.zuː.na/: second-person masculine plural non-past active indicative of فَرَزَ (faraza)\n# تُفْرَزُونَ (tufrazūna) /tuf.ra.zuː.na/: second-person masculine plural non-past passive indicative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizūna", "faraza", "tufrazūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نفرز",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نفرز (form I)\n# نَفْرِزُ (nafrizu) /naf.ri.zu/: first-person plural non-past active indicative of فَرَزَ (faraza)\n# نُفْرَزُ (nufrazu) /nuf.ra.zu/: first-person plural non-past passive indicative of فَرَزَ (faraza)\n# نَفْرِزَ (nafriza) /naf.ri.za/: first-person plural non-past active subjunctive of فَرَزَ (faraza)\n# نُفْرَزَ (nufraza) /nuf.ra.za/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nafrizu", "faraza", "nufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزن (form I)\n# تَفْرِزْنَ (tafrizna) /taf.riz.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of فَرَزَ (faraza)\n# تُفْرَزْنَ (tufrazna) /tuf.raz.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizna", "faraza", "tufrazna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرزون (form I)\n# يَفْرِزُونَ (yafrizūna) /jaf.ri.zuː.na/: third-person masculine plural non-past active indicative of فَرَزَ (faraza)\n# يُفْرَزُونَ (yufrazūna) /juf.ra.zuː.na/: third-person masculine plural non-past passive indicative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizūna", "faraza", "yufrazūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرزن (form I)\n# يَفْرِزْنَ (yafrizna) /jaf.riz.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of فَرَزَ (faraza)\n# يُفْرَزْنَ (yufrazna) /juf.raz.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizna", "faraza", "yufrazna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرزا (form I)\n# يَفْرِزَا (yafrizā) /jaf.ri.zaː/: third-person masculine dual non-past active subjunctive/jussive of فَرَزَ (faraza)\n# يُفْرَزَا (yufrazā) /juf.ra.zaː/: third-person masculine dual non-past passive subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizā", "faraza", "yufrazā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزي (form I)\n# تَفْرِزِي (tafrizī) /taf.ri.ziː/: second-person feminine singular non-past active subjunctive/jussive of فَرَزَ (faraza)\n# تُفْرَزِي (tufrazī) /tuf.ra.ziː/: second-person feminine singular non-past passive subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizī", "faraza", "tufrazī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزوا (form I)\n# تَفْرِزُوا (tafrizū) /taf.ri.zuː/: second-person masculine plural non-past active subjunctive/jussive of فَرَزَ (faraza)\n# تُفْرَزُوا (tufrazū) /tuf.ra.zuː/: second-person masculine plural non-past passive subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizū", "faraza", "tufrazū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تفرزا (form I)\n# تَفْرِزَا (tafrizā) /taf.ri.zaː/: inflection of فَرَزَ (faraza):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُفْرَزَا (tufrazā) /tuf.ra.zaː/: inflection of فَرَزَ (faraza):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tafrizā", "faraza", "tufrazā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرزوا (form I)\n# يَفْرِزُوا (yafrizū) /jaf.ri.zuː/: third-person masculine plural non-past active subjunctive/jussive of فَرَزَ (faraza)\n# يُفْرَزُوا (yufrazū) /juf.ra.zuː/: third-person masculine plural non-past passive subjunctive/jussive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yafrizū", "faraza", "yufrazū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزت",
+      "tur": "verb",
+      "baslik": "فرزت (form I)\n# فَرَزْتُ (faraztu) /fa.raz.tu/: first-person singular past active of فَرَزَ (faraza)\n# فَرَزْتَ (farazta) /fa.raz.ta/: second-person masculine singular past active of فَرَزَ (faraza)\n# فَرَزْتِ (farazti) /fa.raz.ti/: second-person feminine singular past active of فَرَزَ (faraza)\n# فَرَزَتْ (farazat) /fa.ra.zat/: third-person feminine singular past active of فَرَزَ (faraza)\n# فُرِزْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["faraztu", "faraza", "farazta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزا",
+      "tur": "verb",
+      "baslik": "فرزا (form I)\n# فَرَزَا (farazā) /fa.ra.zaː/: third-person masculine dual past active of فَرَزَ (faraza)\n# فُرِزَا (furizā) /fu.ri.zaː/: third-person masculine dual past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["farazā", "faraza", "furizā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزتا",
+      "tur": "verb",
+      "baslik": "فرزتا (form I)\n# فَرَزَتَا (farazatā) /fa.ra.za.taː/: third-person feminine dual past active of فَرَزَ (faraza)\n# فُرِزَتَا (furizatā) /fu.ri.za.taː/: third-person feminine dual past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["farazatā", "faraza", "furizatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزتما",
+      "tur": "verb",
+      "baslik": "فرزتما (form I)\n# فَرَزْتُمَا (faraztumā) /fa.raz.tu.maː/: second-person dual past active of فَرَزَ (faraza)\n# فُرِزْتُمَا (furiztumā) /fu.riz.tu.maː/: second-person dual past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["faraztumā", "faraza", "furiztumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزتم",
+      "tur": "verb",
+      "baslik": "فرزتم (form I)\n# فَرَزْتُمْ (faraztum) /fa.raz.tum/: second-person masculine plural past active of فَرَزَ (faraza)\n# فُرِزْتُمْ (furiztum) /fu.riz.tum/: second-person masculine plural past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["faraztum", "faraza", "furiztum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزنا",
+      "tur": "verb",
+      "baslik": "فرزنا (form I)\n# فَرَزْنَا (faraznā) /fa.raz.naː/: first-person plural past active of فَرَزَ (faraza)\n# فُرِزْنَا (furiznā) /fu.riz.naː/: first-person plural past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["faraznā", "faraza", "furiznā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزتن",
+      "tur": "verb",
+      "baslik": "فرزتن (form I)\n# فَرَزْتُنَّ (faraztunna) /fa.raz.tun.na/: second-person feminine plural past active of فَرَزَ (faraza)\n# فُرِزْتُنَّ (furiztunna) /fu.riz.tun.na/: second-person feminine plural past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["faraztunna", "faraza", "furiztunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "فرزوا",
+      "tur": "verb",
+      "baslik": "فرزوا (form I)\n# فَرَزُوا (farazū) /fa.ra.zuː/: third-person masculine plural past active of فَرَزَ (faraza)\n# فُرِزُوا (furizū) /fu.ri.zuː/: third-person masculine plural past passive of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["farazū", "faraza", "furizū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "افرزا",
+      "tur": "verb",
+      "baslik": "اِفْرِزَا • (ifrizā) (form I) /if.ri.zaː/\n# second-person dual imperative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ifrizā", "faraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "افرز",
+      "tur": "verb",
+      "baslik": "اِفْرِزْ • (ifriz) (form I) /if.riz/\n# second-person masculine singular imperative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ifriz", "faraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "افرزي",
+      "tur": "verb",
+      "baslik": "اِفْرِزِي • (ifrizī) (form I) /if.ri.ziː/\n# second-person feminine singular imperative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ifrizī", "faraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "افرزوا",
+      "tur": "verb",
+      "baslik": "اِفْرِزُوا • (ifrizū) (form I) /if.ri.zuː/\n# second-person masculine plural imperative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ifrizū", "faraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "افرزن",
+      "tur": "verb",
+      "baslik": "اِفْرِزْنَ • (ifrizna) (form I) /if.riz.na/\n# second-person feminine plural imperative of فَرَزَ (faraza)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ifrizna", "faraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرز",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يفرز (form IV)\n# يُفْرِزُ (yufrizu) /juf.ri.zu/: third-person masculine singular non-past active indicative of أَفْرَزَ (ʔafraza)\n# يُفْرَزُ (yufrazu) /juf.ra.zu/: third-person masculine singular non-past passive indicative of أَفْرَزَ (ʔafraza)\n# يُفْرِزَ (yufriza) /juf.ri.za/: third-person masculine singular non-past active subjunctive of أَفْرَزَ (ʔafraza)\n# يُفْرَزَ (yufraza) /juf.ra.za/: thir",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizu", "ʔafraza", "yufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزت",
+      "tur": "verb",
+      "baslik": "أفرزت (form IV)\n# أَفْرَزْتُ (ʔafraztu) /ʔaf.raz.tu/: first-person singular past active of أَفْرَزَ (ʔafraza)\n# أَفْرَزْتَ (ʔafrazta) /ʔaf.raz.ta/: second-person masculine singular past active of أَفْرَزَ (ʔafraza)\n# أَفْرَزْتِ (ʔafrazti) /ʔaf.raz.ti/: second-person feminine singular past active of أَفْرَزَ (ʔafraza)\n# أَفْرَزَتْ (ʔafrazat) /ʔaf.ra.zat/: third-person feminine singular past active ",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafraztu", "ʔafraza", "ʔafrazta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزا",
+      "tur": "verb",
+      "baslik": "أفرزا (form IV)\n# أَفْرَزَا (ʔafrazā) /ʔaf.ra.zaː/: third-person masculine dual past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزَا (ʔufrizā) /ʔuf.ri.zaː/: third-person masculine dual past passive of أَفْرَزَ (ʔafraza)\n# أَفْرِزَا (ʔafrizā) /ʔaf.ri.zaː/: second-person dual imperative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafrazā", "ʔafraza", "ʔufrizā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزتا",
+      "tur": "verb",
+      "baslik": "أفرزتا (form IV)\n# أَفْرَزَتَا (ʔafrazatā) /ʔaf.ra.za.taː/: third-person feminine dual past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزَتَا (ʔufrizatā) /ʔuf.ri.za.taː/: third-person feminine dual past passive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafrazatā", "ʔafraza", "ʔufrizatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزتما",
+      "tur": "verb",
+      "baslik": "أفرزتما (form IV)\n# أَفْرَزْتُمَا (ʔafraztumā) /ʔaf.raz.tu.maː/: second-person dual past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزْتُمَا (ʔufriztumā) /ʔuf.riz.tu.maː/: second-person dual past passive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafraztumā", "ʔafraza", "ʔufriztumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزنا",
+      "tur": "verb",
+      "baslik": "أفرزنا (form IV)\n# أَفْرَزْنَا (ʔafraznā) /ʔaf.raz.naː/: first-person plural past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزْنَا (ʔufriznā) /ʔuf.riz.naː/: first-person plural past passive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafraznā", "ʔafraza", "ʔufriznā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزتم",
+      "tur": "verb",
+      "baslik": "أفرزتم (form IV)\n# أَفْرَزْتُمْ (ʔafraztum) /ʔaf.raz.tum/: second-person masculine plural past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزْتُمْ (ʔufriztum) /ʔuf.riz.tum/: second-person masculine plural past passive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafraztum", "ʔafraza", "ʔufriztum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزتن",
+      "tur": "verb",
+      "baslik": "أفرزتن (form IV)\n# أَفْرَزْتُنَّ (ʔafraztunna) /ʔaf.raz.tun.na/: second-person feminine plural past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزْتُنَّ (ʔufriztunna) /ʔuf.riz.tun.na/: second-person feminine plural past passive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafraztunna", "ʔafraza", "ʔufriztunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزوا",
+      "tur": "verb",
+      "baslik": "أفرزوا (form IV)\n# أَفْرَزُوا (ʔafrazū) /ʔaf.ra.zuː/: third-person masculine plural past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزُوا (ʔufrizū) /ʔuf.ri.zuː/: third-person masculine plural past passive of أَفْرَزَ (ʔafraza)\n# أَفْرِزُوا (ʔafrizū) /ʔaf.ri.zuː/: second-person masculine plural imperative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafrazū", "ʔafraza", "ʔufrizū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزين (form IV)\n# تُفْرِزِينَ (tufrizīna) /tuf.ri.ziː.na/: second-person feminine singular non-past active indicative of أَفْرَزَ (ʔafraza)\n# تُفْرَزِينَ (tufrazīna) /tuf.ra.ziː.na/: second-person feminine singular non-past passive indicative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizīna", "ʔafraza", "tufrazīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرز",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرز (form IV)\n# تُفْرِزُ (tufrizu) /tuf.ri.zu/: inflection of أَفْرَزَ (ʔafraza):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُفْرَزُ (tufrazu) /tuf.ra.zu/: inflection of أَفْرَزَ (ʔafraza):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizu", "ʔafraza", "tufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزان (form IV)\n# تُفْرِزَانِ (tufrizāni) /tuf.ri.zaː.ni/: inflection of أَفْرَزَ (ʔafraza):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُفْرَزَانِ (tufrazāni) /tuf.ra.zaː.ni/: inflection of أَفْرَزَ (ʔafraza):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizāni", "ʔafraza", "tufrazāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرزان (form IV)\n# يُفْرِزَانِ (yufrizāni) /juf.ri.zaː.ni/: third-person masculine dual non-past active indicative of أَفْرَزَ (ʔafraza)\n# يُفْرَزَانِ (yufrazāni) /juf.ra.zaː.ni/: third-person masculine dual non-past passive indicative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizāni", "ʔafraza", "yufrazāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزون (form IV)\n# تُفْرِزُونَ (tufrizūna) /tuf.ri.zuː.na/: second-person masculine plural non-past active indicative of أَفْرَزَ (ʔafraza)\n# تُفْرَزُونَ (tufrazūna) /tuf.ra.zuː.na/: second-person masculine plural non-past passive indicative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizūna", "ʔafraza", "tufrazūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نفرز",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نفرز (form IV)\n# نُفْرِزُ (nufrizu) /nuf.ri.zu/: first-person plural non-past active indicative of أَفْرَزَ (ʔafraza)\n# نُفْرَزُ (nufrazu) /nuf.ra.zu/: first-person plural non-past passive indicative of أَفْرَزَ (ʔafraza)\n# نُفْرِزَ (nufriza) /nuf.ri.za/: first-person plural non-past active subjunctive of أَفْرَزَ (ʔafraza)\n# نُفْرَزَ (nufraza) /nuf.ra.za/: first-person plural non-past passive sub",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nufrizu", "ʔafraza", "nufrazu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزن (form IV)\n# تُفْرِزْنَ (tufrizna) /tuf.riz.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# تُفْرَزْنَ (tufrazna) /tuf.raz.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizna", "ʔafraza", "tufrazna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزن",
+      "tur": "verb",
+      "baslik": "أفرزن (form IV)\n# أَفْرَزْنَ (ʔafrazna) /ʔaf.raz.na/: third-person feminine plural past active of أَفْرَزَ (ʔafraza)\n# أُفْرِزْنَ (ʔufrizna) /ʔuf.riz.na/: third-person feminine plural past passive of أَفْرَزَ (ʔafraza)\n# أَفْرِزْنَ (ʔafrizna) /ʔaf.riz.na/: second-person feminine plural imperative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafrazna", "ʔafraza", "ʔufrizna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرزون (form IV)\n# يُفْرِزُونَ (yufrizūna) /juf.ri.zuː.na/: third-person masculine plural non-past active indicative of أَفْرَزَ (ʔafraza)\n# يُفْرَزُونَ (yufrazūna) /juf.ra.zuː.na/: third-person masculine plural non-past passive indicative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizūna", "ʔafraza", "yufrazūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرزن (form IV)\n# يُفْرِزْنَ (yufrizna) /juf.riz.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# يُفْرَزْنَ (yufrazna) /juf.raz.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizna", "ʔafraza", "yufrazna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرزا (form IV)\n# يُفْرِزَا (yufrizā) /juf.ri.zaː/: third-person masculine dual non-past active subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# يُفْرَزَا (yufrazā) /juf.ra.zaː/: third-person masculine dual non-past passive subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizā", "ʔafraza", "yufrazā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزي (form IV)\n# تُفْرِزِي (tufrizī) /tuf.ri.ziː/: second-person feminine singular non-past active subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# تُفْرَزِي (tufrazī) /tuf.ra.ziː/: second-person feminine singular non-past passive subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizī", "ʔafraza", "tufrazī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزوا (form IV)\n# تُفْرِزُوا (tufrizū) /tuf.ri.zuː/: second-person masculine plural non-past active subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# تُفْرَزُوا (tufrazū) /tuf.ra.zuː/: second-person masculine plural non-past passive subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizū", "ʔafraza", "tufrazū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أفرزي",
+      "tur": "verb",
+      "baslik": "أَفْرِزِي • (ʔafrizī) (form IV) /ʔaf.ri.ziː/\n# second-person feminine singular imperative of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔafrizī", "ʔafraza"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تفرزا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تفرزا (form IV)\n# تُفْرِزَا (tufrizā) /tuf.ri.zaː/: inflection of أَفْرَزَ (ʔafraza):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُفْرَزَا (tufrazā) /tuf.ra.zaː/: inflection of أَفْرَزَ (ʔafraza):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/ju",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tufrizā", "ʔafraza", "tufrazā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يفرزوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يفرزوا (form IV)\n# يُفْرِزُوا (yufrizū) /juf.ri.zuː/: third-person masculine plural non-past active subjunctive/jussive of أَفْرَزَ (ʔafraza)\n# يُفْرَزُوا (yufrazū) /juf.ra.zuː/: third-person masculine plural non-past passive subjunctive/jussive of أَفْرَزَ (ʔafraza)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yufrizū", "ʔafraza", "yufrazū"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Etymology tree\nArabic فَارِز (fāriz)\nProto-Afroasiatic *-t\nProto-Semitic *-at-\nArabic ـَة (-a)\nArabic فارزة\nFrom فَارِز (fāriz) + ـَة (-a).",
+      "kognatlar": [
+        ["فَارِز", "فارز#Arabic"],
+        ["*-t", "Reconstruction:Proto-Afroasiatic/-t#Proto-Afroasiatic:_feminine"],
+        ["*-at-", "Reconstruction:Proto-Semitic/-at-#Proto-Semitic:_feminine"],
+        ["ـَة", "ة#Arabic"],
+        ["فَارِز", "فارز#Arabic"],
+        ["ـَة", "ة#Arabic"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "FRZ",
+    "kok_maddesi": "Back to library EtymArab FRZ فرز BP – • HDAL • © SG | 15Feb2021 √FRZ “root” ▪ FRZ_1 ‘…’ ↗ … ▪ FRZ_2 ‘…’ ↗ … ▪ … – ▪ … ▪ … ▪ According to Ehret1989#37, the root is an extension in‘intensive (manner)’ * -z from a pre-protSem 2-consonantal root nucleus *PR- ‘to cut (a piece from)’ > Ar ↗*FR-. For other extensions from the same pre-protSem *PR- see ↗ faraǧa ( farǧ ) ‘to put asunder, separate, split’, ↗ farada ( furūd ) ‘to be single, isolated, be unique’, ↗ farasa ( fars ) ‘to break the neck, tear the prey into pieces’, ↗ faraša ( farš ) ‘to spread on the floor, spread out’, ↗ faršaḥa , var. faršaḫa , ‘to straddle, stand with one’s legs apart’, ↗ furṣaẗ ‘chance, auspicious moment; holiday’ (i.e., s.th. that comes like a ‘cut’ in normal life), ↗ furḍaẗ ‘notch, incision, opening’, ↗ faraṭa ( farṭ ) ‘to beat off, stripp off (fruits)’, ↗ faraʕa ( farʕ ) ‘to prune a tree’, ↗ faraqa ( farq ) ‘to split, separate’, ↗ farama ( farm ) ‘to cut small, hash’, ↗ farà ( fary ) ‘to cut, cleave, sever’; cf. also ↗ farra ( firār ) ‘to flee, run away’, ↗ faraṭa ( farṭ ) ‘to escape inadvertedly, slip, get lost’, ↗ faṭara ( faṭr ) ‘to split, cleave, break apart’, ( fuṭūr ) ‘to break the fast’. – – Sources ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;",
+    "kelime_maddeleri": []
+  },
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "cognition.n.01",
+    "orta": "noun.cognition",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "classification.n.03",
+    "dayanak_tanim": "the basic cognitive process of arranging into classes or categories",
+    "synset_sayisi": 7
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 8,
+      "merkez_kok": "عبء",
+      "merkez_mana": "Ta'bi'e: hazırlamak, donatmak; ibâ': yük",
+      "boy": 121
+    },
+    "ince": {
+      "kume": 39,
+      "merkez_kok": "عصب",
+      "merkez_mana": "Asab: sinir, yakınlık; asabe: topluluk",
+      "boy": 22
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "classify.v.01",
+    "discharge.v.02",
+    "organization.n.01",
+    "process.n.02",
+    "separate.v.05",
+    "substance.n.01"
+  ],
+  "muhassas": {
+    "kitap": "النخل",
+    "bab": "الإدارة عن الشيء",
+    "kok_gecis": 11.0,
+    "kitapta_gecis": 8.0,
+    "zenginlesme": 4.12
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "fariz",
+        "metin": "اَلْفَارِزُ [el-fâriz] İki şeyin beynini kat ve fasl eden şeye denir; yukâlu: لِسَانٌ وَكَلاَمٌ فَارِزٌ أَيْ بَيِّنٌ فَاصِلٌ Ve فَارِزٌ [fâriz] Siyâh karıncanın ceddi ismidir, niteki عُقْفَانُ [ukfân] عُثْمَانُ [usamp;mân] vezninde kızıl karıncanın ceddi ismidir ki ibtidâ halk olunanları olacaktır. Her biri nevleri itibârıyla أَبُو النَّمْلِ [ebun-neml] olur, أَبُو الْبَشَرِ [ebul-beşer] gibi; yukâlu: وَمِنْ مَخْلُوقِهِ تَعَالَى اَلْفَارِزُ وَهُوَ جَدُّ السُّودِ مِنَ النَّمْلِ وَعُقْفَانُ وَهُوَ جَدُّ الْحُمْرِ",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

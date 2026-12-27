@@ -1,0 +1,137 @@
+{
+  "kok": "جوش",
+  "tur": "isim",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["fiil-yok"],
+  "lugat_fiil": false,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "ج",
+    "fasil": "جش",
+    "mahrec": "şeceriyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "hakikat": "ضرب جوشه وجوشنه أي صدره. وخرجوا عليهم الجواشن وهي الدروع جمع جوشن.",
+    "mecaz": "مضى جوش من الليل وجوشن منه أي صدر. قال الطرماح:\nوصلوا العشيّ إلى الجوا ... شن والغدو إلى الأصائل",
+    "mecaz_var": true
+  },
+  "vikisozluk": [
+    {
+      "madde": "جوشن",
+      "tur": "noun",
+      "baslik": "جَوْشَن • (jawšan) m (plural جَوَاشِن (jawāšin))",
+      "anlam": ["armour, chain mail", "chest", "the middle (e.g. of the night)"],
+      "okunus": ["jawšan"],
+      "ipa": ["/d͡ʒaw.ʃan/"]
+    },
+    {
+      "madde": "جيشان",
+      "tur": "noun",
+      "baslik": "جَيَشان • (jayašān) m",
+      "anlam": [
+        "verbal noun of جَاشَ (jāša) (form I)",
+        "to be agitated, frenzy, outburst",
+        "to rage, to storm, to boil",
+        "to simmer"
+      ],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["جَاشَ"],
+      "okunus": ["jayašān"],
+      "ipa": ["/d͡ʒa.ja.ʃaːn/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "From جَاشَ (jāša, “to be furious”) + ـَان (-ān).",
+      "kognatlar": [
+        ["جَاشَ", "جاش#Arabic"],
+        ["furious", "furious"],
+        ["ـَان", "ان#Arabic"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "social_group.n.01",
+    "orta": "noun.group",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "armor.n.02",
+    "dayanak_tanim": "a military unit consisting of armored fighting vehicles",
+    "dayanak_karsilik": "armour"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 39,
+      "merkez_kok": "وجف",
+      "merkez_mana": "Vecf: titremek, çarpmak",
+      "boy": 70
+    },
+    "ince": {
+      "kume": 263,
+      "merkez_kok": "هزز",
+      "merkez_mana": "Hazz: sallamak, sarsmak",
+      "boy": 18
+    }
+  },
+  "muhassas": {
+    "kitap": "السلاح",
+    "bab": "سوابق الخيل",
+    "kok_gecis": 19.0,
+    "kitapta_gecis": 5.2,
+    "zenginlesme": 5.56
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "مضى جوش من الليل وجوشن منه أي صدر. قال الطرماح:",
+        "prototipe_benzerlik": 0.619,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وصلوا العشيّ إلى الجوا ... شن والغدو إلى الأصائل",
+        "prototipe_benzerlik": 0.438,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.529
+  }
+}

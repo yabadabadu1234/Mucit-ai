@@ -1,0 +1,717 @@
+{
+  "kok": "شتل",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ش",
+    "fasil": "شت",
+    "mahrec": "şeceriyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "ontoloji": [
+    {
+      "id": "48560",
+      "arapca": ["زَرَعَ", "غَرَزَ", "غَرَسَ", "فَسَلَ", "شَتَلَ"],
+      "ingilizce": [],
+      "tanim": "تثبيت الزرع في الأرض",
+      "misal": "_ جدي أشتال الخيار في أرضه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51545",
+      "arapca": ["نَصْبَةٌ", "شَتْلَةٌ"],
+      "ingilizce": [],
+      "tanim": "نبتة صغيرة ناشئة من الشجرة الأم تُقتلع من مكانها لتُزرعَ أو تُغرسَ في موقعٍ آخر",
+      "misal": "اشترى المُزارعُ _ زيتون ليزرعها",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "شتل",
+      "tur": "verb",
+      "baslik": "شَتَلَ • (šatala) I (non-past يَشْتِلُ (yaštilu), verbal noun شَتْل (šatl))",
+      "etim_sablon": [
+        ["denominal verb", "Denominal verb of شَتْلَة (šatla)"],
+        ["bor", "Aramaic שׁתל"]
+      ],
+      "anlam": ["to plant"],
+      "okunus": ["šatala"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "شتل",
+      "tur": "verb",
+      "baslik": "شَتَّلَ • (šattala) II (non-past يُشَتِّلُ (yušattilu), verbal noun تَشْتِيل (taštīl))",
+      "etim_sablon": [
+        ["denominal verb", "Denominal verb of شَتْلَة (šatla)"],
+        ["bor", "Aramaic שׁתל"]
+      ],
+      "anlam": ["to plant, to propagate"],
+      "okunus": ["šattala"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "شتل",
+      "tur": "noun",
+      "baslik": "شَتْل • (šatl) m",
+      "etim_sablon": [
+        ["denominal verb", "Denominal verb of شَتْلَة (šatla)"],
+        ["bor", "Aramaic שׁתל"]
+      ],
+      "anlam": [
+        "verbal noun of شَتَلَ (šatala) (form I): planting, setting up a sapling",
+        "collective of شَتْلَة (šatla, “plantling”)"
+      ],
+      "etiket": ["collective", "form-of", "noun-from-verb", "uncommon"],
+      "form_of": ["شَتَلَ", "شَتْلَة"],
+      "okunus": ["šatl"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "شتلة",
+      "tur": "noun",
+      "baslik": "شَتْلَة • (šatla) f (plural شَتَلات (šatalāt) or شُتُول (šutūl) or شَتَائِل (šatāʔil) or شَتْل (šatl))",
+      "etim_sablon": [
+        ["bor+", "Borrowed from Aramaic שִתלָא (šiṯlā)"],
+        ["der", "Akkadian [script needed] (šitlum)"],
+        ["cog", "Armenian շիթիլ (šitʻil)"],
+        ["cog", "Turkish şitil"],
+        ["cog", "Azerbaijani şitil"]
+      ],
+      "anlam": ["plantling, seedling, sapling"],
+      "okunus": ["šatla"],
+      "ipa": ["/ʃat.la/"],
+      "torunlar": [
+        ["mt", "xitla", ""]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "مشتل",
+      "tur": "noun",
+      "baslik": "مَشْتَل • (maštal) m (plural مَشَاتِل (mašātil))",
+      "etim_sablon": [
+        ["ar-noun of place", "Noun of place"],
+        ["ar-root", "ش ت ل (š t l)"]
+      ],
+      "anlam": ["nursery, arboretum", "a store specializing in selling plants and plant products"],
+      "okunus": ["maštal"],
+      "ipa": ["/maʃ.tal/"],
+      "torunlar": [
+        ["mt", "mixtla", ""]
+      ],
+      "etimoloji": 2
+    },
+    {
+      "madde": "مشاتل",
+      "tur": "noun",
+      "baslik": "مَشَاتِل • (mašātil) m pl",
+      "anlam": ["plural of مَشْتَل (maštal)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مَشْتَل"],
+      "okunus": ["mašātil"],
+      "bag": "asıl madde",
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلت (form I)\n# شَتَلْتُ (šataltu) /ʃa.tal.tu/: first-person singular past active of شَتَلَ (šatala)\n# شَتَلْتَ (šatalta) /ʃa.tal.ta/: second-person masculine singular past active of شَتَلَ (šatala)\n# شَتَلْتِ (šatalti) /ʃa.tal.ti/: second-person feminine singular past active of شَتَلَ (šatala)\n# شَتَلَتْ (šatalat) /ʃa.ta.lat/: third-person feminine singular past active of شَتَلَ (šatala)\n# شُتِلْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šataltu", "šatala", "šatalta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلت (form II)\n# شَتَّلْتُ (šattaltu) /ʃat.tal.tu/: first-person singular past active of شَتَّلَ (šattala)\n# شَتَّلْتَ (šattalta) /ʃat.tal.ta/: second-person masculine singular past active of شَتَّلَ (šattala)\n# شَتَّلْتِ (šattalti) /ʃat.tal.ti/: second-person feminine singular past active of شَتَّلَ (šattala)\n# شَتَّلَتْ (šattalat) /ʃat.ta.lat/: third-person feminine singular past active of شَتَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattaltu", "šattala", "šattalta"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلتما (form I)\n# شَتَلْتُمَا (šataltumā) /ʃa.tal.tu.maː/: second-person dual past active of شَتَلَ (šatala)\n# شُتِلْتُمَا (šutiltumā) /ʃu.til.tu.maː/: second-person dual past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šataltumā", "šatala", "šutiltumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلتما (form II)\n# شَتَّلْتُمَا (šattaltumā) /ʃat.tal.tu.maː/: second-person dual past active of شَتَّلَ (šattala)\n# شُتِّلْتُمَا (šuttiltumā) /ʃut.til.tu.maː/: second-person dual past passive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattaltumā", "šattala", "šuttiltumā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلتا (form I)\n# شَتَلَتَا (šatalatā) /ʃa.ta.la.taː/: third-person feminine dual past active of شَتَلَ (šatala)\n# شُتِلَتَا (šutilatā) /ʃu.ti.la.taː/: third-person feminine dual past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šatalatā", "šatala", "šutilatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلتا (form II)\n# شَتَّلَتَا (šattalatā) /ʃat.ta.la.taː/: third-person feminine dual past active of شَتَّلَ (šattala)\n# شُتِّلَتَا (šuttilatā) /ʃut.ti.la.taː/: third-person feminine dual past passive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattalatā", "šattala", "šuttilatā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلتن (form I)\n# شَتَلْتُنَّ (šataltunna) /ʃa.tal.tun.na/: second-person feminine plural past active of شَتَلَ (šatala)\n# شُتِلْتُنَّ (šutiltunna) /ʃu.til.tun.na/: second-person feminine plural past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šataltunna", "šatala", "šutiltunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلتن (form II)\n# شَتَّلْتُنَّ (šattaltunna) /ʃat.tal.tun.na/: second-person feminine plural past active of شَتَّلَ (šattala)\n# شُتِّلْتُنَّ (šuttiltunna) /ʃut.til.tun.na/: second-person feminine plural past passive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattaltunna", "šattala", "šuttiltunna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلتم (form I)\n# شَتَلْتُمْ (šataltum) /ʃa.tal.tum/: second-person masculine plural past active of شَتَلَ (šatala)\n# شُتِلْتُمْ (šutiltum) /ʃu.til.tum/: second-person masculine plural past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šataltum", "šatala", "šutiltum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلتم (form II)\n# شَتَّلْتُمْ (šattaltum) /ʃat.tal.tum/: second-person masculine plural past active of شَتَّلَ (šattala)\n# شُتِّلْتُمْ (šuttiltum) /ʃut.til.tum/: second-person masculine plural past passive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattaltum", "šattala", "šuttiltum"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلنا (form I)\n# شَتَلْنَا (šatalnā) /ʃa.tal.naː/: first-person plural past active of شَتَلَ (šatala)\n# شُتِلْنَا (šutilnā) /ʃu.til.naː/: first-person plural past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šatalnā", "šatala", "šutilnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلنا (form II)\n# شَتَّلْنَا (šattalnā) /ʃat.tal.naː/: first-person plural past active of شَتَّلَ (šattala)\n# شُتِّلْنَا (šuttilnā) /ʃut.til.naː/: first-person plural past passive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattalnā", "šattala", "šuttilnā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلوا (form I)\n# شَتَلُوا (šatalū) /ʃa.ta.luː/: third-person masculine plural past active of شَتَلَ (šatala)\n# شُتِلُوا (šutilū) /ʃu.ti.luː/: third-person masculine plural past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šatalū", "šatala", "šutilū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلوا (form II)\n# شَتَّلُوا (šattalū) /ʃat.ta.luː/: third-person masculine plural past active of شَتَّلَ (šattala)\n# شُتِّلُوا (šuttilū) /ʃut.ti.luː/: third-person masculine plural past passive of شَتَّلَ (šattala)\n# شَتِّلُوا (šattilū) /ʃat.ti.luː/: second-person masculine plural imperative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattalū", "šattala", "šuttilū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أشتل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أشتل (form I)\n# أَشْتِلُ (ʔaštilu) /ʔaʃ.ti.lu/: first-person singular non-past active indicative of شَتَلَ (šatala)\n# أُشْتَلُ (ʔuštalu) /ʔuʃ.ta.lu/: first-person singular non-past passive indicative of شَتَلَ (šatala)\n# أَشْتِلَ (ʔaštila) /ʔaʃ.ti.la/: first-person singular non-past active subjunctive of شَتَلَ (šatala)\n# أُشْتَلَ (ʔuštala) /ʔuʃ.ta.la/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaštilu", "šatala", "ʔuštalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "أشتل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أشتل (form II)\n# أُشَتِّلُ (ʔušattilu) /ʔu.ʃat.ti.lu/: first-person singular non-past active indicative of شَتَّلَ (šattala)\n# أُشَتَّلُ (ʔušattalu) /ʔu.ʃat.ta.lu/: first-person singular non-past passive indicative of شَتَّلَ (šattala)\n# أُشَتِّلَ (ʔušattila) /ʔu.ʃat.ti.la/: first-person singular non-past active subjunctive of شَتَّلَ (šattala)\n# أُشَتَّلَ (ʔušattala) /ʔu.ʃat.ta.la/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔušattilu", "šattala", "ʔušattalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتل (form I)\n# تَشْتِلُ (taštilu) /taʃ.ti.lu/: inflection of شَتَلَ (šatala):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُشْتَلُ (tuštalu) /tuʃ.ta.lu/: inflection of شَتَلَ (šatala):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَشْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilu", "šatala", "tuštalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتل (form II)\n# تُشَتِّلُ (tušattilu) /tu.ʃat.ti.lu/: inflection of شَتَّلَ (šattala):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُشَتَّلُ (tušattalu) /tu.ʃat.ta.lu/: inflection of شَتَّلَ (šattala):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilu", "šattala", "tušattalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلان (form I)\n# تَشْتِلَانِ (taštilāni) /taʃ.ti.laː.ni/: inflection of شَتَلَ (šatala):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُشْتَلَانِ (tuštalāni) /tuʃ.ta.laː.ni/: inflection of شَتَلَ (šatala):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilāni", "šatala", "tuštalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلان (form II)\n# تُشَتِّلَانِ (tušattilāni) /tu.ʃat.ti.laː.ni/: inflection of شَتَّلَ (šattala):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُشَتَّلَانِ (tušattalāni) /tu.ʃat.ta.laː.ni/: inflection of شَتَّلَ (šattala):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilāni", "šattala", "tušattalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتل (form I)\n# يَشْتِلُ (yaštilu) /jaʃ.ti.lu/: third-person masculine singular non-past active indicative of شَتَلَ (šatala)\n# يُشْتَلُ (yuštalu) /juʃ.ta.lu/: third-person masculine singular non-past passive indicative of شَتَلَ (šatala)\n# يَشْتِلَ (yaštila) /jaʃ.ti.la/: third-person masculine singular non-past active subjunctive of شَتَلَ (šatala)\n# يُشْتَلَ (yuštala) /juʃ.ta.la/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilu", "šatala", "yuštalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتل (form II)\n# يُشَتِّلُ (yušattilu) /ju.ʃat.ti.lu/: third-person masculine singular non-past active indicative of شَتَّلَ (šattala)\n# يُشَتَّلُ (yušattalu) /ju.ʃat.ta.lu/: third-person masculine singular non-past passive indicative of شَتَّلَ (šattala)\n# يُشَتِّلَ (yušattila) /ju.ʃat.ti.la/: third-person masculine singular non-past active subjunctive of شَتَّلَ (šattala)\n# يُشَتَّلَ (yušattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilu", "šattala", "yušattalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلا (form I)\n# شَتَلَا (šatalā) /ʃa.ta.laː/: third-person masculine dual past active of شَتَلَ (šatala)\n# شُتِلَا (šutilā) /ʃu.ti.laː/: third-person masculine dual past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šatalā", "šatala", "šutilā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلا (form II)\n# شَتَّلَا (šattalā) /ʃat.ta.laː/: third-person masculine dual past active of شَتَّلَ (šattala)\n# شُتِّلَا (šuttilā) /ʃut.ti.laː/: third-person masculine dual past passive of شَتَّلَ (šattala)\n# شَتِّلَا (šattilā) /ʃat.ti.laː/: second-person dual imperative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattalā", "šattala", "šuttilā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلين (form I)\n# تَشْتِلِينَ (taštilīna) /taʃ.ti.liː.na/: second-person feminine singular non-past active indicative of شَتَلَ (šatala)\n# تُشْتَلِينَ (tuštalīna) /tuʃ.ta.liː.na/: second-person feminine singular non-past passive indicative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilīna", "šatala", "tuštalīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلين (form II)\n# تُشَتِّلِينَ (tušattilīna) /tu.ʃat.ti.liː.na/: second-person feminine singular non-past active indicative of شَتَّلَ (šattala)\n# تُشَتَّلِينَ (tušattalīna) /tu.ʃat.ta.liː.na/: second-person feminine singular non-past passive indicative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilīna", "šattala", "tušattalīna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتلان (form I)\n# يَشْتِلَانِ (yaštilāni) /jaʃ.ti.laː.ni/: third-person masculine dual non-past active indicative of شَتَلَ (šatala)\n# يُشْتَلَانِ (yuštalāni) /juʃ.ta.laː.ni/: third-person masculine dual non-past passive indicative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilāni", "šatala", "yuštalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتلان (form II)\n# يُشَتِّلَانِ (yušattilāni) /ju.ʃat.ti.laː.ni/: third-person masculine dual non-past active indicative of شَتَّلَ (šattala)\n# يُشَتَّلَانِ (yušattalāni) /ju.ʃat.ta.laː.ni/: third-person masculine dual non-past passive indicative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilāni", "šattala", "yušattalāni"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شتلن (form I)\n# شَتَلْنَ (šatalna) /ʃa.tal.na/: third-person feminine plural past active of شَتَلَ (šatala)\n# شُتِلْنَ (šutilna) /ʃu.til.na/: third-person feminine plural past passive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šatalna", "šatala", "šutilna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شتلن (form II)\n# شَتَّلْنَ (šattalna) /ʃat.tal.na/: third-person feminine plural past active of شَتَّلَ (šattala)\n# شُتِّلْنَ (šuttilna) /ʃut.til.na/: third-person feminine plural past passive of شَتَّلَ (šattala)\n# شَتِّلْنَ (šattilna) /ʃat.til.na/: second-person feminine plural imperative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattalna", "šattala", "šuttilna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلون (form I)\n# تَشْتِلُونَ (taštilūna) /taʃ.ti.luː.na/: second-person masculine plural non-past active indicative of شَتَلَ (šatala)\n# تُشْتَلُونَ (tuštalūna) /tuʃ.ta.luː.na/: second-person masculine plural non-past passive indicative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilūna", "šatala", "tuštalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلون (form II)\n# تُشَتِّلُونَ (tušattilūna) /tu.ʃat.ti.luː.na/: second-person masculine plural non-past active indicative of شَتَّلَ (šattala)\n# تُشَتَّلُونَ (tušattalūna) /tu.ʃat.ta.luː.na/: second-person masculine plural non-past passive indicative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilūna", "šattala", "tušattalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نشتل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نشتل (form I)\n# نَشْتِلُ (naštilu) /naʃ.ti.lu/: first-person plural non-past active indicative of شَتَلَ (šatala)\n# نُشْتَلُ (nuštalu) /nuʃ.ta.lu/: first-person plural non-past passive indicative of شَتَلَ (šatala)\n# نَشْتِلَ (naštila) /naʃ.ti.la/: first-person plural non-past active subjunctive of شَتَلَ (šatala)\n# نُشْتَلَ (nuštala) /nuʃ.ta.la/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naštilu", "šatala", "nuštalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "نشتل",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نشتل (form II)\n# نُشَتِّلُ (nušattilu) /nu.ʃat.ti.lu/: first-person plural non-past active indicative of شَتَّلَ (šattala)\n# نُشَتَّلُ (nušattalu) /nu.ʃat.ta.lu/: first-person plural non-past passive indicative of شَتَّلَ (šattala)\n# نُشَتِّلَ (nušattila) /nu.ʃat.ti.la/: first-person plural non-past active subjunctive of شَتَّلَ (šattala)\n# نُشَتَّلَ (nušattala) /nu.ʃat.ta.la/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nušattilu", "šattala", "nušattalu"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتلون (form I)\n# يَشْتِلُونَ (yaštilūna) /jaʃ.ti.luː.na/: third-person masculine plural non-past active indicative of شَتَلَ (šatala)\n# يُشْتَلُونَ (yuštalūna) /juʃ.ta.luː.na/: third-person masculine plural non-past passive indicative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilūna", "šatala", "yuštalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتلون (form II)\n# يُشَتِّلُونَ (yušattilūna) /ju.ʃat.ti.luː.na/: third-person masculine plural non-past active indicative of شَتَّلَ (šattala)\n# يُشَتَّلُونَ (yušattalūna) /ju.ʃat.ta.luː.na/: third-person masculine plural non-past passive indicative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilūna", "šattala", "yušattalūna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتلن (form I)\n# يَشْتِلْنَ (yaštilna) /jaʃ.til.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of شَتَلَ (šatala)\n# يُشْتَلْنَ (yuštalna) /juʃ.tal.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilna", "šatala", "yuštalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتلن (form II)\n# يُشَتِّلْنَ (yušattilna) /ju.ʃat.til.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of شَتَّلَ (šattala)\n# يُشَتَّلْنَ (yušattalna) /ju.ʃat.tal.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilna", "šattala", "yušattalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلن (form I)\n# تَشْتِلْنَ (taštilna) /taʃ.til.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of شَتَلَ (šatala)\n# تُشْتَلْنَ (tuštalna) /tuʃ.tal.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilna", "šatala", "tuštalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلن (form II)\n# تُشَتِّلْنَ (tušattilna) /tu.ʃat.til.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of شَتَّلَ (šattala)\n# تُشَتَّلْنَ (tušattalna) /tu.ʃat.tal.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilna", "šattala", "tušattalna"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلا (form I)\n# تَشْتِلَا (taštilā) /taʃ.ti.laː/: inflection of شَتَلَ (šatala):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُشْتَلَا (tuštalā) /tuʃ.ta.laː/: inflection of شَتَلَ (šatala):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilā", "šatala", "tuštalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلا (form II)\n# تُشَتِّلَا (tušattilā) /tu.ʃat.ti.laː/: inflection of شَتَّلَ (šattala):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُشَتَّلَا (tušattalā) /tu.ʃat.ta.laː/: inflection of شَتَّلَ (šattala):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilā", "šattala", "tušattalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلي (form I)\n# تَشْتِلِي (taštilī) /taʃ.ti.liː/: second-person feminine singular non-past active subjunctive/jussive of شَتَلَ (šatala)\n# تُشْتَلِي (tuštalī) /tuʃ.ta.liː/: second-person feminine singular non-past passive subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilī", "šatala", "tuštalī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلي (form II)\n# تُشَتِّلِي (tušattilī) /tu.ʃat.ti.liː/: second-person feminine singular non-past active subjunctive/jussive of شَتَّلَ (šattala)\n# تُشَتَّلِي (tušattalī) /tu.ʃat.ta.liː/: second-person feminine singular non-past passive subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilī", "šattala", "tušattalī"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشتلي",
+      "tur": "verb",
+      "baslik": "اِشْتِلِي • (ištilī) (form I) /iʃ.ti.liː/\n# second-person feminine singular imperative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ištilī", "šatala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتلوا (form I)\n# يَشْتِلُوا (yaštilū) /jaʃ.ti.luː/: third-person masculine plural non-past active subjunctive/jussive of شَتَلَ (šatala)\n# يُشْتَلُوا (yuštalū) /juʃ.ta.luː/: third-person masculine plural non-past passive subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilū", "šatala", "yuštalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتلوا (form II)\n# يُشَتِّلُوا (yušattilū) /ju.ʃat.ti.luː/: third-person masculine plural non-past active subjunctive/jussive of شَتَّلَ (šattala)\n# يُشَتَّلُوا (yušattalū) /ju.ʃat.ta.luː/: third-person masculine plural non-past passive subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilū", "šattala", "yušattalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشتل",
+      "tur": "verb",
+      "baslik": "اِشْتِلْ • (ištil) (form I) /iʃ.til/\n# second-person masculine singular imperative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ištil", "šatala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشتلا (form I)\n# يَشْتِلَا (yaštilā) /jaʃ.ti.laː/: third-person masculine dual non-past active subjunctive/jussive of شَتَلَ (šatala)\n# يُشْتَلَا (yuštalā) /juʃ.ta.laː/: third-person masculine dual non-past passive subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaštilā", "šatala", "yuštalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "يشتلا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشتلا (form II)\n# يُشَتِّلَا (yušattilā) /ju.ʃat.ti.laː/: third-person masculine dual non-past active subjunctive/jussive of شَتَّلَ (šattala)\n# يُشَتَّلَا (yušattalā) /ju.ʃat.ta.laː/: third-person masculine dual non-past passive subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušattilā", "šattala", "yušattalā"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشتلوا (form I)\n# تَشْتِلُوا (taštilū) /taʃ.ti.luː/: second-person masculine plural non-past active subjunctive/jussive of شَتَلَ (šatala)\n# تُشْتَلُوا (tuštalū) /tuʃ.ta.luː/: second-person masculine plural non-past passive subjunctive/jussive of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taštilū", "šatala", "tuštalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "تشتلوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشتلوا (form II)\n# تُشَتِّلُوا (tušattilū) /tu.ʃat.ti.luː/: second-person masculine plural non-past active subjunctive/jussive of شَتَّلَ (šattala)\n# تُشَتَّلُوا (tušattalū) /tu.ʃat.ta.luː/: second-person masculine plural non-past passive subjunctive/jussive of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušattilū", "šattala", "tušattalū"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشتلا",
+      "tur": "verb",
+      "baslik": "اِشْتِلَا • (ištilā) (form I) /iʃ.ti.laː/\n# second-person dual imperative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ištilā", "šatala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشتلن",
+      "tur": "verb",
+      "baslik": "اِشْتِلْنَ • (ištilna) (form I) /iʃ.til.na/\n# second-person feminine plural imperative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ištilna", "šatala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "شتلي",
+      "tur": "verb",
+      "baslik": "شَتِّلِي • (šattilī) (form II) /ʃat.ti.liː/\n# second-person feminine singular imperative of شَتَّلَ (šattala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šattilī", "šattala"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "اشتلوا",
+      "tur": "verb",
+      "baslik": "اِشْتِلُوا • (ištilū) (form I) /iʃ.ti.luː/\n# second-person masculine plural imperative of شَتَلَ (šatala)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ištilū", "šatala"],
+      "etimoloji": 3
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Denominal verb of شَتْلَة (šatla), or also from Aramaic שׁתל / ܫܬܱܠ (štal, “to plant”).",
+      "kognatlar": [
+        ["شَتْلَة", "شتلة#Arabic"],
+        ["שׁתל", "שתל#Aramaic"],
+        ["ܫܬܱܠ", "ܫܬܠ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "Borrowed from Aramaic שִתלָא (šiṯlā) / ܫܷܬܠܴܐ (šeṯlā), ܫܷܬܷܠܬܴܐ (šeṯelṯā), ܫܬܷܠܬܴܐ (šəṯelṯā, “plant offshoot”), from Akkadian [script needed] (šitlum). Also from Semitic: Armenian շիթիլ (šitʻil), Turkish şitil, Azerbaijani şitil.",
+      "kognatlar": [
+        ["שִתלָא", "שתלא#Aramaic"],
+        ["ܫܷܬܠܴܐ", "ܫܬܠܐ#Classical_Syriac"],
+        ["ܫܷܬܷܠܬܴܐ", "ܫܬܠܬܐ#Classical_Syriac"],
+        ["ܫܬܷܠܬܴܐ", "ܫܬܠܬܐ#Classical_Syriac"],
+        ["շիթիլ", "շիթիլ#Armenian"],
+        ["şitil", "şitil#Turkish"],
+        ["şitil", "şitil#Azerbaijani"]
+      ]
+    },
+    {
+      "metin": "Noun of place from the root ش ت ل (š t l).",
+      "kognatlar": [
+        ["ش ت ل", "Appendix:Arabic roots/ش ت ل"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "plant.v.01",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "plant.v.01",
+    "dayanak_tanim": "put or set (seeds, seedlings, or plants) into the ground",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 45,
+      "merkez_kok": "زرع",
+      "merkez_mana": "Zer': ekmek; zer': ekin",
+      "boy": 38
+    },
+    "ince": {
+      "kume": 298,
+      "merkez_kok": "زرع",
+      "merkez_mana": "Zer': ekmek; zer': ekin",
+      "boy": 9
+    }
+  },
+  "wordnet": ["plant.v.01", "plant.v.05"],
+  "muhassas": {
+    "durum": "el-Muhassas metninde yeterince geçmiyor"
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

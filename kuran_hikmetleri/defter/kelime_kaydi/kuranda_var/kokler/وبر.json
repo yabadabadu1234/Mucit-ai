@@ -1,0 +1,885 @@
+{
+  "kok": "وبر",
+  "tur": "isim",
+  "tur_guven": "orta",
+  "tur_dayanak": ["isimden-fiil"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "yün ol",
+  "fiil_kaynak": "ad",
+  "fiil_guven": "kontrol",
+  "sinif": "misâl",
+  "ses": {
+    "harf": "و",
+    "fasil": "بر",
+    "mahrec": "cevfiyye",
+    "bolge": "dudak ve cevf"
+  },
+  "anlam": "Vaber: yün, deve tüyü; vebr: tavşan",
+  "esas_manalar": "deve ve tavşan tüyü{çöl ehli}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "vebr",
+        "koken": "❌صَبْرٌ [sabr] vezninde❌",
+        "yazilis": "اَلْوَبْرُ",
+        "okunus": "el-vebr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Berd-i acûz günlerinden bir günün ismidir.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅kediye şebîh bir cânver isimdir, Türkîde ak tavşan ve ada tavşanı tabîr olunur. Müennesindeوَبْرَةٌ [vebret] denir. Cemi وُبُورٌ [vubûr] gelir✅❌ vâvın zammıyla ve ❌✅وِبَارٌ [vibâr] ve وِبَارَةٌ [vibâret] gelir vâvların✅❌ kesriyle.❌"
+          },
+          {
+            "no": 3,
+            "tanim": "✅وَبْرٌ [vebr] Masdar olur, bir yerde ikâmet eylemek manâsına;✅❌ yukâlu: وَبَرَ الرَّجُلُ يَبِرُ وَبَرًا كَوَعَدَ يَعِدُ وَعْدًا إِذَا أَقَامَ❌",
+            "misaller": [
+              ["وَبَرَ الرَّجُلُ يَبِرُ وَبَرًا كَوَعَدَ يَعِدُ وَعْدًا إِذَا أَقَامَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["وَبْر"]
+      },
+      {
+        "madde": "Veber",
+        "koken": "❌fetehâtla ve bânın sükûnuyla zebân-zeddir❌",
+        "yazilis": "وَبَرٌ",
+        "okunus": "Veber",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅İbn Ebî Duleyle ki İmâm Buhârî şeyhidir.✅"
+          }
+        ],
+        "kelime": ["وَبَر"]
+      },
+      {
+        "madde": "veber",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَلْوَبَرُ",
+        "okunus": "el-veber",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Deve ve tavşan ve tilki makûlesinin tüyüne denir ki koyunun yünü mesâbesindedir. Cemi أَوْبَارٌ [evbâr]dır.✅"
+          }
+        ],
+        "kelime": ["وَبَر"]
+      },
+      {
+        "madde": "vibar",
+        "koken": "❌كِتَابٌ [kitâb] vezninde❌",
+        "yazilis": "اَلْوِبَارُ",
+        "okunus": "el-vibâr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nev dikenli ve humûzatlı şecer ismidir ki arz-ı Tebâlede nâbit olur.✅"
+          }
+        ],
+        "kelime": ["وِبَار"]
+      },
+      {
+        "madde": "vebir",
+        "koken": "❌كَتِفٌ [ketif] vezninde❌",
+        "yazilis": "اَلْوَبِرُ",
+        "okunus": "el-vebir",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْأَوْبَرُ [el-evber]✅❌ (أَحْمَرُ [ahmer] vezninde)❌✅ Pek tüylü hayvâna denir. Müenneslerinde وَبِرَةٌ [vebiret] ve وَبْرَاءُ [vebrâ] denir, فَرِحَةٌ [ferihat]✅❌ ve حَمْرَاءُ [hamrâ] veznlerinde.❌"
+          }
+        ],
+        "kelime": ["وَبِر"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "vebr",
+        "koken": "❌vâvın fethi ve bânın sükûnuyla❌",
+        "yazilis": "اَلْوَبْرُ",
+        "okunus": "el-vebr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Cemi.✅"
+          }
+        ],
+        "kelime": ["وَبْر"]
+      },
+      {
+        "madde": "Veber",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَلْوَبَرُ",
+        "okunus": "el-veber",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Deve yünü, peşm-i şütür manâsına.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅وَبَرٌ [veber] Deve tüylenmek manâsına da gelir;✅❌ yukâlu: وَبِرَ الْبَعِيرُ وَبَرًا مِنَ الْبَابِ الرَّابِعِ❌",
+            "misaller": [
+              ["وَبِرَ الْبَعِيرُ وَبَرًا مِنَ الْبَابِ الرَّابِعِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["وَبَر"]
+      },
+      {
+        "madde": "vibar",
+        "koken": "❌vâvın kesriyle❌",
+        "yazilis": "اَلْوِبَارُ",
+        "okunus": "el-vibâr",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kezâlik cemi.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅bununla ricâlden bazı kimse tesmiye olunmuştur.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅وَبْرٌ [vebr] Berd-i acûz günlerinden bir günün ismidir.✅"
+          }
+        ],
+        "kelime": ["وِبَار"]
+      },
+      {
+        "madde": "vebir",
+        "koken": "❌vâvın fethi ve bânın kesriyle❌",
+        "yazilis": "اَلْوَبِرُ",
+        "okunus": "el-vebir",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Tüylenen deve.✅"
+          }
+        ],
+        "kelime": ["وَبِر"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "VEBER",
+        "tur": "i.",
+        "koken": "✅Ar. veber✅",
+        "yazilis": "ﻭﺑﺮ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Hav, tüy✅"
+          }
+        ],
+        "kelime": ["وَبَر"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "وَبَرَ",
+      "metin": "(وَبَرَ) الْوَاوُ وَالْبَاءُ وَالرَّاءُ كَلِمَاتٌ لَا تَنْقَاسُ، بَلْ هِيَ مُنْفَرِدَةٌ. فَالْوَبَرُ مَعْرُوفٌ. وَالْوَبْرُ: دَابَّةٌ. وَبَنَاتُ أَوْبَرَ: شِبْهُ الْكَمْءِ الصِّغَارِ. وَمَا بِالدَّارِ وَابِرٌ، أَيْ أَحَدٌ.\nوَحَكَى بَعْضُهُمْ: وَبَّرَ فِي مَنْزِلِهِ تَوْبِيرًا: لَمْ يَبْرَحْهُ. وَوَبْرٌ: أَحَدُ أَيَّامِ الْعَجُوزِ.",
+      "baslik_tr": "✅Vebere (وَبَرَ)✅",
+      "metin_tr": "✅(وَبَرَ) Vâv, bâ ve râ: kıyas edilmeyen, tek başına duran kelimelerdir. «El-Vebr»: bilinir (yapağı). «El-Vebr»: bir hayvandır. «Benâtü evber»: küçük kemele benzer. «Mâ bi'd-dâri vâbir»: evde kimse yok, demektir.\nBazıları şöyle nakletti: «Vebbere fî menzilihî tevbîran»: evinden ayrılmadı. «Vebr»: kocakarı günlerinden biridir.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الباء والراء",
+    "baslik": "وبر",
+    "mihveri": "تغطَّى ظاهر الشيء بأجرام دقيقة ناعمة كالشعر تنفذ منه مسترسلة: كالوَبَر على الجلد {وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا أَثَاثًا} [النحل: 80]. ومن ملحظ التغطية في المعنى المحوري: \"وَبَّروا آثارهم - ض: عَفَّوْها ومَحَوْها. ووَبّر فلان الأمرَ عَلَى فلان: عَمَّاه \".",
+    "tam_metin": "{وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا أَثَاثًا وَمَتَاعًا إِلَى حِينٍ} [النحل: 80]\n\"الوبر - محركة: صُوف الإبل والأرانب ونحوها. قالوا وكذلك وَبَر السّمُّور والثعلب والفَنَك \".\n° المعنى المحوري\nتغطَّى ظاهر الشيء بأجرام دقيقة ناعمة كالشعر تنفذ منه مسترسلة: كالوَبَر على الجلد {وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا أَثَاثًا} [النحل: 80]. ومن ملحظ التغطية في المعنى المحوري: \"وَبَّروا آثارهم - ض: عَفَّوْها ومَحَوْها. ووَبّر فلان الأمرَ عَلَى فلان: عَمَّاه \".",
+    "fasil_ozeti": "° معنى الفصل المعجمي (بر): التجرد أو الانكشاف مع العِرَض أو الامتداد - كما يتمثل ذلك في انكشاف البَرّ منبسطًا - في (برر)، وقَشْر الطرَف ممتدًّا - في (برى)، وتسوية الظاهر وسلامته - في (برأ)، وبقاء الأرض البور بلا نبات - في (بور)،",
+    "mihveri_tr": "✅Bir şeyin dışının, ondan uzanan, kıl gibi ince ve yumuşak cirmlerle örtülmesi: deri üzerindeki yapağı gibi {Onların yünlerinden, yapağılarından ve kıllarından döşemelik eşya} [Nahl: 80]. Örtme cihetinden mânâda: «vebberû âsârehüm» (meçhul): izlerini sildiler ve mahvettiler. «Vebbere fülânün'l-emre alâ fülân»: işi falana kapattı.✅"
+  },
+  "zemahseri": {
+    "hakikat": "بعير وبرٌ وأوبر. وناقة وبرةٌ ووبراء: كثيرة الوبر، ووبّرت الأرنب توبيراً وهو أن تمشي على وبر قوائمها لئلا يقصّ أثرها. قال يصف فرساً:\nمرطي مقطّعة سحور بغاتها ... من سوسها التّوبير مهما تطلب",
+    "mecaz": "وبّر فلان أمره توبيراً إذا عمّاه.\nقال جرير:\nفما عرفتك كندة عن يقين ... وما وبّرت في شعبي ارتغاباً\nأي ما أخفيت أمرك فيها رغبة لكن اضطررت. ووبّر الرأل: ازلغبّ، يقال: أخذ الشيء بوبره وزوبره وزغبه وزئبره: كلّه.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "51548",
+      "arapca": ["وَبْرٌ"],
+      "ingilizce": [],
+      "tanim": "ثديي من ذوات الحوافر في حجم الأَرنب ، أَطحلُ اللون ، أَي بين الغُبرة والسَّواد ، قصيرُ الذَّنب ، يحرِّك فكَّه السُّفليَّ كأَنه يجترُّ",
+      "misal": "يكثر وجود حيوان ال_ في لبنان",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Tırnaklı hayvanlardan, tavşan büyüklüğünde, rengi kül ile siyah arası, kuyruğu kısa memeli; alt çenesini sanki geviş getiriyormuş gibi oynatır",
+      "misal_tr": "Lübnan'da _ hayvanı çoktur."
+    },
+    {
+      "id": "52150",
+      "arapca": ["مُوَبَّرٌ", "زَغِبٌ", "نَدِيفٌ"],
+      "ingilizce": [],
+      "tanim": "صفة الشيء المغطى بالزغب",
+      "misal": "يوجد بعض انواع الفواكه ال_ة مثل الدراق",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Tüylerle örtülü şeyin vasfı",
+      "misal_tr": "Şeftali gibi bâzı meyve çeşitleri _ dir."
+    },
+    {
+      "id": "53281",
+      "arapca": ["زَغَبٌ2", "وَبَرٌ", "فَرْوٌ"],
+      "ingilizce": [],
+      "tanim": "زوائد ناعمة تخرج من جلد الحيوان لتغطيه وتعطيه الحماية والدفء ويتميز بالخفة والنعومة العالية وأشهر الحيوانات التي يغطيها الجمال",
+      "misal": "يضع بعض الناس _ الحيوانات كنوع من الزينة في بيوتهم",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Hayvanın derisinden çıkıp onu örten, ona koruma ve sıcaklık veren, hafifliği ve yumuşaklığıyla temâyüz eden yumuşak çıkıntılar; onunla örtülen hayvanların en meşhuru develerdir",
+      "misal_tr": "Bâzı insanlar evlerinde süs olarak hayvanların _ ını koyarlar."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "وبر",
+      "tur": "verb",
+      "baslik": "وَبِرَ • (wabira) I (non-past يَوْبَرُ (yawbaru), verbal noun وَبَر (wabar))",
+      "etim_sablon": [
+        ["ar-root", "و ب ر (w b r)"]
+      ],
+      "anlam": ["to be rich in hair"],
+      "okunus": ["wabira"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["kılı bol olmak"]
+    },
+    {
+      "madde": "وبر",
+      "tur": "noun",
+      "baslik": "وَبَر • (wabar) m (plural أَوْبَار (ʔawbār))",
+      "etim_sablon": [
+        ["ar-root", "و ب ر (w b r)"]
+      ],
+      "anlam": [
+        "fine hair (specifically from camels and goats, specifically from the hump; used for the cloths and tents of nomads from yore; distinguished from the مَدَر (madar, “loam”) of town buildings)"
+      ],
+      "okunus": ["wabar"],
+      "wp": ["ar:"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": [
+        "ince kıl (bilhassa deve ve keçiden, bilhassa hörgüçten; eskiden göçebelerin kumaş ve çadırları için kullanılırdı; şehir yapılarının «medr» (balçık) ından ayrılır)"
+      ]
+    },
+    {
+      "madde": "وبر",
+      "tur": "noun",
+      "baslik": "وَبْر • (wabr) m (plural وُبُور (wubūr) or وِبَار (wibār) or وِبَارَة (wibāra))",
+      "etim_sablon": [
+        ["ar-root", "و ب ر (w b r)"]
+      ],
+      "anlam": [
+        "klipdachs, dassie, hyrax, daman (Hyracoidea, of which the rock hyrax Procavia capensis is found in the Arabian peninsula and Greater Syria)"
+      ],
+      "okunus": ["wabr"],
+      "wp": ["ar:+يات"],
+      "etimoloji": 0,
+      "anlam_tr": [
+        "kaya porsuğu, daman (Hyracoidea; bunlardan kaya damanı Procavia capensis Arap yarımadasında ve Büyük Suriye'de bulunur)"
+      ]
+    },
+    {
+      "madde": "وبر",
+      "tur": "adj",
+      "baslik": "وَبِر • (wabir) (feminine وَبِرَة (wabira), elative أَوْبَر (ʔawbar))",
+      "etim_sablon": [
+        ["ar-root", "و ب ر (w b r)"]
+      ],
+      "anlam": ["hairy"],
+      "okunus": ["wabir"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["tüylü"]
+    },
+    {
+      "madde": "وابور",
+      "tur": "noun",
+      "baslik": "وَابُور • (wābūr) m (plural وَابُورَات (wābūrāt))",
+      "esanlamli": ["سِرَاج", "مِصْبَاح", "فَانُوس", "نِبْرَاس"],
+      "anlam": [
+        "steam engine",
+        "any machine or device powered by steam",
+        "steamship, steamboat",
+        "any machine or device powered by steam",
+        "locomotive, steam train",
+        "any machine or device powered by steam",
+        "boiler, generator",
+        "any machine or device powered by steam",
+        "cooker, stove",
+        "any machine or device powered by steam",
+        "lantern, gaslight, gas lamp"
+      ],
+      "etiket": ["broadly"],
+      "okunus": ["wābūr"],
+      "ipa": ["/waː.buːr/"],
+      "torunlar": [
+        ["aa", "baabúr", ""],
+        ["am", "ባቡር", "babur"],
+        ["so", "babuur", ""],
+        ["tig", "ባቡር", "babur"],
+        ["ti", "ባቡር", "babur"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": [
+        "buhar makinesi",
+        "buharla işleyen her makine yahut âlet",
+        "vapur, buharlı gemi",
+        "buharla işleyen her makine yahut âlet",
+        "lokomotif, buharlı tren",
+        "buharla işleyen her makine yahut âlet",
+        "kazan, jeneratör",
+        "buharla işleyen her makine yahut âlet",
+        "ocak, soba",
+        "buharla işleyen her makine yahut âlet",
+        "fener, gaz lâmbası"
+      ]
+    },
+    {
+      "madde": "أوبر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أوبر (form I)\n# أَوْبَرُ (ʔawbaru) /ʔaw.ba.ru/: first-person singular non-past active indicative of وَبِرَ (wabira)\n# أَوْبَرَ (ʔawbara) /ʔaw.ba.ra/: first-person singular non-past active subjunctive of وَبِرَ (wabira)\n# أَوْبَرْ (ʔawbar) /ʔaw.bar/: first-person singular non-past active jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔawbaru", "wabira", "ʔawbara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرتما",
+      "tur": "verb",
+      "baslik": "وَبِرْتُمَا • (wabirtumā) (form I) /wa.bir.tu.maː/\n# second-person dual past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirtumā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرت",
+      "tur": "verb",
+      "baslik": "وبرت (form I)\n# وَبِرْتُ (wabirtu) /wa.bir.tu/: first-person singular past active of وَبِرَ (wabira)\n# وَبِرْتَ (wabirta) /wa.bir.ta/: second-person masculine singular past active of وَبِرَ (wabira)\n# وَبِرْتِ (wabirti) /wa.bir.ti/: second-person feminine singular past active of وَبِرَ (wabira)\n# وَبِرَتْ (wabirat) /wa.bi.rat/: third-person feminine singular past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirtu", "wabira", "wabirta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرتا",
+      "tur": "verb",
+      "baslik": "وَبِرَتَا • (wabiratā) (form I) /wa.bi.ra.taː/\n# third-person feminine dual past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabiratā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرا",
+      "tur": "verb",
+      "baslik": "وَبِرَا • (wabirā) (form I) /wa.bi.raː/\n# third-person masculine dual past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرتم",
+      "tur": "verb",
+      "baslik": "وَبِرْتُمْ • (wabirtum) (form I) /wa.bir.tum/\n# second-person masculine plural past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirtum", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرتن",
+      "tur": "verb",
+      "baslik": "وَبِرْتُنَّ • (wabirtunna) (form I) /wa.bir.tun.na/\n# second-person feminine plural past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirtunna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرن",
+      "tur": "verb",
+      "baslik": "وَبِرْنَ • (wabirna) (form I) /wa.bir.na/\n# third-person feminine plural past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبر",
+      "tur": "verb",
+      "baslik": "توبر (form I)\n# تَوْبَرُ (tawbaru) /taw.ba.ru/: inflection of وَبِرَ (wabira):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَوْبَرَ (tawbara) /taw.ba.ra/: inflection of وَبِرَ (wabira):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَوْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbaru", "wabira", "tawbara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبر",
+      "tur": "verb",
+      "baslik": "يوبر (form I)\n# يَوْبَرُ (yawbaru) /jaw.ba.ru/: third-person masculine singular non-past active indicative of وَبِرَ (wabira)\n# يَوْبَرَ (yawbara) /jaw.ba.ra/: third-person masculine singular non-past active subjunctive of وَبِرَ (wabira)\n# يَوْبَرْ (yawbar) /jaw.bar/: third-person masculine singular non-past active jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbaru", "wabira", "yawbara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبرين",
+      "tur": "verb",
+      "baslik": "تَوْبَرِينَ • (tawbarīna) (form I) /taw.ba.riː.na/\n# second-person feminine singular non-past active indicative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarīna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبران",
+      "tur": "verb",
+      "baslik": "يَوْبَرَانِ • (yawbarāni) (form I) /jaw.ba.raː.ni/\n# third-person masculine dual non-past active indicative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbarāni", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبرن",
+      "tur": "verb",
+      "baslik": "تَوْبَرْنَ • (tawbarna) (form I) /taw.bar.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نوبر",
+      "tur": "verb",
+      "baslik": "نوبر (form I)\n# نَوْبَرُ (nawbaru) /naw.ba.ru/: first-person plural non-past active indicative of وَبِرَ (wabira)\n# نَوْبَرَ (nawbara) /naw.ba.ra/: first-person plural non-past active subjunctive of وَبِرَ (wabira)\n# نَوْبَرْ (nawbar) /naw.bar/: first-person plural non-past active jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nawbaru", "wabira", "nawbara"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبران",
+      "tur": "verb",
+      "baslik": "تَوْبَرَانِ • (tawbarāni) (form I) /taw.ba.raː.ni/\n# inflection of وَبِرَ (wabira):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarāni", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبرون",
+      "tur": "verb",
+      "baslik": "يَوْبَرُونَ • (yawbarūna) (form I) /jaw.ba.ruː.na/\n# third-person masculine plural non-past active indicative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbarūna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبرون",
+      "tur": "verb",
+      "baslik": "تَوْبَرُونَ • (tawbarūna) (form I) /taw.ba.ruː.na/\n# second-person masculine plural non-past active indicative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarūna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبرن",
+      "tur": "verb",
+      "baslik": "يَوْبَرْنَ • (yawbarna) (form I) /jaw.bar.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbarna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبرا",
+      "tur": "verb",
+      "baslik": "تَوْبَرَا • (tawbarā) (form I) /taw.ba.raː/\n# inflection of وَبِرَ (wabira):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبري",
+      "tur": "verb",
+      "baslik": "تَوْبَرِي • (tawbarī) (form I) /taw.ba.riː/\n# second-person feminine singular non-past active subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarī", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "توبروا",
+      "tur": "verb",
+      "baslik": "تَوْبَرُوا • (tawbarū) (form I) /taw.ba.ruː/\n# second-person masculine plural non-past active subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tawbarū", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبرنا",
+      "tur": "verb",
+      "baslik": "وَبِرْنَا • (wabirnā) (form I) /wa.bir.naː/\n# first-person plural past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirnā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "وبروا",
+      "tur": "verb",
+      "baslik": "وَبِرُوا • (wabirū) (form I) /wa.bi.ruː/\n# third-person masculine plural past active of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["wabirū", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ايبرا",
+      "tur": "verb",
+      "baslik": "اِيبَرَا • (ībarā) (form I) /iː.ba.raː/\n# second-person dual imperative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ībarā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ايبري",
+      "tur": "verb",
+      "baslik": "اِيبَرِي • (ībarī) (form I) /iː.ba.riː/\n# second-person feminine singular imperative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ībarī", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبرا",
+      "tur": "verb",
+      "baslik": "يَوْبَرَا • (yawbarā) (form I) /jaw.ba.raː/\n# third-person masculine dual non-past active subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbarā", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ايبر",
+      "tur": "verb",
+      "baslik": "اِيبَرْ • (ībar) (form I) /iː.bar/\n# second-person masculine singular imperative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ībar", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ايبرن",
+      "tur": "verb",
+      "baslik": "اِيبَرْنَ • (ībarna) (form I) /iː.bar.na/\n# second-person feminine plural imperative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ībarna", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ايبروا",
+      "tur": "verb",
+      "baslik": "اِيبَرُوا • (ībarū) (form I) /iː.ba.ruː/\n# second-person masculine plural imperative of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ībarū", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يوبروا",
+      "tur": "verb",
+      "baslik": "يَوْبَرُوا • (yawbarū) (form I) /jaw.ba.ruː/\n# third-person masculine plural non-past active subjunctive/jussive of وَبِرَ (wabira)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yawbarū", "wabira"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أتبارك",
+      "tur": "verb",
+      "baslik": "أتبارك (form VI)\n# أَتَبَارَكُ (ʔatabāraku) /ʔa.ta.baː.ra.ku/: first-person singular non-past active indicative of تَبَارَكَ (tabāraka)\n# أَتَبَارَكَ (ʔatabāraka) /ʔa.ta.baː.ra.ka/: first-person singular non-past active subjunctive of تَبَارَكَ (tabāraka)\n# أَتَبَارَكْ (ʔatabārak) /ʔa.ta.baː.rak/: first-person singular non-past active jussive of تَبَارَكَ (tabāraka)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["ʔatabāraku", "tabāraka", "ʔatabāraka"],
+      "etimoloji": 2,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أتبارى",
+      "tur": "verb",
+      "baslik": "أَتَبَارَى • (ʔatabārā) (form VI) /ʔa.ta.baː.raː/\n# first-person singular non-past active indicative/subjunctive of تَبَارَى (tabārā)",
+      "etiket": ["form-vi", "no-gloss"],
+      "okunus": ["ʔatabārā", "tabārā"],
+      "etimoloji": 2,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أوبرا",
+      "tur": "noun",
+      "baslik": "أُوبِرَا • (ʔobira or ʔubira) f",
+      "anlam": ["opera"],
+      "okunus": ["ʔobira", "ʔubira"],
+      "ipa": ["/ʔo.bi.ra/", "/ʔu.bi.ra/"],
+      "etimoloji": 3,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "كوبري",
+      "tur": "noun",
+      "baslik": "كُوبْرِي • (kubrī) m (plural كَبَارِي (kabārī))",
+      "anlam": ["overpass, flyover"],
+      "okunus": ["kubrī"],
+      "etimoloji": 4,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From the root و ب ر (w b r) denoting a camel with a lot of hair or fur.",
+      "kognatlar": [
+        ["و ب ر", "Appendix:Arabic roots/و ب ر"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nFrench bateau à vapeurellip.\nFrench vapeurbor.\nArabic وابور\nBorrowed from French vapeur, ellipsis of bateau à vapeur. First attested in 1844.",
+      "kognatlar": [
+        ["bateau à vapeur", "bateau à vapeur#French"],
+        ["vapeur", "vapeur#French:_steamship"],
+        ["vapeur", "vapeur#French:_steamship"],
+        ["bateau à vapeur", "bateau à vapeur#French"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from French opéra.",
+      "kognatlar": [
+        ["opéra", "opéra#French"]
+      ]
+    },
+    {
+      "metin": "Borrowed from Ottoman Turkish كوپری (köpri).",
+      "kognatlar": [
+        ["كوپری", "كوپری#Ottoman_Turkish"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "16:80:20:2",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "أَوْبَار": 1
+    },
+    "bicimler": {
+      "أَوْبَارِ": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "أَوْبار",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "وَأَوْبَارِهَا",
+          "ilk": "16:80",
+          "adet": 1,
+          "tr": "tüyler"
+        }
+      ],
+      "tr": "tüyler",
+      "nasil": "cem‘-i mükesser (aday) · ef'āl (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "وَبْر",
+      "wabr",
+      "Berd-i acûz günlerinden bir günün ismidir",
+      "lugat",
+      "Vikisözlük: klipdachs, dassie, hyrax, daman (Hyracoidea, of which the rock hyrax P · Kamus"
+    ],
+    ["masdar · sülâsî mücerred", 3, "fa'al", "semâî aday", "وَبَر", "wabar", "Hav, tüy", "lugat", "Kubbealtı"],
+    [
+      "masdar · sülâsî mücerred",
+      7,
+      "fi'āl",
+      "semâî aday",
+      "وِبَار",
+      "wibār",
+      "Bir nev dikenli ve humûzatlı şecer ismidir ki arz-ı Tebâlede nâbit olur",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "masdar · bâb III",
+      1,
+      "fi'āl",
+      "kıyâsî",
+      "وِبَار",
+      "wibār",
+      "Bir nev dikenli ve humûzatlı şecer ismidir ki arz-ı Tebâlede nâbit olur",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      14,
+      "fa'il",
+      "semâî aday",
+      "وَبِر",
+      "wabir",
+      "Pek tüylü hayvâna denir",
+      "lugat",
+      "Kamus"
+    ],
+    ["sıfat-ı müşebbehe", 28, "fa'al", "semâî aday", "وَبَر", "wabar", "Hav, tüy", "lugat", "Kubbealtı"],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "وَبْر",
+      "wabr",
+      "Berd-i acûz günlerinden bir günün ismidir",
+      "lugat",
+      "Vikisözlük: klipdachs, dassie, hyrax, daman (Hyracoidea, of which the rock hyrax P · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      2,
+      "fi'âl",
+      "semâî aday",
+      "وِبَار",
+      "wibār",
+      "Bir nev dikenli ve humûzatlı şecer ismidir ki arz-ı Tebâlede nâbit olur",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "وَبْر",
+      "wabr",
+      "Berd-i acûz günlerinden bir günün ismidir",
+      "lugat",
+      "Vikisözlük: klipdachs, dassie, hyrax, daman (Hyracoidea, of which the rock hyrax P · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "وَبْر",
+      "wabr",
+      "Berd-i acûz günlerinden bir günün ismidir",
+      "lugat",
+      "Vikisözlük: klipdachs, dassie, hyrax, daman (Hyracoidea, of which the rock hyrax P · Kamus"
+    ],
+    ["ism-i cins · ifrâdî (aday)", 7, "fa'al", "semâî aday", "وَبَر", "wabar", "Hav, tüy", "lugat", "Kubbealtı"],
+    [
+      "cem‘-i mükesser (aday)",
+      6,
+      "fi'āl",
+      "semâî aday",
+      "وِبَار",
+      "wibār",
+      "Bir nev dikenli ve humûzatlı şecer ismidir ki arz-ı Tebâlede nâbit olur",
+      "lugat",
+      "Kamus"
+    ],
+    ["cem‘-i mükesser (aday)", 14, "fa'al", "semâî aday", "وَبَر", "wabar", "Hav, tüy", "lugat", "Kubbealtı"]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "whole.n.02",
+    "orta": "noun.artifact",
+    "ust": "cisim ve eşya",
+    "dayanak_synset": "steam_engine.n.01",
+    "dayanak_tanim": "external-combustion engine in which heat is used to raise steam which either turns a turbine or forces a piston to move up and down in a cylinder",
+    "dayanak_karsilik": "steam engine"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 24,
+      "merkez_kok": "نسر",
+      "merkez_mana": "Nesr: kartal",
+      "boy": 48
+    },
+    "ince": {
+      "kume": 141,
+      "merkez_kok": "بزز",
+      "merkez_mana": "hawk",
+      "boy": 13
+    }
+  },
+  "muhassas": {
+    "kitap": "الحشرات",
+    "kok_gecis": 134.0,
+    "kitapta_gecis": 8.0,
+    "zenginlesme": 6.2
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وبّر فلان أمره توبيراً إذا عمّاه.",
+        "prototipe_benzerlik": 0.25,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "قال جرير:",
+        "prototipe_benzerlik": 0.298,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "فما عرفتك كندة عن يقين ... وما وبّرت في شعبي ارتغاباً",
+        "prototipe_benzerlik": 0.47,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أي ما أخفيت أمرك فيها رغبة لكن اضطررت. ووبّر الرأل: ازلغبّ، يقال: أخذ الشيء بوبره وزوبره وزغبه وزئبره: كلّه.",
+        "prototipe_benzerlik": 0.391,
+        "halka": "orta"
+      }
+    ],
+    "ortalama_benzerlik": 0.352
+  },
+  "tr_ek_belirsiz": {
+    "وابرئ": "iyileştirir",
+    "وبرا": "kara, iyilik"
+  },
+  "tr_ek": {
+    "واوبارها": "tüyler"
+  }
+}

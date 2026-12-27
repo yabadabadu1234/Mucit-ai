@@ -1,0 +1,1423 @@
+{
+  "kok": "حري",
+  "tur": "fiil",
+  "tur_guven": "kesin",
+  "tur_dayanak": ["kuran-fiil", "turkce-fiil-isimden"],
+  "lugat_fiil": true,
+  "baz_fiil": "Kılma",
+  "baz_ayrim": "ateşli ol",
+  "tur_kuran": {
+    "fiil": 1,
+    "isim": 0
+  },
+  "fiil": "ateşli ol",
+  "fiil_kaynak": "ad",
+  "fiil_guven": "kontrol",
+  "sinif": "nâkıs",
+  "ses": {
+    "harf": "ح",
+    "fasil": "حر",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Hari: ateşli; harâret: sıcaklık",
+  "esas_manalar": "kast etmek{lâyık olmak}|sıcaklık",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "hary",
+        "koken": "❌جَرْيٌ [cery] vezninde❌",
+        "yazilis": "اَلْحَرْيُ",
+        "okunus": "el-hary",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Eksilmek manâsınadır;✅❌ yukâlu: حَرَى الشَّيْءُ يَحْرِي حَرْيًا إِذَا نَقَصَ❌",
+            "misaller": [
+              ["حَرَى الشَّيْءُ يَحْرِي حَرْيًا إِذَا نَقَصَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَرْي"]
+      },
+      {
+        "madde": "ihra",
+        "koken": "❌hemzenin kesriyle❌",
+        "yazilis": "اَلْإِحْرَاءُ",
+        "okunus": "el-ihrâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Eksiltmek manâsınadır;✅❌ yukâlu: أَحْرَاهُ الزَّمَانُ إِذَا نَقَصَهُ❌",
+            "misaller": [
+              ["أَحْرَاهُ الزَّمَانُ إِذَا نَقَصَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["إِحْرَاء"]
+      },
+      {
+        "madde": "hara",
+        "metin": "✅اَلْحَرَا [el-harâ] ve اَلْحَرَاةُ [el-harât]✅❌ (hâların fethiyle)❌✅ Nâhiye manâsınadır. Ve kuş sesine denir, alâ-kavlin âmmdır. Ve âhû yatağına denir. Ve kuş yumurtlayacak yere denir ki folluk tabîr olunur; cemi أَحْرَاءٌ [ahrâ] gelir. Ve حَرَاةٌ [harât] Âteşin yalınlanmasına ve tutuşmasına denir;✅❌ yukâlu: حَرَاةُ النَّارِ أَيِ الْتِهَابُهَا ❌✅Ve حَرَا [harâ] Lâyık ve halîk manâsınadır; ve minhu kavluhum: ✅❌بِالْحَرَا أَنْ يَكُونَ ذَاكَ وَإِنَّهُ لَحَرًا بِكَذَا أَيْ خَلِيقٌ ❌✅Ve bunun tesniye ve cemi gelmez; zîrâ fil-asl masdardır.✅",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "hary",
+        "koken": "❌hânın fethi ve rânın sükûnuyla❌",
+        "yazilis": "اَلْحَرْيُ",
+        "okunus": "el-hary",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Eksilmek, إِنْتِقَاصٌ [intikâs] manâsına;✅❌ yukâlu: حَرَى الشَّيْءُ حَرْيًا إِذَا نَقَصَ يُقَالُ يَحْرِي كَمَا يَحْرِي الْقَمَرُ❌",
+            "misaller": [
+              ["حَرَى الشَّيْءُ حَرْيًا إِذَا نَقَصَ يُقَالُ يَحْرِي كَمَا يَحْرِي الْقَمَرُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَرْي"]
+      },
+      {
+        "madde": "ihra",
+        "koken": "❌hemzenin kesri ve elifin meddiyle❌",
+        "yazilis": "اَلْإِحْرَاءُ",
+        "okunus": "el-ihrâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Eksiltmek, naks manâsına;✅❌ yukâlu: أَحْرَاهُ الزَّمَانُ❌",
+            "misaller": [
+              ["أَحْرَاهُ الزَّمَانُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["إِحْرَاء"]
+      },
+      {
+        "madde": "hara",
+        "metin": "✅اَلْحَرَا [el-harâ]✅❌ (hânın fethi ve elifin kasrıyla)❌✅ Bi-manâhu;✅❌ yukâlu: إِذْهَبْ فَلَا أَرَيَنَّكَ بِحَرَايَ وَحَرَاتِي ve yukâlu: لَا تَطُرْ حَرَانَا أَيْ لَا تَقْرَبْ مَا حَوْلَنَا ve yukâlu: مَا نَزَلْتُ بِحَراهُ وَعَرَاهُ ❌✅Ve عَرَا [arâ] dahi ayn-ı mühmele ile ev önüne derler. Ve حَرَاةٌ [harât] Gavgâ ve galebe âvâzına dahi derler. Ve âteş tutuşmasının âvâzına dahi derler. Ve rüzgârlı günde eşcârdan hâsıl olan sedâya dahi derler. Ve حَرَا [harâ] Devekuşu yumurtasın vaz ettiği yere dahi derler. Ve حَرَا [harâ] Liyâkat manâsına dahi gelir;✅❌ yukâlu: بِالْحَرَا اَنْ يَكُونَ كَذَا ❌✅Yanî esnâ-yı musâhabette bir kimse muhâtabına kelâm-ı mezbûru söyler, lâyık olan budur manâsına. Ve gâh olur ✅❌هُوَ حَرًى أَنْ يَفْعَلَ ذَلِكَ ❌✅dahi derler خَلِيقٌ ve جَدِيرٌ manâsına. Bu tesniye ve cem olunmaz lâkin حَرٍ denilse✅❌ rânın kesriyle ve ❌✅حَرِيٌّ denilse✅❌ yânın teşdîdiyle❌✅ tesniye ve cem olunup ✅❌هُمَا حَرِيَّانِ وَهُمْ حَرِيُّونَ وَأَحْرِيَاءُ وَهِيَ حَرِيَّةٌ وَهُنَّ حَرِيَّاتٌ وَحَرَايَا وَأَنْتُمْ أَحْرَاءُ ❌✅dersin حَرٍ lafzının cemi olmak üzere.✅",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "AHRÂ",
+        "tur": "sıf.",
+        "koken": "✅Ar. ḥarā “lâyık olmak”tan aḥrā✅",
+        "yazilis": "ﺍﺣﺮﻯ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Çok (daha, en, pek) lâyık, uygun, münâsip✅",
+            "misaller": [
+              ["Hakîkat reh-güzâr üzre olan büldân-ı etrâfa / Bedestandan ziyâde han yapılmak elyak u ahrâ", "Nedim"],
+              ["Derinde perdedârı İbn-i Hâcib olsa ahrâdır", "Fıtnat Hanım"],
+              ["Bir heykel-i tahassür dense olurdu ahrâ", "Recâîzâde M. Ekrem"]
+            ]
+          }
+        ],
+        "kelime": ["أَحْرَى"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "حَرَوَى",
+      "metin": "(حَرَوَى) الْحَاءُ وَالرَّاءُ وَمَا بَعْدَهَا مُعْتَلٌّ. أُصُولٌ ثَلَاثَةٌ: فَالْأَوَّلُ جِنْسٌ مِنَ الْحَرَارَةِ، وَالثَّانِي الْقُرْبُ وَالْقَصْدُ، وَالثَّالِثُ الرُّجُوعُ.\nفَالْأَوَّلُ الْحَرْوُ. مِنْ قَوْلِكَ وَجَدْتُ فِي فَمِي حَرْوَةً وَحَرَاوَةً، وَهِيَ حَرَارَةٌ مِنْ شَيْءٍ يُؤْكَلُ كَالْخَرْدَلِ وَنَحْوِهِ. وَمِنْ هَذَا الْقِيَاسِ حَرَاةُ النَّارِ، وَهُوَ الْتِهَابُهَا. وَمِنْهُ الْحَرَةُ الصَّوْتُ وَالْجَلَبَةُ.\nوَأَمَّا الْقُرْبُ وَالْقَصْدُ فَقَوْلُهُمْ أَنْتَ حَرًى أَنْ تَفْعَلَ كَذَا. وَلَا يُثَنَّى عَلَى هَذَا اللَّفْظِ وَلَا يُجْمَعُ. فَإِذَا قُلْتَ حَرِيٌّ قُلْتَ حَرِيَّانِ وَحَرِيُّونَ وَأَحْرِيَاءَ لِلْجَمَاعَةِ. وَتَقُولُ هَذَا الْأَمْرُ مَحْرَاةٌ لِكَذَا. وَمِنْهُ قَوْلُهُمْ: هُوَ يَتَحَرَّى الْأَمْرَ، أَيْ يَقْصِدُهُ. وَيُقَالُ إِنَّ\nالْحَرَا مَقْصُورٌ: مَوْضِعُ الْبَيْضِ، وَهُوَ الْأُفْحُوصُ. وَمِنْهُ تَحَرَّى بِالْمَكَانِ: تَلَبَّثَ. وَمِنْهُ قَوْلُهُمْ نَزَلْتُ بِحَرَاهُ وَبِعَرَاهُ، أَيْ بِعَقْوَتِهِ.\nوَالثَّالِثُ: قَوْلُهُمْ حَرَى الشَّيْءُ يَحْرِي حَرْيًا، إِذَا رَجَعَ وَنَقَصَ. وَأَحْرَاهُ الزَّمَانُ. وَيُقَالُ لِلْأَفْعَى الَّتِي كَبِرَتْ وَنَقَصَ جِسْمُهَا حَارِيَةٌ. وَفِي الدُّعَاءِ عَلَيْهِ يَقُولُونَ: &quot; رَمَاهُ اللَّهُ بِأَفْعَى حَارِيَةٍ &quot;، لِأَنَّهَا تَنْقُصُ مِنْ مُرُورِ الزَّمَانِ عَلَيْهَا وَتَحْرِي، فَذَلِكَ أَخْبَثُ. وَفِي الْحَدِيثِ: &quot; «لَمَّا مَاتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ جَعَلَ جِسْمُ أَبِي بَكْرٍ يَحْرِي حَتَّى لَحِقَ بِهِ» &quot;."
+    }
+  ],
+  "cebel": {
+    "fasil": "الحاء والدال",
+    "baslik": "حرو- حرى",
+    "mihveri": "انتقاص من (ظاهر) جرم الشيء مع حوز لمهم فيه. كنقص جسم الأفعى مع بقاء سمها، وكموضع البض وكناس الظبي فكل منها فجوة تحوز، والحرافة كالقَشْر) ومنه \"مازال جسمه يَحْرِي \"أي ينقض، والقمر يَحْرِي (رمى) أي بَعْدَ أن يَتِمّ): يَنْقص الأولُ منه فالأول. ومنه الحراة -كفتاة: الساحة والعَقْوة (خالية كالفجوة بين البيوت) ومنه \"الحَرَا: جَناب الرجل وما حوله \". ومن ذلك تحرّي فلان بالمكان: تلبث \" (كأنه وَجَد حراة أي فجوة تحيز فيها). ومن المعنوى \"تحرَّى الأمرَ: قَصَدَه وتوخّاه. التحري: القصْد والاجتهاد فى الطلب والعزم على تخصيص الشيء بالفعل والقول \" (كتحري القِبلة، وتحري طلوع الشمس فهو اجتهاد فى طلب الشئ كأنما يَنْبُثُ عنه والنبث انتقَاص من ظاهر جرم الشيء كالبحث). {فَأُولَئِكَ تَحَرَّوْا رَشَدًا} قَصَدُوه وتَوَخَّوْه [قر 19/ 17] (اجتهدوا في طلبه والوصول إليه. ومنه تحرى الشرطة الآن) وقولهم \"فلان حَرِىّ بكذا: خليق به وحَرَى أن يكون كذا أي عسى للرجاء (كأنما فُحِص له موضع وهُيِّئ) أي تهيّأ له وتمهد. (1/398)",
+    "tam_metin": "{فَمَنْ أَسْلَمَ فَأُولَئِكَ تَحَرَّوْا رَشَدًا} [الجن: 14]\n\"الحَرا، كفتى: موضع البَيْض، وكِناسُ الظبْي. والحارَبةُ -كبادية: الأَفْعَى التي قد كَبِرت ونَقَص جسمُها من الكبر ولم يبق منها إلا رأسُها ونَفَسها وسُمُّها. والحَروة -بالفتح وكسحابة: حرافة في طعم نحو الخردل \" (والفلفل وكالإحساس بحرقة الكحل).\n° المعنى المحوري\nانتقاص من (ظاهر) جرم الشيء مع حوز لمهم فيه. كنقص جسم الأفعى مع بقاء سمها، وكموضع البض وكناس الظبي فكل منها فجوة تحوز، والحرافة كالقَشْر) ومنه \"مازال جسمه يَحْرِي \"أي ينقض، والقمر يَحْرِي (رمى) أي بَعْدَ أن يَتِمّ): يَنْقص الأولُ منه فالأول. ومنه الحراة -كفتاة: الساحة والعَقْوة (خالية كالفجوة بين البيوت) ومنه \"الحَرَا: جَناب الرجل وما حوله \". ومن ذلك تحرّي فلان بالمكان: تلبث \" (كأنه وَجَد حراة أي فجوة تحيز فيها).\nومن المعنوى \"تحرَّى الأمرَ: قَصَدَه وتوخّاه. التحري: القصْد والاجتهاد فى الطلب والعزم على تخصيص الشيء بالفعل والقول \" (كتحري القِبلة، وتحري طلوع الشمس فهو اجتهاد فى طلب الشئ كأنما يَنْبُثُ عنه والنبث انتقَاص من ظاهر جرم الشيء كالبحث). {فَأُولَئِكَ تَحَرَّوْا رَشَدًا} قَصَدُوه وتَوَخَّوْه [قر 19/ 17] (اجتهدوا في طلبه والوصول إليه. ومنه تحرى الشرطة الآن) وقولهم \"فلان حَرِىّ بكذا: خليق به وحَرَى أن يكون كذا أي عسى للرجاء (كأنما فُحِص له موضع وهُيِّئ) أي تهيّأ له وتمهد.\n(1/398)",
+    "fasil_ozeti": "° معنى الفصل المعجمي (حر) : الخلوص من الغلظ (أي أنه نوع من النقص) كما يتمثل في حر الأرض -في (حرر)، وفي إذهاب غلظ الشيء (جلادة سطحه) باللذع- في (حرو)، وبتجويفه -في (حرى)، وكما فِي الانتقاص من الظاهر .. مع الاستدارة- في (حور)، وكما في التجوف الذي يتحير فيه الماء- في (حير)، وكما في دقة سن الحربة مع زيادة عِرَض أصلها عن المعتاد -في (حرب)، وكما في شَق وجه"
+  },
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "ontoloji": [
+    {
+      "id": "41334",
+      "arapca": ["تَحَرٍّ"],
+      "ingilizce": [],
+      "tanim": "طلب أحْرَى الأمرين وأوليهما",
+      "misal": "",
+      "veri_kaynagi": "38",
+      "ust": [
+        ["alt_tur_of", "293253", "action"]
+      ]
+    },
+    {
+      "id": "46640",
+      "arapca": [
+        "مُسْتَحِقٌّ",
+        "كُفْءٌ",
+        "ضَليعٌ",
+        "كُفُؤٌ",
+        "أَهْلٌ",
+        "جَدِيرٌ",
+        "خَلِيقٌ",
+        "حَقِيقٌ",
+        "مُتَمَكِّنٌ",
+        "مُسْتَحَقٌّ",
+        "حَرِيٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة لشخص امتلك شيء بحق بسبب اجتهاده فأصبح هو صاحب الاحقية لذلك الشيء",
+      "misal": "حاز رامي على المركز الأول على تخصص علم الحاسوب فهو _ بذلك لاجتهاده ومثابرته",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46987",
+      "arapca": ["أَنْسَبُ", "أَجْدَرُ", "أَخْلَقُ", "أَلْيَقُ", "أَفْضَلُ", "أَوْلَى2", "أَحْرَى2"],
+      "ingilizce": [],
+      "tanim": "وصف كون الشيء موافقا لمكان معين أكثر من غيره",
+      "misal": "كان عليّ _ شخص لاستلام الوظيفة بسبب التزامه بالعمل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48740",
+      "arapca": [
+        "مُلَائِمٌ",
+        "مُسْتَحِقٌّ",
+        "كُفْءٌ",
+        "ضَليعٌ",
+        "كُفُؤٌ",
+        "أَهْلٌ",
+        "مُنَاسِبٌ",
+        "جَدِيرٌ",
+        "خَلِيقٌ",
+        "حَقِيقٌ",
+        "لَائِقٌ",
+        "مُتَمَكِّنٌ",
+        "مُسْتَحَقٌّ",
+        "حَرِيٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "صفة لشيء أو شخص يستحق أن كون في مكان أو عمل ما",
+      "misal": "كان نور _اً بحمل لقب أفضل باحث على مستوى الوطن",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53037",
+      "arapca": ["خِيَارٌ1", "حُرِّيَّةٌ"],
+      "ingilizce": [],
+      "tanim": "حق الكائن بالحركة والعيش والتصرف بإرادته دون تدخل أو إجبار من الآخرين",
+      "misal": "كانَ له ال_ في انتقاء التخصُّص الذي يريد دراسته",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "belirsiz"
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "İki işin en layık ve en evla olanını talep etmek",
+      "misal": ""
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "حورية",
+      "tur": "noun",
+      "baslik": "حُورِيَّة • (ḥūriyya) f (plural حُورِيَّات (ḥūriyyāt))",
+      "anlam": ["maiden (celestial, heavenly), houri", "nymph, mermaid"],
+      "okunus": ["ḥūriyya"],
+      "ipa": ["/ħuː.rij.ja/"],
+      "dr": ["حورية البحر"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["huri (semavi, cennet kızı)", "peri, denizkızı"]
+    },
+    {
+      "madde": "حوري",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "حُورِيّ • (ḥūriyy)",
+      "anlam": ["belonging to or relative to houris"],
+      "okunus": ["ḥūriyy"],
+      "torunlar": [
+        ["fa", "حوری", "hurî"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["hurilere ait veya onlarla alakalı"]
+    },
+    {
+      "madde": "حرى",
+      "tur": "verb",
+      "baslik": "حَرَى • (ḥarā) I (non-past يَحْرِي (yaḥrī), verbal noun حَرْي (ḥary))",
+      "anlam": ["to become scarce (e.g. of food)", "to be or become angry", "to intend, to aim for (a goal, etc.)"],
+      "okunus": ["ḥarā"],
+      "ipa": ["/ħa.raː/"],
+      "anlam_tr": [
+        "(mesela yiyecek hakkında) kıtlaşmak, azalmak",
+        "öfkeli olmak veya öfkelenmek",
+        "(bir gaye vb. için) kastetmek, hedeflemek"
+      ]
+    },
+    {
+      "madde": "حرى",
+      "tur": "verb",
+      "baslik": "حَرَى • (ḥarā) (invariable)",
+      "esanlamli": ["عَسَى", "اِخْلَوْلَقَ"],
+      "anlam": ["it is hoped, it may be"],
+      "etiket": ["archaic", "impersonal", "invariable"],
+      "okunus": ["ḥarā"],
+      "ipa": ["/ħa.raː/"],
+      "anlam_tr": ["umulur ki, olabilir ki"]
+    },
+    {
+      "madde": "تحرى",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَحَرَّى • (taḥarrā) V (non-past يَتَحَرَّى (yataḥarrā), verbal noun تَحَرٍّ (taḥarrin))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": [
+        "to seek, pursue, strive for, aspire to",
+        "to examine, investigate",
+        "to inquire into",
+        "to be intent on, take care of",
+        "to attend to, look after",
+        "to see to it that"
+      ],
+      "okunus": ["taḥarrā"],
+      "ipa": ["/ta.ħar.raː/"],
+      "anlam_tr": [
+        "aramak, peşine düşmek, gayret etmek, azmetmek",
+        "tetkik etmek, tahkik etmek",
+        "sormak, araştırmak",
+        "kastetmek, ihtimam göstermek",
+        "ilgilenmek, bakmak",
+        "icrasını temin etmek, dikkat etmek"
+      ]
+    },
+    {
+      "madde": "أحرى",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أَحْرَى • (ʔaḥrā) IV (non-past يُحْرِي (yuḥrī), verbal noun إِحْرَاء (ʔiḥrāʔ))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to make worthy"],
+      "okunus": ["ʔaḥrā"],
+      "anlam_tr": ["layık kılmak, müstahak kılmak"]
+    },
+    {
+      "madde": "حوارى",
+      "tur": "noun",
+      "baslik": "حُوَّارَى • (ḥuwwārā) f",
+      "etim_sablon": [
+        ["bor", "Aramaic חִיוָּרָא"]
+      ],
+      "anlam": [
+        "a kind of white bran-less but gluten-full flour of common wheat (Triticum aestivum)",
+        "chalk, or chalky rock"
+      ],
+      "okunus": ["ḥuwwārā"],
+      "etimoloji": 3,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أحر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أحر (form IV)\n# أُحْرِ (ʔuḥri) /ʔuħ.ri/: first-person singular non-past active jussive of أَحْرَى (ʔaḥrā)\n# أُحْرَ (ʔuḥra) /ʔuħ.ra/: first-person singular non-past passive jussive of أَحْرَى (ʔaḥrā)\n# أَحْرِ (ʔaḥri) /ʔaħ.ri/: second-person masculine singular imperative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuḥri", "ʔaḥrā", "ʔuḥra"]
+    },
+    {
+      "madde": "نحر",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "نحر (form IV)\n# نُحْرِ (nuḥri) /nuħ.ri/: first-person plural non-past active jussive of أَحْرَى (ʔaḥrā)\n# نُحْرَ (nuḥra) /nuħ.ra/: first-person plural non-past passive jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nuḥri", "ʔaḥrā", "nuḥra"]
+    },
+    {
+      "madde": "تحرى",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُحْرَى • (tuḥrā) (form IV) /tuħ.raː/\n# inflection of أَحْرَى (ʔaḥrā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past passive indicative/subjunctive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥrā", "ʔaḥrā"]
+    },
+    {
+      "madde": "أحرت",
+      "tur": "verb",
+      "baslik": "أَحْرَتْ • (ʔaḥrat) (form IV) /ʔaħ.rat/\n# third-person feminine singular past active of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥrat", "ʔaḥrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريت",
+      "tur": "verb",
+      "baslik": "أحريت (form IV)\n# أَحْرَيْتُ (ʔaḥraytu) /ʔaħ.raj.tu/: first-person singular past active of أَحْرَى (ʔaḥrā)\n# أَحْرَيْتَ (ʔaḥrayta) /ʔaħ.raj.ta/: second-person masculine singular past active of أَحْرَى (ʔaḥrā)\n# أَحْرَيْتِ (ʔaḥrayti) /ʔaħ.raj.ti/: second-person feminine singular past active of أَحْرَى (ʔaḥrā)\n# أُحْرِيتُ (ʔuḥrītu) /ʔuħ.riː.tu/: first-person singular past passive of أَحْرَى (ʔaḥrā)\n",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraytu", "ʔaḥrā", "ʔaḥrayta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريتما",
+      "tur": "verb",
+      "baslik": "أحريتما (form IV)\n# أَحْرَيْتُمَا (ʔaḥraytumā) /ʔaħ.raj.tu.maː/: second-person dual past active of أَحْرَى (ʔaḥrā)\n# أُحْرِيتُمَا (ʔuḥrītumā) /ʔuħ.riː.tu.maː/: second-person dual past passive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraytumā", "ʔaḥrā", "ʔuḥrītumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريا",
+      "tur": "verb",
+      "baslik": "أحريا (form IV)\n# أَحْرَيَا (ʔaḥrayā) /ʔaħ.ra.jaː/: third-person masculine dual past active of أَحْرَى (ʔaḥrā)\n# أُحْرِيَا (ʔuḥriyā) /ʔuħ.ri.jaː/: third-person masculine dual past passive of أَحْرَى (ʔaḥrā)\n# أَحْرِيَا (ʔaḥriyā) /ʔaħ.ri.jaː/: second-person dual imperative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥrayā", "ʔaḥrā", "ʔuḥriyā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحرتا",
+      "tur": "verb",
+      "baslik": "أَحْرَتَا • (ʔaḥratā) (form IV) /ʔaħ.ra.taː/\n# third-person feminine dual past active of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥratā", "ʔaḥrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريتن",
+      "tur": "verb",
+      "baslik": "أحريتن (form IV)\n# أَحْرَيْتُنَّ (ʔaḥraytunna) /ʔaħ.raj.tun.na/: second-person feminine plural past active of أَحْرَى (ʔaḥrā)\n# أُحْرِيتُنَّ (ʔuḥrītunna) /ʔuħ.riː.tun.na/: second-person feminine plural past passive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraytunna", "ʔaḥrā", "ʔuḥrītunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريتم",
+      "tur": "verb",
+      "baslik": "أحريتم (form IV)\n# أَحْرَيْتُمْ (ʔaḥraytum) /ʔaħ.raj.tum/: second-person masculine plural past active of أَحْرَى (ʔaḥrā)\n# أُحْرِيتُمْ (ʔuḥrītum) /ʔuħ.riː.tum/: second-person masculine plural past passive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraytum", "ʔaḥrā", "ʔuḥrītum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحرينا",
+      "tur": "verb",
+      "baslik": "أحرينا (form IV)\n# أَحْرَيْنَا (ʔaḥraynā) /ʔaħ.raj.naː/: first-person plural past active of أَحْرَى (ʔaḥrā)\n# أُحْرِينَا (ʔuḥrīnā) /ʔuħ.riː.naː/: first-person plural past passive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraynā", "ʔaḥrā", "ʔuḥrīnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحروا",
+      "tur": "verb",
+      "baslik": "أحروا (form IV)\n# أَحْرَوْا (ʔaḥraw) /ʔaħ.raw/: third-person masculine plural past active of أَحْرَى (ʔaḥrā)\n# أُحْرُوا (ʔuḥrū) /ʔuħ.ruː/: third-person masculine plural past passive of أَحْرَى (ʔaḥrā)\n# أَحْرُوا (ʔaḥrū) /ʔaħ.ruː/: second-person masculine plural imperative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥraw", "ʔaḥrā", "ʔuḥrū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحريتا",
+      "tur": "verb",
+      "baslik": "أُحْرِيَتَا • (ʔuḥriyatā) (form IV) /ʔuħ.ri.ja.taː/\n# third-person feminine dual past passive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuḥriyatā", "ʔaḥrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحرين",
+      "tur": "verb",
+      "baslik": "أحرين (form IV)\n# أَحْرَيْنَ (ʔaḥrayna) /ʔaħ.raj.na/: third-person feminine plural past active of أَحْرَى (ʔaḥrā)\n# أُحْرِينَ (ʔuḥrīna) /ʔuħ.riː.na/: third-person feminine plural past passive of أَحْرَى (ʔaḥrā)\n# أَحْرِينَ (ʔaḥrīna) /ʔaħ.riː.na/: second-person feminine plural imperative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔaḥrayna", "ʔaḥrā", "ʔuḥrīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أحري (form IV)\n# أُحْرِيَ (ʔuḥriya) /ʔuħ.ri.ja/: inflection of أَحْرَى (ʔaḥrā):\n## third-person masculine singular past passive\n## first-person singular non-past active subjunctive\n# أُحْرِي (ʔuḥrī) /ʔuħ.riː/: first-person singular non-past active indicative of أَحْرَى (ʔaḥrā)\n# أَحْرِي (ʔaḥrī) /ʔaħ.riː/: second-person feminine singular imperative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔuḥriya", "ʔaḥrā", "ʔuḥrī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحري (form IV)\n# يُحْرِي (yuḥrī) /juħ.riː/: third-person masculine singular non-past active indicative of أَحْرَى (ʔaḥrā)\n# يُحْرِيَ (yuḥriya) /juħ.ri.ja/: third-person masculine singular non-past active subjunctive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥrī", "ʔaḥrā", "yuḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحري (form IV)\n# تُحْرِي (tuḥrī) /tuħ.riː/: inflection of أَحْرَى (ʔaḥrā):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n## second-person feminine singular non-past active subjunctive/jussive\n# تُحْرِيَ (tuḥriya) /tuħ.ri.ja/: inflection of أَحْرَى (ʔaḥrā):\n## second-person masculine singular non-past active subjunctive\n#",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥrī", "ʔaḥrā", "tuḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحريان (form IV)\n# تُحْرِيَانِ (tuḥriyāni) /tuħ.ri.jaː.ni/: inflection of أَحْرَى (ʔaḥrā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُحْرَيَانِ (tuḥrayāni) /tuħ.ra.jaː.ni/: inflection of أَحْرَى (ʔaḥrā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥriyāni", "ʔaḥrā", "tuḥrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحرون (form IV)\n# تُحْرُونَ (tuḥrūna) /tuħ.ruː.na/: second-person masculine plural non-past active indicative of أَحْرَى (ʔaḥrā)\n# تُحْرَوْنَ (tuḥrawna) /tuħ.raw.na/: second-person masculine plural non-past passive indicative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥrūna", "ʔaḥrā", "tuḥrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحرين (form IV)\n# تُحْرِينَ (tuḥrīna) /tuħ.riː.na/: inflection of أَحْرَى (ʔaḥrā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُحْرَيْنَ (tuḥrayna) /tuħ.raj.na/: inflection of أَحْرَى (ʔaḥrā):\n## second-person feminine singular/plural non-past passive indicative\n## second-person feminine plural non-pas",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥrīna", "ʔaḥrā", "tuḥrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نحري",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نحري (form IV)\n# نُحْرِي (nuḥrī) /nuħ.riː/: first-person plural non-past active indicative of أَحْرَى (ʔaḥrā)\n# نُحْرِيَ (nuḥriya) /nuħ.ri.ja/: first-person plural non-past active subjunctive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nuḥrī", "ʔaḥrā", "nuḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحريان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحريان (form IV)\n# يُحْرِيَانِ (yuḥriyāni) /juħ.ri.jaː.ni/: third-person masculine dual non-past active indicative of أَحْرَى (ʔaḥrā)\n# يُحْرَيَانِ (yuḥrayāni) /juħ.ra.jaː.ni/: third-person masculine dual non-past passive indicative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥriyāni", "ʔaḥrā", "yuḥrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحرين (form IV)\n# يُحْرِينَ (yuḥrīna) /juħ.riː.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَحْرَى (ʔaḥrā)\n# يُحْرَيْنَ (yuḥrayna) /juħ.raj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥrīna", "ʔaḥrā", "yuḥrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرى",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يُحْرَى • (yuḥrā) (form IV) /juħ.raː/\n# third-person masculine singular non-past passive indicative/subjunctive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥrā", "ʔaḥrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نحرى",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نُحْرَى • (nuḥrā) (form IV) /nuħ.raː/\n# first-person plural non-past passive indicative/subjunctive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nuḥrā", "ʔaḥrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحرون (form IV)\n# يُحْرُونَ (yuḥrūna) /juħ.ruː.na/: third-person masculine plural non-past active indicative of أَحْرَى (ʔaḥrā)\n# يُحْرَوْنَ (yuḥrawna) /juħ.raw.na/: third-person masculine plural non-past passive indicative of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥrūna", "ʔaḥrā", "yuḥrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحريا (form IV)\n# تُحْرِيَا (tuḥriyā) /tuħ.ri.jaː/: inflection of أَحْرَى (ʔaḥrā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُحْرَيَا (tuḥrayā) /tuħ.ra.jaː/: inflection of أَحْرَى (ʔaḥrā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥriyā", "ʔaḥrā", "tuḥrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحروا (form IV)\n# تُحْرُوا (tuḥrū) /tuħ.ruː/: second-person masculine plural non-past active subjunctive/jussive of أَحْرَى (ʔaḥrā)\n# تُحْرَوْا (tuḥraw) /tuħ.raw/: second-person masculine plural non-past passive subjunctive/jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥrū", "ʔaḥrā", "tuḥraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحروا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحروا (form IV)\n# يُحْرُوا (yuḥrū) /juħ.ruː/: third-person masculine plural non-past active subjunctive/jussive of أَحْرَى (ʔaḥrā)\n# يُحْرَوْا (yuḥraw) /juħ.raw/: third-person masculine plural non-past passive subjunctive/jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥrū", "ʔaḥrā", "yuḥraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحريا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحريا (form IV)\n# يُحْرِيَا (yuḥriyā) /juħ.ri.jaː/: third-person masculine dual non-past active subjunctive/jussive of أَحْرَى (ʔaḥrā)\n# يُحْرَيَا (yuḥrayā) /juħ.ra.jaː/: third-person masculine dual non-past passive subjunctive/jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥriyā", "ʔaḥrā", "yuḥrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تحر (form IV)\n# تُحْرِ (tuḥri) /tuħ.ri/: inflection of أَحْرَى (ʔaḥrā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُحْرَ (tuḥra) /tuħ.ra/: inflection of أَحْرَى (ʔaḥrā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tuḥri", "ʔaḥrā", "tuḥra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحر",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يحر (form IV)\n# يُحْرِ (yuḥri) /juħ.ri/: third-person masculine singular non-past active jussive of أَحْرَى (ʔaḥrā)\n# يُحْرَ (yuḥra) /juħ.ra/: third-person masculine singular non-past passive jussive of أَحْرَى (ʔaḥrā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yuḥri", "ʔaḥrā", "yuḥra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نتحر",
+      "tur": "verb",
+      "baslik": "نتحر (form V)\n# نَتَحَرَّ (nataḥarra) /na.ta.ħar.ra/: first-person plural non-past active jussive of تَحَرَّى (taḥarrā)\n# نُتَحَرَّ (nutaḥarra) /nu.ta.ħar.ra/: first-person plural non-past passive jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataḥarra", "taḥarrā", "nutaḥarra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحري (form V)\n# تُحُرِّيَ (tuḥurriya) /tu.ħur.ri.ja/: third-person masculine singular past passive of تَحَرَّى (taḥarrā)\n# تَحَرَّيْ (taḥarray) /ta.ħar.raj/: second-person feminine singular imperative of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tuḥurriya", "taḥarrā", "taḥarray"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحرين (form V)\n# تَحَرَّيْنَ (taḥarrayna) /ta.ħar.raj.na/: inflection of تَحَرَّى (taḥarrā):\n## third-person feminine plural past active\n## second-person feminine plural imperative\n# تُحُرِّينَ (tuḥurrīna) /tu.ħur.riː.na/: third-person feminine plural past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarrayna", "taḥarrā", "tuḥurrīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحريا (form V)\n# تَحَرَّيَا (taḥarrayā) /ta.ħar.ra.jaː/: inflection of تَحَرَّى (taḥarrā):\n## third-person masculine dual past active\n## second-person dual imperative\n# تُحُرِّيَا (tuḥurriyā) /tu.ħur.ri.jaː/: third-person masculine dual past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarrayā", "taḥarrā", "tuḥurriyā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحروا (form V)\n# تَحَرَّوْا (taḥarraw) /ta.ħar.raw/: inflection of تَحَرَّى (taḥarrā):\n## third-person masculine plural past active\n## second-person masculine plural imperative\n# تُحُرُّوا (tuḥurrū) /tu.ħur.ruː/: third-person masculine plural past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraw", "taḥarrā", "tuḥurrū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحر",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَحَرَّ • (taḥarra) (form V) /ta.ħar.ra/\n# second-person masculine singular imperative of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarra", "taḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريت",
+      "tur": "verb",
+      "baslik": "تحريت (form V)\n# تَحَرَّيْتُ (taḥarraytu) /ta.ħar.raj.tu/: first-person singular past active of تَحَرَّى (taḥarrā)\n# تَحَرَّيْتَ (taḥarrayta) /ta.ħar.raj.ta/: second-person masculine singular past active of تَحَرَّى (taḥarrā)\n# تَحَرَّيْتِ (taḥarrayti) /ta.ħar.raj.ti/: second-person feminine singular past active of تَحَرَّى (taḥarrā)\n# تُحُرِّيتُ (tuḥurrītu) /tu.ħur.riː.tu/: first-person singular ",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraytu", "taḥarrā", "taḥarrayta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريتن",
+      "tur": "verb",
+      "baslik": "تحريتن (form V)\n# تَحَرَّيْتُنَّ (taḥarraytunna) /ta.ħar.raj.tun.na/: second-person feminine plural past active of تَحَرَّى (taḥarrā)\n# تُحُرِّيتُنَّ (tuḥurrītunna) /tu.ħur.riː.tun.na/: second-person feminine plural past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraytunna", "taḥarrā", "tuḥurrītunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرتا",
+      "tur": "verb",
+      "baslik": "تَحَرَّتَا • (taḥarratā) (form V) /ta.ħar.ra.taː/\n# third-person feminine dual past active of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarratā", "taḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريتم",
+      "tur": "verb",
+      "baslik": "تحريتم (form V)\n# تَحَرَّيْتُمْ (taḥarraytum) /ta.ħar.raj.tum/: second-person masculine plural past active of تَحَرَّى (taḥarrā)\n# تُحُرِّيتُمْ (tuḥurrītum) /tu.ħur.riː.tum/: second-person masculine plural past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraytum", "taḥarrā", "tuḥurrītum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرت",
+      "tur": "verb",
+      "baslik": "تَحَرَّتْ • (taḥarrat) (form V) /ta.ħar.rat/\n# third-person feminine singular past active of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarrat", "taḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أتحرى",
+      "tur": "verb",
+      "baslik": "أتحرى (form V)\n# أَتَحَرَّى (ʔataḥarrā) /ʔa.ta.ħar.raː/: first-person singular non-past active indicative/subjunctive of تَحَرَّى (taḥarrā)\n# أُتَحَرَّى (ʔutaḥarrā) /ʔu.ta.ħar.raː/: first-person singular non-past passive indicative/subjunctive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataḥarrā", "taḥarrā", "ʔutaḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريتما",
+      "tur": "verb",
+      "baslik": "تحريتما (form V)\n# تَحَرَّيْتُمَا (taḥarraytumā) /ta.ħar.raj.tu.maː/: second-person dual past active of تَحَرَّى (taḥarrā)\n# تُحُرِّيتُمَا (tuḥurrītumā) /tu.ħur.riː.tu.maː/: second-person dual past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraytumā", "taḥarrā", "tuḥurrītumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرينا",
+      "tur": "verb",
+      "baslik": "تحرينا (form V)\n# تَحَرَّيْنَا (taḥarraynā) /ta.ħar.raj.naː/: first-person plural past active of تَحَرَّى (taḥarrā)\n# تُحُرِّينَا (tuḥurrīnā) /tu.ħur.riː.naː/: first-person plural past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḥarraynā", "taḥarrā", "tuḥurrīnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحرى",
+      "tur": "verb",
+      "baslik": "تتحرى (form V)\n# تَتَحَرَّى (tataḥarrā) /ta.ta.ħar.raː/: inflection of تَحَرَّى (taḥarrā):\n## second-person masculine singular non-past active indicative/subjunctive\n## third-person feminine singular non-past active indicative/subjunctive\n# تُتَحَرَّى (tutaḥarrā) /tu.ta.ħar.raː/: inflection of تَحَرَّى (taḥarrā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarrā", "taḥarrā", "tutaḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريتا",
+      "tur": "verb",
+      "baslik": "تُحُرِّيَتَا • (tuḥurriyatā) (form V) /tu.ħur.ri.ja.taː/\n# third-person feminine dual past passive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tuḥurriyatā", "taḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحريان",
+      "tur": "verb",
+      "baslik": "يتحريان (form V)\n# يَتَحَرَّيَانِ (yataḥarrayāni) /ja.ta.ħar.ra.jaː.ni/: third-person masculine dual non-past active indicative of تَحَرَّى (taḥarrā)\n# يُتَحَرَّيَانِ (yutaḥarrayāni) /ju.ta.ħar.ra.jaː.ni/: third-person masculine dual non-past passive indicative of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarrayāni", "taḥarrā", "yutaḥarrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحريان",
+      "tur": "verb",
+      "baslik": "تتحريان (form V)\n# تَتَحَرَّيَانِ (tataḥarrayāni) /ta.ta.ħar.ra.jaː.ni/: inflection of تَحَرَّى (taḥarrā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُتَحَرَّيَانِ (tutaḥarrayāni) /tu.ta.ħar.ra.jaː.ni/: inflection of تَحَرَّى (taḥarrā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive ",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarrayāni", "taḥarrā", "tutaḥarrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحرى",
+      "tur": "verb",
+      "baslik": "يتحرى (form V)\n# يَتَحَرَّى (yataḥarrā) /ja.ta.ħar.raː/: third-person masculine singular non-past active indicative/subjunctive of تَحَرَّى (taḥarrā)\n# يُتَحَرَّى (yutaḥarrā) /ju.ta.ħar.raː/: third-person masculine singular non-past passive indicative/subjunctive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarrā", "taḥarrā", "yutaḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نتحرى",
+      "tur": "verb",
+      "baslik": "نتحرى (form V)\n# نَتَحَرَّى (nataḥarrā) /na.ta.ħar.raː/: first-person plural non-past active indicative/subjunctive of تَحَرَّى (taḥarrā)\n# نُتَحَرَّى (nutaḥarrā) /nu.ta.ħar.raː/: first-person plural non-past passive indicative/subjunctive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataḥarrā", "taḥarrā", "nutaḥarrā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحرين",
+      "tur": "verb",
+      "baslik": "تتحرين (form V)\n# تَتَحَرَّيْنَ (tataḥarrayna) /ta.ta.ħar.raj.na/: inflection of تَحَرَّى (taḥarrā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُتَحَرَّيْنَ (tutaḥarrayna) /tu.ta.ħar.raj.na/: inflection of تَحَرَّى (taḥarrā):\n## second-person feminine singular/plural non-past passive indicative\n## sec",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarrayna", "taḥarrā", "tutaḥarrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحرون",
+      "tur": "verb",
+      "baslik": "تتحرون (form V)\n# تَتَحَرَّوْنَ (tataḥarrawna) /ta.ta.ħar.raw.na/: second-person masculine plural non-past active indicative of تَحَرَّى (taḥarrā)\n# تُتَحَرَّوْنَ (tutaḥarrawna) /tu.ta.ħar.raw.na/: second-person masculine plural non-past passive indicative of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarrawna", "taḥarrā", "tutaḥarrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحرين",
+      "tur": "verb",
+      "baslik": "يتحرين (form V)\n# يَتَحَرَّيْنَ (yataḥarrayna) /ja.ta.ħar.raj.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of تَحَرَّى (taḥarrā)\n# يُتَحَرَّيْنَ (yutaḥarrayna) /ju.ta.ħar.raj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarrayna", "taḥarrā", "yutaḥarrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحرون",
+      "tur": "verb",
+      "baslik": "يتحرون (form V)\n# يَتَحَرَّوْنَ (yataḥarrawna) /ja.ta.ħar.raw.na/: third-person masculine plural non-past active indicative of تَحَرَّى (taḥarrā)\n# يُتَحَرَّوْنَ (yutaḥarrawna) /ju.ta.ħar.raw.na/: third-person masculine plural non-past passive indicative of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarrawna", "taḥarrā", "yutaḥarrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحروا",
+      "tur": "verb",
+      "baslik": "يتحروا (form V)\n# يَتَحَرَّوْا (yataḥarraw) /ja.ta.ħar.raw/: third-person masculine plural non-past active subjunctive/jussive of تَحَرَّى (taḥarrā)\n# يُتَحَرَّوْا (yutaḥarraw) /ju.ta.ħar.raw/: third-person masculine plural non-past passive subjunctive/jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarraw", "taḥarrā", "yutaḥarraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحريا",
+      "tur": "verb",
+      "baslik": "تتحريا (form V)\n# تَتَحَرَّيَا (tataḥarrayā) /ta.ta.ħar.ra.jaː/: inflection of تَحَرَّى (taḥarrā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُتَحَرَّيَا (tutaḥarrayā) /tu.ta.ħar.ra.jaː/: inflection of تَحَرَّى (taḥarrā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-p",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarrayā", "taḥarrā", "tutaḥarrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحري",
+      "tur": "verb",
+      "baslik": "تتحري (form V)\n# تَتَحَرَّيْ (tataḥarray) /ta.ta.ħar.raj/: second-person feminine singular non-past active subjunctive/jussive of تَحَرَّى (taḥarrā)\n# تُتَحَرَّيْ (tutaḥarray) /tu.ta.ħar.raj/: second-person feminine singular non-past passive subjunctive/jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarray", "taḥarrā", "tutaḥarray"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحريا",
+      "tur": "verb",
+      "baslik": "يتحريا (form V)\n# يَتَحَرَّيَا (yataḥarrayā) /ja.ta.ħar.ra.jaː/: third-person masculine dual non-past active subjunctive/jussive of تَحَرَّى (taḥarrā)\n# يُتَحَرَّيَا (yutaḥarrayā) /ju.ta.ħar.ra.jaː/: third-person masculine dual non-past passive subjunctive/jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarrayā", "taḥarrā", "yutaḥarrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحروا",
+      "tur": "verb",
+      "baslik": "تتحروا (form V)\n# تَتَحَرَّوْا (tataḥarraw) /ta.ta.ħar.raw/: second-person masculine plural non-past active subjunctive/jussive of تَحَرَّى (taḥarrā)\n# تُتَحَرَّوْا (tutaḥarraw) /tu.ta.ħar.raw/: second-person masculine plural non-past passive subjunctive/jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarraw", "taḥarrā", "tutaḥarraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتحر",
+      "tur": "verb",
+      "baslik": "تتحر (form V)\n# تَتَحَرَّ (tataḥarra) /ta.ta.ħar.ra/: inflection of تَحَرَّى (taḥarrā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُتَحَرَّ (tutaḥarra) /tu.ta.ħar.ra/: inflection of تَحَرَّى (taḥarrā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḥarra", "taḥarrā", "tutaḥarra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أتحر",
+      "tur": "verb",
+      "baslik": "أتحر (form V)\n# أَتَحَرَّ (ʔataḥarra) /ʔa.ta.ħar.ra/: first-person singular non-past active jussive of تَحَرَّى (taḥarrā)\n# أُتَحَرَّ (ʔutaḥarra) /ʔu.ta.ħar.ra/: first-person singular non-past passive jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataḥarra", "taḥarrā", "ʔutaḥarra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتحر",
+      "tur": "verb",
+      "baslik": "يتحر (form V)\n# يَتَحَرَّ (yataḥarra) /ja.ta.ħar.ra/: third-person masculine singular non-past active jussive of تَحَرَّى (taḥarrā)\n# يُتَحَرَّ (yutaḥarra) /ju.ta.ħar.ra/: third-person masculine singular non-past passive jussive of تَحَرَّى (taḥarrā)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḥarra", "taḥarrā", "yutaḥarra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أحر",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "أحر (form I)\n# أَحْرِ (ʔaḥri) /ʔaħ.ri/: first-person singular non-past active jussive of حَرَى (ḥarā)\n# أُحْرَ (ʔuḥra) /ʔuħ.ra/: first-person singular non-past passive jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḥri", "ḥarā", "ʔuḥra"]
+    },
+    {
+      "madde": "نحر",
+      "tur": "verb",
+      "etim_no": "5",
+      "baslik": "نحر (form I)\n# نَحْرِ (naḥri) /naħ.ri/: first-person plural non-past active jussive of حَرَى (ḥarā)\n# نُحْرَ (nuḥra) /nuħ.ra/: first-person plural non-past passive jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naḥri", "ḥarā", "nuḥra"]
+    },
+    {
+      "madde": "تحرى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تُحْرَى • (tuḥrā) (form I) /tuħ.raː/\n# inflection of حَرَى (ḥarā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past passive indicative/subjunctive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tuḥrā", "ḥarā"]
+    },
+    {
+      "madde": "أحرى",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "أُحْرَى • (ʔuḥrā) (form I) /ʔuħ.raː/\n# first-person singular non-past passive indicative/subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔuḥrā", "ḥarā"]
+    },
+    {
+      "madde": "أحري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أحري (form I)\n# أَحْرِي (ʔaḥrī) /ʔaħ.riː/: first-person singular non-past active indicative of حَرَى (ḥarā)\n# أَحْرِيَ (ʔaḥriya) /ʔaħ.ri.ja/: first-person singular non-past active subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḥrī", "ḥarā", "ʔaḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحري (form I)\n# يَحْرِي (yaḥrī) /jaħ.riː/: third-person masculine singular non-past active indicative of حَرَى (ḥarā)\n# يَحْرِيَ (yaḥriya) /jaħ.ri.ja/: third-person masculine singular non-past active subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥrī", "ḥarā", "yaḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحري",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تحري (form I)\n# تَحْرِي (taḥrī) /taħ.riː/: inflection of حَرَى (ḥarā):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n## second-person feminine singular non-past active subjunctive/jussive\n# تَحْرِيَ (taḥriya) /taħ.ri.ja/: inflection of حَرَى (ḥarā):\n## second-person masculine singular non-past active subjunctive\n## third",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥrī", "ḥarā", "taḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحريان (form I)\n# تَحْرِيَانِ (taḥriyāni) /taħ.ri.jaː.ni/: inflection of حَرَى (ḥarā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُحْرَيَانِ (tuḥrayāni) /tuħ.ra.jaː.ni/: inflection of حَرَى (ḥarā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥriyāni", "ḥarā", "tuḥrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تحرون (form I)\n# تَحْرُونَ (taḥrūna) /taħ.ruː.na/: second-person masculine plural non-past active indicative of حَرَى (ḥarā)\n# تُحْرَوْنَ (tuḥrawna) /tuħ.raw.na/: second-person masculine plural non-past passive indicative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥrūna", "ḥarā", "tuḥrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحرين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تحرين (form I)\n# تَحْرِينَ (taḥrīna) /taħ.riː.na/: inflection of حَرَى (ḥarā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُحْرَيْنَ (tuḥrayna) /tuħ.raj.na/: inflection of حَرَى (ḥarā):\n## second-person feminine singular/plural non-past passive indicative\n## second-person feminine plural non-past passi",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥrīna", "ḥarā", "tuḥrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نحري",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نحري (form I)\n# نَحْرِي (naḥrī) /naħ.riː/: first-person plural non-past active indicative of حَرَى (ḥarā)\n# نَحْرِيَ (naḥriya) /naħ.ri.ja/: first-person plural non-past active subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naḥrī", "ḥarā", "naḥriya"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحريان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحريان (form I)\n# يَحْرِيَانِ (yaḥriyāni) /jaħ.ri.jaː.ni/: third-person masculine dual non-past active indicative of حَرَى (ḥarā)\n# يُحْرَيَانِ (yuḥrayāni) /juħ.ra.jaː.ni/: third-person masculine dual non-past passive indicative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥriyāni", "ḥarā", "yuḥrayāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحرين (form I)\n# يَحْرِينَ (yaḥrīna) /jaħ.riː.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of حَرَى (ḥarā)\n# يُحْرَيْنَ (yuḥrayna) /juħ.raj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥrīna", "ḥarā", "yuḥrayna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرى",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُحْرَى • (yuḥrā) (form I) /juħ.raː/\n# third-person masculine singular non-past passive indicative/subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yuḥrā", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نحرى",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نُحْرَى • (nuḥrā) (form I) /nuħ.raː/\n# first-person plural non-past passive indicative/subjunctive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nuḥrā", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحرون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحرون (form I)\n# يَحْرُونَ (yaḥrūna) /jaħ.ruː.na/: third-person masculine plural non-past active indicative of حَرَى (ḥarā)\n# يُحْرَوْنَ (yuḥrawna) /juħ.raw.na/: third-person masculine plural non-past passive indicative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥrūna", "ḥarā", "yuḥrawna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحريا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تحريا (form I)\n# تَحْرِيَا (taḥriyā) /taħ.ri.jaː/: inflection of حَرَى (ḥarā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُحْرَيَا (tuḥrayā) /tuħ.ra.jaː/: inflection of حَرَى (ḥarā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥriyā", "ḥarā", "tuḥrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحروا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تحروا (form I)\n# تَحْرُوا (taḥrū) /taħ.ruː/: second-person masculine plural non-past active subjunctive/jussive of حَرَى (ḥarā)\n# تُحْرَوْا (tuḥraw) /tuħ.raw/: second-person masculine plural non-past passive subjunctive/jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥrū", "ḥarā", "tuḥraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحروا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحروا (form I)\n# يَحْرُوا (yaḥrū) /jaħ.ruː/: third-person masculine plural non-past active subjunctive/jussive of حَرَى (ḥarā)\n# يُحْرَوْا (yuḥraw) /juħ.raw/: third-person masculine plural non-past passive subjunctive/jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥrū", "ḥarā", "yuḥraw"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحريا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يحريا (form I)\n# يَحْرِيَا (yaḥriyā) /jaħ.ri.jaː/: third-person masculine dual non-past active subjunctive/jussive of حَرَى (ḥarā)\n# يُحْرَيَا (yuḥrayā) /juħ.ra.jaː/: third-person masculine dual non-past passive subjunctive/jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥriyā", "ḥarā", "yuḥrayā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تحر",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "تحر (form I)\n# تَحْرِ (taḥri) /taħ.ri/: inflection of حَرَى (ḥarā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُحْرَ (tuḥra) /tuħ.ra/: inflection of حَرَى (ḥarā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥri", "ḥarā", "tuḥra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يحر",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يحر (form I)\n# يَحْرِ (yaḥri) /jaħ.ri/: third-person masculine singular non-past active jussive of حَرَى (ḥarā)\n# يُحْرَ (yuḥra) /juħ.ra/: third-person masculine singular non-past passive jussive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḥri", "ḥarā", "yuḥra"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حرت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "حَرَتْ • (ḥarat) (form I) /ħa.rat/\n# third-person feminine singular past active of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥarat", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريتما",
+      "tur": "verb",
+      "baslik": "حريتما (form I)\n# حَرَيْتُمَا (ḥaraytumā) /ħa.raj.tu.maː/: second-person dual past active of حَرَى (ḥarā)\n# حُرِيتُمَا (ḥurītumā) /ħu.riː.tu.maː/: second-person dual past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraytumā", "ḥarā", "ḥurītumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريا",
+      "tur": "verb",
+      "baslik": "حريا (form I)\n# حَرَيَا (ḥarayā) /ħa.ra.jaː/: third-person masculine dual past active of حَرَى (ḥarā)\n# حُرِيَا (ḥuriyā) /ħu.ri.jaː/: third-person masculine dual past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥarayā", "ḥarā", "ḥuriyā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريت",
+      "tur": "verb",
+      "baslik": "حريت (form I)\n# حَرَيْتُ (ḥaraytu) /ħa.raj.tu/: first-person singular past active of حَرَى (ḥarā)\n# حَرَيْتَ (ḥarayta) /ħa.raj.ta/: second-person masculine singular past active of حَرَى (ḥarā)\n# حَرَيْتِ (ḥarayti) /ħa.raj.ti/: second-person feminine singular past active of حَرَى (ḥarā)\n# حُرِيتُ (ḥurītu) /ħu.riː.tu/: first-person singular past passive of حَرَى (ḥarā)\n# حُرِيتَ (ḥurīta) /ħu.riː.ta/",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraytu", "ḥarā", "ḥarayta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريتن",
+      "tur": "verb",
+      "baslik": "حريتن (form I)\n# حَرَيْتُنَّ (ḥaraytunna) /ħa.raj.tun.na/: second-person feminine plural past active of حَرَى (ḥarā)\n# حُرِيتُنَّ (ḥurītunna) /ħu.riː.tun.na/: second-person feminine plural past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraytunna", "ḥarā", "ḥurītunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حرتا",
+      "tur": "verb",
+      "baslik": "حَرَتَا • (ḥaratā) (form I) /ħa.ra.taː/\n# third-person feminine dual past active of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaratā", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حرينا",
+      "tur": "verb",
+      "baslik": "حرينا (form I)\n# حَرَيْنَا (ḥaraynā) /ħa.raj.naː/: first-person plural past active of حَرَى (ḥarā)\n# حُرِينَا (ḥurīnā) /ħu.riː.naː/: first-person plural past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraynā", "ḥarā", "ḥurīnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريتم",
+      "tur": "verb",
+      "baslik": "حريتم (form I)\n# حَرَيْتُمْ (ḥaraytum) /ħa.raj.tum/: second-person masculine plural past active of حَرَى (ḥarā)\n# حُرِيتُمْ (ḥurītum) /ħu.riː.tum/: second-person masculine plural past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraytum", "ḥarā", "ḥurītum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حروا",
+      "tur": "verb",
+      "baslik": "حروا (form I)\n# حَرَوْا (ḥaraw) /ħa.raw/: third-person masculine plural past active of حَرَى (ḥarā)\n# حُرُوا (ḥurū) /ħu.ruː/: third-person masculine plural past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaraw", "ḥarā", "ḥurū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حري",
+      "tur": "verb",
+      "baslik": "حُرِيَ • (ḥuriya) (form I) /ħu.ri.ja/\n# third-person masculine singular past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥuriya", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حرين",
+      "tur": "verb",
+      "baslik": "حرين (form I)\n# حَرَيْنَ (ḥarayna) /ħa.raj.na/: third-person feminine plural past active of حَرَى (ḥarā)\n# حُرِينَ (ḥurīna) /ħu.riː.na/: third-person feminine plural past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥarayna", "ḥarā", "ḥurīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "حريتا",
+      "tur": "verb",
+      "baslik": "حُرِيَتَا • (ḥuriyatā) (form I) /ħu.ri.ja.taː/\n# third-person feminine dual past passive of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥuriyatā", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "احر",
+      "tur": "verb",
+      "baslik": "اِحْرِ • (iḥri) (form I) /iħ.ri/\n# second-person masculine singular imperative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḥri", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "احري",
+      "tur": "verb",
+      "baslik": "اِحْرِي • (iḥrī) (form I) /iħ.riː/\n# second-person feminine singular imperative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḥrī", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "احريا",
+      "tur": "verb",
+      "baslik": "اِحْرِيَا • (iḥriyā) (form I) /iħ.ri.jaː/\n# second-person dual imperative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḥriyā", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "احرين",
+      "tur": "verb",
+      "baslik": "اِحْرِينَ • (iḥrīna) (form I) /iħ.riː.na/\n# second-person feminine plural imperative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḥrīna", "ḥarā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "احروا",
+      "tur": "verb",
+      "baslik": "اِحْرُوا • (iḥrū) (form I) /iħ.ruː/\n# second-person masculine plural imperative of حَرَى (ḥarā)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["iḥrū", "ḥarā"],
+      "etimoloji": 4
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Etymology tree\nArabic حُورِيّ (ḥūriyy)\nProto-Afroasiatic *-t\nProto-Semitic *-at-\nArabic ـَة (-a)\nArabic حورية\nFrom حُورِيّ (ḥūriyy) + ـَة (-a).",
+      "kognatlar": [
+        ["حُورِيّ", "حوري#Arabic"],
+        ["*-t", "Reconstruction:Proto-Afroasiatic/-t#Proto-Afroasiatic:_feminine"],
+        ["*-at-", "Reconstruction:Proto-Semitic/-at-#Proto-Semitic:_feminine"],
+        ["ـَة", "ة#Arabic"],
+        ["حُورِيّ", "حوري#Arabic"],
+        ["ـَة", "ة#Arabic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic حُور (ḥūr)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic حوري\nFrom حُور (ḥūr) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["حُور", "حور#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["حُور", "حور#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "From Aramaic חִיוָּרָא / ܚܘܪܐ (ḥewwārā, “white”).",
+      "kognatlar": [
+        ["חִיוָּרָא", "חיורא#Aramaic"],
+        ["ܚܘܪܐ", "ܚܘܪܐ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "72:14:9:1",
+    "tur": {
+      "V": 1
+    },
+    "bab": {},
+    "zaman_kip": {
+      "PERF": 1
+    },
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "تَحَرَّ": 1
+    },
+    "bicimler": {
+      "تَحَرَّ": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "تَحَرَّ",
+      "hal": "fiil",
+      "bab": "fe'ale",
+      "bicimler": [
+        {
+          "kelime": "تَحَرَّوْا۟",
+          "zaman": "Mâzî",
+          "ilk": "72:14",
+          "adet": 1,
+          "tr": "hedef tuttu"
+        }
+      ],
+      "tr": "hedef tuttu",
+      "bab_no": "I",
+      "nasil": "bâb I (fe'ale): sülâsî mücerred: baz fiilin kendisi",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "حَرْي",
+      "ḥary",
+      "Eksilmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb I): to become scarce (e.g. of food) · Kamus"
+    ],
+    [
+      "masdar · bâb IV",
+      0,
+      "if'āl",
+      "kıyâsî · ilal",
+      "إِحْرَاء",
+      "ʾiḥrāʾ",
+      "Eksiltmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb IV): to make worthy · Kamus"
+    ],
+    [
+      "tafdîl · sülâsî",
+      0,
+      "af'al",
+      "kıyâsî · ilal",
+      "أَحْرَى",
+      "ʾaḥrā",
+      "Çok (daha, en, pek) lâyık, uygun, münâsip",
+      "lugat",
+      "Kubbealtı"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      33,
+      "fa'l",
+      "semâî aday",
+      "حَرْي",
+      "ḥary",
+      "Eksilmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb I): to become scarce (e.g. of food) · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "حَرْي",
+      "ḥary",
+      "Eksilmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb I): to become scarce (e.g. of food) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "حَرْي",
+      "ḥary",
+      "Eksilmek",
+      "lugat",
+      "Vikisözlük: masdar (bâb I): to become scarce (e.g. of food) · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb II", "taf'īl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb II", "mufa''al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb III", "mufā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IV", "muf'al + müennes", "r3"],
+    ["ism-i merre · bâb V", "tafa''ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb V", "mutafa''al + müennes", "r3"],
+    ["ism-i merre · bâb VI", "tafā'ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb VI", "mutafā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VII", "munfa'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb X", "mustaf'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["sıfat-ı müşebbehe", "fa'al + müennes", "r3"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'al + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fi'al + tâ (tekili)", "r3"],
+    ["cem‘-i mükesser (aday)", "fu'alā'", "r5"],
+    ["cem‘-i mükesser (aday)", "fe'âil", "r5"]
+  ],
+  "mana": {
+    "ince": "check.v.01",
+    "orta": "verb.cognition",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "check.v.01",
+    "dayanak_tanim": "examine so as to determine accuracy, quality, or condition",
+    "synset_sayisi": 5
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 27,
+      "merkez_kok": "نمر",
+      "merkez_mana": "tiger",
+      "boy": 140
+    },
+    "ince": {
+      "kume": 163,
+      "merkez_kok": "فلن",
+      "merkez_mana": "felen: falan, şu kişi / felen: ön ad (?)",
+      "boy": 15
+    }
+  },
+  "wordnet": ["act.n.02", "check.v.01", "determine.v.01", "discover.v.04", "find.v.03", "butcher.v.01"],
+  "muhassas": {
+    "kitap": "المقصور والممدود",
+    "bab": "ما يمد فيكون له معنى وإذا مد وقصر كان له معنى آخر",
+    "kok_gecis": 33.4,
+    "kitapta_gecis": 8.5,
+    "zenginlesme": 1.7
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  },
+  "tr_ek": {
+    "تحروا": "hedef tuttu"
+  },
+  "jeffery": [
+    {
+      "kaynak": "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (Baroda 1938; Brill yeniden basımı, yazıya geçirilmiş metin; Arapça yazılar yazı tipi bozuk olduğundan alınmadı)",
+      "translit": "Hˢ awārīyūn",
+      "ayet_atiflari": "iii, 52; v, 111, 112; lxi, 14",
+      "ilk_baslik_dilleri": ["Syriac", "Nabataean"],
+      "metin": "iii, 52; v, 111, 112; lxi, 14. Disciples. It is used only of the disciples of Jesus and only in late Madinan passages. as-Suyūtˢī, Itq, 320, includes it in his list of foreign words, but in this he is quite exceptional.6 He says, “Ibn Abī Hˢ ātim quoted from adˢ-Dˢ ahˢhˢāk that Hˢ awārīyūn means washermen in Nabataean.”7 1 Dillman, Lex, 605. Nöldeke, Neue Beiträge, 35. 3 Beiträge, 43 ff. New Researches, 26; cf. also Pautz, Offenbarung, 14. 4 Neue Beiträge, 30. It has been accepted as such by Andrae, Ursprung, 40; Ahrens, Muhammed, 15, and Mingana, Syriac Influence, 97. 5 JRAS, 1903, p. 478. Margoliouth also notes that there may have been further influence from the prophecy that[ Abraham should be the father of many nations, as this word [ is sometimes rendered by +W\". From +W\" was formed , and then the sing. formed from this. 6 Also Mutaw, 59, and given by al-Khafājī in his supercommentary to Baidˢ. on iii, 52. 7 al-Alūsī, iii, 155, quotes the Nab. form as . 2 \\fJ\" )<o @ ØJ\" 116 foreign vocabulary of the qurʙn Most of the Muslim authorities take it as a genuine Arabic word either (i.e. ; ) to return, or from to be glistening from white. From the first derivation they get the meaning disciples by saying that a disciple means a helper, and so means one to whom one turns for help (cf. ath-Thaʚlabī, Qisˢasˢ, 273). The other, however, is the more popular explanation, and the disciples are said to have been called because they were fullers whose profession was to clean clothes, or because they wore white clothing, or because of the purity of their inward life (cf. Baidˢ. on iii, 52; TA, iii, 161; LA, v, 299). It was probably in this connection that there 8 grew up the idea that the word was Aramaic, for  ! like Syr. \" means to become white, both in a material and a spiritual sense. There can be no reasonable doubt, however, that the word is a borrowing from Abyssinia. The Eth. J! is the usual Eth. translation of ἀπόστολος (cf. Mk. vi, 30). It is used for messenger as early as the Aksum inscription (Nöldeke, Neue Beiträge, 48), and as early as Ludolf it was recognized as the origin of the Arabic word.1 Dvořák, Fremdw, 64, thinks that it was one of the words that was learned by Muhˢammad from the emigrants who returned from Abyssinia, but it is very possible that the word was current in Arabia before his day, for its occurs in a verse of adˢ-Dˢ ābiʙ b. al-Hˢ ārith (Asˢmaiyāt, ed. Ahlwardt, p. 57) referring to the disciples of Christ. < < <\" @ @<h <  <\" < C <\" )\" h\"",
+      "arapca": "حواريون",
+      "bag": "belirsiz"
+    }
+  ]
+}

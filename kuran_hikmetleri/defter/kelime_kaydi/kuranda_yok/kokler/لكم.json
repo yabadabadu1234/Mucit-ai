@@ -1,0 +1,837 @@
+{
+  "kok": "لكم",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ل",
+    "fasil": "لك",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "لَكَمَ",
+      "metin": "(لَكَمَ) اللَّامُ وَالْكَافُ وَالْمِيمُ كَلِمَةٌ وَاحِدَةٌ، هِيَ اللَّكْمُ: الضَّرْبُ بِالْيَدِ مَجْمُوعَةً. قَالُوا: وَقِيَاسُهُ مِنَ الْخُفِّ الْمُلَكَّمِ، وَهُوَ الصُّلْبُ الشَّدِيدُ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "لكمه بجمع كفّه، ولا يألوه لكمةً ولطمةً، ولاكمه، وتلاكما، وتقول: رب مكالمه، أوقعت في ملاكمه؛ ومماطلة، جرت إلى ملاطمة.",
+    "mecaz": "خبزة ملكّمة: مضروبة باليد. وخف ملكّم. شديد. ولكم السيل عرض الجبل: أثر فيه.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "47663",
+      "arapca": [
+        "اِرْتِطامٌ",
+        "تَحَطُّمٌ",
+        "مُصَادَمَةٌ",
+        "صِدَامٌ",
+        "اِصْطِدامٌ",
+        "تَصَادُمٌ",
+        "صَفْعَةٌ",
+        "لَطْمَةٌ",
+        "لَكْمَةٌ",
+        "صَدْمَةٌ",
+        "دَفْعٌ",
+        "ضَرْبَةٌ",
+        "سُقُوطٌ",
+        "وَقْعٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية تضارب بين شيئين بشكل قوي ومفاجئ بحيث يصدر صوتاً قوياً",
+      "misal": "نقل باسل إلى المستشفى على أثر ال_ الذي حصل البارحة بين سيارته وسيارة أخرى على الطريق السريع",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47730",
+      "arapca": [
+        "لَبَطَ",
+        "صَدَمَ",
+        "صَفَعَ",
+        "لَطَمَ",
+        "لَكَمَ",
+        "خَبَطَ",
+        "خَبَطَ على",
+        "خَبَطَ في",
+        "رَفَسَ",
+        "قَرَعَ",
+        "قَرَعَ على",
+        "رَكَلَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل صدم شيء بجزء من جسم شخص آخر أو أن يصدمه بأحد اطرافه أي يده أو قدمه على جسده فيوجعه",
+      "misal": "بكى باسل بشدة بعدما _ه اخوه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48981",
+      "arapca": ["طَقْطَقَةٌ", "صَفْعَةٌ", "لَطْمَةٌ", "لَكْمَةٌ", "صَدْمَةٌ", "ضَرْبَةٌ", "شَفْعَةٌ"],
+      "ingilizce": [],
+      "tanim": "ضربة يتعرض لها الشخص بكف اليد المنبسطة مباشرة وعلى الوجه غالباً",
+      "misal": "تعرضت شيماء ل_ أفقدتها وعيها",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50603",
+      "arapca": [
+        "نَهَشَ",
+        "صَفَعَ",
+        "لَسَعَ",
+        "لَطَمَ",
+        "لَكَمَ",
+        "قَرَصَ",
+        "قَرَعَ",
+        "قَرَعَ على",
+        "عَضَّ",
+        "عَضَّ على",
+        "كَدَمَ",
+        "رَكَلَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل أذية الشخص وتسبيب الألم له",
+      "misal": "_ جلال زميله عندما نعته بالكاذب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "54586",
+      "arapca": ["مُلَاكَمَةٌ"],
+      "ingilizce": [],
+      "tanim": "لُعْبَةٌ رِياضِيَّةٌ بَيْن لاعِبَيْنِ تَجْري عَلَى جَوْلاتٍ وَتَقُومُ عَلَى أنْ يَلْكُمَ \" كُلٌّ مِنَ اللاعِبَيْنِ الآخَرَ ، أيْ يَضْرِبَهُ بِجَمْعِ يَدِهِ ، في نِطاقِ القَواعِدِ المَوْضوعَةِ لِلُّعْبَةِ\"",
+      "misal": "احب مشاهدة رياضة ال_ في أوقات الفراغ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303049982",
+      "arapca": ["مُلَاكِمٌ"],
+      "ingilizce": [],
+      "tanim": "(الرياضة والتربية البدنية) من يحترف الملاكمةَ أو يمارسها هواية مُلاكِم شهير \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454272021", "athlete and sports competitor"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "ملاكمة",
+      "tur": "noun",
+      "baslik": "مُلَاكَمَة • (mulākama) f",
+      "etim_sablon": [
+        ["ar-root", "ل ك م (l k m)"]
+      ],
+      "anlam": ["verbal noun of لَاكَمَ (lākama) (form III)", "boxing"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["لَاكَمَ"],
+      "okunus": ["mulākama"],
+      "ipa": ["/mu.laː.ka.ma/"],
+      "bag": "asıl madde",
+      "etimoloji": 0
+    },
+    {
+      "madde": "ملاكمة",
+      "tur": "noun",
+      "baslik": "مُلَاكِمَة • (mulākima) f (plural مُلَاكِمَات (mulākimāt), masculine مُلَاكِم (mulākim))",
+      "etim_sablon": [
+        ["ar-root", "ل ك م (l k m)"]
+      ],
+      "anlam": ["female equivalent of مُلَاكِم (mulākim)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["مُلَاكِم"],
+      "okunus": ["mulākima"],
+      "ipa": ["/mu.laː.ka.ma/"],
+      "etimoloji": 0
+    },
+    {
+      "madde": "ملاكم",
+      "tur": "noun",
+      "baslik": "مُلَاكِم • (mulākim) m (plural مُلَاكِمُون (mulākimūn), feminine مُلَاكِمَة (mulākima))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["boxer"],
+      "okunus": ["mulākim"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "لكم",
+      "tur": "verb",
+      "baslik": "لَكَمَ • (lakama) I (non-past يَلْكُمُ (yalkumu), verbal noun لَكْم (lakm))",
+      "anlam": ["to punch, to box"],
+      "okunus": ["lakama"],
+      "ipa": ["/la.ka.ma/"]
+    },
+    {
+      "madde": "لكمة",
+      "tur": "noun",
+      "baslik": "لَكْمَة • (lakma) f (plural لَكَمَات (lakamāt) or لَكْمَات (lakmāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["if-ar-lect", ""],
+        ["ar-instance noun", "Instance noun"]
+      ],
+      "anlam": ["a punch"],
+      "okunus": ["lakma"],
+      "ipa": ["/lak.ma/"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "لاكم",
+      "tur": "verb",
+      "baslik": "لَاكَمَ • (lākama) III (non-past يُلَاكِمُ (yulākimu), verbal noun مُلَاكَمَة (mulākama))",
+      "anlam": ["to box"],
+      "okunus": ["lākama"],
+      "ipa": ["/laː.ka.ma/"]
+    },
+    {
+      "madde": "يلكم",
+      "tur": "verb",
+      "baslik": "يلكم (form I)\n# يَلْكُمُ (yalkumu) /jal.ku.mu/: third-person masculine singular non-past active indicative of لَكَمَ (lakama)\n# يُلْكَمُ (yulkamu) /jul.ka.mu/: third-person masculine singular non-past passive indicative of لَكَمَ (lakama)\n# يَلْكُمَ (yalkuma) /jal.ku.ma/: third-person masculine singular non-past active subjunctive of لَكَمَ (lakama)\n# يُلْكَمَ (yulkama) /jul.ka.ma/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumu", "lakama", "yulkamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمت",
+      "tur": "verb",
+      "baslik": "لكمت (form I)\n# لَكَمْتُ (lakamtu) /la.kam.tu/: first-person singular past active of لَكَمَ (lakama)\n# لَكَمْتَ (lakamta) /la.kam.ta/: second-person masculine singular past active of لَكَمَ (lakama)\n# لَكَمْتِ (lakamti) /la.kam.ti/: second-person feminine singular past active of لَكَمَ (lakama)\n# لَكَمَتْ (lakamat) /la.ka.mat/: third-person feminine singular past active of لَكَمَ (lakama)\n# لُكِمْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamtu", "lakama", "lakamta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمتا",
+      "tur": "verb",
+      "baslik": "لكمتا (form I)\n# لَكَمَتَا (lakamatā) /la.ka.ma.taː/: third-person feminine dual past active of لَكَمَ (lakama)\n# لُكِمَتَا (lukimatā) /lu.ki.ma.taː/: third-person feminine dual past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamatā", "lakama", "lukimatā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمتما",
+      "tur": "verb",
+      "baslik": "لكمتما (form I)\n# لَكَمْتُمَا (lakamtumā) /la.kam.tu.maː/: second-person dual past active of لَكَمَ (lakama)\n# لُكِمْتُمَا (lukimtumā) /lu.kim.tu.maː/: second-person dual past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamtumā", "lakama", "lukimtumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكما",
+      "tur": "verb",
+      "baslik": "لكما (form I)\n# لَكَمَا (lakamā) /la.ka.maː/: third-person masculine dual past active of لَكَمَ (lakama)\n# لُكِمَا (lukimā) /lu.ki.maː/: third-person masculine dual past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamā", "lakama", "lukimā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمنا",
+      "tur": "verb",
+      "baslik": "لكمنا (form I)\n# لَكَمْنَا (lakamnā) /la.kam.naː/: first-person plural past active of لَكَمَ (lakama)\n# لُكِمْنَا (lukimnā) /lu.kim.naː/: first-person plural past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamnā", "lakama", "lukimnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمتم",
+      "tur": "verb",
+      "baslik": "لكمتم (form I)\n# لَكَمْتُمْ (lakamtum) /la.kam.tum/: second-person masculine plural past active of لَكَمَ (lakama)\n# لُكِمْتُمْ (lukimtum) /lu.kim.tum/: second-person masculine plural past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamtum", "lakama", "lukimtum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمتن",
+      "tur": "verb",
+      "baslik": "لكمتن (form I)\n# لَكَمْتُنَّ (lakamtunna) /la.kam.tun.na/: second-person feminine plural past active of لَكَمَ (lakama)\n# لُكِمْتُنَّ (lukimtunna) /lu.kim.tun.na/: second-person feminine plural past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamtunna", "lakama", "lukimtunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكموا",
+      "tur": "verb",
+      "baslik": "لكموا (form I)\n# لَكَمُوا (lakamū) /la.ka.muː/: third-person masculine plural past active of لَكَمَ (lakama)\n# لُكِمُوا (lukimū) /lu.ki.muː/: third-person masculine plural past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamū", "lakama", "lukimū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لكمن",
+      "tur": "verb",
+      "baslik": "لكمن (form I)\n# لَكَمْنَ (lakamna) /la.kam.na/: third-person feminine plural past active of لَكَمَ (lakama)\n# لُكِمْنَ (lukimna) /lu.kim.na/: third-person feminine plural past passive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["lakamna", "lakama", "lukimna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "ألكم",
+      "tur": "verb",
+      "baslik": "ألكم (form I)\n# أَلْكُمُ (ʔalkumu) /ʔal.ku.mu/: first-person singular non-past active indicative of لَكَمَ (lakama)\n# أُلْكَمُ (ʔulkamu) /ʔul.ka.mu/: first-person singular non-past passive indicative of لَكَمَ (lakama)\n# أَلْكُمَ (ʔalkuma) /ʔal.ku.ma/: first-person singular non-past active subjunctive of لَكَمَ (lakama)\n# أُلْكَمَ (ʔulkama) /ʔul.ka.ma/: first-person singular non-past passive subju",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔalkumu", "lakama", "ʔulkamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكم",
+      "tur": "verb",
+      "baslik": "تلكم (form I)\n# تَلْكُمُ (talkumu) /tal.ku.mu/: inflection of لَكَمَ (lakama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُلْكَمُ (tulkamu) /tul.ka.mu/: inflection of لَكَمَ (lakama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَلْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumu", "lakama", "tulkamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكمين",
+      "tur": "verb",
+      "baslik": "تلكمين (form I)\n# تَلْكُمِينَ (talkumīna) /tal.ku.miː.na/: second-person feminine singular non-past active indicative of لَكَمَ (lakama)\n# تُلْكَمِينَ (tulkamīna) /tul.ka.miː.na/: second-person feminine singular non-past passive indicative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumīna", "lakama", "tulkamīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلكمان",
+      "tur": "verb",
+      "baslik": "يلكمان (form I)\n# يَلْكُمَانِ (yalkumāni) /jal.ku.maː.ni/: third-person masculine dual non-past active indicative of لَكَمَ (lakama)\n# يُلْكَمَانِ (yulkamāni) /jul.ka.maː.ni/: third-person masculine dual non-past passive indicative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumāni", "lakama", "yulkamāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكمان",
+      "tur": "verb",
+      "baslik": "تلكمان (form I)\n# تَلْكُمَانِ (talkumāni) /tal.ku.maː.ni/: inflection of لَكَمَ (lakama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُلْكَمَانِ (tulkamāni) /tul.ka.maː.ni/: inflection of لَكَمَ (lakama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumāni", "lakama", "tulkamāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نلكم",
+      "tur": "verb",
+      "baslik": "نلكم (form I)\n# نَلْكُمُ (nalkumu) /nal.ku.mu/: first-person plural non-past active indicative of لَكَمَ (lakama)\n# نُلْكَمُ (nulkamu) /nul.ka.mu/: first-person plural non-past passive indicative of لَكَمَ (lakama)\n# نَلْكُمَ (nalkuma) /nal.ku.ma/: first-person plural non-past active subjunctive of لَكَمَ (lakama)\n# نُلْكَمَ (nulkama) /nul.ka.ma/: first-person plural non-past passive subjunctive o",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nalkumu", "lakama", "nulkamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكمن",
+      "tur": "verb",
+      "baslik": "تلكمن (form I)\n# تَلْكُمْنَ (talkumna) /tal.kum.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of لَكَمَ (lakama)\n# تُلْكَمْنَ (tulkamna) /tul.kam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumna", "lakama", "tulkamna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلكمون",
+      "tur": "verb",
+      "baslik": "يلكمون (form I)\n# يَلْكُمُونَ (yalkumūna) /jal.ku.muː.na/: third-person masculine plural non-past active indicative of لَكَمَ (lakama)\n# يُلْكَمُونَ (yulkamūna) /jul.ka.muː.na/: third-person masculine plural non-past passive indicative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumūna", "lakama", "yulkamūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكمون",
+      "tur": "verb",
+      "baslik": "تلكمون (form I)\n# تَلْكُمُونَ (talkumūna) /tal.ku.muː.na/: second-person masculine plural non-past active indicative of لَكَمَ (lakama)\n# تُلْكَمُونَ (tulkamūna) /tul.ka.muː.na/: second-person masculine plural non-past passive indicative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumūna", "lakama", "tulkamūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكما",
+      "tur": "verb",
+      "baslik": "تلكما (form I)\n# تَلْكُمَا (talkumā) /tal.ku.maː/: inflection of لَكَمَ (lakama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُلْكَمَا (tulkamā) /tul.ka.maː/: inflection of لَكَمَ (lakama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumā", "lakama", "tulkamā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكمي",
+      "tur": "verb",
+      "baslik": "تلكمي (form I)\n# تَلْكُمِي (talkumī) /tal.ku.miː/: second-person feminine singular non-past active subjunctive/jussive of لَكَمَ (lakama)\n# تُلْكَمِي (tulkamī) /tul.ka.miː/: second-person feminine singular non-past passive subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumī", "lakama", "tulkamī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلكما",
+      "tur": "verb",
+      "baslik": "يلكما (form I)\n# يَلْكُمَا (yalkumā) /jal.ku.maː/: third-person masculine dual non-past active subjunctive/jussive of لَكَمَ (lakama)\n# يُلْكَمَا (yulkamā) /jul.ka.maː/: third-person masculine dual non-past passive subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumā", "lakama", "yulkamā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلكموا",
+      "tur": "verb",
+      "baslik": "تلكموا (form I)\n# تَلْكُمُوا (talkumū) /tal.ku.muː/: second-person masculine plural non-past active subjunctive/jussive of لَكَمَ (lakama)\n# تُلْكَمُوا (tulkamū) /tul.ka.muː/: second-person masculine plural non-past passive subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talkumū", "lakama", "tulkamū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "الكم",
+      "tur": "verb",
+      "baslik": "اُلْكُمْ • (ulkum) (form I) /ul.kum/\n# second-person masculine singular imperative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulkum", "lakama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "الكما",
+      "tur": "verb",
+      "baslik": "اُلْكُمَا • (ulkumā) (form I) /ul.ku.maː/\n# second-person dual imperative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulkumā", "lakama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلكموا",
+      "tur": "verb",
+      "baslik": "يلكموا (form I)\n# يَلْكُمُوا (yalkumū) /jal.ku.muː/: third-person masculine plural non-past active subjunctive/jussive of لَكَمَ (lakama)\n# يُلْكَمُوا (yulkamū) /jul.ka.muː/: third-person masculine plural non-past passive subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumū", "lakama", "yulkamū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "الكمي",
+      "tur": "verb",
+      "baslik": "اُلْكُمِي • (ulkumī) (form I) /ul.ku.miː/\n# second-person feminine singular imperative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulkumī", "lakama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "الكموا",
+      "tur": "verb",
+      "baslik": "اُلْكُمُوا • (ulkumū) (form I) /ul.ku.muː/\n# second-person masculine plural imperative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulkumū", "lakama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "الكمن",
+      "tur": "verb",
+      "baslik": "اُلْكُمْنَ • (ulkumna) (form I) /ul.kum.na/\n# second-person feminine plural imperative of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ulkumna", "lakama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلكمن",
+      "tur": "verb",
+      "baslik": "يلكمن (form I)\n# يَلْكُمْنَ (yalkumna) /jal.kum.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of لَكَمَ (lakama)\n# يُلْكَمْنَ (yulkamna) /jul.kam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of لَكَمَ (lakama)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalkumna", "lakama", "yulkamna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكما",
+      "tur": "verb",
+      "baslik": "لاكما (form III)\n# لَاكَمَا (lākamā) /laː.ka.maː/: third-person masculine dual past active of لَاكَمَ (lākama)\n# لَاكِمَا (lākimā) /laː.ki.maː/: second-person dual imperative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamā", "lākama", "lākimā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمتما",
+      "tur": "verb",
+      "baslik": "لَاكَمْتُمَا • (lākamtumā) (form III) /laː.kam.tu.maː/\n# second-person dual past active of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamtumā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمت",
+      "tur": "verb",
+      "baslik": "لاكمت (form III)\n# لَاكَمْتُ (lākamtu) /laː.kam.tu/: first-person singular past active of لَاكَمَ (lākama)\n# لَاكَمْتَ (lākamta) /laː.kam.ta/: second-person masculine singular past active of لَاكَمَ (lākama)\n# لَاكَمْتِ (lākamti) /laː.kam.ti/: second-person feminine singular past active of لَاكَمَ (lākama)\n# لَاكَمَتْ (lākamat) /laː.ka.mat/: third-person feminine singular past active of لَاكَمَ (l",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamtu", "lākama", "lākamta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمتا",
+      "tur": "verb",
+      "baslik": "لَاكَمَتَا • (lākamatā) (form III) /laː.ka.ma.taː/\n# third-person feminine dual past active of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamatā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمنا",
+      "tur": "verb",
+      "baslik": "لَاكَمْنَا • (lākamnā) (form III) /laː.kam.naː/\n# first-person plural past active of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamnā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمن",
+      "tur": "verb",
+      "baslik": "لاكمن (form III)\n# لَاكَمْنَ (lākamna) /laː.kam.na/: third-person feminine plural past active of لَاكَمَ (lākama)\n# لَاكِمْنَ (lākimna) /laː.kim.na/: second-person feminine plural imperative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamna", "lākama", "lākimna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمتن",
+      "tur": "verb",
+      "baslik": "لَاكَمْتُنَّ • (lākamtunna) (form III) /laː.kam.tun.na/\n# second-person feminine plural past active of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamtunna", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكموا",
+      "tur": "verb",
+      "baslik": "لاكموا (form III)\n# لَاكَمُوا (lākamū) /laː.ka.muː/: third-person masculine plural past active of لَاكَمَ (lākama)\n# لَاكِمُوا (lākimū) /laː.ki.muː/: second-person masculine plural imperative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamū", "lākama", "lākimū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكم",
+      "tur": "verb",
+      "baslik": "لُوكِمَ • (lūkima) (form III) /luː.ki.ma/\n# third-person masculine singular past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkima", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمتم",
+      "tur": "verb",
+      "baslik": "لَاكَمْتُمْ • (lākamtum) (form III) /laː.kam.tum/\n# second-person masculine plural past active of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākamtum", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمت",
+      "tur": "verb",
+      "baslik": "لوكمت (form III)\n# لُوكِمْتُ (lūkimtu) /luː.kim.tu/: first-person singular past passive of لَاكَمَ (lākama)\n# لُوكِمْتَ (lūkimta) /luː.kim.ta/: second-person masculine singular past passive of لَاكَمَ (lākama)\n# لُوكِمْتِ (lūkimti) /luː.kim.ti/: second-person feminine singular past passive of لَاكَمَ (lākama)\n# لُوكِمَتْ (lūkimat) /luː.ki.mat/: third-person feminine singular past passive of لَاكَم",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimtu", "lākama", "lūkimta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمتما",
+      "tur": "verb",
+      "baslik": "لُوكِمْتُمَا • (lūkimtumā) (form III) /luː.kim.tu.maː/\n# second-person dual past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimtumā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمتم",
+      "tur": "verb",
+      "baslik": "لُوكِمْتُمْ • (lūkimtum) (form III) /luː.kim.tum/\n# second-person masculine plural past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimtum", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمتا",
+      "tur": "verb",
+      "baslik": "لُوكِمَتَا • (lūkimatā) (form III) /luː.ki.ma.taː/\n# third-person feminine dual past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimatā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمتن",
+      "tur": "verb",
+      "baslik": "لُوكِمْتُنَّ • (lūkimtunna) (form III) /luː.kim.tun.na/\n# second-person feminine plural past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimtunna", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكمين",
+      "tur": "verb",
+      "baslik": "تلاكمين (form III)\n# تُلَاكِمِينَ (tulākimīna) /tu.laː.ki.miː.na/: second-person feminine singular non-past active indicative of لَاكَمَ (lākama)\n# تُلَاكَمِينَ (tulākamīna) /tu.laː.ka.miː.na/: second-person feminine singular non-past passive indicative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimīna", "lākama", "tulākamīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمنا",
+      "tur": "verb",
+      "baslik": "لُوكِمْنَا • (lūkimnā) (form III) /luː.kim.naː/\n# first-person plural past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimnā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "ألاكم",
+      "tur": "verb",
+      "baslik": "ألاكم (form III)\n# أُلَاكِمُ (ʔulākimu) /ʔu.laː.ki.mu/: first-person singular non-past active indicative of لَاكَمَ (lākama)\n# أُلَاكَمُ (ʔulākamu) /ʔu.laː.ka.mu/: first-person singular non-past passive indicative of لَاكَمَ (lākama)\n# أُلَاكِمَ (ʔulākima) /ʔu.laː.ki.ma/: first-person singular non-past active subjunctive of لَاكَمَ (lākama)\n# أُلَاكَمَ (ʔulākama) /ʔu.laː.ka.ma/: first-person singu",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["ʔulākimu", "lākama", "ʔulākamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكموا",
+      "tur": "verb",
+      "baslik": "لُوكِمُوا • (lūkimū) (form III) /luː.ki.muː/\n# third-person masculine plural past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimū", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكمن",
+      "tur": "verb",
+      "baslik": "لُوكِمْنَ • (lūkimna) (form III) /luː.kim.na/\n# third-person feminine plural past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimna", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكم",
+      "tur": "verb",
+      "baslik": "تلاكم (form III)\n# تُلَاكِمُ (tulākimu) /tu.laː.ki.mu/: inflection of لَاكَمَ (lākama):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُلَاكَمُ (tulākamu) /tu.laː.ka.mu/: inflection of لَاكَمَ (lākama):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive in",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimu", "lākama", "tulākamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نلاكم",
+      "tur": "verb",
+      "baslik": "نلاكم (form III)\n# نُلَاكِمُ (nulākimu) /nu.laː.ki.mu/: first-person plural non-past active indicative of لَاكَمَ (lākama)\n# نُلَاكَمُ (nulākamu) /nu.laː.ka.mu/: first-person plural non-past passive indicative of لَاكَمَ (lākama)\n# نُلَاكِمَ (nulākima) /nu.laː.ki.ma/: first-person plural non-past active subjunctive of لَاكَمَ (lākama)\n# نُلَاكَمَ (nulākama) /nu.laː.ka.ma/: first-person plural non-",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["nulākimu", "lākama", "nulākamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكم",
+      "tur": "verb",
+      "baslik": "يلاكم (form III)\n# يُلَاكِمُ (yulākimu) /ju.laː.ki.mu/: third-person masculine singular non-past active indicative of لَاكَمَ (lākama)\n# يُلَاكَمُ (yulākamu) /ju.laː.ka.mu/: third-person masculine singular non-past passive indicative of لَاكَمَ (lākama)\n# يُلَاكِمَ (yulākima) /ju.laː.ki.ma/: third-person masculine singular non-past active subjunctive of لَاكَمَ (lākama)\n# يُلَاكَمَ (yulākama) /ju.",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimu", "lākama", "yulākamu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لوكما",
+      "tur": "verb",
+      "baslik": "لُوكِمَا • (lūkimā) (form III) /luː.ki.maː/\n# third-person masculine dual past passive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lūkimā", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكمان",
+      "tur": "verb",
+      "baslik": "يلاكمان (form III)\n# يُلَاكِمَانِ (yulākimāni) /ju.laː.ki.maː.ni/: third-person masculine dual non-past active indicative of لَاكَمَ (lākama)\n# يُلَاكَمَانِ (yulākamāni) /ju.laː.ka.maː.ni/: third-person masculine dual non-past passive indicative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimāni", "lākama", "yulākamāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكمان",
+      "tur": "verb",
+      "baslik": "تلاكمان (form III)\n# تُلَاكِمَانِ (tulākimāni) /tu.laː.ki.maː.ni/: inflection of لَاكَمَ (lākama):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُلَاكَمَانِ (tulākamāni) /tu.laː.ka.maː.ni/: inflection of لَاكَمَ (lākama):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimāni", "lākama", "tulākamāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكمون",
+      "tur": "verb",
+      "baslik": "تلاكمون (form III)\n# تُلَاكِمُونَ (tulākimūna) /tu.laː.ki.muː.na/: second-person masculine plural non-past active indicative of لَاكَمَ (lākama)\n# تُلَاكَمُونَ (tulākamūna) /tu.laː.ka.muː.na/: second-person masculine plural non-past passive indicative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimūna", "lākama", "tulākamūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكمن",
+      "tur": "verb",
+      "baslik": "تلاكمن (form III)\n# تُلَاكِمْنَ (tulākimna) /tu.laː.kim.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of لَاكَمَ (lākama)\n# تُلَاكَمْنَ (tulākamna) /tu.laː.kam.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimna", "lākama", "tulākamna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكمن",
+      "tur": "verb",
+      "baslik": "يلاكمن (form III)\n# يُلَاكِمْنَ (yulākimna) /ju.laː.kim.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of لَاكَمَ (lākama)\n# يُلَاكَمْنَ (yulākamna) /ju.laː.kam.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimna", "lākama", "yulākamna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكمي",
+      "tur": "verb",
+      "baslik": "تلاكمي (form III)\n# تُلَاكِمِي (tulākimī) /tu.laː.ki.miː/: second-person feminine singular non-past active subjunctive/jussive of لَاكَمَ (lākama)\n# تُلَاكَمِي (tulākamī) /tu.laː.ka.miː/: second-person feminine singular non-past passive subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimī", "lākama", "tulākamī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكمون",
+      "tur": "verb",
+      "baslik": "يلاكمون (form III)\n# يُلَاكِمُونَ (yulākimūna) /ju.laː.ki.muː.na/: third-person masculine plural non-past active indicative of لَاكَمَ (lākama)\n# يُلَاكَمُونَ (yulākamūna) /ju.laː.ka.muː.na/: third-person masculine plural non-past passive indicative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimūna", "lākama", "yulākamūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكما",
+      "tur": "verb",
+      "baslik": "يلاكما (form III)\n# يُلَاكِمَا (yulākimā) /ju.laː.ki.maː/: third-person masculine dual non-past active subjunctive/jussive of لَاكَمَ (lākama)\n# يُلَاكَمَا (yulākamā) /ju.laː.ka.maː/: third-person masculine dual non-past passive subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimā", "lākama", "yulākamā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكما",
+      "tur": "verb",
+      "baslik": "تلاكما (form III)\n# تُلَاكِمَا (tulākimā) /tu.laː.ki.maː/: inflection of لَاكَمَ (lākama):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُلَاكَمَا (tulākamā) /tu.laː.ka.maː/: inflection of لَاكَمَ (lākama):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjun",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimā", "lākama", "tulākamā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "لاكمي",
+      "tur": "verb",
+      "baslik": "لَاكِمِي • (lākimī) (form III) /laː.ki.miː/\n# second-person feminine singular imperative of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["lākimī", "lākama"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يلاكموا",
+      "tur": "verb",
+      "baslik": "يلاكموا (form III)\n# يُلَاكِمُوا (yulākimū) /ju.laː.ki.muː/: third-person masculine plural non-past active subjunctive/jussive of لَاكَمَ (lākama)\n# يُلَاكَمُوا (yulākamū) /ju.laː.ka.muː/: third-person masculine plural non-past passive subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["yulākimū", "lākama", "yulākamū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تلاكموا",
+      "tur": "verb",
+      "baslik": "تلاكموا (form III)\n# تُلَاكِمُوا (tulākimū) /tu.laː.ki.muː/: second-person masculine plural non-past active subjunctive/jussive of لَاكَمَ (lākama)\n# تُلَاكَمُوا (tulākamū) /tu.laː.ka.muː/: second-person masculine plural non-past passive subjunctive/jussive of لَاكَمَ (lākama)",
+      "etiket": ["form-iii", "no-gloss"],
+      "okunus": ["tulākimū", "lākama", "tulākamū"],
+      "etimoloji": 4
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Morphologically from the root ل ك م (l k m).",
+      "kognatlar": [
+        ["ل ك م", "Appendix:Arabic roots/ل ك م"]
+      ]
+    },
+    {
+      "metin": "Derived from the active participle of لَاكَمَ (lākama).",
+      "kognatlar": [
+        ["لَاكَمَ", "لاكم#Arabic"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Instance noun from لَكَمَ (lakama, “to punch, to box”).",
+      "kognatlar": [
+        ["لَكَمَ", "لكم#Arabic"],
+        ["punch", "punch"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "tr_ek": {
+    "تلكم": "-e, -a (aidiyet, yön)"
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "person.n.01",
+    "orta": "noun.person",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "boxer.n.01",
+    "dayanak_tanim": "someone who fights with his fists for sport",
+    "synset_sayisi": 8
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 22,
+      "merkez_kok": "نقر",
+      "merkez_mana": "Nakr: vurmak, çalmak; nakîr: çukur",
+      "boy": 129
+    },
+    "ince": {
+      "kume": 129,
+      "merkez_kok": "نكز",
+      "merkez_mana": "",
+      "boy": 14
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "affect.v.05",
+    "combatant.n.01",
+    "contend.v.06",
+    "fight.v.02",
+    "hit.v.02",
+    "hit.v.05",
+    "strike.v.01"
+  ],
+  "muhassas": {
+    "kitap": "المثنيات",
+    "bab": "ما جاء مثنى من أسماء الأجناس وصفاتها",
+    "kok_gecis": 45.0,
+    "kitapta_gecis": 3.0,
+    "zenginlesme": 5.4
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "خبزة ملكّمة: مضروبة باليد. وخف ملكّم. شديد. ولكم السيل عرض الجبل: أثر فيه.",
+        "prototipe_benzerlik": 0.619,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.619
+  }
+}

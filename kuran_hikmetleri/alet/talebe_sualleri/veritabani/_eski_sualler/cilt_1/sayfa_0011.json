@@ -1,0 +1,714 @@
+{
+  "cilt": 1,
+  "sayfa": 11,
+  "pdf_sayfa_basligi": "korkusuzluk [önceki kök]; علم İlim: bilgi; alîm: bilen [önceki O kimseler (o fâsıklardır) ki, Allah’ın ahdini (O’na verdikleri",
+  "tespit_duzeltmeler": [
+    {
+      "hata": "2:27 kelime listesinde نقض kökü 'Nakd: bozmak; nakz: sözü bozmak' şeklinde yazılmış; 'nakd' başka bir köktür (نقد).",
+      "duzeltme": "kisa_anlam_duzeltme.json ve نقض.json içinde anlam 'Nakz: bozmak, sözü veya ahdi bozmak' olarak düzeltildi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json, kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler/نقض.json"
+    },
+    {
+      "hata": "2:27'de 'بَعْدِ' (sonra) kelimesine yalnız 'Bu'd: uzaklık' karşılığı verilmiş; zaman anlamı olan 'ba'd: sonra' eksik kalmış.",
+      "duzeltme": "kisa_anlam_duzeltme.json içinde بعد köküne 'ba'd: sonra' eklendi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json"
+    },
+    {
+      "hata": "2:27'de 'مِيثَاقِهِ' kelimesinde âyette geçen 'mîsâk: kesin söz, antlaşma' karşılığı eksik bırakılmış.",
+      "duzeltme": "kisa_anlam_duzeltme.json içinde وثق köküne 'mîsâk: kesin söz, antlaşma' eklendi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json"
+    },
+    {
+      "hata": "2:28'de 'فَأَحْيَاكُمْ / يُحْيِيكُمْ' ve 'يُمِيتُكُمْ' için fiil karşılıkları ('ihyâ: diriltmek', 'imâte: öldürmek') eksik bırakılmış.",
+      "duzeltme": "kisa_anlam_duzeltme.json içinde حيي ve موت köklerine 'ihyâ: diriltmek, hayat vermek' ve 'imâte: öldürmek' eklendi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json"
+    },
+    {
+      "hata": "2:29'da خلق kökü 'Halk: yaratmak, yaratılış; halk: ahlak' şeklinde yazılmış; 'ahlak' anlamı 'halk' değil 'hulk' okunuşuna aittir.",
+      "duzeltme": "kisa_anlam_duzeltme.json ve خلق.json içinde 'Halk: yaratmak, yaratılış; hulk: huy, ahlak' olarak düzeltildi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json, kuran_hikmetleri/kelime_kaydi/kuranda_var/kokler/خلق.json"
+    },
+    {
+      "hata": "2:29'da 'ٱسْتَوَىٰ' ve 'فَسَوَّىٰهُنَّ' için yalnızca 'istivâ: dengelenmek' verilmiş; 'yönelmek' ve 'tesviye: düzene koymak' anlamları eksik.",
+      "duzeltme": "kisa_anlam_duzeltme.json içinde سوي köküne 'istivâ: dengelenmek, yönelmek; tesviye: düzene koymak' eklendi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json"
+    },
+    {
+      "hata": "2:29'da 'سَبْعَ' (yedi) kelimesinin yanında 'sebu': yırtıcı, aslan' homonim/ikincil mana sızıntısı var.",
+      "duzeltme": "kisa_anlam_duzeltme.json içinde سبع kökü 'Seb': yedi' olarak sadeleştirildi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/kok_manalari/kisa_anlam_duzeltme.json"
+    },
+    {
+      "hata": "2:26 mealinde 'hattâküçüklük', 'edenleregelince:', 'dalâletedüşürür.' bitişik yazılmış; 2:29 meali sayfa dibinde 'tanzîm' kelimesinde kesilmiş ve alt satır kırpılmış.",
+      "duzeltme": "Kod ve sayfa düzeni işi olduğu için veritabani/cilt_1/_kod_icin.md dosyasına satır satır kaydedildi.",
+      "dosya": "kuran_hikmetleri/kitap_destek/talebe_sualleri/veritabani/cilt_1/_kod_icin.md"
+    }
+  ],
+  "sualler": [
+    {
+      "no": 1,
+      "tur": "talebe",
+      "baslik": "2:26 · Kelimeler",
+      "sual": "Hakk kelimesinin karşısında 'tahkîk: araştırmak' yazıyor; zaten gerçek olan bir şey neden araştırılır?",
+      "cevap": "İnsanın hakîkati bilmesi ile hakîkatin kendi varlığı ayrı şeylerdir. 'Hakk', bizzat sâbit olan gerçeklik demektir; 'tahkîk' ise bu gerçeğin yerli yerinde olup olmadığını meydana çıkarmak, aslını araştırıp sâbit kılmaktır. Yani gerçek zaten vardır, fakat kul onu tahkîk ederek kendi zihninde ve gönlünde pekiştirir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "sarf-lügat muhakemesi (حقق)",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 2,
+      "tur": "talebe",
+      "baslik": "2:26 · Kelimeler",
+      "sual": "İrâde kökünün yanında 'murâvede: nefsinden murat almak' diye bir örnek verilmiş; bu ne demektir ve âyetteki 'neyi murâd etti' sözüyle nasıl bir ilgisi vardır?",
+      "cevap": "Aynı kökten gelen iki ayrı bâbın mana inceliğini anlamak için kelimenin köküne bakmak gerekir. 'İrâde' istemek ve dilemektir; 'murâvede' ise bir kimseyi kendi arzusuna doğru çekmeye, gönlünü çelmeye çalışmaktır. İkisi de 'r-v-d' kökünden gelir; çünkü 'râde' aslen bir şeyi arayıp dolaşmak demektir. Bu sebeple hem Allah'ın misâlle murâd ettiği gaye (irâde) hem de nefsin arzusunu elde etmeye çalışması (murâvede) aynı kökte birleşir.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "kelime_kaydi/kuranda_var/kokler/رود.json ve sarf bilgisi",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 3,
+      "tur": "talebe",
+      "baslik": "2:26 · Kelimeler",
+      "sual": "Kavl kökü söz ve söyleme diye açıklanmış, ardından gelen 'mâzâ' kelimesi 'ne?' diye yeni kök sayılmış; 'mâ' zaten daha önce geçmemiş miydi, neden tek başına yeni kök sayıldı?",
+      "cevap": "Kitabın kelime dökümü her birleşik yapıyı tek tek kök gibi saymak yerine, kullanım sıklığı ve soru kalıbı oluşu sebebiyle 'mâzâ'yı ayrı bir madde olarak almıştır. 'Mâ' (ne) ile 'zâ' (şu) birleşip tek bir soru edatı hâline geldiği için, talebe onu metinde gördüğü şekliyle tanısın diye burada müstakil başlık altında gösterilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 4,
+      "tur": "talebe",
+      "baslik": "2:26 · Kelimeler",
+      "sual": "Fısk kökünün anlamı 'itaatten çıkmak, günah işlemek' verilmiş; her günah işleyen fâsık mı olur, yoksa bu kelime sadece büyük günahlar için mi kullanılır?",
+      "cevap": "Fısk, kabuğundan sıyrılıp çıkmak gibi, itaat dairesinin sınırını aşmak demektir. Küçük bir sürçme ile her günah işleyen kimseye hemen mutlak mânada 'fâsık' denmez; bu vasıf daha ziyade büyük günahlarda ısrar eden veya küfür ve nifakla hak yoldan büsbütün çıkanlar hakkında kullanılır. Nitekim bir sonraki âyet fâsıkların ahdini bozan ve fesat çıkaran kimseler olduğunu açıkça beyan eder.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:26-27 bağlamı ve kelâm-tefsir geleneği",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 5,
+      "tur": "talebe",
+      "baslik": "2:26 · Sonraki geçişleri",
+      "sual": "'حيي' kökünün sonraki geçişlerinde 2:28, 2:49 ve 2:73 verilmiş; bu üç âyet dışında Kur'an'da başka yerde geçmiyor mu?",
+      "cevap": "Elbette geçer; ancak kitapta her kelimenin bütün geçişlerini sıralamak sayfaları şişireceği için yalnızca en yakın sonraki üç geçiş gösterilir. Maksat, talebeye aynı kökü ileride hangi âyetlerde tekrar göreceğini işaret etmektir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 6,
+      "tur": "talebe",
+      "baslik": "2:26 · Sonraki geçişleri",
+      "sual": "Sonraki geçişleri listesinde neden 'علم', 'ربب', 'كفر' gibi kelimeler hiç yer almamış da sadece bazı kökler seçilmiş?",
+      "cevap": "Her âyetin altında yalnız o âyette ilk defa geçen veya o sayfada yeni kök sayılan kelimelerin sonraki geçişleri verilir. 'İlim', 'Rabb' ve 'Küfür' gibi kökler daha önceki sayfalarda geçtiği için onların sonraki geçişleri ilk çıktıkları yerlerde zaten gösterilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 7,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "Mealde 'bir sivrisineği, ondan da öte (daha aşağı) bir şeyi misâl getirmekten çekinmez' deniyor; Allah neden özellikle sivrisineği misâl veriyor, ondan daha küçük ne kastediliyor olabilir?",
+      "cevap": "İnkârcılar 'Allah yücedir, sivrisinek veya örümcek gibi küçük şeylerden bahsetmesi yakışır mı?' diye itiraz etmişlerdi. Allah Teâlâ da büyüklüğün maddî hacimde değil, sanattaki incelikte olduğunu göstermek için sivrisineği misâl vermekten çekinmeyeceğini bildirdi. Ondan da öte (fevkahâ) sözüyle ya sivrisinekten daha küçük olan (meselâ onun kanadındaki zerreler veya gözle görülmeyen canlılar), yahut küçüklük ve hakirlikte ondan daha ileri olan varlıklar kastedilir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:26 nüzul sebebi ve tefsir geleneği",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 8,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "İnkâr edenlerin 'Şimdi Allah, misâl olarak bununla neyi murâd etti?' demeleri garip değil mi; hem Allah'ı inkâr edip hem de Allah'ın ne murâd ettiğini nasıl soruyorlar?",
+      "cevap": "Bu söz hakikati öğrenmek için sorulmuş bir sual değildir; alay ve inkâr maksadıyla söylenmiş bir itirazdır. Müşrikler 'Muhammed'in Allah'tan geldiğini söylediği bu kitapta böyle küçük hayvanların ne işi var?' diyerek Kur'an'ı hafife almak istemişlerdir. Yani muhatabın iddiasını çürütmek için onun dilinden konuşmaktadırlar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:26 bağlam tahlili",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 9,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "Allah'ın bir misâl ile birçok kimseyi dalâlete atması ne demektir; Allah insanları kendi eliyle mi saptırır?",
+      "cevap": "Allah Teâlâ kimseyi zorla günaha veya inkâra sürüklemez. Ancak bir misâl geldiğinde, kalbi temiz olan mümin onun hikmetini görüp imanını artırır; kalbi inat ve kibirle dolu olan ise alay edip inkârını büyütür. Böylece aynı misâl, kâfirin kendi kötü tercihi yüzünden sapıklığının artmasına vesile olur; neticeyi yaratan Allah olduğu için fiil O'na nisbet edilmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Ehl-i Sünnet kelâmı ve 2:26 tefsiri",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 10,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "Önce 'birçok kimseyi dalâlete atar' denip hemen arkasından 'onunla ancak fâsıkları dalâlete düşürür' denmesi ilk cümleyi daraltmıyor mu?",
+      "cevap": "İlk cümle sapanların sayıca çokluğunu bildirir, ikinci cümle ise onların sıfatını ve sebebini beyan eder. Yani 'sapanlar çoktur ama gelişigüzel herkes değil, yalnız hak yoldan çıkmış fâsıklar o misâl yüzünden sapar' denilerek Allah'ın adâleti gösterilmiş olur. Bu, sözü daraltmak değil, umumi hükmün illetini açıklamaktır.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:26 belâgat ve mana tahlili",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 11,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "Mealde 'hattâküçüklük', 'edenleregelince' ve 'dalâletedüşürür' kelimeleri neden bitişik yazılmış, bu bir dizgi hatası mıdır?",
+      "cevap": "Evet, bu açık bir dizgi ve boşluk hatasıdır; 'hattâ küçüklük', 'edenlere gelince' ve 'dalâlete düşürür' şeklinde ayrı yazılması gerekir. Bu kusur tespit edilip sayfa düzeni düzeltmeleri için kaydedilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "veritabani/cilt_1/_kod_icin.md",
+      "veri_islemi": "_kod_icin.md dosyasına işlendi."
+    },
+    {
+      "no": 12,
+      "tur": "talebe",
+      "baslik": "2:26 · Meal",
+      "sual": "İman edenlerin misâlin Rablerinden gelen hak olduğunu 'hemen bildikleri' söyleniyor; hiç düşünmeden bunu nasıl hemen biliyorlar?",
+      "cevap": "Buradaki 'hemen bilmek', akılsızca körü körüne inanmak değil, selim fıtrat ve yerleşmiş iman sebebiyle tereddüt etmemektir. Mümin, Kur'an'ın Allah kelâmı olduğuna zaten yakînen inandığı için, küçük bir mahlûkun misâl verilmesinde şaşılacak bir şey görmez ve hikmetini derhal tasdik eder.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:26 bağlam tahlili",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 13,
+      "tur": "talebe",
+      "baslik": "2:27 · Başlık",
+      "sual": "2:27 başlığında '8 Yeni Kök' yazıyor; bu sekiz yeni kökün hepsi asıl isim ve fiil kökleri mi, yoksa aralarında edatlar da var mı?",
+      "cevap": "Kelime listesine bakıldığında '[yeni kök]' etiketi taşıyan sekiz maddenin nakz, ahd, bu'd, vesâk, kat', emr, vasl ve hüsran olduğu görülür. Bunların tamamı üç harfli asıl Arapça köklerdir; bu âyette yeni kök sayılan bir edat yoktur.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 14,
+      "tur": "talebe",
+      "baslik": "2:27 · Âyet",
+      "sual": "2:27. âyet doğrudan 'O kimseler ki...' diye başlıyor; burada anlatılanların bir önceki âyetteki fâsıklar olduğunu nereden anlıyoruz?",
+      "cevap": "2:26. âyet 'Fakat onunla ancak fâsıkları dalâlete düşürür' sözüyle biter; hemen ardından gelen 2:27. âyet ise 'Ellezîne yenkudûne...' (O kimseler ki bozarlar...) diyerek başlar. Arapçada böyle bir sıfat cümlesi, hemen önündeki 'fâsıklar' kelimesini tarif etmek üzere gelir; bu yüzden mealde '(o fâsıklardır) ki' şeklinde bağlanmıştır.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:26-27 nahiv ve siyak-sibak",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 15,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Ahd' kelimesi 'söz, anlaşma, sorumluluk; zaman' diye açıklanmış; bir kelimenin hem söz hem de zaman anlamına gelmesi nasıl oluyor?",
+      "cevap": "Ahd kökünün aslı 'bir şeye özen göstermek, gözetip korumak'tır. İnsan bir sözü ve anlaşmayı gözettiği için 'ahd' anlaşma ve sorumluluk mânasına gelir; öte yandan insanların birbirini tanıdığı, hâlinin korunduğu belli bir devreye de 'ahd/devir' (meselâ Asr-ı Saâdet ahdi) denilmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "عهد kökü semantik gelişimi",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 16,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Nakd' kökünün yanında 'nakz: sözü bozmak' yazıyor; aynı kelime için neden hem 'd' hem 'z' harfli iki farklı okunuş verilmiş?",
+      "cevap": "Bu bir yazım yanlışıdır; 'ن-ق-ض' kökündeki son harf 'dâd'dır ve Türkçede 'z' ile 'nakz' diye okunur. 'Nakd' ise 'ن-ق-د' kökünden gelir ve para/peşin demektir. Hata tespit edilip veri dosyasında 'Nakz: bozmak, sözü veya ahdi bozmak' şeklinde düzeltilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json ve نقض.json",
+      "veri_islemi": "kisa_anlam_duzeltme.json ve نقض.json düzeltildi."
+    },
+    {
+      "no": 17,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Ba'd' kelimesi 'Bu'd: uzaklık' köküyle açıklanmış; mealde ise 'sonra' diye çevrilmiş, uzaklık ile sonra olmanın ne ilgisi var?",
+      "cevap": "İkisi de aynı 'ب-ع-د' kökündendir; 'bu'd' mekânda uzaklık, 'ba'd' ise zamanda geride/sonra olma hâlidir. Mekândaki mesafe ile zamandaki aralık Arapçada aynı kökle ifade edilir. Talebe 'sonra' mânasını hemen görsün diye veri dosyasına 'ba'd: sonra' karşılığı da eklenmiştir.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json",
+      "veri_islemi": "kisa_anlam_duzeltme.json içine 'ba'd: sonra' eklendi."
+    },
+    {
+      "no": 18,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Mîsâk' kelimesinin kökü 'Vesâk: sağlamlık, güven' gösterilmiş; kelimenin başındaki 'mîm' ve ortadaki 'yâ' harfleri kökten değil mi?",
+      "cevap": "Hayır, onlar türeme harfleridir. Kök üç harflidir: 'vav-se-kaf' (و-ث-ق). Kelime 'mif'âl' kalıbına girince başına bir 'mîm' gelir; kökün başındaki 'vav' harfi de kendisinden önceki 'mîm'in esresi sebebiyle yumuşayıp 'yâ'ya dönüşür (mevsâk -> mîsâk). Böylece 'sağlamlaştırılmış kesin söz' mânası doğar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Arapça sarf ve i'lâl kaidesi",
+      "veri_islemi": "kisa_anlam_duzeltme.json'a 'mîsâk' eklendi, serh/2_27.json'a yazıldı."
+    },
+    {
+      "no": 19,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Emr' kelimesine 'buyruk, iş, durum' denmiş; âyetteki 'emera' fiili bu üç anlamdan hangisinde kullanılmıştır?",
+      "cevap": "Âyette 'emera' fiil olarak geçer ve 'emretti, buyurdu' mânasındadır. Zaten 'iş, durum' anlamı daha çok 'emr' isminin çoğulu olan 'umûr'da görülür; burada ise Allah'ın açık bir emri ve hükmü kastedilmektedir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:27 bağlamı",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 20,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'Yûsale' kelimesi 'Vasl: ulaşmak, birleşmek' kökünden geliyorsa, mealde neden 'birleştirilmesini' diye başkası tarafından yapılan bir iş gibi çevrilmiş?",
+      "cevap": "Çünkü Arapça fiil burada meçhul (edilgen) çatıda gelmiştir: 'vasale' (ulaştırdı/birleştirdi) yerine 'yûsale' (ulaştırılması, birleştirilmesi) denilmiştir. Yani Allah'ın 'birleştirilsin' diye emrettiği bağları ifade eder.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "Arapça meçhul fiil yapısı",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 21,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'İlâh' kökü aynı âyetin kelime listesinde hem 'ٱللَّهِ' hem de 'ٱللَّهُ' için iki defa yazılmış; aynı kökü bir âyette iki kere tekrar etmeye gerek var mıydı?",
+      "cevap": "Kitabın kelime listesi, âyette geçen her kelimeyi sırayla çözdüğü için aynı kelime başka bir harekeyle (birinde muzâfun ileyh 'Allâhi', diğerinde fâil 'Allâhu') tekrar geçtiğinde her birini yerinde gösterir. Bu tekrar, talebenin âyeti kelimesi kelimesine takip etmesini kolaylaştırmak içindir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 22,
+      "tur": "talebe",
+      "baslik": "2:27 · Kelimeler",
+      "sual": "'El-Hâsirûn' kelimesinin kökü 'Hüsran: zarar, kaybetmek' verilmiş; buradaki kaybetmek dünya malını mı yoksa ahireti kaybetmek midir?",
+      "cevap": "Hem dünyadaki fıtrat ve istikâmetini hem de ebedî ahiret saadetini kaybetmektir. Asıl büyük ziyan, insanın ebedî cennet yerine cehennemi ve Allah'ın gazabını satın almasıdır; zira dünya malının zararı geçici, ahiret hüsrânı ise telâfisizdir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:27 bağlamı",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 23,
+      "tur": "talebe",
+      "baslik": "2:27 · Sonraki geçişleri",
+      "sual": "'ءمر' kökünün başındaki harf neden normal elif değil de küçük hemze 'ء' şeklinde yazılmış?",
+      "cevap": "Arapçada 'elif' (ا) ile 'hemze' (ء) farklı şeylerdir. 'Emr' kökünün ilk harfi boğazdan çıkan asıl bir ünsüz olan hemzedir; teknik kök kaydında da harekesiz elifle karışmasın diye doğrudan 'ء' harfiyle gösterilir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "Arapça imlâ ve kök yazım usulü",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 24,
+      "tur": "talebe",
+      "baslik": "2:27 · Meal",
+      "sual": "Mealde 'Allah'ın ahdini (O'na verdikleri sözü)' denmiş; insanlar Allah'a ne zaman ve nerede böyle bir söz verdiler?",
+      "cevap": "Bu ahd birkaç şekilde anlaşılır: Birincisi, Allah'ın yarattığı akıl ve fıtrata koyduğu iman ve kulluk sözleşmesi (elest bezmi); ikincisi, peygamberler ve kitaplar (bilhassa Tevrat ve İncil) aracılığıyla ümmetlerden alınan sözler; üçüncüsü de müminlerin iman etmekle Allah'a verdikleri itaat sözüdür. Fâsıklar bunların hepsine sırt çevirirler.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:27 tefsir geleneği",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 25,
+      "tur": "talebe",
+      "baslik": "2:27 · Meal",
+      "sual": "'Allah'ın birleştirilmesini emrettiği şeyi (akrabâlar ve mü'minler arasındaki irtibâtı) keserler' açıklamasında sadece akrabalar ve mü'minler sayılmış; bunun dışında başka bağlar da kastedilmiş olabilir mi?",
+      "cevap": "Elbette; ayetin lâfzı umumidir ('mâ emerallâhu bihî en yûsale'). Sıla-i rahim (akrabalık bağı) ve müminler arası kardeşlik bunun başında gelir; ancak bütün peygamberlere iman etmek, iman ile ameli birleştirmek ve insanlık arasındaki hak ve adâlet bağlarını korumak da bu emrin içine girer.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:27 tefsir geleneği",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 26,
+      "tur": "talebe",
+      "baslik": "2:27 · Meal",
+      "sual": "'Yeryüzünde fesad çıkarırlar' ifadesindeki fesad, savaş ve yağma gibi maddî bozgunculuk mudur, yoksa inançtaki bozulma mıdır?",
+      "cevap": "Her ikisini de kapsar. Çünkü Allah'ın ahdini bozan ve insanlar arasındaki hak bağlarını koparan kimse, önce gönüllerdeki iman ve ahlâk nizamını yıkar, ardından da zulüm, nifak ve fitneyle cemiyetin huzurunu ve yeryüzünün düzenini bozar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:27 bağlamı",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 27,
+      "tur": "talebe",
+      "baslik": "2:28 · Başlık",
+      "sual": "2:28. âyette neden sadece '2 Yeni Kök' var; bu kadar uzun bir âyetteki diğer bütün kelimeler daha önceki âyetlerde geçmiş mi?",
+      "cevap": "Evet, 'keyf' (nasıl) ve 'sümme' (sonra) dışındaki küfür, ilâh, kevn, mevt, hayât, rücû' gibi bütün kökler ilk yirmi yedi âyette en az bir kez geçtiği için bu âyette yalnız o ikisi '[yeni kök]' sayılmıştır.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 28,
+      "tur": "talebe",
+      "baslik": "2:28 · Âyet",
+      "sual": "2:28. âyet 'Keyfe' (nasıl) sorusuyla başlıyor; Allah kâfirlere bilmediği bir şeyi mi soruyor, yoksa bu bir kınama sorusu mu?",
+      "cevap": "Allah Teâlâ her şeyi bilendir; O'nun sorması bilgi edinmek için değildir. Buradaki 'nasıl inkâr ediyorsunuz?' sorusu, inkârın akla ve vicdana ne kadar aykırı olduğunu yüzlerine vuran bir hayret ve kınama (istifhâm-ı inkârî ve tevbîhî) ifadesidir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "belâgat kaidesi",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 29,
+      "tur": "talebe",
+      "baslik": "2:28 · Kelimeler",
+      "sual": "'Sümme' kelimesi bu âyette üç kez geçiyor; ilkinde '[yeni kök]' yazıp diğer ikisinde '[önceki kök]' yazmasının sebebi aynı âyet içinde ilk kez görülmesi mi?",
+      "cevap": "Tam olarak öyledir. Kitabın sistemi bir kelimeyi ilk rastladığı yerde '[yeni kök]' diye işaretler, aynı âyet içinde bile olsa ikinci ve üçüncü gelişlerinde artık tanındığı için '[önceki kök]' diye yazar.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 30,
+      "tur": "talebe",
+      "baslik": "2:28 · Kelimeler",
+      "sual": "'Emvât' ve 'Yümîtüküm' aynı 'Mevt' kökünden geldiği hâlde ikisi de 'ölüm; ölüler' diye aynı şekilde açıklanmış; biri isim diğeri fiil değil mi?",
+      "cevap": "Haklı bir tespittir. 'Emvât' ölüler (isim), 'yümîtüküm' ise 'sizi öldürecek' (fiil) demektir. Kısa kök anlamında fiil karşılığı eksik kaldığı için veri dosyasına 'imâte: öldürmek' anlamı eklenmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json",
+      "veri_islemi": "kisa_anlam_duzeltme.json içine 'imâte: öldürmek' eklendi."
+    },
+    {
+      "no": 31,
+      "tur": "talebe",
+      "baslik": "2:28 · Kelimeler",
+      "sual": "'Fe-ahyâküm' ve 'Yuhyîküm' kelimeleri aynı 'Hayât' kökünden geliyorsa, birinin geçmiş diğerinin gelecek zaman olmasını harflerden nasıl anlıyoruz?",
+      "cevap": "'Ahyâ' kelimesinin başında muzâri harfi (y, t, e, n) yoktur; bu onun geçmiş zaman (mâzî) olduğunu gösterir ('diriltti'). 'Yuhyî'nin başındaki ötreli 'yâ' ise şimdiki/gelecek zaman (muzâri) alâmetidir ('diriltir / diriltecek').",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "Arapça fiil çekimi",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 32,
+      "tur": "talebe",
+      "baslik": "2:28 · Kelimeler",
+      "sual": "'Kevn: oluş, var olma' kökü 've küntüm' kelimesi için verilmiş; 'idiniz' anlamındaki bir kelime nasıl 'var olma' kökünden geliyor?",
+      "cevap": "Arapçada 'kâne' fiili (k-v-n kökünden) hem 'oldu, var oldu' hem de Türkçedeki 'idi' gibi bir hâl üzerinde bulunmayı bildirir. 'Küntüm emvâten' (siz ölüler hâlinde idiniz) cümlesinde bu geçmişte bulunma hâlini ifade etmektedir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "Arapça nâkıs fiil (kâne) bilgisi",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 33,
+      "tur": "talebe",
+      "baslik": "2:28 · Kelimeler",
+      "sual": "'Turceûn' kelimesi 'Rücû': dönmek, geri dönmek' kökünden geliyor; mealde neden 'döndürüleceksiniz' diye başkasının eliyle döndürülme şeklinde çevrilmiş?",
+      "cevap": "Çünkü kelime burada meçhul (edilgen) kalıptadır ('terciûne': dönersiniz; 'turceûne': döndürülürsünüz). Yani insan kendi isteğiyle değil, Allah'ın kudreti ve sevkiyle ister istemez O'nun huzuruna götürülecektir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:28 sarf ve mana tahlili",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 34,
+      "tur": "talebe",
+      "baslik": "2:28 · Sonraki geçişleri",
+      "sual": "'Keyf' kelimesinin sonraki geçişleri 2:259, 2:260 ve 3:6 olarak verilmiş; Bakara sûresinin başıyla 259. âyet arasında bu kadar uzun süre hiç 'nasıl' kelimesi geçmiyor mu?",
+      "cevap": "Evet, Bakara sûresinde 28. âyetten sonra 259. âyete kadar başka bir yerde 'keyfe' kelimesi geçmez. Bu aradaki âyetler daha çok kıssalar, ahkâm ve emirler üzerinde durur; 259 ve 260. âyetlerde ise yine diriliş meselesi 'nasıl' sorusuyla gündeme gelir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 35,
+      "tur": "talebe",
+      "baslik": "2:28 · Meal",
+      "sual": "Mealde 'siz ölüler idiniz de size hayat verdi' deniyor; biz dünyaya gelmeden önce ölü müydük ki sonradan diriltildik?",
+      "cevap": "Buradaki 'ölüler' tabiri, henüz ruh verilmemiş cansız toprak, su ve nutfe hâlini ifade eder. Hayatın zıddı olan cansızlık ve yokluk durumu, henüz hayata kavuşmamış olmak bakımından 'ölü' diye adlandırılmıştır; sonra Allah size ruh ve can verip sizi diriltmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:28 tefsir geleneği",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 36,
+      "tur": "talebe",
+      "baslik": "2:28 · Meal",
+      "sual": "Âyette ölüydünüz, diriltti, öldürecek, diriltecek diye iki ölüm ve iki diriltmeden bahsediliyor; bu iki ölüm arasında ne fark var?",
+      "cevap": "Birinci ölüm dünyaya gelmeden önceki cansızlık hâlidir; bunu dünya hayatı takip eder. İkinci ölüm ise dünya ömrünün sonunda tadılan hakiki ölümdür; bunun ardından da ebedî ahiret dirilişi (ba's) gelir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:28 tefsir geleneği",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 37,
+      "tur": "talebe",
+      "baslik": "2:28 · Meal",
+      "sual": "Mealde '(Ey kâfirler!)' hitabı parantez içinde eklenmiş; âyetin Arapçasında kâfir kelimesi geçmediği hâlde bu hitap nereden çıkarılıyor?",
+      "cevap": "Hitap, âyetin içindeki 'Allah'ı nasıl inkâr ediyorsunuz?' (keyfe tekfurûne billâh) fiilinden çıkarılıyor. İnkâr fiili doğrudan muhatap çoğul kipiyle ('siz inkâr ediyorsunuz') geldiği için, sözün kâfirlere yöneldiği açıkça anlaşılır ve mealde parantezle belirtilir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:28 meal tahlili",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 38,
+      "tur": "talebe",
+      "baslik": "2:28 · Meal",
+      "sual": "'Sonra da ancak O'na döndürüleceksiniz' cümlesindeki 'ancak' kelimesi Arapça metinde hangi kelimenin karşılığıdır?",
+      "cevap": "Arapçada fiilin mef'ûlü olan 'ileyhi' (O'na) kelimesinin fiilden ('turceûn') önce getirilmesi hasr (yalnızlık/ancaklık) mânası verir. Yani 'başkasına değil, sadece ve ancak O'na döndürüleceksiniz' demek için 'ileyhi' öne alınmıştır.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "Arapça belâgat (takdîm-i ma'mûl)",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 39,
+      "tur": "talebe",
+      "baslik": "2:29 · Başlık",
+      "sual": "2:29 başlığında '3 Yeni Kök' yazıyor; aşağıdaki uzun kelime listesinde yeni kök olanlar hangileridir?",
+      "cevap": "Listede yanına '[yeni kök]' yazılmış olan üç kelime şunlardır: 'hüve' (o), 'cemîan' (Cem': toplamak) ve 'seb'a' (Seb': yedi). Diğer bütün kelimeler önceki âyetlerde geçtiği için '[önceki kök]' diye işaretlenmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 40,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'Halk' kelimesinin açıklamasında 'yaratmak, yaratılış; halk: ahlak' denmiş; yaratmak ile ahlak kelimesi aynı kökten mi geliyor?",
+      "cevap": "Evet, ikisi de 'خ-ل-ق' kökündendir; fakat okunuşları farklıdır. 'Halk' dış yapıyı yaratmak, 'hulk' (çoğulu ahlâk) ise insanın iç yapısını ve huyunu ifade eder. Listede 'hulk' yerine tekrar 'halk' yazılması bir hataydı; kök dosyasında 'hulk: huy, ahlak' olarak düzeltildi.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "veri",
+      "kaynak": "خلق.json ve kisa_anlam_duzeltme.json",
+      "veri_islemi": "خلق.json ve kisa_anlam_duzeltme.json düzeltildi."
+    },
+    {
+      "no": 41,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'İstevâ' ve 'fe-sevvâhünne' kelimelerinin ikisi de 'Sevâ: eşit; istivâ: dengelenmek' köküne bağlanmış; Allah'ın göğe 'istivâ etmesi' ne demektir, Allah bir yere dengelenir mi?",
+      "cevap": "Allah Teâlâ mekândan ve cisim olmaktan münezzehtir; bir yere dengelenmesi veya oturması söz konusu değildir. 'İstivâ' fiili 'ilâ' harfiyle gelince 'yönelmek, kasdetmek' mânasına gelir (nitekim mealde 'kasdedip' denmiştir). 'Fe-sevvâhünne' ise 'onları düzene koydu, tanzîm etti' demektir. Bu sebeple veri dosyasına 'yönelmek' ve 'tesviye: düzene koymak' anlamları da eklenmiştir.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json ve 2:29 meali",
+      "veri_islemi": "kisa_anlam_duzeltme.json içine 'yönelmek' ve 'tesviye' eklendi; serh/2_29.json'a yazıldı."
+    },
+    {
+      "no": 42,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'Semâ' ve 'Semâvât' kelimelerinin kökü neden 'İsm: ad; sümüvv: yükselmek' diye iki ayrı anlamla verilmiş; isim ile gökyüzünün ne ilgisi var?",
+      "cevap": "Dil âlimlerinin çoğuna (Basra ekolüne) göre 'ism' (ad) kelimesi de 'semâ' (gök) gibi 'sümüvv' (yükselmek, yücelmek) kökünden türemiştir; çünkü ad, sahibini yüceltip zihne çıkarır. Kitap aynı kök altında yer alan bu iki meşhur türevi birlikte göstermiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Basra-Kûfe iştikak bahsi",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 43,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'Seb'a' (yedi) kelimesinin kök açıklamasında 'sebu': yırtıcı, aslan' da yazılmış; yedi sayısı ile aslan kelimesi neden aynı kök altında toplanmış?",
+      "cevap": "Arapçada aynı üç harfli kök (س-ب-ع) bazen birbirinden uzak iki anlamı taşıyabilir: 'seb'' yedi sayısını, 'sebu'' ise yırtıcı hayvanı gösterir. Ancak 2:29'da kastedilen yalnızca 'yedi'dir; aslan kelimesi burada talebeyi şaşırttığı için düzeltme dosyasında 'Seb': yedi' şeklinde sadeleştirilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json",
+      "veri_islemi": "kisa_anlam_duzeltme.json içinde سبع sadeleştirildi."
+    },
+    {
+      "no": 44,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'Küll' kökünün açıklamasında 'kelâle: çocuksuz ve babasız miras; kell: yük' gibi bu âyetle ilgisiz görünen kelimeler neden yazılmış?",
+      "cevap": "Kitaptaki kısa kök açıklaması, yalnız o âyetteki kelimeyi değil, aynı kökün Kur'an'da geçen diğer mühim türevlerini de tanıtmayı hedefler. 'Küll' bütün demek olduğu gibi, 'kell' ağır yük, 'kelâle' ise ana-baba ve evlat olmadan kalan miras demektir; hepsi kuşatmak ve ağırlık vermek ekseninde 'k-l-l' kökünde birleşir.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "veri",
+      "kaynak": "kisa_anlam_duzeltme.json (كلل)",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 45,
+      "tur": "talebe",
+      "baslik": "2:29 · Kelimeler",
+      "sual": "'Cemîan' kelimesi 'Cem': toplamak, bir araya getirmek' kökünden geliyorsa, mealde neden 'hepsini' diye çevrilmiş?",
+      "cevap": "Bir şeyin bütün parçaları bir araya getirildiğinde ortaya 'hepsi, tamamı' mânası çıkar. 'Cemîan' kelimesi de 'toplanmış hâlde, bütünüyle, hepsi birden' anlamında kullanılan bir zarf/hâl kelimesidir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:29 lügat tahlili",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 46,
+      "tur": "talebe",
+      "baslik": "2:29 · Sonraki geçişleri",
+      "sual": "'Hüve' (هو) zamirinin sonraki geçişleri 2:37, 2:54, 2:61 olarak verilmiş; aradaki 2:30-2:36 âyetlerinde hiç 'o' zamiri geçmiyor mu?",
+      "cevap": "Evet, 2:30 ile 2:36 arasındaki âyetlerde müstakil merfû zamir olarak 'hüve' geçmez; o âyetlerde fiillerin içinde gizli zamirler veya 'hüm', 'ente', 'enâ' gibi başka zamirler kullanılır.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11",
+      "veri_islemi": "Veriye ekleme gerekmedi."
+    },
+    {
+      "no": 47,
+      "tur": "talebe",
+      "baslik": "2:29 · Meal",
+      "sual": "Mealde 'Yerde ne varsa hepsini sizin için yaratan' deniyor; yerdeki zehirli hayvanlar, hastalıklar veya zararlı şeyler de mi bizim için yaratıldı?",
+      "cevap": "Elbette; insanın faydası yalnız doğrudan yiyip içtiği şeylerle sınırlı değildir. Zehirli veya zararlı görünen varlıklardan kimisi ilâç ve şifa kaynağıdır, kimisi tabiat dengesini korur, kimisi de insana ibret, tedbir ve imtihan vesilesidir. Her şey doğrudan veya dolaylı olarak insanın dünya imtihanına hizmet eder.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:29 hikmet tefsiri",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 48,
+      "tur": "talebe",
+      "baslik": "2:29 · Meal",
+      "sual": "Âyette önce yerin yaratılıp 'sonra' göğün yedi kat yapıldığı söyleniyor; başka âyetlerde önce göğün yaratıldığı söylenmiyor muydu, burada bir sıra çelişkisi yok mu?",
+      "cevap": "Aralarında bir çelişki yoktur. Tefsir âlimlerinin açıkladığı üzere önce yerin ana maddesi yaratılmış, sonra gökler yedi kat hâlinde düzene konmuş, ardından da yer yüzeyi yayılıp (dahv) yaşanacak hâle getirilmiştir. Ayrıca buradaki 'sümme' (sonra) kelimesi nimetleri sayarken yapılan bir anlatım sırasını da ifade edebilir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:29 ve 79:30 tefsir telifi",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 49,
+      "tur": "talebe",
+      "baslik": "2:29 · Meal",
+      "sual": "Mealdeki 'tanzîm' kelimesinden sonra cümle sayfanın sonunda yarım kalmış ve altta bir satırın sadece üst uçları görünüyor; bunun devamı bir sonraki sayfada mı?",
+      "cevap": "Evet, 2:29. âyetin meali 'eden O'dur. Ve O, herşeyi hakkıyla bilendir.' sözüyle 12. sayfanın en başında tamamlanıyor. Sayfa dibinde harf uçlarının kırpılması ise sayfa düzeninden kaynaklanan bir kusur olup düzeltilmek üzere kaydedilmiştir.",
+      "cevap_turu": "veriden",
+      "kaynak_durumu": "veri",
+      "kaynak": "cilt_1.pdf sayfa 11-12 ve _kod_icin.md",
+      "veri_islemi": "_kod_icin.md dosyasına işlendi."
+    },
+    {
+      "no": 50,
+      "tur": "talebe",
+      "baslik": "2:29 · Âyet",
+      "sual": "Âyetin sonunda 'O, her şeyi bilendir' (ve hüve bi külli şey'in alîm) denmesi, yer ve göklerin yaratılışıyla nasıl bir bağlantı kuruyor?",
+      "cevap": "Yerdeki her şeyi insanın faydasına göre yaratan ve gökleri yedi kat olarak kusursuzca düzenleyen bir Kudret, ancak bütün varlıkların mâhiyetini, ihtiyacını ve ölçüsünü bilen mutlak bir İlim ile iş görür. Bu sebeple yaratma ve tanzim etme fiilinin ardından 'O her şeyi bilendir' hükmü getirilmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "akıl",
+      "kaynak": "2:29 fevâsıl münasebeti",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 51,
+      "tur": "alim",
+      "baslik": "2:26 · Nahiv ve Kök Tasnifi",
+      "sual": "2:26 kelime listesinde 'مَاذَا' müstakil bir yeni kök olarak tasnif edilmiş; oysa Basra ve Kûfe nahivcileri arasında 'مَاذَا'nın mürekkeb tek bir ism-i istifhâm mı yoksa 'مَا' istifhâmiyye ile 'ذَا' mevsûle/işâreden müteşekkil iki ayrı kelime mi olduğu ihtilâflıdır. Bu müstakil kök kabulü hangi mezhebin i'râbına dayanır ve 'مَثَلًا' lafzının temyîz yahut mef'ûlün bih olarak mansûb kılınmasına tesiri nedir?",
+      "cevap": "Mesele 'mâzâ'nın terkîbî mâhiyetindedir. Kûfe ekolü ile Basralılardan bir zümre 'mâzâ'yı tek bir ism-i istifhâm sayar; bu takdirde 'mâzâ' (erâde'nin) mukaddem mef'ûlün bihi olur ve peşinden gelen 'meselen' lafzı da o müphem ismi açıklayan temyîz veya ondan bedel olarak mansûb kılınır. Buna mukabil 'mâ'yı mübtedâ, 'zâ'yı ism-i mevsûl ('ellezî') sayan nahiv vecihlerinde 'meselen' lafzı hâl veya temyîz diye te'vîl edilir. Kitap, pedagojik kolaylık bakımından Kûfe çizgisindeki mürekkeb soru edatı kabulünü esas alarak 'mâzâ'yı tek başlık hâlinde vermiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Basra-Kûfe nahiv ihtilâfları (2:26 i'râbı)",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 52,
+      "tur": "alim",
+      "baslik": "2:26 · Belâgat ve Kelâm",
+      "sual": "2:26'da 'يُضِلُّ بِهِ كَثِيرًا' cümlesinden hemen sonra kasr/hasr edatı 'إِلَّا' ile 'وَمَا يُضِلُّ بِهِ إِلَّا الْفَاسِقِينَ' buyurulması, ilk cümledeki mutlak kesreti fâsıklarla tahsîs etmektedir. Mu'tezile'nin dalâleti kula, hidâyeti Allah'a nisbet eden te'vîli karşısında Ehl-i Sünnet kelâmcıları bu hasrı 'hızlân ve halk-ı ef'âl' bağlamında nasıl temellendirirler?",
+      "cevap": "Bu iki cümle birbirini tamamlamaktadır: İlk cümle dalâlete düşenlerin sayıca çokluğunu, ikinci cümledeki hasr ise bu düşüşün yalnız fâsıklara mahsus olduğunu beyan eder. Mu'tezile 'Allah dalâleti yaratmaz, sadece hükmeder' diye te'vîl ederken, Ehl-i Sünnet kelâmcıları halk-ı ef'âl kaidesi gereğince fiili yaratanın Allah, kesbedenin ise kul olduğunu söyler. Hasrın fâsıklara tahsîsi, Allah'ın hızlânının (yardımını kesip kulun kendi sapıklığını yaratmasının) keyfî değil, kulun daha önce işlediği fısk ve inada mukabil bir adâlet neticesi olduğunu ispatlar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Ehl-i Sünnet - Mu'tezile kelâm tartışması",
+      "veri_islemi": "serh/2_26.json içine şerh eklendi."
+    },
+    {
+      "no": 53,
+      "tur": "alim",
+      "baslik": "2:27 · İ'râb ve Vakıf İhtimalleri",
+      "sual": "2:27 başındaki 'الَّذِينَ' ism-i mevsûlünün 2:26 sonundaki 'الْفَاسِقِينَ' lafzına sıfat veya bedel olarak mahallen mecrûr okunması ile zem üzere mahzuf bir fiilin mef'ûlü (mansûb) yahut mahzuf bir mübtedânın haberi (merfû') kılınması arasındaki fark nedir? Sayfadaki meal '(o fâsıklardır) ki' takdiriyle bunlardan hangisini tercih etmiş görünmektedir ve 2:26 sonundaki vakf-ı tâm bu i'râbı nasıl etkiler?",
+      "cevap": "Eğer 2:26'nın sonunda tam bir durak (vakf-ı tâm) yapılmaz ve âyet birbirine bağlanırsa 'ellezîne' lafzı 'el-fâsikîn'in sıfatı veya bedeli olur (mahallen mansûb; zira 'el-fâsikîn' mef'ûldür). Buna mukabil 2:26 sonunda durulup yeni bir cümle başlatılırsa, 'ellezîne' mahzuf bir mübtedânın haberi ('hümüllezîne': onlar o kimselerdir ki) veya mahzuf bir zem fiilinin mef'ûlü ('e'nî/ezümmü': kastediyorum/yeriyorum) olarak takdir edilir. Sayfadaki meal '(o fâsıklardır) ki' ibaresiyle mahzuf mübtedâ takdirini (merfû' mahallinde haber) tercih etmiştir; bu da 2:26 sonundaki âyet sonu durağına en uygun düşen veçhidir.",
+      "cevap_turu": "karma",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:27 i'râb vecihleri ve meal metni",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 54,
+      "tur": "alim",
+      "baslik": "2:27 · Sarf ve Merci İhtilâfı",
+      "sual": "2:27'deki 'مِيثَاقِهِ' kelimesinin 'و-ث-ق' kökünden 'مِفْعَال' vezninde gelip kesre sebebiyle vav'ın yâ'ya kalbedilmesi (i'lâl) sarf kaidesince nasıl açıklanır? Ayrıca sonundaki zamîr 'عَهْدَ اللَّهِ'taki 'ahd'e mi yoksa 'اللَّهِ' lafz-ı celâline mi râcidir ve bu iki merci arasındaki fıkhî-kelâmî sonuç farkı nedir?",
+      "cevap": "Sarf kaidesince sakin bir 'vav', kendisinden önceki harf kesreli olduğunda telaffuz ağırlığını gidermek için 'yâ'ya çevrilir (kalb); böylece 'mivsâk' kelimesi 'mîsâk' şeklini alır. 'Mîsâkıhî'deki zamîrin merciine gelince: eğer zamîr Allah'a râci kılınırsa mâna 'Allah'ın aldığı kesin sözü pekiştirdikten sonra' olur ki akdin doğrudan İlâhî otoriteye dayandığını vurgular. Eğer 'ahd'e râci kılınırsa mâna 'o ahdi pekiştirip sağlamlaştırdıktan sonra' olur; bu durumda verilen sözün kendi içindeki te'kîd ve bağlayıcılığı öne çıkar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "sarf i'lâl kaidesi ve 2:27 tefsiri",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 55,
+      "tur": "alim",
+      "baslik": "2:27 · Usûl ve Bedel İ'râbı",
+      "sual": "2:27'deki 'مَا أَمَرَ اللَّهُ بِهِ أَن يُوصَلَ' ibâresinde 'أَن يُوصَلَ' masdar-ı müevvelinin 'بِهِ'deki zamîrden bedel-i iştimal mi, yoksa mahzuf bir bâ harf-i cerriyle mecrûr mu olduğu hususundaki nahiv tartışması, mealde parantez içine alınan 'akrabâlar ve mü'minler arasındaki irtibât' kaydını ne ölçüde genişletir veya daraltır?",
+      "cevap": "Eğer 'en yûsale' masdarı 'bihî'deki zamîrden bedel-i iştimal sayılırsa, Allah'ın emrettiği şey bizzat o bağın kendisidir (sıla-i rahim, mümin kardeşliği, peygamberlere ittibâ gibi); fakat başına mahzuf bir 'bi-' (vasl edilmesini emretti) takdir edilirse emir doğrudan 'birleştirme fiiline' yönelir. Mealde parantez içine alınan akraba ve müminler arası irtibat kaydı en meşhur tefsir örneğidir; ancak ibarenin mutlak oluşu sebebiyle ilâhî emirle birleştirilmesi istenen bütün iman, amel ve cemiyet bağları bu hükmün şümulüne girer.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:27 nahiv ve usûl tahlili",
+      "veri_islemi": "serh/2_27.json içine şerh eklendi."
+    },
+    {
+      "no": 56,
+      "tur": "alim",
+      "baslik": "2:28 · Belâgat ve Hâl Cümlesi",
+      "sual": "2:28'deki 'كَيْفَ تَكْفُرُونَ بِاللَّهِ' istifhâmı inkârî midir yoksa taaccübî-tevbîhî midir? Ardından gelen 'وَكُنتُمْ أَمْوَاتًا' cümlesinin hâl vav'ı ile bağlanması hâlinde, şart-ceza veya hâl cümlelerinde mâzî fiilin başına mukadder bir 'قَدْ' takdir edilmesi meselesi Basra ve Kûfe mektepleri arasında nasıl çözümlenir?",
+      "cevap": "Bu istifhâm hem inkârî hem de taaccübî-tevbîhîdir; zira hayatı veren Zât'ı inkâr etmek hem aklen imkânsızdır hem de kınamayı gerektirir. Ardından gelen 've küntüm emvâten' cümlesi hâl cümlesi olduğunda, Basra ekolü mâzî fiilin hâle yaklaşması için başında mukadder bir 'kad' ('ve kad küntüm') bulunmasını şart koşar; Kûfe ekolü ise vav'ın tek başına bağ kurmaya kâfi geldiğini söyleyerek 'kad' takdirini zorunlu görmez. Bu ikilik, cümlenin 'siz vaktiyle ölüler iken' mânasını değiştirmez, yalnız nahiv tahlilinde iki farklı izah yolu sunar.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "Basra-Kûfe hâl cümlesi bahsi",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 57,
+      "tur": "alim",
+      "baslik": "2:28 · Kelâm ve Kur'an İçi Telif",
+      "sual": "2:28'de 'önceden ölü idiniz (كُنتُمْ أَمْوَاتًا) -> diriltti -> öldürecek -> diriltecek' şeklinde sıralanan iki ölüm ve iki diriltme, Mü'min 40:11'deki 'رَبَّنَا أَمَتَّنَا اثْنَتَيْنِ وَأَحْيَيْتَنَا اثْنَتَيْنِ' âyetiyle nasıl telif edilir? Özellikle Berzah ve kabir hayatı bu iki ölüm-diriltme tasnifinin tamlığına karşı bir itiraz teşkil eder mi?",
+      "cevap": "İki âyet birebir örtüşmektedir: İlk ölüm yaratılmadan önceki cansızlık hâli, ilk diriliş dünya hayatı; ikinci ölüm ecelle gelen ölüm, ikinci diriliş ise haşirdeki ebedî diriliştir. Kabir ve Berzah hâli ise bu dünyevî bedenin tam iâdesi değil, ölümle haşir arasındaki ara âlemde ruhun idrâk hâlidir. Bu sebeple müstakil bir dünya veya ahiret dirilişi sayılmaz ve 'iki ölüm, iki hayat' tasnifinin tamlığını bozmaz.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:28 ve 40:11 tefsir-kelâm telifi",
+      "veri_islemi": "serh/2_28.json içine şerh eklendi."
+    },
+    {
+      "no": 58,
+      "tur": "alim",
+      "baslik": "2:29 · İ'râb ve Fıkıh Usûlü",
+      "sual": "2:29'daki 'جَمِيعًا' lafzının 'مَا' ism-i mevsûlünden hâl mi yoksa 'لَكُم'daki zamîrden mi hâl olduğu (yahut te'kîd sayılması) hususunda nahivcilerin ihtilâfı nedir? Ayrıca usûlcülerin 'خَلَقَ لَكُم'daki lâm'ı 'eşyada aslolan ibâhadır' kaidesine delil göstermelerine karşı, eşyadaki ibâha-hazr tartışmasında muhaliflerin yönelttiği mukabil itirazlar nelerdir?",
+      "cevap": "Nahivcilerin ekseriyeti 'cemîan' lafzını 'mâ fil-ardı'daki 'mâ'dan hâl sayar ('yerdekilerin tamamını'); zira bütün nimetlerin istisnasız insana müsahhar kılındığını gösterir. Fıkıh usûlünde cumhur 'leküm'deki lâm-ı temlîk/intifâ'dan hareketle 'eşyada aslolan ibâhadır' derken, hazr (yasaklık) veya tevakkuf görüşünde olanlar 'buradaki fayda ibret ve tefekkürle istifadedir, yahut hitap mutlak mülkiyet değil nimetin zikridir' diye itiraz etmişlerdir. Ancak cumhur, 'sizin için yarattı' beyanının hem maddî hem mânevî istifadeyi şâmil olduğu cevabıyla kaideyi muhafaza etmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "fıkıh usûlü (ibâha-hazr) ve nahiv bahsi",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 59,
+      "tur": "alim",
+      "baslik": "2:29 · Sarf, Belâgat ve İ'tikâd",
+      "sual": "2:29'da 'ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ فَسَوَّاهُنَّ سَبْعَ سَمَاوَاتٍ' buyurulurken 'اسْتَوَىٰ' fiilinin 'إِلَى' ile ta'diye edilmesinin (kasd ve teveccüh), Tâhâ 20:5'teki 'عَلَى' ile ta'diye edilen istivâdan kelâmî farkı nedir? Ayrıca müfred lafızlı 'السَّمَاءِ'ye dönen zamîrin cemi müennes ('هُنَّ') olarak gelmesi belâgat ve iltifat/cins ismi kurallarıyla nasıl izah edilir?",
+      "cevap": "'İstevâ' fiili 'ilâ' ile geçince 'bir işe yönelmek ve kasdetmek' mânasını taşır (2:29'da göğü düzenlemeye yönelmek); 'alâ' ile geçince ise (20:5'te) Arş üzerindeki mutlak hükümranlık ve yüceliği (istîlâ veya keyfiyetsiz istivâ) ifade eder. 'Es-Semâ' kelimesinin tekil gelip ardından zamîrin çoğul ('hünne': onları) dönmesi ise 'semâ'nın burada bütün gökleri içine alan bir cins ismi oluşundandır; üstelik hemen peşinden 'seb'a semâvât' (yedi gök) diyerek o cinsin yedi tabakaya ayrılışı beyan edilmiştir.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "kelâm ve belâgat tahlili",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    },
+    {
+      "no": 60,
+      "tur": "alim",
+      "baslik": "2:29 · Tefsir ve Nüzûl/Yaratılış Sırası",
+      "sual": "2:29'daki 'ثُمَّ' harf-i atfının terâhî-i zamânî ifade etmesi durumunda, Nâziât 79:27-30'daki 'وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَا' âyetiyle zahiren görülen arz-semâ yaratılış sırası ihtilâfı, müfessirlerce 'halk' ile 'dahv' ayrımı üzerinden mi yoksa 'ثُمَّ'nin terâhî-i rütbî/zikrî (anlatım sırası) ifade etmesiyle mi çözümlenir?",
+      "cevap": "Müfessirlerin her iki yolu da işlettiği görülür; ancak en kuvvetli ve yaygın çözüm 'halk' ile 'dahv' ayrımıdır. İbn Abbâs'tan nakledilen ve Fussilet 41:9-12 ile birleşen izaha göre önce arzın maddesi yaratılmış (halk), sonra semâ yedi kat hâlinde tanzim edilmiş, en sonunda ise yer döşenip dağları ve suları çıkarılmıştır (dahv). Bunun yanında 'sümme'nin zaman sırası değil, nimetlerin zikir ve derece sırası (terâhî-i rütbî) bildirdiğini söyleyen âlimler de vardır.",
+      "cevap_turu": "tefsir",
+      "kaynak_durumu": "hâfıza",
+      "kaynak": "2:29, 41:9-12 ve 79:30 tefsir telifi",
+      "veri_islemi": "serh/2_29.json içine şerh eklendi."
+    }
+  ],
+  "kalite": {
+    "talebe": 50,
+    "alim": 10,
+    "ilave_sual_istendi": false
+  }
+}

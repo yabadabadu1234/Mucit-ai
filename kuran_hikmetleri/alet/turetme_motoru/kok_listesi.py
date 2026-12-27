@@ -1,0 +1,75 @@
+import sys as _s, pathlib as _p; _s.path.insert(0, str(next(q / 'alet' for q in _p.Path(__file__).resolve().parents if (q / 'alet' / 'yollar.py').exists())))
+import yollar as Y
+import json
+import os
+import re
+import sys
+
+K = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+KD = os.path.join(Y.KELIME_KAYDI)
+SIRA = 'ءبتثجحخدذرزسشصضطظعغفقكلمنهوياة'
+GURULTU = re.compile('[ـً-ْٰ]')
+GENISLIK = 100
+ARA = ' ' * 4
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import baz_fiil as BF
+
+
+def temiz(k):
+    return GURULTU.sub('', k).replace('ى', 'ي')
+
+
+def anahtar(k):
+    return tuple(SIRA.index(c) for c in k)
+
+
+def topla():
+    sonuc = {}
+    for ad in ('kuranda_var', 'kuranda_yok'):
+        d0 = os.path.join(KD, ad, 'kokler')
+        for fn in sorted(os.listdir(d0)):
+            d = json.load(open(os.path.join(d0, fn), encoding='utf-8'))
+            if 'tur' in d:
+                tur = d['tur']
+            else:
+                d.setdefault('kelimeler', [])
+                tur = BF.kok_turu(d)['tur']
+            k = temiz(d['kok'])
+            if k not in sonuc or ad == 'kuranda_var':
+                sonuc[k] = tur
+    return sonuc
+
+
+def bolum(baslik, kokler):
+    satirlar = [baslik, '']
+    onceki = None
+    cizgi = ''
+    for k in sorted(kokler, key=anahtar):
+        if onceki is not None and k[0] != onceki:
+            satirlar.append(cizgi)
+            satirlar.append('')
+            cizgi = ''
+        onceki = k[0]
+        x = k
+        if cizgi and len(cizgi) + len(ARA) + len(x) > GENISLIK:
+            satirlar.append(cizgi)
+            cizgi = x
+        else:
+            cizgi = cizgi + ARA + x if cizgi else x
+    satirlar.append(cizgi)
+    return '\n'.join(satirlar)
+
+
+def calis():
+    s = topla()
+    fiil = [k for k, t in s.items() if t == 'fiil']
+    isim = [k for k, t in s.items() if t == 'isim']
+    metin = bolum('FİİL KÖKLERİ', fiil) + '\n\n\n' + bolum('İSİM KÖKLERİ', isim) + '\n'
+    with open(os.path.join(KD, 'KOKLER.txt'), 'w', encoding='utf-8') as f:
+        f.write(metin)
+    return len(fiil), len(isim)
+
+
+if __name__ == '__main__':
+    print(calis())

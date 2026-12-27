@@ -1,0 +1,1388 @@
+{
+  "kok": "لبن",
+  "tur": "isim",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 2
+  },
+  "fiil": "süt em",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ل",
+    "fasil": "لب",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Laban: süt",
+  "esas_manalar": "süt{sütlü olmak;dilek, arzu;ağaç özsuyu}|kerpiç",
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "LEBEN",
+        "tur": "i.",
+        "koken": "✅Ar. leben✅",
+        "yazilis": "ﻟﺒﻦ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Süt✅",
+            "misaller": [
+              ["Ne aseldir ne mâ ne hamr u leben / Ol ki Kur’an’da Hak dedi rûşen", "Nesîmî"],
+              ["● Lebenî", "ﻟﺒﻨﻰ"],
+              ["sıf", "nispet eki -і ile"],
+              ["Süte âit, sütle ilgili. ● Lebeniyye", "ﻟﺒﻨﻴّﻪ"],
+              [" Mevâdd-ı lebeniyye: Sütlü maddeler.", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَبَن"]
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "leben",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَللَّبَنُ",
+        "okunus": "el-leben",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Süte denir, Fârisîde şîr derler.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅لَبَنُ الشَّجَرِ [lebenuş-şecer] Ağaçlardan hâsıl olan suya ıtlâk olunur.✅"
+          }
+        ],
+        "kelime": ["لَبَن"]
+      },
+      {
+        "madde": "liban",
+        "koken": "❌كِتَابٌ [kitâb] vezninde❌",
+        "yazilis": "اَللِّبَانُ",
+        "okunus": "el-libân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Emmeğe denir, رَضَاعٌ [redâ] manâsına;✅❌ ve minhu yukâlu: هُوَ أَخُوهُ بِلِبَانِ أُمِّهِ قَالَ الشَّارِحُ وَلَا يُقَالُ بِلَبَنِ أُمِّهِ❌",
+            "misaller": [
+              ["هُوَ أَخُوهُ بِلِبَانِ أُمِّهِ قَالَ الشَّارِحُ وَلَا يُقَالُ بِلَبَنِ أُمِّهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لِبَان"]
+      },
+      {
+        "madde": "Lubna",
+        "koken": "❌بُشْرَى [buşrâ] vezninde❌",
+        "yazilis": "لُبْنَى",
+        "okunus": "Lubnâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir hatun ismidir.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅bir feresin adıdır.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅bir şecer ismidir ki asel kıvâmında bi-nefsihi seyelân eder, zamkı olur, niteki “ع،س،ل” mâddesinde beyân olundu ki tahrîfle asel-bend dedikleri buhûrdur.✅"
+          }
+        ],
+        "kelime": ["لُبْنَى"]
+      },
+      {
+        "madde": "telbin",
+        "koken": "❌تَفْعِيلٌ [tefîl] vezninde❌",
+        "yazilis": "اَلتَّلْبِينُ",
+        "okunus": "et-telbîn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kerpiç kesmek manâsınadır;✅❌ yukâlu: لَبَّنَ الرَّجُلُ إِذَا اتَّخَذَ اللَّبَنَ ❌✅Ve تَلْبِينٌ [telbîn] تَلْبِينَةٌ [telbînet] dediği taâma denir, ke-mâ se-yuzkeru.✅",
+            "misaller": [
+              ["لَبَّنَ الرَّجُلُ إِذَا اتَّخَذَ اللَّبَنَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["تَلْبِين"]
+      },
+      {
+        "madde": "et-telbînet",
+        "yazilis": "اَلتَّلْبِينُ",
+        "okunus": "et-telbîn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلتَّلْبِينَةُ [et-telbînet]✅❌ (tâların fethiyle)❌✅ Bir türlü bulamaç aşına denir ki un kepeğini süt ile ve bal ile âmîhte edip tertîb ederler.✅"
+          }
+        ],
+        "kelime": ["تَلْبِين"]
+      },
+      {
+        "madde": "Elban",
+        "koken": "❌سَحْبَانُ [sahbân] vezninde❌",
+        "yazilis": "أَلْبَانُ",
+        "okunus": "Elbân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "❌Bir belde adıdır.❌✅ Şârih der ki Gaznîn nâm şehre iki merhale mesâfede vâkidir.✅"
+          }
+        ],
+        "kelime": ["أَلْبَان"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "leben",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَللَّبَنُ",
+        "okunus": "el-leben",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅İsm-i cinsdir, süt manâsında.✅"
+          }
+        ],
+        "kelime": ["لَبَن"]
+      },
+      {
+        "madde": "liban",
+        "koken": "❌lâmın kesriyle❌",
+        "yazilis": "اَللِّبَانُ",
+        "okunus": "el-libân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Emmek, رَضَاعَةٌ [redâat] gibidir veznen ve manen;✅❌ yukâlu: هُوَ أَخُوهُ بِلِبَانِ أُمِّهِ ❌✅İbnus-Sikkît eyitti: ✅❌هُوَ أَخُوهُ بِلَبَنِ أُمِّهِ ❌✅denmez, zîrâ لَبَنٌ [leben] içilen süte derler.✅",
+            "misaller": [
+              ["هُوَ أَخُوهُ بِلِبَانِ أُمِّهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لِبَان"]
+      },
+      {
+        "madde": "lubna",
+        "koken": "❌lâmın zammı ve bânın sükûnu ve elifin kasrıyla❌",
+        "yazilis": "اَللُّبْنَى",
+        "okunus": "el-lubnâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir ağaçtır ki onun asel gibi lezîz sütü olurve gâh olur onunla buhûr edinirler.✅"
+          }
+        ],
+        "kelime": ["لُبْنَى"]
+      },
+      {
+        "madde": "telbin",
+        "koken": "❌alâ-vezni اَلتَّكْرِيم [et-tekrîm]❌",
+        "yazilis": "اَلتَّلْبِينُ",
+        "okunus": "et-telbîn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kerpiç kesmek;✅❌ yukâlu: لَبَّنَ الرَّجُلُ تَلْبِينًا إِذَا اتَّخَذَهُ❌",
+            "misaller": [
+              ["لَبَّنَ الرَّجُلُ تَلْبِينًا إِذَا اتَّخَذَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["تَلْبِين"]
+      },
+      {
+        "madde": "el-libnet",
+        "koken": "❌lâmın kesri ve bânın sükûnuyla❌",
+        "yazilis": "اَللِّبْنَةُ",
+        "okunus": "el-libnet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kezâlik kerpiç manâsında lügattir, İbnus-Sikkît rivâyeti üzere.✅"
+          }
+        ],
+        "kelime": ["لِبْنَة"]
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "leben",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Süt✅"
+          }
+        ],
+        "kelime": ["لَبَن"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "لَبَنَ",
+      "metin": "(لَبَنَ) اللَّامُ وَالْبَاءُ وَالنُّونُ أَصْلٌ صَحِيحٌ يَتَفَرَّعُ مِنْهُ كَلِمَاتٌ، وَهُوَ اللَّبَنُ الْمَشْرُوبُ. يُقَالُ: لَبِنْتُهُ أَلْبِنُهُ، إِذَا سَقَيْتَهُ اللَّبَنَ. وَفُلَانٌ لَابِنٌ، أَيْ عِنْدَهُ لَبَنٌ، كَمَا يُقَالُ تَامِرٌ. قَالَ:\nوَغَرَرْتَنِي وَزَعَمْتَ أَنَّكَ ... لَابِنٌ بِالصَّيْفِ تَامِرْ\nوَالْمُلْبِنُ: الْكَثِيرُ اللَّبَنِ. وَنَاقَةٌ لَبِنَةٌ: غَزِيرَةٌ. وَإِذَا نَزَلَ لَبَنُهَا فِي ضَرْعِهَا فَهِيَ مُلْبِنٌ، وَإِنْ كَانَتْ ذَاتَ لَبَنٍ فَهِيَ لَبُونٌ، غَزِيرَةً كَانَتْ أَوْ بَكِيئَةً. وَرَجُلٌ مَلْبُونٌ، إِذَا سَفِهَ عَنْ كَثْرَةِ شُرْبِ اللَّبَنِ. وَأَمَّا الْفَرَسُ الْمَلْبُونُ فَالَّذِي يُقْفَى بِاللَّبَنِ: يُؤْثَرُ بِهِ. وَيُقَالُ: كَمْ لُبْنُ غَنَمِكَ وَلِبْنُهَا، أَيْ كَمْ ذَوَاتُ الدَّرِّ مِنْهَا.\nوَمِمَّا شَذَّ عَنْ هَذَا الْبَابِ [اللَّبَنُ] : وَجَعُ الْعُنُقِ مِنَ الْوِسَادِ، يُقَالُ رَجُلٌ لَبِنٌ، إِذَا كَانَ بِهِ ذَلِكَ الْوَجَعُ. وَمِنْهُ اللَّبِنَةُ مِنَ الطِّينِ. قَالَ ابْنُ السِّكِّيتِ: هُوَ أَخُوهُ بِلِبَانِ أُمِّهِ، وَلَا يُقَالُ بِلَبَنِ أُمِّهِ، إِنَّمَا اللَّبَنُ الَّذِي يُشْرَبُ. وَالَّذِي أَنْكَرَهُ ابْنُ السِّكِّيتِ فَغَيْرُ مُنْكَرٍ; لِأَنَّ ذَلِكَ مَأْخُوذٌ مِنَ اللَّبَنِ الْمَشْرُوبِ، كَأَنَّهُمَا تَلَابَنَا لِبَانًا، كَمَا يُقَالُ تَقَاتَلَا قِتَالًا. وَكَانَ يَنْبَغِي أَنْ يَقُولَ: هُوَ مِنَ اللَّبَنِ، وَلَكِنَّهُ لَا يُقَالُ بِلَبَنِ أُمِّهِ إِنَّمَا يُقَالُ بِلِبَانِ أُمِّهِ.\nوَمِمَّا يُقَارِبُ هَذَا اللَّبَانُ: الصَّدْرُ، بِفَتْحِ اللَّامِ. وَاللُّبَانُ: الْكُنْدُرُ، كَأَنَّهُ لَبَنٌ يَتَحَلَّبُ مِنْ شَجَرَةٍ. وَالْقِيَاسُ فِيهِ وَاحِدٌ. وَمِنْهُ اللُّبَانَةُ، وَهِيَ الْحَاجَةُ. وَقَدْ يُمْكِنُ أَنْ يُحْمَلَ عَلَى الْبَابِ بِضَرْبٍ مِنَ الْقِيَاسِ، إِلَّا أَنَّهُ إِلَى الشُّذُوذِ أَقْرَبُ.",
+      "baslik_tr": "✅Lebene (لَبَنَ)✅",
+      "metin_tr": "✅(Lebene) Lâm, bâ ve nûn, kendisinden kelimeler türeyen sahih bir asıldır; o da içilen sütür. ‘Lebintühû elbinühû’: ona süt içirdiğinde denir. ‘Fülânün lâbin’: yani yanında süt var, ‘tâmir’ denmesi gibi. Şöyle denmiştir:\nBeni aldattın ve iddia ettin ki ... yazın süt ve hurma sâhibisin\n‘Mülbin’: sütü çok olandır. ‘Nâka lebine’: bol sütlü. Sütü memesine indiğinde ‘mülbin’dir; süt sâhibi ise ‘lebûn’dur, bol sütlü olsun az sütlü olsun. ‘Racülün melbûn’: çok süt içmekten sefihleştiğinde. ‘Feresü’l-melbûn’ ise sütle beslenen attır: ona süt tercih edilir. ‘Kem lübnü ganemike ve libnühâ’ denir, yani onlardan sütü olanlar kaç tane.\nBu bâbdan şâz olan [lebene]: yastıktan boynun ağrımasıdır; bu ağrı olduğunda ‘racülün lebinün’ denir. Bundan çamurdan tuğla ‘lebine’. İbnü’s-Sikkît dedi: ‘Hüve ehûhü bi-libâni ümmihî’ denir, ‘bi-lebeni ümmihî’ denmez; çünkü ‘leben’ içilen şeydir. İbnü’s-Sikkît’in inkâr ettiği şey ise inkâr edilemez; çünkü bu, içilen sütten alınmıştır; sanki ikisi birbirine ‘libân’ içirmişlerdir, ‘tekâtelâ kitâlen’ denmesi gibi. ‘Hüve mine’l-leben’ demesi gerekirdi, ama ‘bi-lebeni ümmihî’ denmez, ‘bi-libâni ümmihî’ denir.\nBuna yakın olan ‘lebân’: göğüstür, lâmın fethasıyla. ‘Lübân’: kündürdür, sanki bir ağaçtan sızan süttür. Kıyâs bunda birdir. Bundan ‘lübâne’ de vardır, ki ihtiyaçtır. Bir çeşit kıyâsla bâba hamledilmesi mümkündür, ancak şüzûza daha yakındır.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "اللام والباء",
+    "baslik": "لبن",
+    "mihveri": "احتواءُ الباطن على لطيفٍ من شأنه أن يَخرج ثم يتمسك (يتخثر) أو يَظهر- كاحتواء الحيوانات على لبنها، وكذلك الشجر. (وكلاهما يتماسك: فاللبن يروب ولبن الشجر يَتلزَّج) والسِمَن والشَحم مادة لطيفة الجَسّ مُحتَواة في البدن. ولَبانُ البعير والفرس كُتْلةٌ مرَّبعة في الصدر تبدو كأنها صُلْبة في حين أنها رِخْوة من الداخل (يُنحَر العير بطعنه في لَبَّته التي هي وَسَط اللَبان) وفي البقر تتدلَّى من الصدر لَبَّةٌ أو لَبَب (= جِلْدة) كأنما تدلِّيها بسبب غزارة رقّة أَصْلها، ويتأتى أن يكون لَبان البعير والفرس محمولًا عليها في الرقة الباطنية. ومن ذلك \"اللِبْنة - بالكسر وكفَرِحة: التي يُبنَى بها، وهو المضروب من الطين مُرَبَّعًا، والمِلْبَن - بالكسر: قالبُه \". وتماسُكه تَصلُّبه، ولُطفه نسبي أي بالنسبة للمَدَر والحجارة غير المنتظمة التي يُبنى بها). ومنه كذلك \"اللُبُنَى- بالضم والقَصر: شجرة لها لَبَنٌ يقال له: عَسَلُ لُبْنَى. واللُبان- كغراب: الكُنْدُر \" (ذاك الذي يمضغ في باطن الفم). ومنه \"لَبِنةُ القميص: جرُبّانه أو بَنِيقَتُه (تُبطِّن حافات الجيب بطبقة لطيفة؛ والتماسك أنها تُقِيم فتحةَ الجيب فلا تنثني)، واللَبَن (4/1952) - محركة: وَجَعُ العنق حتى لا يقدر أن يلتفت \" (تماسك. ولطفه أنه في الباطن، أو نُظِر فيه إلى جزء المعنى). ومن معنويِّ ذلك: \"اللُبانة - كرُخامة: الحاجة من غير فاقة (يراد ضمُّها أي إمساكها وليست حادة) والتلبُّن: التلدُّن والتمكُث \" (تماسك مع فتور باطنيّ - لُطف). والذي ورد في القرآن الكريم من التركيب: اللبنُ ذاك الذي يُحلَب {نُسْقِيكُمْ مِمَّا فِي بُطُونِهِ مِنْ بَينِ فَرْثٍ وَدَمٍ لَبَنًا",
+    "tam_metin": "{فِيهَا أَنْهَارٌ مِنْ مَاءٍ غَيرِ آسِنٍ وَأَنْهَارٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ} [محمد: 15]\n\"اللَبَن - محركة: ذلك المائع الأبيض المغذي الذي يُحلَب من الشاء والنُوق والبقر. ولَبَنُ كلِّ شجرة: ماؤها. والمَلْبُون: الجمل السَمين الكثير اللحم. واللَبَان - كالسحاب: الصدر أو وَسَطُه أو ما بين الثديين، والتَلْبِينة: حِساء يُعمل من دقيق أو نُخَالة ويُجعل فيها عَسَلٌ \".\n° المعنى المحوري\nاحتواءُ الباطن على لطيفٍ من شأنه أن يَخرج ثم يتمسك (يتخثر) أو يَظهر- كاحتواء الحيوانات على لبنها، وكذلك الشجر. (وكلاهما يتماسك: فاللبن يروب ولبن الشجر يَتلزَّج) والسِمَن والشَحم مادة لطيفة الجَسّ مُحتَواة في البدن. ولَبانُ البعير والفرس كُتْلةٌ مرَّبعة في الصدر تبدو كأنها صُلْبة في حين أنها رِخْوة من الداخل (يُنحَر العير بطعنه في لَبَّته التي هي وَسَط اللَبان) وفي البقر تتدلَّى من الصدر لَبَّةٌ أو لَبَب (= جِلْدة) كأنما تدلِّيها بسبب غزارة رقّة أَصْلها، ويتأتى أن يكون لَبان البعير والفرس محمولًا عليها في الرقة الباطنية.\nومن ذلك \"اللِبْنة - بالكسر وكفَرِحة: التي يُبنَى بها، وهو المضروب من الطين مُرَبَّعًا، والمِلْبَن - بالكسر: قالبُه \". وتماسُكه تَصلُّبه، ولُطفه نسبي أي بالنسبة للمَدَر والحجارة غير المنتظمة التي يُبنى بها). ومنه كذلك \"اللُبُنَى- بالضم والقَصر: شجرة لها لَبَنٌ يقال له: عَسَلُ لُبْنَى. واللُبان- كغراب: الكُنْدُر \" (ذاك الذي يمضغ في باطن الفم). ومنه \"لَبِنةُ القميص: جرُبّانه أو بَنِيقَتُه (تُبطِّن حافات الجيب بطبقة لطيفة؛ والتماسك أنها تُقِيم فتحةَ الجيب فلا تنثني)، واللَبَن\n(4/1952)\n- محركة: وَجَعُ العنق حتى لا يقدر أن يلتفت \" (تماسك. ولطفه أنه في الباطن، أو نُظِر فيه إلى جزء المعنى).\nومن معنويِّ ذلك: \"اللُبانة - كرُخامة: الحاجة من غير فاقة (يراد ضمُّها أي إمساكها وليست حادة) والتلبُّن: التلدُّن والتمكُث \" (تماسك مع فتور باطنيّ - لُطف).\nوالذي ورد في القرآن الكريم من التركيب: اللبنُ ذاك الذي يُحلَب {نُسْقِيكُمْ مِمَّا فِي بُطُونِهِ مِنْ بَينِ فَرْثٍ وَدَمٍ لَبَنًا خَالِصًا} [النحل: 66، وهذا ما في محمَّد: 15].\n° معنى الفصل المعجمي (لب): اللزوم أي التلازم والتداخل كما يتمثل ذلك في لُب الجوز ونحوه - في (لبب)، وفي ملازمة المكان والبقاء فيه مدة - في (لبث)، وفي حبس الأشياء في اللبيد الجوالق الضخم وتناشب الشعر ونحوه في اللِبْد - في (لبد)، وفي تلازم البأس واللابس ودخول الأعضاء في اللباس- في (لبس)، وفي تولد البن في باطن الحي في (لبن).",
+    "fasil_ozeti": "° معنى الفصل المعجمي (لب): اللزوم أي التلازم والتداخل كما يتمثل ذلك في لُب الجوز ونحوه - في (لبب)، وفي ملازمة المكان والبقاء فيه مدة - في (لبث)، وفي حبس الأشياء في اللبيد الجوالق الضخم وتناشب الشعر ونحوه في اللِبْد - في (لبد)، وفي تلازم البأس واللابس ودخول الأعضاء في اللباس- في (لبس)، وفي تولد البن في باطن الحي في (لبن).",
+    "mihveri_tr": "✅Bâtının, çıkması, sonra tutunması (pıhtılaşması) yahut görünmesi tabiatında olan latîf bir şeyi ihtivâ etmesidir – hayvanların sütlerini ihtivâ etmesi gibi, ağaç da öyle (ikisi de kenetlenir: süt kesilir ve ağacın sütü yapışkanlaşır); semizlik ve yağ, bedende ihtivâ edilen, dokunuşa latîf bir maddedir. Devenin ve atın ‘lebânı’, göğüste dört köşe bir yığındır; içi yumuşak olduğu hâlde sanki sert görünür (deve, lebbesine – lebânın ortası – bıçaklanarak boğazlanır), sığırda ise göğüsten bir lebbe veya lebeb (= deri) sarkar, sanki asılının inceliğinin çokluğundan sarkmıştır; devenin ve atın lebânı da bâtınî incelikte buna hamledilebilir. Bundan: ‘el-libne – kesre✅❌ ile ve ferihe vezninde: ❌✅kendisiyle bina yapılan, çamurdan dört köşe vurulandır, ‘el-milben – kesre ile: kalıbıdır’. Kenetlenmesi katılaşmasıdır, latîfliği nisbîdir; yani bina yapılan kerpiç ve düzensiz taşlara nisbetle. Bundan ayrıca: ‘el-lübenâ – zamme ve maksûr: sütü olan ağaç; ona ‘asel-i lübnâ’ denir. ‘El-lübân –✅❌ gurâb vezninde: ❌✅kündür’ (ağzın içinde çiğnenen). Bundan: ‘lebinetü’l-kamîs: gömleğin yakası veya benîkası’ (cebin kenarlarını latîf bir tabakayla astarlar; kenetlenmesi, cep açıklığını ayakta tutup bükülmemesidir), ‘ve’l-leben (4/1952) – harekeli: boynun, dönemeyecek kadar ağrımasıdır’ (kenetlenme; latîfliği bâtında olmasıdır, yahut mânânın cüzü gözetilmiştir). Bunun mânevîsinden: ‘el-lübâne –✅❌ rühâme vezninde: ❌✅yoksulluk olmaksızın ihtiyaç’ (onu toplamak, yani tutmak murâd edilir ve şiddetli değildir) ‘ve’t-telebbün: oyalanma ve durma’ (bâtınî gevşeklikle kenetlenme – latîflik). Kur’an-ı Kerîm’de bu terkipten gelen, sağılan süttür: {Size, karınlarındakinden, tezek ile kanın arasından süt içiriyoruz , halis} [Nahl: 66; Muhammed: 15'teki de budur].✅"
+  },
+  "zemahseri": {
+    "hakikat": "فلان أيمن من اللبن، ولبنت القوم: سقيتهم اللبن، وفرس ملبون ولبين: مقتفًى باللبن، وهو لابن وتامر، وألبن القوم، وقوم ملبنون: كثر عندهم، وناقة لبون: ذات لبن، ونوق لُبْنٌ ولُبُنٌ، وكم لُبْنث غنمك؟ وهو أخوه بلبان أمه، وتقول: حملتني على لبانها، وأرضعتني بلبانها. وما قضيت منه لبانتي: نهمتي. واتخذ تلبينة وهي حساء من نخالة. وجاء فلان يستلبن: يطلب لبناً لضيفه أو عياله.",
+    "mecaz": "لبنه بالعصا والحجر: ضربه،\nوهو من قوله:\nتحية بينهم ضرب وجيع\nوظلّوا يرتمون ببنات اللبون إذا ارتموا بصخور عظام. ولبن القميص: جعل له لبنتين. \" وهما فرسا رهان، ورضيعا لبان \". وقال:\nوأرضع حاجةً بلبان أخرى ... كذاك الحاج ترضع باللبان",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "48959",
+      "arapca": ["كَلْكَلٌ", "نَحْرٌ", "لَبَانٌ", "صَدْرٌ"],
+      "ingilizce": [],
+      "tanim": "عنق الكائن وهي فقرات العمود الفقري وما يجاورها من تراكيب داخلية سواء لبلع الطعام أو للتنفس تمتد من أسفل الجمجمة إلى بداية القفص الصدري",
+      "misal": "أحسَّ بِألمٍ في _ه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49499",
+      "arapca": ["لَبَنٌ"],
+      "ingilizce": [],
+      "tanim": "حليب مُعالج بطرق مخصصة بحيث يصبح ذو قوام متوسط الصلابة ومختلف النكهة ذو حموضة نسبية",
+      "misal": "يُنتج مصنع ال_ كميات هائلة يومياً، وتزوّده مزرعتنا بكميات كبيرة من الحليب الطبيعي الطازج",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49942",
+      "arapca": ["لَبَنَ"],
+      "ingilizce": [],
+      "tanim": "أأسقى شخصاً اللبن",
+      "misal": "_ صديقي حين زارني في المزرعة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51092",
+      "arapca": ["لَبَنٌ"],
+      "ingilizce": [],
+      "tanim": "السائل الذي يدره ثَدْي الأم من الحيوانات اللَبُونَة لإطعام وَلِيدها",
+      "misal": "_ الأم أهم أنواع الغذاء للطفل في سنوات عمره الأولى",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Özel usûllerle işlenmiş süt; öyle ki orta katılıkta, farklı lezzette, nisbî ekşilikte bir kıvam alır.",
+      "misal": "Süt fabrikası günde muazzam miktarlar üretir; çiftliğimiz ona büyük miktarda taze tabiî süt temin eder."
+    },
+    {
+      "tanim": "Bir kişiye süt içirdim.",
+      "misal": "Çiftliği ziyaret ettiğinde dostuma süt içirdim."
+    },
+    {
+      "tanim": "Süt veren hayvanların, yavrularını beslemek için anne memesinin akıttığı sıvı.",
+      "misal": "Anne sütü, çocuğun ömrünün ilk yıllarında gıdanın en mühim nevidir."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "لبنان",
+      "tur": "name",
+      "baslik": "لُبْنَان • (lubnān) m or f",
+      "etim_sablon": [
+        ["der", "Proto-West Semitic *laban- (“white”)"],
+        ["cog", "Hebrew לָבָן (lāḇān, “white”)"],
+        ["cog", "Biblical Hebrew לְבָנוֹן (ləḇānôn)"]
+      ],
+      "anlam": ["Lebanon (a country in West Asia in the Middle East)"],
+      "okunus": ["lubnān"],
+      "ipa": ["/lub.naːn/"],
+      "torunlar": [
+        ["arz", "لبنان", "libnān"],
+        ["acw", "لبنان", "libnān"],
+        ["mt", "Libanu", ""],
+        ["ary", "لبنان", "lubnān"],
+        ["apc", "لبنان", "libnēn"],
+        ["ajp", "لبنان", "lubnān"],
+        ["aeb", "لبنان", "lobnēn"],
+        ["ms", "Lubnan", ""],
+        ["ota", "لبنان", "Lübnan"],
+        ["ps", "لبنان", "lubnān"],
+        ["fa", "", ""],
+        ["so", "Lubnaan", ""],
+        ["ur", "لِبْنان", "libnān"]
+      ],
+      "etimoloji": 0,
+      "anlam_tr": ["Lübnan (Orta Doğu’da, Batı Asya’da bir ülke)"]
+    },
+    {
+      "madde": "لبن",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "لَبَن • (laban) m (plural أَلْبَان (ʔalbān) or لِبَان (libān))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["inh", "Proto-West Semitic *laban-"]
+      ],
+      "esanlamli": ["حَلِيب", "زَبَادِيّ", "لَبَن رَائِب", "رَوْب", "يُوغُرْت", "مَاسْت", "جُغْرَات ~ صُقْرَاط"],
+      "anlam": [
+        "milk",
+        "coagulated sour milk; yogurt (often strained yogurt); “leban”",
+        "coagulated milk drink specifically (i.e. excluding yoghurt); yoghurt or buttermilk drink.",
+        "اَلْأَلْبَان (al-ʔalbān): dairy products"
+      ],
+      "etiket": ["Arabic", "Egypt", "Iraq", "Kuwait", "Levantine", "Morocco", "Standard", "colloquial", "uncountable"],
+      "okunus": ["laban"],
+      "ipa": ["/la.ban/"],
+      "torunlar": [
+        ["arz", "لبن", "laban"],
+        ["afb", "لِبَن", "liban"],
+        ["acw", "لبن", "laban"],
+        ["acm", "لِبَن", "liban"],
+        ["ary", "لبن", "lban"],
+        ["ajp", "لبن", "laban"],
+        ["ota", "لبن", "leben"]
+      ],
+      "etimoloji": 1,
+      "anlam_tr": [
+        "süt",
+        "kesilmiş ekşi süt; yoğurt (çoğunlukla süzme yoğurt); “leban”",
+        "bilhassa kesilmiş süt içeceği (yoğurt hariç); yoğurt veya ayran içeceği.",
+        "اَلْأَلْبَان (al-ʔalbān): süt mamulleri"
+      ]
+    },
+    {
+      "madde": "لبن",
+      "tur": "noun",
+      "etim_no": "2.1",
+      "etim_sablon": [
+        ["cog", "Hebrew לְבֵנָה (ləḇenā́, “brick”)"],
+        ["bor", "Aramaic לְבִינְּתָּא (ləḇinṯā, ləḇittā)"],
+        ["cog", "Classical Syriac ܠܒܬܐ (ləḇettā)"],
+        ["der", "Akkadian 𒋞 (SIG₄ /⁠libittu⁠/)"],
+        ["cog", "Ugaritic 𐎍𐎁𐎐𐎚 (lbnt)"],
+        ["ar-root", "ل ب ن (l b n)"]
+      ],
+      "anlam": ["bricks, adobes"],
+      "etiket": ["collective"],
+      "okunus": ["libn", "labin"],
+      "ipa": ["/libn/", "/la.bin/"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["tuğlalar, kerpiçler"]
+    },
+    {
+      "madde": "لبن",
+      "tur": "verb",
+      "etim_no": "2.2",
+      "baslik": "لَبَّنَ • (labbana) II (non-past يُلَبِّنُ (yulabbinu), verbal noun تَلْبِين (talbīn))",
+      "etim_sablon": [
+        ["denominal verb", "Denominal verb"]
+      ],
+      "anlam": ["to make brick"],
+      "okunus": ["labbana"],
+      "ipa": ["/lab.ba.na/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["tuğla yapmak"]
+    },
+    {
+      "madde": "لبناني",
+      "tur": "adj",
+      "baslik": "لُبْنَانِيّ • (lubnāniyy) (feminine لُبْنَانِيَّة (lubnāniyya), masculine plural لُبْنَانِيُّون (lubnāniyyūn), feminine plural لُبْنَانِيَّات (lubnāniyyāt))",
+      "anlam": ["Lebanese"],
+      "okunus": ["lubnāniyy"],
+      "etimoloji": 4,
+      "anlam_tr": ["Lübnanlı"]
+    },
+    {
+      "madde": "ألباني",
+      "tur": "adj",
+      "baslik": "أَلْبَانِيّ • (ʔalbāniyy) (feminine أَلْبَانِيَّة (ʔalbāniyya), masculine plural أَلْبَانِيُّون (ʔalbāniyyūn) or أَلْبَان (ʔalbān), feminine plural أَلْبَانِيَّات (ʔalbāniyyāt))",
+      "anlam": ["Albanian"],
+      "okunus": ["ʔalbāniyy"],
+      "ipa": ["/ʔal.baː.nijj/"],
+      "bag": "müştak",
+      "etimoloji": 5,
+      "anlam_tr": ["Arnavut"]
+    },
+    {
+      "madde": "ألباني",
+      "tur": "noun",
+      "baslik": "أَلْبَانِيّ • (ʔalbāniyy) m (plural أَلْبَانِيُّون (ʔalbāniyyūn) or أَلْبَان (ʔalbān), feminine أَلْبَانِيَّة (ʔalbāniyya))",
+      "anlam": ["Albanian"],
+      "okunus": ["ʔalbāniyy"],
+      "ipa": ["/ʔal.baː.nijj/"],
+      "bag": "müştak",
+      "etimoloji": 5,
+      "anlam_tr": ["Arnavut"]
+    },
+    {
+      "madde": "التبن",
+      "tur": "verb",
+      "baslik": "اِلْتَبَنَ • (iltabana) VIII (non-past يَلْتَبِنُ (yaltabinu), verbal noun اِلْتِبَان (iltibān))",
+      "anlam": ["to suckle, to suck milk"],
+      "okunus": ["iltabana"],
+      "anlam_tr": ["emzirmek, süt emmek"]
+    },
+    {
+      "madde": "ألبان",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "أَلْبَان • (ʔalbān) m pl",
+      "anlam": ["plural of لَبَن (laban)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["لَبَن"],
+      "okunus": ["ʔalbān"],
+      "bag": "asıl madde",
+      "anlam_tr": ["لَبَن (laban) kelimesinin cemisi"]
+    },
+    {
+      "madde": "لبان",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "لُبَان • (lubān) m",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["olibanum, frankincense", "any kind of gum or resin", "chewing gum"],
+      "okunus": ["lubān"],
+      "ipa": ["/lu.baːn/", "/law.baːn/"],
+      "anlam_tr": ["günlük, buhur", "her türlü zamk veya reçine", "sakız"]
+    },
+    {
+      "madde": "لبان",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "لِبَان • (libān) m pl",
+      "etim_sablon": [
+        ["nonlemma", "See the etymology of the corresponding lemma form."]
+      ],
+      "anlam": ["plural of لَبَن (laban)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["لَبَن"],
+      "okunus": ["libān"],
+      "bag": "asıl madde",
+      "etimoloji": 7,
+      "anlam_tr": ["لَبَن (laban) kelimesinin cemisi"]
+    },
+    {
+      "madde": "لبان",
+      "tur": "adj",
+      "etim_no": "2",
+      "baslik": "لِبَان • (libān)",
+      "etim_sablon": [
+        ["nonlemma", "See the etymology of the corresponding lemma form."]
+      ],
+      "anlam": ["masculine plural of لَبَن (laban)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["لَبَن"],
+      "okunus": ["libān"],
+      "bag": "asıl madde",
+      "etimoloji": 7,
+      "anlam_tr": ["لَبَن (laban) kelimesinin müzekker cemisi"]
+    },
+    {
+      "madde": "التبان",
+      "tur": "noun",
+      "baslik": "اِلْتِبَان • (iltibān) m",
+      "anlam": ["verbal noun of اِلْتَبَنَ (iltabana) (form VIII)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["اِلْتَبَنَ"],
+      "okunus": ["iltibān"],
+      "bag": "asıl madde",
+      "anlam_tr": ["اِلْتَبَنَ (iltabana, bâb VIII) fiilinin masdarı"]
+    },
+    {
+      "madde": "تلبين",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "تَلْبِين • (talbīn) m",
+      "anlam": ["verbal noun of لَبَّنَ (labbana) (form II)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["لَبَّنَ"],
+      "okunus": ["talbīn"],
+      "bag": "asıl madde",
+      "anlam_tr": ["لَبَّنَ (labbana, bâb II) fiilinin masdarı"]
+    },
+    {
+      "madde": "يلبن",
+      "tur": "verb",
+      "baslik": "يلبن (form II)\n# يُلَبِّنُ (yulabbinu) /ju.lab.bi.nu/: third-person masculine singular non-past active indicative of لَبَّنَ (labbana)\n# يُلَبِّنَّ (yulabbinna) /ju.lab.bin.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of لَبَّنَ (labbana)\n# يُلَبَّنُ (yulabbanu) /ju.lab.ba.nu/: third-person masculine singular non-past passive indicative of لَبَّنَ (labbana)\n# يُ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulabbinu", "labbana", "yulabbinna"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبانية",
+      "tur": "noun",
+      "baslik": "أَلْبَانِيَّة • (ʔalbāniyya) f (plural أَلْبَانِيَّات (ʔalbāniyyāt), masculine أَلْبَانِيّ (ʔalbāniyy))",
+      "anlam": ["female equivalent of أَلْبَانِيّ (ʔalbāniyy)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["أَلْبَانِيّ"],
+      "okunus": ["ʔalbāniyya"],
+      "bag": "müştak",
+      "anlam_tr": ["أَلْبَانِيّ (ʔalbāniyy) kelimesinin müennesi"]
+    },
+    {
+      "madde": "ألبانية",
+      "tur": "adj",
+      "baslik": "أَلْبَانِيَّة • (ʔalbāniyya)",
+      "anlam": ["feminine singular of أَلْبَانِيّ (ʔalbāniyy)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["أَلْبَانِيّ"],
+      "okunus": ["ʔalbāniyya"],
+      "bag": "müştak",
+      "anlam_tr": ["أَلْبَانِيّ (ʔalbāniyy) kelimesinin müfred müennesi"]
+    },
+    {
+      "madde": "لبنانية",
+      "tur": "adj",
+      "baslik": "لُبْنَانِيَّة • (lubnāniyya)",
+      "anlam": ["feminine singular of لُبْنَانِيّ (lubnāniyy)"],
+      "etiket": ["feminine", "form-of", "singular"],
+      "form_of": ["لُبْنَانِيّ"],
+      "okunus": ["lubnāniyya"],
+      "bag": "asıl madde",
+      "etimoloji": 7,
+      "anlam_tr": ["لُبْنَانِيّ (lubnāniyy) kelimesinin müfred müennesi"]
+    },
+    {
+      "madde": "لبنانيون",
+      "tur": "adj",
+      "baslik": "لُبْنَانِيُّون • (lubnāniyyūn)",
+      "anlam": ["masculine plural of لُبْنَانِيّ (lubnāniyy)"],
+      "etiket": ["form-of", "masculine", "plural"],
+      "form_of": ["لُبْنَانِيّ"],
+      "okunus": ["lubnāniyyūn"],
+      "bag": "asıl madde",
+      "etimoloji": 7,
+      "anlam_tr": ["لُبْنَانِيّ (lubnāniyy) kelimesinin müzekker cemisi"]
+    },
+    {
+      "madde": "لبنت",
+      "tur": "verb",
+      "baslik": "لبنت (form II)\n# لَبَّنْتُ (labbantu) /lab.ban.tu/: first-person singular past active of لَبَّنَ (labbana)\n# لَبَّنْتَ (labbanta) /lab.ban.ta/: second-person masculine singular past active of لَبَّنَ (labbana)\n# لَبَّنْتِ (labbanti) /lab.ban.ti/: second-person feminine singular past active of لَبَّنَ (labbana)\n# لَبَّنَتْ (labbanat) /lab.ba.nat/: third-person feminine singular past active of لَبَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbantu", "labbana", "labbanta"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبن",
+      "tur": "verb",
+      "baslik": "تلبن (form II)\n# تُلَبِّنُ (tulabbinu) /tu.lab.bi.nu/: inflection of لَبَّنَ (labbana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُلَبِّنَّ (tulabbinna) /tu.lab.bin.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of لَبَّنَ (labbana)\n# تُلَبِّنَ (tulabbina) /tu.lab.bi.na/: inflect",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinu", "labbana", "tulabbinna"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبنين",
+      "tur": "verb",
+      "baslik": "تُلَبِّنِينَ • (tulabbinīna) (form II) /tu.lab.bi.niː.na/\n# second-person feminine singular non-past active indicative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinīna", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبني",
+      "tur": "verb",
+      "baslik": "تُلَبِّنِي • (tulabbinī) (form II) /tu.lab.bi.niː/\n# second-person feminine singular non-past active subjunctive/jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinī", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبني",
+      "tur": "adj",
+      "etim_no": "1",
+      "baslik": "لَبَنِيّ • (labaniyy) (feminine لَبَنِيَّة (labaniyya), masculine plural لَبَنِيُّون (labaniyyūn), feminine plural لَبَنِيَّات (labaniyyāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["af", "لَبَن (laban, “milk”) + ـِيّ (-iyy)"]
+      ],
+      "esanlamli": ["شِيرْبَام"],
+      "anlam": ["milky, milk-related, dairy", "light blue", "milk-white"],
+      "okunus": ["labaniyy"],
+      "ipa": ["/la.ba.nijj/"],
+      "etimoloji": 8,
+      "anlam_tr": ["sütlü, süte müteallik, süt ürünü", "açık mavi", "süt beyazı"]
+    },
+    {
+      "madde": "لبني",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "لَبِّنِي • (labbinī) (form II) /lab.bi.niː/\n# second-person feminine singular imperative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbinī", "labbana"]
+    },
+    {
+      "madde": "ألبن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أَلْبَنَ • (ʔalbana) Iq (non-past يُؤَلْبِنُ (yuʔalbinu), verbal noun أَلْبَنَة (ʔalbana))",
+      "etim_sablon": [
+        ["denominal verb", "Denominal verb of أَلْبَانِيَا (ʔalbāniyā, “Albania”)"]
+      ],
+      "anlam": ["to Albanianize (make Albanian)"],
+      "okunus": ["ʔalbana"],
+      "bag": "müştak",
+      "etimoloji": 9,
+      "anlam_tr": ["Arnavutlaştırmak (Arnavut yapmak)"]
+    },
+    {
+      "madde": "ألبن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "ألبن (form II)\n# أُلَبِّنُ (ʔulabbinu) /ʔu.lab.bi.nu/: first-person singular non-past active indicative of لَبَّنَ (labbana)\n# أُلَبِّنَ (ʔulabbina) /ʔu.lab.bi.na/: first-person singular non-past active subjunctive of لَبَّنَ (labbana)\n# أُلَبِّنْ (ʔulabbin) /ʔu.lab.bin/: first-person singular non-past active jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔulabbinu", "labbana", "ʔulabbina"]
+    },
+    {
+      "madde": "لبنا",
+      "tur": "verb",
+      "baslik": "لبنا (form II)\n# لَبَّنَا (labbanā) /lab.ba.naː/: third-person masculine dual past active of لَبَّنَ (labbana)\n# لَبَّنَّا (labbannā) /lab.ban.naː/: first-person plural past active of لَبَّنَ (labbana)\n# لَبِّنَا (labbinā) /lab.bi.naː/: second-person dual imperative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbanā", "labbana", "labbannā"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "نلبن",
+      "tur": "verb",
+      "baslik": "نلبن (form II)\n# نُلَبِّنُ (nulabbinu) /nu.lab.bi.nu/: first-person plural non-past active indicative of لَبَّنَ (labbana)\n# نُلَبِّنَ (nulabbina) /nu.lab.bi.na/: first-person plural non-past active subjunctive of لَبَّنَ (labbana)\n# نُلَبِّنْ (nulabbin) /nu.lab.bin/: first-person plural non-past active jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nulabbinu", "labbana", "nulabbina"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبنتم",
+      "tur": "verb",
+      "baslik": "لَبَّنْتُمْ • (labbantum) (form II) /lab.ban.tum/\n# second-person masculine plural past active of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbantum", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبنون",
+      "tur": "verb",
+      "baslik": "تُلَبِّنُونَ • (tulabbinūna) (form II) /tu.lab.bi.nuː.na/\n# second-person masculine plural non-past active indicative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinūna", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبنوا",
+      "tur": "verb",
+      "baslik": "تُلَبِّنُوا • (tulabbinū) (form II) /tu.lab.bi.nuː/\n# second-person masculine plural non-past active subjunctive/jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinū", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبنوا",
+      "tur": "verb",
+      "baslik": "لبنوا (form II)\n# لَبَّنُوا (labbanū) /lab.ba.nuː/: third-person masculine plural past active of لَبَّنَ (labbana)\n# لَبِّنُوا (labbinū) /lab.bi.nuː/: second-person masculine plural imperative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbanū", "labbana", "labbinū"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "يلبنون",
+      "tur": "verb",
+      "baslik": "يُلَبِّنُونَ • (yulabbinūna) (form II) /ju.lab.bi.nuː.na/\n# third-person masculine plural non-past active indicative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulabbinūna", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "يلبنوا",
+      "tur": "verb",
+      "baslik": "يُلَبِّنُوا • (yulabbinū) (form II) /ju.lab.bi.nuː/\n# third-person masculine plural non-past active subjunctive/jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulabbinū", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبنتن",
+      "tur": "verb",
+      "baslik": "لَبَّنْتُنَّ • (labbantunna) (form II) /lab.ban.tun.na/\n# second-person feminine plural past active of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbantunna", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبنة",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "لَبْنَة or لِبْنَة • (labna or libna) f (plural لَبْنات (labnāt) or لِبْنات (libnāt))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["labneh, labna, libna"],
+      "okunus": ["labna", "libna"],
+      "anlam_tr": ["labne, labna, libna"]
+    },
+    {
+      "madde": "لبنة",
+      "tur": "noun",
+      "etim_no": "2",
+      "anlam": ["brick, adobe"],
+      "etiket": ["singulative"],
+      "okunus": ["libna", "labina"],
+      "bag": "müştak",
+      "etimoloji": 10,
+      "anlam_tr": ["tuğla, kerpiç"]
+    },
+    {
+      "madde": "لبنى",
+      "tur": "noun",
+      "baslik": "لُبْنَى • (lubnā) f",
+      "anlam": ["Styrax officinalis"],
+      "okunus": ["lubnā"],
+      "anlam_tr": ["Styrax officinalis"]
+    },
+    {
+      "madde": "لبنانيات",
+      "tur": "adj",
+      "baslik": "لُبْنَانِيَّات • (lubnāniyyāt) f pl",
+      "anlam": ["feminine plural of لُبْنَانِيّ (lubnāniyy)"],
+      "etiket": ["feminine", "form-of", "plural"],
+      "form_of": ["لُبْنَانِيّ"],
+      "okunus": ["lubnāniyyāt"],
+      "ipa": ["/lub.naː.nij.jaːt/"],
+      "bag": "asıl madde",
+      "etimoloji": 7,
+      "anlam_tr": ["لُبْنَانِيّ (lubnāniyy) kelimesinin müennes cemisi"]
+    },
+    {
+      "madde": "لبنتما",
+      "tur": "verb",
+      "baslik": "لَبَّنْتُمَا • (labbantumā) (form II) /lab.ban.tu.maː/\n# second-person dual past active of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbantumā", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "لبنتا",
+      "tur": "verb",
+      "baslik": "لَبَّنَتَا • (labbanatā) (form II) /lab.ba.na.taː/\n# third-person feminine dual past active of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["labbanatā", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبنان",
+      "tur": "verb",
+      "baslik": "تُلَبِّنَانِ • (tulabbināni) (form II) /tu.lab.bi.naː.ni/\n# inflection of لَبَّنَ (labbana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbināni", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "يلبنان",
+      "tur": "verb",
+      "baslik": "يُلَبِّنَانِ • (yulabbināni) (form II) /ju.lab.bi.naː.ni/\n# third-person masculine dual non-past active indicative of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulabbināni", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "تلبنا",
+      "tur": "verb",
+      "baslik": "تُلَبِّنَا • (tulabbinā) (form II) /tu.lab.bi.naː/\n# inflection of لَبَّنَ (labbana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tulabbinā", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "يلبنا",
+      "tur": "verb",
+      "baslik": "يُلَبِّنَا • (yulabbinā) (form II) /ju.lab.bi.naː/\n# third-person masculine dual non-past active subjunctive/jussive of لَبَّنَ (labbana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yulabbinā", "labbana"],
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبانيات",
+      "tur": "noun",
+      "baslik": "أَلْبَانِيَّات • (ʔalbāniyyāt) f pl",
+      "anlam": ["plural of أَلْبَانِيَّة (ʔalbāniyya)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["أَلْبَانِيَّة"],
+      "okunus": ["ʔalbāniyyāt"],
+      "etimoloji": 7,
+      "bag": "kelime"
+    },
+    {
+      "madde": "فلبيني",
+      "tur": "adj",
+      "baslik": "فِلِبِّينِيّ • (filibbīniyy) (feminine فِلِبِّينِيَّة (filibbīniyya), masculine plural فِلِبِّينِيُّون (filibbīniyyūn), feminine plural فِلِبِّينِيَّات (filibbīniyyāt))",
+      "anlam": ["Filipino"],
+      "okunus": ["filibbīniyy"],
+      "etimoloji": 11,
+      "bag": "ek"
+    },
+    {
+      "madde": "ألبنت",
+      "tur": "verb",
+      "baslik": "ألبنت (form Iq)\n# أَلْبَنْتُ (ʔalbantu) /ʔal.ban.tu/: first-person singular past active of أَلْبَنَ (ʔalbana)\n# أَلْبَنْتَ (ʔalbanta) /ʔal.ban.ta/: second-person masculine singular past active of أَلْبَنَ (ʔalbana)\n# أَلْبَنْتِ (ʔalbanti) /ʔal.ban.ti/: second-person feminine singular past active of أَلْبَنَ (ʔalbana)\n# أَلْبَنَتْ (ʔalbanat) /ʔal.ba.nat/: third-person feminine singular past active ",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbantu", "ʔalbana", "ʔalbanta"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنتما",
+      "tur": "verb",
+      "baslik": "ألبنتما (form Iq)\n# أَلْبَنْتُمَا (ʔalbantumā) /ʔal.ban.tu.maː/: second-person dual past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنْتُمَا (ʔulbintumā) /ʔul.bin.tu.maː/: second-person dual past passive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbantumā", "ʔalbana", "ʔulbintumā"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنا",
+      "tur": "verb",
+      "baslik": "ألبنا (form Iq)\n# أَلْبَنَا (ʔalbanā) /ʔal.ba.naː/: third-person masculine dual past active of أَلْبَنَ (ʔalbana)\n# أَلْبَنَّا (ʔalbannā) /ʔal.ban.naː/: first-person plural past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنَا (ʔulbinā) /ʔul.bi.naː/: third-person masculine dual past passive of أَلْبَنَ (ʔalbana)\n# أُلْبِنَّا (ʔulbinnā) /ʔul.bin.naː/: first-person plural past passive of أَلْبَنَ (ʔalbana)\n",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbanā", "ʔalbana", "ʔalbannā"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنتا",
+      "tur": "verb",
+      "baslik": "ألبنتا (form Iq)\n# أَلْبَنَتَا (ʔalbanatā) /ʔal.ba.na.taː/: third-person feminine dual past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنَتَا (ʔulbinatā) /ʔul.bi.na.taː/: third-person feminine dual past passive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbanatā", "ʔalbana", "ʔulbinatā"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنتم",
+      "tur": "verb",
+      "baslik": "ألبنتم (form Iq)\n# أَلْبَنْتُمْ (ʔalbantum) /ʔal.ban.tum/: second-person masculine plural past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنْتُمْ (ʔulbintum) /ʔul.bin.tum/: second-person masculine plural past passive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbantum", "ʔalbana", "ʔulbintum"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنتن",
+      "tur": "verb",
+      "baslik": "ألبنتن (form Iq)\n# أَلْبَنْتُنَّ (ʔalbantunna) /ʔal.ban.tun.na/: second-person feminine plural past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنْتُنَّ (ʔulbintunna) /ʔul.bin.tun.na/: second-person feminine plural past passive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbantunna", "ʔalbana", "ʔulbintunna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبنوا",
+      "tur": "verb",
+      "baslik": "ألبنوا (form Iq)\n# أَلْبَنُوا (ʔalbanū) /ʔal.ba.nuː/: third-person masculine plural past active of أَلْبَنَ (ʔalbana)\n# أُلْبِنُوا (ʔulbinū) /ʔul.bi.nuː/: third-person masculine plural past passive of أَلْبَنَ (ʔalbana)\n# أَلْبِنُوا (ʔalbinū) /ʔal.bi.nuː/: second-person masculine plural imperative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbanū", "ʔalbana", "ʔulbinū"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبنين",
+      "tur": "verb",
+      "baslik": "تؤلبنين (form Iq)\n# تُؤَلْبِنِينَ (tuʔalbinīna) /tu.ʔal.bi.niː.na/: second-person feminine singular non-past active indicative of أَلْبَنَ (ʔalbana)\n# تُؤَلْبَنِينَ (tuʔalbanīna) /tu.ʔal.ba.niː.na/: second-person feminine singular non-past passive indicative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinīna", "ʔalbana", "tuʔalbanīna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "يؤلبنان",
+      "tur": "verb",
+      "baslik": "يؤلبنان (form Iq)\n# يُؤَلْبِنَانِ (yuʔalbināni) /ju.ʔal.bi.naː.ni/: third-person masculine dual non-past active indicative of أَلْبَنَ (ʔalbana)\n# يُؤَلْبَنَانِ (yuʔalbanāni) /ju.ʔal.ba.naː.ni/: third-person masculine dual non-past passive indicative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["yuʔalbināni", "ʔalbana", "yuʔalbanāni"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبن",
+      "tur": "verb",
+      "baslik": "تؤلبن (form Iq)\n# تُؤَلْبِنُ (tuʔalbinu) /tu.ʔal.bi.nu/: inflection of أَلْبَنَ (ʔalbana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُؤَلْبِنَّ (tuʔalbinna) /tu.ʔal.bin.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# تُؤَلْبَنُ (tuʔalbanu) /tu.ʔal.ba.nu/: i",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinu", "ʔalbana", "tuʔalbinna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "يؤلبن",
+      "tur": "verb",
+      "baslik": "يؤلبن (form Iq)\n# يُؤَلْبِنُ (yuʔalbinu) /ju.ʔal.bi.nu/: third-person masculine singular non-past active indicative of أَلْبَنَ (ʔalbana)\n# يُؤَلْبِنَّ (yuʔalbinna) /ju.ʔal.bin.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# يُؤَلْبَنُ (yuʔalbanu) /ju.ʔal.ba.nu/: third-person masculine singular non-past passive indicative of أَلْبَنَ (ʔalban",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["yuʔalbinu", "ʔalbana", "yuʔalbinna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبنان",
+      "tur": "verb",
+      "baslik": "تؤلبنان (form Iq)\n# تُؤَلْبِنَانِ (tuʔalbināni) /tu.ʔal.bi.naː.ni/: inflection of أَلْبَنَ (ʔalbana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُؤَلْبَنَانِ (tuʔalbanāni) /tu.ʔal.ba.naː.ni/: inflection of أَلْبَنَ (ʔalbana):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbināni", "ʔalbana", "tuʔalbanāni"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "أؤلبن",
+      "tur": "verb",
+      "baslik": "أؤلبن (form Iq)\n# أُؤَلْبِنُ (ʔuʔalbinu) /ʔu.ʔal.bi.nu/: first-person singular non-past active indicative of أَلْبَنَ (ʔalbana)\n# أُؤَلْبَنُ (ʔuʔalbanu) /ʔu.ʔal.ba.nu/: first-person singular non-past passive indicative of أَلْبَنَ (ʔalbana)\n# أُؤَلْبِنَ (ʔuʔalbina) /ʔu.ʔal.bi.na/: first-person singular non-past active subjunctive of أَلْبَنَ (ʔalbana)\n# أُؤَلْبَنَ (ʔuʔalbana) /ʔu.ʔal.ba.na/: first",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔuʔalbinu", "ʔalbana", "ʔuʔalbanu"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "يؤلبنون",
+      "tur": "verb",
+      "baslik": "يؤلبنون (form Iq)\n# يُؤَلْبِنُونَ (yuʔalbinūna) /ju.ʔal.bi.nuː.na/: third-person masculine plural non-past active indicative of أَلْبَنَ (ʔalbana)\n# يُؤَلْبَنُونَ (yuʔalbanūna) /ju.ʔal.ba.nuː.na/: third-person masculine plural non-past passive indicative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["yuʔalbinūna", "ʔalbana", "yuʔalbanūna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "نؤلبن",
+      "tur": "verb",
+      "baslik": "نؤلبن (form Iq)\n# نُؤَلْبِنُ (nuʔalbinu) /nu.ʔal.bi.nu/: first-person plural non-past active indicative of أَلْبَنَ (ʔalbana)\n# نُؤَلْبَنُ (nuʔalbanu) /nu.ʔal.ba.nu/: first-person plural non-past passive indicative of أَلْبَنَ (ʔalbana)\n# نُؤَلْبِنَ (nuʔalbina) /nu.ʔal.bi.na/: first-person plural non-past active subjunctive of أَلْبَنَ (ʔalbana)\n# نُؤَلْبَنَ (nuʔalbana) /nu.ʔal.ba.na/: first-perso",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["nuʔalbinu", "ʔalbana", "nuʔalbanu"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبنا",
+      "tur": "verb",
+      "baslik": "تؤلبنا (form Iq)\n# تُؤَلْبِنَا (tuʔalbinā) /tu.ʔal.bi.naː/: inflection of أَلْبَنَ (ʔalbana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُؤَلْبَنَا (tuʔalbanā) /tu.ʔal.ba.naː/: inflection of أَلْبَنَ (ʔalbana):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinā", "ʔalbana", "tuʔalbanā"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبني",
+      "tur": "verb",
+      "baslik": "تؤلبني (form Iq)\n# تُؤَلْبِنِي (tuʔalbinī) /tu.ʔal.bi.niː/: second-person feminine singular non-past active subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# تُؤَلْبَنِي (tuʔalbanī) /tu.ʔal.ba.niː/: second-person feminine singular non-past passive subjunctive/jussive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinī", "ʔalbana", "tuʔalbanī"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبنون",
+      "tur": "verb",
+      "baslik": "تؤلبنون (form Iq)\n# تُؤَلْبِنُونَ (tuʔalbinūna) /tu.ʔal.bi.nuː.na/: second-person masculine plural non-past active indicative of أَلْبَنَ (ʔalbana)\n# تُؤَلْبَنُونَ (tuʔalbanūna) /tu.ʔal.ba.nuː.na/: second-person masculine plural non-past passive indicative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinūna", "ʔalbana", "tuʔalbanūna"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "يؤلبنا",
+      "tur": "verb",
+      "baslik": "يؤلبنا (form Iq)\n# يُؤَلْبِنَا (yuʔalbinā) /ju.ʔal.bi.naː/: third-person masculine dual non-past active subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# يُؤَلْبَنَا (yuʔalbanā) /ju.ʔal.ba.naː/: third-person masculine dual non-past passive subjunctive/jussive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["yuʔalbinā", "ʔalbana", "yuʔalbanā"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "تؤلبنوا",
+      "tur": "verb",
+      "baslik": "تؤلبنوا (form Iq)\n# تُؤَلْبِنُوا (tuʔalbinū) /tu.ʔal.bi.nuː/: second-person masculine plural non-past active subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# تُؤَلْبَنُوا (tuʔalbanū) /tu.ʔal.ba.nuː/: second-person masculine plural non-past passive subjunctive/jussive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["tuʔalbinū", "ʔalbana", "tuʔalbanū"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "ألبني",
+      "tur": "verb",
+      "baslik": "أَلْبِنِي • (ʔalbinī) (form Iq) /ʔal.bi.niː/\n# second-person feminine singular imperative of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["ʔalbinī", "ʔalbana"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    },
+    {
+      "madde": "يؤلبنوا",
+      "tur": "verb",
+      "baslik": "يؤلبنوا (form Iq)\n# يُؤَلْبِنُوا (yuʔalbinū) /ju.ʔal.bi.nuː/: third-person masculine plural non-past active subjunctive/jussive of أَلْبَنَ (ʔalbana)\n# يُؤَلْبَنُوا (yuʔalbanū) /ju.ʔal.ba.nuː/: third-person masculine plural non-past passive subjunctive/jussive of أَلْبَنَ (ʔalbana)",
+      "etiket": ["form-iq", "no-gloss"],
+      "okunus": ["yuʔalbinū", "ʔalbana", "yuʔalbanū"],
+      "kok_yazilis": "ألبن",
+      "etimoloji": 7
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Transferred from the name of the Mount Lebanon mountain range, in turn from Proto-West Semitic *laban- (“white”), also the etymon of لَبَن (laban, “milk”) and Hebrew לָבָן (lāḇān, “white”). Compare Biblical Hebrew לְבָנוֹן (ləḇānôn).",
+      "kognatlar": [
+        ["*laban-", "Reconstruction:Proto-West Semitic/laban-"],
+        ["لَبَن", "لبن#Arabic"],
+        ["לָבָן", "לבן#Hebrew"],
+        ["לְבָנוֹן", "לבנון#Hebrew"]
+      ]
+    },
+    {
+      "metin": "From Proto-West Semitic *laban-.",
+      "kognatlar": [
+        ["*laban-", "Reconstruction:Proto-West Semitic/laban-"]
+      ]
+    },
+    {
+      "metin": "As Hebrew לְבֵנָה (ləḇenā́, “brick”) borrowed from Aramaic לְבִינְּתָּא (ləḇinṯā, ləḇittā) (written in Classical Syriac ܠܒܬܐ (ləḇettā)), from Akkadian 𒋞 (SIG₄ /⁠libittu⁠/), whence also Ugaritic 𐎍𐎁𐎐𐎚 (lbnt), from the root in Akkadian corresponding to ل ب ن (l b n), apparently the singulative in Arabic came first.",
+      "kognatlar": [
+        ["לְבֵנָה", "לבנה#Hebrew"],
+        ["לְבִינְּתָּא", "לבינתא#Aramaic"],
+        ["ܠܒܬܐ", "ܠܒܬܐ#Classical_Syriac"],
+        ["𒋞", "𒋞#Akkadian"],
+        ["𐎍𐎁𐎐𐎚", "𐎍𐎁𐎐𐎚#Ugaritic"],
+        ["ل ب ن", "Appendix:Arabic roots/ل ب ن"]
+      ]
+    },
+    {
+      "metin": "Denominal verb of لَبِن (labin, “brick”).",
+      "kognatlar": [
+        ["لَبِن", "لبن#Arabic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic لُبْنَان (lubnān)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic لبناني\nFrom لُبْنَان (lubnān, “Lebanon”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["لُبْنَان", "لبنان#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["Lebanon", "Lebanon"],
+        ["لُبْنَان", "لبنان#Arabic"],
+        ["Lebanon", "Lebanon"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic أَلْبَانيَا\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic ألباني\nFrom أَلْبَانيَا (“Albania”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["أَلْبَانيَا", "ألبانيا#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["Albania", "Albania"],
+        ["أَلْبَانيَا", "ألبانيا#Arabic"],
+        ["Albania", "Albania"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "لَبَن (laban, “milk”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["لَبَن", "لبن#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Denominal verb of أَلْبَانِيَا (ʔalbāniyā, “Albania”), with the first quadriliteral conjugation implying the bestowing of a particular quality.",
+      "kognatlar": [
+        ["أَلْبَانِيَا", "ألبانيا#Arabic"]
+      ]
+    },
+    {
+      "metin": "See the collective form لبن (libn, labin) for etymological information.",
+      "kognatlar": [
+        ["لبن", "لبن#Arabic"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic الْفِلِبِّين (al-filibbīn)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic فلبيني\nFrom الْفِلِبِّين (al-filibbīn, “the Philippines”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["الْفِلِبِّين", "الفلبين#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["Philippines", "Philippines"],
+        ["الْفِلِبِّين", "الفلبين#Arabic"],
+        ["Philippines", "Philippines"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "LBN",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye dön EtymArab LBN لبن BP – • HDAL • © SG | 15 Şubat 2021 √LBN “kök” ❌✅▪ LBN_1 ‘(pişmemiş) tuğla’ ↗ libn ▪ LBN_2 ‘süt’ ↗ laban ▪ LBN_3 ‘günlük, sakız’ ↗ lubān ▪ LBN_4 ‘arzu, maksat, gâye; iş, teşebbüs’ ↗ lubānaẗ ▪ LBN_5 ‘Lübnan’ ↗ lubnān ▪ LBN_6 ‘storaks/misk ağacı’ ↗ lubnà ▪ LBN_7 ‘çekme halatı’ (Mısır Arapçası) ↗ libān ♦ ClassAr’da mânâ yelpazesi (BAH2008’e göre): ‘süt, (dişide) süt sâhibi olmak [LBN_2]; arayış, arzu, dilek [LBN_4]; kerpiç tuğla [LBN_1]; ağaç özsuyu [LBN_3]’ ▪ LBN_1 ‘tuğla(lar)’ Süryânîce yoluyla Akkadcadan alıntı gibi görünür; belki asıl mânâsı *‘birikmiş, sertleşmiş, katılaşmış (yani çamur)’ (aşağıdaki LBN_3’e de bkz.). ▪ LBN_2 ‘süt’ başka Sâmî dillerde bulunmayan bir değerdir (Arapçadan alınmadıysa) ve bu sebeple, Arapçaya mahsus, asıl *‘beyaz(lık)’tan (Lübnan isminin de esası budur, bkz. LBN_5) bir gelişmenin netîcesi sayılır. ▪ LBN_3 ‘günlük’ ya *‘sertleşmiş, katılaşmış (yani reçine)’ olup esas itibâriyle LBN_1 ‘tuğla(lar)’ ile aynı fikre dayanır (burada çamura değil reçineye uygulanmıştır) yahut *‘storaks ağacının mahsûlü’ (aşağıda LBN_6’ya bkz.) yahut *‘beyaz olan’dır (yukarıda LBN_2’ye ve aşağıda LBN_5’e bkz.). ‘Sakız’ mânâsı elbette modern bir gelişmedir. ▪ LBN_4 ‘arzu, maksat, gâye; iş, teşebbüs’: diğer değerlerin hiçbiriyle doğrudan alâkalı değildir; bu sebeple izâhı güçtür. Mânâ, ↗ lubb ‘çekirdek, öz; kalp, zihin, akıl, us’ ile bir alâka düşündürür, fakat bu sesbilim ve şekilbilim bakımından zor izah edilir. — Şimdilik bu kelimenin etimolojisi mechûl kalmaktadır. ▪ LBN_5 ‘Lübnan’, coğrafî terim olarak, Aramîce/İbrânîce Lᵊḇānōn yoluyla Fenikece lbnn’ye gider. Nihâî olarak ya *‘(beyaz dağ zirveli ülke)’ ya da *‘karlı olan’dır. *‘Beyaz’dan ise en yakın akraba LBN_2 ‘süt’tür (ve belki LBN_3 ‘günlük’ de). *‘Kar’dan ise donma/katılaşma fikri onu LBN_1 ‘tuğla(lar)’a (ve belki LBN_3 ‘günlük’e de, eğer o *‘sertleşmiş reçine’ ise) daha yakından bağlar. ▪ LBN_6 ‘storaks/misk ağacı’ *‘beyaz ağaç’ (bkz. LBN_2 ‘süt’, LBN_5 ‘Lübnan’) veya *‘güzel kokulu reçine üreten ağaç’ (bkz. LBN_3 ‘günlük’) olabilir, yahut Kıptîceden alıntıdır. ▪ LBN_7 ‘çekme halatı’ (Mısır Arapçası) Kıptîce bir ‘(geminin) çekme halatı’ kelimesine gittiği üzerinde ittifak edilmiştir. – (Nicolas2013’ün sağladığı verilere dayanır) ▪ LBN_1: Akkadca libittu (* libintu), Ugaritçe lbnt (çoğul, * labinātu), İbrânîce lᵊḇīnāh, lᵊḇēnāh, Aramîce lᵊḇīntā, Süryânîce lᵊḇettā (* lᵊḇentā) ‘tuğla, kiremit’, Arapça libn, libin, Güney Arabistan dilleri lbn ‘tuğla(lar)’ ▪ LBN_2: Ugaritçe lbn (* labanu), İbrânîce lāḇān ‘beyaz’ (ve özel isim), 1 Fenikece lbn ‘beyaz’, Mandaca laben ‘beyaz olmak’, Arapça laban ‘süt’ (> labana ‘memelerinde bol süt bulunmak’, talbīn(aẗ) ‘süt veya baldan yapılan çorba’, mulabban ‘ceviz ve bademden yapılan bir çeşit nuga’) ▪ LBN_3: İbrânîce lᵊḇōnāh, lᵊḇônāh, Fenikece lbnh, Aramîce Süryânîce lᵊḇûntāh, Arapça lubān ‘buhur olarak kullanılan reçine’, Güney Arabistan dilleri lbn ‘buhur’; 2 bkz. ayrıca Mandaca labna ‘glüten’. ▪ LBN_4: Arapça lubānaẗ ‘arzu, maksat, gâye; iş, teşebbüs’: –. ▪ LBN_5: Akkadca labnanu (BDB1906), Ugaritçe lbnn, İbrânîce lᵊḇānôn, Fenikece lbnh, Eski Süryânîce leḇnān (Wild1973: 154), Arapça lubnān ‘Lübnan’. ▪ LBN_6: İbrânîce liḇnäh ‘kavak (BDB1906), storaks, huş (Klein1987)’, Süryânîce lebanītā, Arapça lubnà, Geez ləbən ‘storaks veren çalı, (BDB1906:) styrax officinalis’, Geez lebne ‘bir çeşit palmiye; bir çeşit ağaç’, Arapça lubnà ▪ LBN_7: Mısır Arapçası libān ‘çekme halatı’: Sâmî dillerde akrabası yok. 1. Bkz. ayrıca şiirsel lᵊḇānāh ‘ay’, mânâsı *‘beyaz olan’. 2. BDB1906’ya göre Geez libānos ‘buhur’ Yunanca líbanos’tan.✅❌ ▪ … ▪ …❌✅ ▪ İngilizce Lebanon ↗ lubnān. – İngilizce benjamin, benzoin ↗ lubān.✅❌ – Kaynaklar; meta; gram; engl; conc; hist; cogn; disc; west; deriv;❌",
+    "temiz": "✅▪ LBN_1 ‘(unburnt) brick’ ↗ libn ▪ LBN_2 ‘milk’ ↗ laban ▪ LBN_3 ‘frankincense; chewing gum’ ↗ lubān ▪ LBN_4 ‘wish, aim, goal; business, enterprise’ ↗ lubānaẗ ▪ LBN_5 ‘Lebanon’ ↗ lubnān ▪ LBN_6 ‘storax/styrax tree’ ↗ lubnà ▪ LBN_7 ‘towline’ ( EgAr ) ↗ libān ♦ Semantic value spectrum in ClassAr (acc. to BAH2008): ‘milk, (of a female) to be with milk [LBN_2]; quest, wish, desire [LBN_4]; mud brick [LBN_1]; tree sap [LBN_3]’ ▪ LBN_1 ‘brick(s)’ seems to be a loan, via Syr, from Akk, perhaps lit. *‘accumulated, hardened, solidified (sc. mud)’ (cf. also LBN_3 below). ▪ LBN_2 ‘milk’ is a value not to be found in other Sem languages (unless loaned from Ar) and is therefore thought to be the result of a development, peculiar to Ar, from an original *‘white(ness)’ (which also lies at the basis of the name for Lebanon, cf. LBN_5). ▪ LBN_3 ‘frankincense’ may be either *‘hardened, solidified (sc. resin)’ and thus, basically, built on the same idea as LBN_1 ‘brick(s)’ (applied to resin in this case rather than to mud in that of LBN_1), or it is *‘the product of the styrax tree’ (cf. LBN_6, below), or *‘the white one’ (cf. LBN_2 above, and LBN_5 below). The meaning ‘chewing gum’ is, of course, a modern development. ▪ LBN_4 ‘wish, aim, goal; business, enterprise’: not directly related to any of the other values and therefore difficult to explain. The semantics suggest a relation to ↗ lubb ‘kernel, core; heart, mind, intellect, reason’, but this would be difficult to explain phonologically and morphologically. — For the time being, this word’s etymology remains obscure. ▪ LBN_5 ‘Lebanon’, as a geographical term, goes back, via Aram/Hbr Lᵊḇānōn , to Phoen lbnn . Ultimately, it is either *‘(the country with) the white (mountain tops)’ or *‘the snowy one’. If from *‘white’, then the closest relatives would be LBN_2 ‘milk’ (and perhaps also LBN_3 ‘frankincense’). If from *‘snow’, the idea of congelation/solidification connects it more closely to LBN_1 ‘brick(s) (but perhaps also to LBN_3 ‘frankincense’, if the latter is *‘hardened resin’). ▪ LBN_6 ‘storax/styrax tree’ may be *‘the white tree’ (cf. LBN_2 ‘milk’, LBN_5 ‘Lebanon’), or *‘the tree that produces an aromatically smelling resin’ (cf. LBN_3 ‘frankincense’), or it is a loan from Copt ▪ LBN_7 ‘towline’ ( eg. ) is agreed upon to go back to a Copt word for ‘(a ship’s) hauling-cable’. – (based on data supplied by Nicolas2013) ▪ LBN_1: Akk libittu (* libintu ), Ug lbnt (pl., * labinātu ), Hbr lᵊḇīnāh , lᵊḇēnāh , Aram lᵊḇīntā , Syr lᵊḇettā (* lᵊḇentā ) ‘brick, tile’, Ar libn , libin , SAr lbn ‘brick(s)’ ▪ LBN_2: Ug lbn (* labanu ), Hbr lāḇān ‘blanc’ (et nom propre), 1 Phn lbn ‘white’, Mand laben ‘être blanc’, Ar laban ‘lait’ (> labana ‘avoir en abondance du lait dans ses pis’, talbīn(aẗ) ‘soupe faite avec du lait ou du miel’, mulabban ‘sorte de nougat fait de noix et d’amandes’) ▪ LBN_3: Hbr lᵊḇōnāh , lᵊḇônāh , Phn lbnh , Aram Syr lᵊḇûntāh , Ar lubān ‘résine qui sert d’encens’, SAr lbn ‘encens’; 2 cf. also Mand labna ‘gluten’. ▪ LBN_4: Ar lubānaẗ ‘wish, aim, goal; business, enterprise’: –. ▪ LBN_5: Akk labnanu (BDB1906), Ug lbnn , Hbr lᵊḇānôn , Phn lbnh , oSyr leḇnān (Wild1973: 154), Ar lubnān ‘Lebanon’. ▪ LBN_6: Hbr liḇnäh ‘poplar (BDB1906), styrax, birch (Klein1987)’, Syr lebanītā , Ar lubnà , Gz ləbən ‘arbrisseau qui donne du storax, (BDB1906:) styrax officinalis’, Gz lebne ‘sorte de palme; sorte d’arbres’, Ar lubnà ▪ LBN_7: EgAr libān ‘towline’: no cognates in Sem. 1 . Cf. also poet. lᵊḇānāh ‘moon’, lit. *‘the white one’. 2 . According to BDB1906, Gz libānos ‘incense’ is from Grk líbanos . ▪ Engl Lebanon ↗ lubnān . – Engl benjamin , benzoin ↗ lubān .✅",
+    "anlam_tayfi_en": "milk, (of a female) to be with milk [LBN_2]; quest, wish, desire [LBN_4]; mud brick [LBN_1]; tree sap [LBN_3]"
+  },
+  "kuran": {
+    "gecis": 2,
+    "ilk": "16:66:14:1",
+    "tur": {
+      "N": 2
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "لَّبَن": 2
+    },
+    "bicimler": {
+      "لَّبَنًا": 1,
+      "لَّبَنٍ": 1
+    },
+    "morfoloji_gecis": 2
+  },
+  "kelimeler": [
+    {
+      "lemma": "لَبَن",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "لَّبَنًا",
+          "ilk": "16:66",
+          "adet": 1,
+          "tr": "süt"
+        },
+        {
+          "kelime": "لَّبَنٍ",
+          "ilk": "47:15",
+          "adet": 1,
+          "tr": "süt"
+        }
+      ],
+      "tr": "süt",
+      "nasil": "cem‘-i mükesser (aday) · fa'al ; cem‘-i mükesser (aday) · fi'al ; cem‘-i mükesser (aday) · fu''al (yalnız aday eşleşme)",
+      "adet": 2
+    }
+  ],
+  "tr_ek": {
+    "لبني": "oğulcuğum"
+  },
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      3,
+      "fa'al",
+      "semâî aday",
+      "لَبَن",
+      "laban",
+      "Süt",
+      "lugat",
+      "Vikisözlük: milk · Luggat"
+    ],
+    ["masdar · sülâsî mücerred", 7, "fi'āl", "semâî aday", "لِبَان", "libān", "Emmeğe denir", "lugat", "Kamus"],
+    [
+      "masdar · sülâsî mücerred",
+      19,
+      "fu'lā",
+      "semâî aday",
+      "لُبْنَى",
+      "lubnā",
+      "Bir hatun ismidir",
+      "lugat",
+      "Vikisözlük: Styrax officinalis · Kamus"
+    ],
+    ["masdar · bâb II", 0, "taf'īl", "kıyâsî", "تَلْبِين", "talbīn", "Kerpiç kesmek", "lugat", "Kamus"],
+    ["masdar · bâb III", 1, "fi'āl", "kıyâsî", "لِبَان", "libān", "Emmeğe denir", "lugat", "Kamus"],
+    [
+      "tafdîl (müennes) · sülâsî",
+      0,
+      "fu'lâ",
+      "kıyâsî",
+      "لُبْنَى",
+      "lubnā",
+      "Bir hatun ismidir",
+      "lugat",
+      "Vikisözlük: Styrax officinalis · Kamus"
+    ],
+    [
+      "ism-i hey'et · sülâsî",
+      0,
+      "fi'le",
+      "aday",
+      "لِبْنَة",
+      "libna",
+      "Kezâlik kerpiç manâsında lügattir, İbnus-Sikkît rivâyeti üzere",
+      "lugat",
+      "Vikisözlük: labneh, labna, libna · Vankulu"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      28,
+      "fa'al",
+      "semâî aday",
+      "لَبَن",
+      "laban",
+      "Süt",
+      "lugat",
+      "Vikisözlük: milk · Luggat"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      2,
+      "fi'âl",
+      "semâî aday",
+      "لِبَان",
+      "libān",
+      "Emmeğe denir",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      7,
+      "fa'al",
+      "semâî aday",
+      "لَبَن",
+      "laban",
+      "Süt",
+      "lugat",
+      "Vikisözlük: milk · Luggat"
+    ],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      5,
+      "fi'l + tâ (tekili)",
+      "semâî aday",
+      "لِبْنَة",
+      "libna",
+      "Kezâlik kerpiç manâsında lügattir, İbnus-Sikkît rivâyeti üzere",
+      "lugat",
+      "Vikisözlük: labneh, labna, libna · Vankulu"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      0,
+      "ef'āl",
+      "semâî aday",
+      "أَلْبَان",
+      "ʾalbān",
+      "Bir belde adıdır",
+      "lugat",
+      "Kamus"
+    ],
+    ["cem‘-i mükesser (aday)", 6, "fi'āl", "semâî aday", "لِبَان", "libān", "Emmeğe denir", "lugat", "Kamus"],
+    [
+      "cem‘-i mükesser (aday)",
+      14,
+      "fa'al",
+      "semâî aday",
+      "لَبَن",
+      "laban",
+      "Süt",
+      "lugat",
+      "Vikisözlük: milk · Luggat"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "substance.n.07",
+    "orta": "noun.food",
+    "ust": "canlı ve beden",
+    "dayanak_synset": "milk.n.01",
+    "dayanak_tanim": "a white nutritious liquid secreted by mammals and used as food by human beings",
+    "synset_sayisi": 5
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 26,
+      "merkez_kok": "بلع",
+      "merkez_mana": "Bel': yutmak; bel'a: yutkunma",
+      "boy": 61
+    },
+    "ince": {
+      "kume": 159,
+      "merkez_kok": "معز",
+      "merkez_mana": "Maaz: keçi; me'ziz: keçi",
+      "boy": 11
+    }
+  },
+  "wordnet": ["food.n.01", "inhabitant.n.01", "region.n.03", "taxonomic_group.n.01"],
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "التحسي",
+    "kok_gecis": 723.2,
+    "kitapta_gecis": 215.5,
+    "zenginlesme": 5.74
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "لبنه بالعصا والحجر: ضربه،",
+        "prototipe_benzerlik": 0.585,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وهو من قوله:",
+        "prototipe_benzerlik": 0.524,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "تحية بينهم ضرب وجيع",
+        "prototipe_benzerlik": 0.484,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وظلّوا يرتمون ببنات اللبون إذا ارتموا بصخور عظام. ولبن القميص: جعل له لبنتين. \" وهما فرسا رهان، ورضيعا لبان \". وقال:",
+        "prototipe_benzerlik": 0.379,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وأرضع حاجةً بلبان أخرى ... كذاك الحاج ترضع باللبان",
+        "prototipe_benzerlik": 0.836,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.562
+  },
+  "tr_ek_belirsiz": {
+    "لابنه": "oğul"
+  }
+}

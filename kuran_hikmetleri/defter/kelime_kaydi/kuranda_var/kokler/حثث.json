@@ -1,0 +1,963 @@
+{
+  "kok": "حثث",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Yönelim",
+  "baz_ayrim": "teşvik et",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "teşvik et",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "orta",
+  "sinif": "muzâ‘af",
+  "ses": {
+    "harf": "ح",
+    "fasil": "حث",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Hess: teşvik etmek, dürtmek",
+  "esas_manalar": "bir şeye teşvik etmek, sevk etmek{dürtmek;hızlı olmak}|kuru şey",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "hass",
+        "koken": "❌hânın fethi ve samp;ânın teşdîdiyle❌",
+        "yazilis": "اَلْحَثُّ",
+        "okunus": "el-hasamp;samp;",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak manâsınadır;✅❌ yukâlu: حَثَّهُ عَلَى اْلأَمْرِ حَثًّا مِنَ الْبَابِ اْلأَوَّلِ إِذَا حَضَّهُ❌",
+            "misaller": [
+              ["حَثَّهُ عَلَى اْلأَمْرِ حَثًّا مِنَ الْبَابِ اْلأَوَّلِ إِذَا حَضَّهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَثّ"]
+      },
+      {
+        "madde": "istihsas",
+        "yazilis": "اَلْإِسْتِحْثَاثُ",
+        "okunus": "el-istihsamp;âsamp;",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅ve اَلْإِحْثَاثُ [el-ihsamp;âsamp;]✅❌ (hemzenin kesriyle)❌✅ ve اَلتَّحْثِيثُ [et-tahsamp;îsamp;]✅❌ (تَفْعِيلٌ [tefîl] vezninde)❌✅ Bunlar da kındırmak manâsınadır;✅❌ yukâlu: إِسْتَحَثَّهُ وَأَحَثَّهُ وَحَثَّثَهُ بِمَعْنَى حَثَّهُ❌",
+            "misaller": [
+              ["إِسْتَحَثَّهُ وَأَحَثَّهُ وَحَثَّثَهُ بِمَعْنَى حَثَّهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["اِسْتِحْثَاث"]
+      },
+      {
+        "madde": "hasis",
+        "metin": "✅اَلْحَثُوثُ [el-hasamp;ûsamp;]✅❌ (صَبُورٌ [sabûr] vezninde)❌✅ ve اَلْحَثِيثُ [el-hasamp;îsamp;] Cüst ve çabuk manâsınadır, gûyâ ki bir şeye kındırılmakla ona say ve sürat eder.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      },
+      {
+        "madde": "hasis",
+        "metin": "❌اَلْحَثُوثُ [el-hasamp;ûsamp;] (صَبُورٌ [sabûr] vezninde) ve اَلْحَثِيثُ [el-hasamp;îsamp;] Cüst ve çabuk manâsınadır, gûyâ ki bir şeye kındırılmakla ona say ve sürat eder.❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "hass",
+        "koken": "❌hânın fethiyle❌",
+        "yazilis": "اَلْحَثُّ",
+        "okunus": "el-hasamp;samp;",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kındırmak;✅❌ yukâlu: حَثَّهُ عَلَى الشَّيْءِ أَيْ حَضَّهُ عَلَيْهِ❌",
+            "misaller": [
+              ["حَثَّهُ عَلَى الشَّيْءِ أَيْ حَضَّهُ عَلَيْهِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَثّ"]
+      },
+      {
+        "madde": "hasis",
+        "koken": "❌hânın fethi ve samp;ânın kesriyle❌",
+        "yazilis": "اَلْحَثِيثُ",
+        "okunus": "el-hasamp;îsamp;",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Harîs olan kimse;✅❌ yukâlu: وَلَّى حَثِيثًا أَيْ حَرِيصًا مُسْرِعًا❌",
+            "misaller": [
+              ["وَلَّى حَثِيثًا أَيْ حَرِيصًا مُسْرِعًا", ""]
+            ]
+          }
+        ],
+        "kelime": ["حَثِيث"]
+      },
+      {
+        "madde": "istihsas",
+        "koken": "❌hemzenin ve tânın kesriyle❌",
+        "yazilis": "اَلْإِسْتِحْثَاثُ",
+        "okunus": "el-istihsamp;âsamp;",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bi-manâhu.✅"
+          }
+        ],
+        "kelime": ["اِسْتِحْثَاث"]
+      },
+      {
+        "madde": "hasis",
+        "metin": "✅اَلْحَثِيثُ [el-hasamp;îsamp;]✅❌ (hânın fethi ve samp;ânın kesriyle)❌✅ Harîs olan kimse;✅❌ yukâlu: وَلَّى حَثِيثًا أَيْ حَرِيصًا مُسْرِعًا❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      },
+      {
+        "madde": "hasis",
+        "metin": "❌اَلْحَثِيثُ [el-hasamp;îsamp;] (hânın fethi ve samp;ânın kesriyle) Harîs olan kimse; yukâlu: وَلَّى حَثِيثًا أَيْ حَرِيصًا مُسْرِعًا❌",
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "hasis",
+        "sayfa": 581,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Hasîs",
+        "sayfa": 495,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      },
+      {
+        "madde": "Hasîs",
+        "sayfa": 499,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      },
+      {
+        "madde": "Hasîs",
+        "sayfa": 428,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["حَثِيث"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "حَثَّ",
+      "metin": "(حَثَّ) الْحَاءُ وَالثَّاءُ أَصْلَانِ: أَحَدُهُمَا الْحَضُّ عَلَى الشَّيْءِ، وَالْآخَرُ يَبِيسٌ مِنْ يَبِيسِ الشَّيْءِ.\nفَالْأَوَّلُ قَوْلُهُمْ: حَثَثْتُهُ عَلَى [الشَّيْءِ] أَحُثُّهُ. وَمِنْهُ الْحَثِيثُ ; يُقَالُ وَلَّى حَثِيثًا، أَيْ مُسْرِعًا. قَالَ سَلَامَةُ:\nوَلَّى حَثِيثًا وَهَذَا الشَّيْبُ يَطْلُبُهُ ... لَوْ كَانَ يُدْرِكُهُ رَكْضُ الْيَعَاقِيبِ\nوَمِنْهُ الْحَثْحَثَةُ، وَهُوَ اضْطِرَابُ الْبَرْقِ فِي السَّحَابِ.\nوَأَمَّا الْآخَرُ فَالْحُثُّ وَهُوَ الْحُطَامُ الْيَبِيسُ، وَيُقَالُ الْحُثُّ الرَّمْلُ الْيَابِسُ الْخَشِنُ. قَالَ:\nحَتَّى يُرَى فِي يَابِسِ الثَّرْيَاءِ حُثْ",
+      "baslik_tr": "✅Hasse (حَثَّ)✅",
+      "metin_tr": "✅(Hasse) Hâ ve peltek se harfleri iki asıldır: biri bir şeye teşvik ve tahrik etmek, diğeri ise şeyin kurusundan olan kuru kırıntıdır.\nBirincisi Arapların 'hasestühû ale'ş-şey'i ehussühû' (onu o şeye teşvik ettim) sözüdür. 'El-hasîs' bundandır; 'vellâ hasîsen' yani süratle dönüp gitti denir. Selâme şöyle demiştir:\nŞu ihtiyarlık (ağarmış saç) peşinde olduğu halde süratle (hasîsen) dönüp gitti; şayet kekliklerin koşusu ona yetişebilseydi...\nBulutlarda şimşeğin çakıp titremesi manasındaki 'el-hashase' de bundandır.\nDiğer asla gelince, o 'el-huss'tur ki kuru kırıntı demektir; 'el-huss'un kuru ve kaba kum olduğu da söylenir. Şair demiştir ki:\nTâ ki kuru nemli toprakta (seriyyâ) kuru kırıntı (huss) görülünceye kadar.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الحاء والثاء",
+    "baslik": "حثث- حثحث",
+    "mihveri": "تسيب الشيء قطعًا جافة خشنة -أو نفاذه ونشوءه كذلك (1): كما هو واضح في الحُثّ بمعانيه، ومنه \"حَثّه: أعجله في اتصال (كأنما جعله أو دفعه ليتسيب أي يسرع، فالبطيء كالمقيد، وقد يُؤَوَّل الحث بالمخاشنة). وحثْحَثه كحَثه وحَثَّثه: حَضَّه. والحثحثة: الحَرَكة المتداركة (تسيب متوال) وقَرَب حثحثات: شديد ليس فيه فتور. {ولَّىَ حَثِيثًا}: مسرعًا حريصًا. ورجل حثيث ومحثوث: جادٌّ سريع {يَطْلُبُهُ حَثِيثًا}. ومن الحركة الخشنة: \"حثحثت المِيلَ في العَيْن: حَرّكه \" (حساسية العين تجعل كل حركة فيها خشنة) [المِيل: قضيب من الزجاج دقيق ناعم]. ثم قالوا: \"ما ذقت حَثاثًا أي نومًا \"وأرى أن المقصود به النومُ القليل بدليل قوله \"نَومٌ حِثاث -ككتاب أي قليل \"فمثل هذا النوم متقطع عن قلق أو انزعاج أو تعب.",
+    "tam_metin": "{يُغْشِي اللَّيْلَ النَّهَارَ يَطْلُبُهُ حَثِيثًا} [الأعراف: 54]\n\"الحُثّ -بالضم: الرمْلُ الغليظُ اليابسُ الخَشِنُ، وحُطامُ التِبْن، والمدْقُوقُ من\n(1/373)\nكل شيء. وسويق حُثٌّ ليس بدقيق الطحن، وكُحْل حُثٌّ كذلك، وتمر حُثٌّ: لا يلزق بعضه ببعض \".\n° المعنى المحوري\nتسيب الشيء قطعًا جافة خشنة -أو نفاذه ونشوءه كذلك (1): كما هو واضح في الحُثّ بمعانيه، ومنه \"حَثّه: أعجله في اتصال (كأنما جعله أو دفعه ليتسيب أي يسرع، فالبطيء كالمقيد، وقد يُؤَوَّل الحث بالمخاشنة). وحثْحَثه كحَثه وحَثَّثه: حَضَّه. والحثحثة: الحَرَكة المتداركة (تسيب متوال) وقَرَب حثحثات: شديد ليس فيه فتور. {ولَّىَ حَثِيثًا}: مسرعًا حريصًا. ورجل حثيث ومحثوث: جادٌّ سريع {يَطْلُبُهُ حَثِيثًا}. ومن الحركة الخشنة: \"حثحثت المِيلَ في العَيْن: حَرّكه \" (حساسية العين تجعل كل حركة فيها خشنة) [المِيل: قضيب من الزجاج دقيق ناعم].\nثم قالوا: \"ما ذقت حَثاثًا أي نومًا \"وأرى أن المقصود به النومُ القليل بدليل قوله \"نَومٌ حِثاث -ككتاب أي قليل \"فمثل هذا النوم متقطع عن قلق أو انزعاج أو تعب.",
+    "fasil_ozeti": "° معنى الفصل المعجمي (حث) : تسيب الشيء قطعًا جافة صغيرة كالرمل اليابس الخشن -في (حثث)، وكالتراب المتراكم- في (حوث).",
+    "mihveri_tr": "✅Şeyin kuru ve sert parçalar halinde dağılıp gitmesi —yahut bu şekilde nüfuz etmesi ve neşet etmesidir (1): nitekim 'el-huss' kelimesinde bütün manalarıyla bu vazıhtır. 'Hassahû: onu aralıksız olarak acele ettirdi' de bundandır (sanki dağılıp akması, yani süratlenmesi için onu salıvermiş veya itmiştir; zira yavaş olan bağlı gibidir; hassın haşinlikle/sertlikle tevil edilmesi de mümkündür). 'Hashasehû', 'hassehû' ve 'hassasehû' gibi: onu teşvik etti. 'El-hashase': birbirini takip eden hareket (peş peşe akış) ve 'karebün hashasâtün': gevşekliği olmayan şiddetli gece yürüyüşüdür. {Süratle dönüp gitti (vellâ hasîsen)}: süratli ve haris olarak. 'Recülün hasîsün ve mahsûsün': ciddi ve süratli adam. {Onu süratle (hasîsen) ister/takip eder} [A'râf: 54]. Sert hareketten olarak: 'hashastü'l-mîle fi'l-ayn: sürme milini gözde hareket ettirdim' (gözün hassasiyeti içindeki her hareketi sert kılar) [El-mîl: camdan ince ve yumuşak çubuk]. Sonra 'mâ zuktü hasâsen: hiç uyku tatmadım' demişlerdir; kanaatimce bundan maksat az uykudur, zira 'nevmün hisâs'✅❌ (kitâb vezninde)❌✅ yani az uyku denilir; böyle bir uyku da endişe, rahatsızlık veya yorgunluktan dolayı kesik kesik olur.✅"
+  },
+  "zemahseri": {
+    "hakikat": "حثه على الأمر واحتثه وحثحثه، وفلان محثوث على الخير. وحث دابته وحثحثها بالسوط والزجر. قال تأبط شراً:\nكأنما حثحثوا حصاً قوادمه ... أو أم خشف بذي شث وطباق\nوحثحث الميل في العين: حركه. وفرس حثيث السير، ومضى حثيثاً. وما جعلت في عيني حثاثاً أي غماضاً، والتقوى أفضل ما تحاث الناس عليه، وتداعوا إليه.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "46014",
+      "arapca": [
+        "جَرَّأَ",
+        "أَلْهَبَ",
+        "شَوَّقَ",
+        "حَبَّبَ",
+        "اِسْتَحَثَّ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "حَفَّزَ",
+        "حَمَّسَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "رَغَّبَ",
+        "زَيَّنَ",
+        "زَيَّنَ ل",
+        "حَثَّ",
+        "مَيَّلَ",
+        "حَمَلَ1",
+        "حَمَلَ1 ب",
+        "حَمَلَ1 على",
+        "حَمَلَ1 عن",
+        "شَجَّعَ",
+        "أَغْرى",
+        "اِسْتَفَزَّ",
+        "شَهَّى"
+      ],
+      "ingilizce": [],
+      "tanim": "أيقظ في شخص ما شعور قوي نحو شيء ما فرغب فيه وطلبه",
+      "misal": "_ت الأم ولدها للمشاركة في السباق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46156",
+      "arapca": [
+        "تَحْبِيبٌ",
+        "تَزْيِينٌ",
+        "تَرْغِيبٌ",
+        "تَهْيِيجٌ",
+        "تَأْلِيبٌ",
+        "تَحْرِيضٌ",
+        "تَشْجِيعٌ",
+        "إِشْعَالٌ",
+        "حَثٌّ",
+        "حَضَّ",
+        "إِهَاجَةٌ",
+        "إِثَارَةٌ",
+        "اِسْتِثَارَةٌ",
+        "تَأْثِيرٌ",
+        "إِغْرَاءٌ",
+        "حَفْزٌ",
+        "حَضٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "ذكر محاسن الشيء والمبالغة في مدحها أمام شخص ما لجعله يقدم عليه",
+      "misal": "كاشف بشيء ما وصرح به",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46340",
+      "arapca": [
+        "تَحْبِيبٌ",
+        "تَزْيِينٌ",
+        "تَهْيِيجٌ",
+        "تَأْلِيبٌ",
+        "تَحْرِيضٌ",
+        "تَشْجِيعٌ",
+        "إِشْعَالٌ",
+        "حَثٌّ",
+        "حَضَّ",
+        "إِهَاجَةٌ",
+        "إِثَارَةٌ",
+        "اِسْتِثَارَةٌ",
+        "تَأْثِيرٌ",
+        "إِغْرَاءٌ",
+        "حَفْزٌ",
+        "حَضٌّ"
+      ],
+      "ingilizce": [],
+      "tanim": "ذكر محاسن الشيء والمبالغة في مدحها أمام شخص ما لجعله يقدم عليه",
+      "misal": "قام الوالد ب_ ولده ليجد في دراسته ليحصل على تقديرٍ ممتاز",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46344",
+      "arapca": [
+        "جَرَّأَ",
+        "جَسَّرَ",
+        "أَلْهَبَ",
+        "شَوَّقَ",
+        "أَهاجَ",
+        "هَيَّجَ",
+        "حَبَّبَ",
+        "اِسْتَحَثَّ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "حَفَّزَ",
+        "حَمَّسَ",
+        "حَرَّكَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "رَغَّبَ",
+        "شَدَّدَ",
+        "شَدَّدَ على",
+        "زَيَّنَ",
+        "زَيَّنَ ل",
+        "حَثَّ",
+        "حَمَلَ1",
+        "حَمَلَ1 ب",
+        "حَمَلَ1 على",
+        "حَمَلَ1 عن",
+        "شَجَّعَ",
+        "أَغْرى",
+        "أَثَارَ",
+        "اِسْتَفَزَّ",
+        "شَهَّى"
+      ],
+      "ingilizce": [],
+      "tanim": "استمر في تأجيج وتحفيز مشاعر شخص ما تجاه شيء معين حتى وصلت الذروة",
+      "misal": "استشهاد أحد المتظاهرين _ حدة المواجهات",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46733",
+      "arapca": [
+        "مَاذَقَ",
+        "أَنَارَ",
+        "اِسْتَغْوَى",
+        "ضَلَّلَ",
+        "أَضَلَّ",
+        "أَضَاءَ",
+        "جَرَّأَ",
+        "أَلْهَبَ",
+        "غَبَنَ",
+        "غَبَنَ في",
+        "غَرَّ1",
+        "غَرَّرَ",
+        "غَرَّرَ بِ",
+        "غَشَّ",
+        "غَشَّ في",
+        "أَغْوى",
+        "فَتَنَ1",
+        "خَتَلَ",
+        "خاتَلَ",
+        "خَدَعَ",
+        "اِنْخَدَعَ ب",
+        "اِنْخَدَعَ في",
+        "خَادَعَ",
+        "خانَ",
+        "اِسْتَدْرَجَ",
+        "دَالَسَ",
+        "دَاهَنَ",
+        "دَهَى",
+        "نَصَعَ",
+        "نَصَعَ ب",
+        "رَاوَغَ",
+        "مَذَقَ",
+        "مَحِلَ",
+        "مَحِلَ ب",
+        "اِسْتَحَثَّ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "حَفَّزَ",
+        "حَمَّسَ",
+        "اِحْتَالَ",
+        "اِحْتَالَ على",
+        "اِحْتَالَ في",
+        "اِحْتَالَ ل",
+        "مَكَرَ",
+        "مَكَرَ ب",
+        "وَارَبَ",
+        "حَرَّكَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "رَغَّبَ",
+        "زَيَّنَ",
+        "زَيَّنَ ل",
+        "حَثَّ",
+        "حَمَلَ1",
+        "حَمَلَ1 ب",
+        "حَمَلَ1 على",
+        "حَمَلَ1 عن",
+        "شَجَّعَ",
+        "أَغْرى",
+        "غَدَرَ",
+        "غَدَرَ ب"
+      ],
+      "ingilizce": [],
+      "tanim": "خَدَعَهُ وَجَعَلَهُ يَطْمَعُ في الباطِلَ",
+      "misal": "_ سعيدٌ صديقَه على أفعالٍ مُشينة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47064",
+      "arapca": ["مُتَسَرِّعٌ", "نَمِلٌ", "عَجُولٌ", "رَشِيقٌ", "حَثيثٌ", "عَاجِلٌ", "عَاجَلَ", "سَرِيعٌ", "خَفِيفٌ"],
+      "ingilizce": [],
+      "tanim": "صفة لشيء أو شخص قليل الوزن يستطيع الحركة بسهولة",
+      "misal": "نحتاج لشخصٍ _ ليستطيع نقل هذه المواد بسرعة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47095",
+      "arapca": [
+        "أَلْهَبَ",
+        "بَلْبَلَ",
+        "هَوَّشَ",
+        "هَوَّشَ ب",
+        "أَهاجَ",
+        "هَيَّجَ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "حَرَّكَ",
+        "حَثَّ",
+        "شَجَّعَ",
+        "أَثَارَ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية تهييجُ الشَّرُّ وإثارة الفتن والاضطراب في مكان ما",
+      "misal": "_ أحمد الفتنة بين اهالي الحي بسبب كذبه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47942",
+      "arapca": [
+        "اِسْتَثَارَ",
+        "نَبَّهَ",
+        "نَبَّهَ ب",
+        "اِهْتَاجَ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "نَشَّطَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "حَفَزَ",
+        "حَثَّ",
+        "أَغْرى",
+        "أَثَارَ",
+        "اِسْتَفَزَّ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل تشجيع شخص بالقيام بعمل ما",
+      "misal": "_ الوالد أبناءه لإكمال دراستهم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47982",
+      "arapca": [
+        "شَوَّقَ",
+        "حَبَّبَ",
+        "اِسْتَحَثَّ",
+        "حَرَّضَ",
+        "حَضَّ",
+        "حَفَّزَ",
+        "رَغَّبَ",
+        "مَنَّى",
+        "زَيَّنَ",
+        "زَيَّنَ ل",
+        "حَثَّ",
+        "مَيَّلَ",
+        "حَمَلَ1",
+        "حَمَلَ1 ب",
+        "حَمَلَ1 على",
+        "حَمَلَ1 عن",
+        "شَجَّعَ",
+        "أَغْرى",
+        "شَهَّى"
+      ],
+      "ingilizce": [],
+      "tanim": "تشجيع الشخص للقيام بعمل ما",
+      "misal": "_ غالب ولده على حفظ القرءان الكريم",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48909",
+      "arapca": [
+        "تَوَقُّدٌ",
+        "اِتِّقَادٌ",
+        "اِحْتِدَامٌ",
+        "تَأَجُّجٌ",
+        "حَثٌّ",
+        "تَوَهُّجٌ",
+        "حَرِيقٌ",
+        "اِشْتِعالٌ",
+        "لَهيبٌ",
+        "اِسْتَعَارَ",
+        "اِلْتِهابٌ",
+        "لَظَىً",
+        "اِحْتِرَاقٌ",
+        "أَجِيجٌ"
+      ],
+      "ingilizce": ["induction"],
+      "tanim": "وصف لشدة اشتعال النار وتوهجها",
+      "misal": "راقب الأطفال _ النار بخوف",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "49784",
+      "arapca": ["حَثٌّ", "بَرْيٌ", "حَكَّ", "كَشْطٌ", "حَكٌّ", "تَأَكُّلٌ", "سَحْجٌ"],
+      "ingilizce": [],
+      "tanim": "عملية تلامس مستمرة بين شيئين تؤدي لتفتت فيهما نتيجة الاحتكاك المستمر",
+      "misal": "قامَ بِ_ الخشب ليصنع منه سهماً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53284",
+      "arapca": ["سَحَجَ", "حَثٌّ", "بَرْيٌ", "حَكَّ", "حَكٌّ", "تَأَكُّلٌ"],
+      "ingilizce": [],
+      "tanim": "تفتت وتهشم عن تلامس مستمر بي شيئين بصورة متكررة وحادة",
+      "misal": "مرّت مدرّعة الاحتلال فوق الشارع ف_ت كل جوانبه",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "53550",
+      "arapca": ["مُحَاثَّةٌ", "تَأْثِيرِيَّةٌ", "تَحْرِيضِيٌّ"],
+      "ingilizce": [],
+      "tanim": "NULL",
+      "misal": "للمغناطيس خواصّ _ة على بعض الموادّ",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50881",
+      "arapca": ["الحَث", "الانتاج بالتأثير", "الانتِاج بالحَث", "التشجيع القليل"],
+      "ingilizce": [],
+      "tanim": "عملية فيزيائية تقوم على تحفيز انتقال الشحنات بين الأجسام بتقريبها من بعضها البعض",
+      "misal": "يستخدم المعلم أسلوب _ ليرفع مستوى طلابه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "bag": "ek"
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Bir şahısta bir şeye karşı kuvvetli bir his uyandırmak ve böylece o kimsenin o şeye rağbet edip onu talep etmesini sağlamak",
+      "misal": "Anne, oğlunu yarışmaya iştirak etmeye _ etti"
+    },
+    {
+      "tanim": "Bir şahsı o işe yöneltmek için karşısında şeyin güzelliklerini zikretmek ve medhinde mübalağa etmek",
+      "misal": "Bir şeyi açığa vurdu ve açıkça beyan etti"
+    },
+    {
+      "tanim": "Bir şahsı o işe yöneltmek için karşısında şeyin güzelliklerini zikretmek ve medhinde mübalağa etmek",
+      "misal": "Baba, mükemmel bir derece alması için derslerinde gayret göstermesi hususunda oğlunu _ etti"
+    },
+    {
+      "tanim": "Zirveye ulaşıncaya kadar bir şahsın muayyen bir şeye karşı hislerini körüklemeye ve tahrik etmeye devam etmek",
+      "misal": "Göstericilerden birinin şehit edilmesi çatışmaların şiddetini _"
+    },
+    {
+      "tanim": "Onu aldattı ve batıla tamah etmesini sağladı",
+      "misal": "Said arkadaşını yüz kızartıcı fiillere _ etti"
+    },
+    {
+      "tanim": "Hafif olup kolayca hareket edebilen şey veya şahsın vasfı",
+      "misal": "Bu malzemeleri süratle nakledebilecek _ bir şahsa muhtacız"
+    },
+    {
+      "tanim": "Bir yerde şerri körükleme, fitne ve kargaşa çıkarma ameliyesi",
+      "misal": "Ahmed yalanı sebebiyle mahalle ahalisi arasında fitneyi _ etti"
+    },
+    {
+      "tanim": "Şahsı bir iş yapmaya teşvik etme fiili",
+      "misal": "Baba evlatlarını tahsillerini tamamlamaya _ etti"
+    },
+    {
+      "tanim": "Şahsı bir iş yapmaya teşvik etmek",
+      "misal": "Galib oğlunu Kur'an-ı Kerim'i hıfzetmeye _ etti"
+    },
+    {
+      "tanim": "Ateşin şiddetle yanması ve parlamasının vasfı",
+      "misal": "Çocuklar korkuyla ateşin _'ini seyrettiler"
+    },
+    {
+      "tanim": "Sürekli sürtünme neticesinde iki şey arasında ufalanmaya yol açan devamlı temas ameliyesi",
+      "misal": "Ondan ok yapmak için ahşabı _ etti"
+    },
+    {
+      "tanim": "Cisimleri birbirine yaklaştırarak aralarındaki yük intikalini tahrik etmeye dayanan fiziki ameliye (indüksiyon)",
+      "misal": "Muallim talebelerinin seviyesini yükseltmek için _ üslubunu kullanır"
+    },
+    {
+      "tanim": "İki şey arasında tekrarlanan ve keskin sürekli temastan dolayı ufalanmak ve ezilmek",
+      "misal": "İşgal zırhlısı caddenin üzerinden geçti de her iki yanını _ etti"
+    },
+    {
+      "tanim": "NULL",
+      "misal": "Mıknatısın bazı maddeler üzerinde _ özellikleri vardır"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "حيث",
+      "tur": "conj",
+      "baslik": "حَيْثُ • (ḥayṯu)",
+      "anlam": ["where (relative)", "wherever; at any place", "since, whereas, due to the fact that", "because"],
+      "okunus": ["ḥayṯu"],
+      "ipa": ["/ħaj.θu/"],
+      "torunlar": [
+        ["ary", "حيت", "ḥīt"]
+      ],
+      "dr": ["إِلَى حَيْثُ", "بِحَيْثُ", "حَيْثُ إِنَّ", "حَيْثُمَا", "حَيْثِيَّة", "مِنْ حَيْثُ"],
+      "bag": "müştak",
+      "anlam_tr": [
+        "nerede (bağlaç/ilgi zarfı)",
+        "nerede olursa olsun; herhangi bir yerde",
+        "mademki, -dığı için, hasebiyle",
+        "çünkü"
+      ]
+    },
+    {
+      "madde": "حث",
+      "tur": "verb",
+      "baslik": "حَثَّ • (ḥaṯṯa) I (non-past يَحُثُّ (yaḥuṯṯu), verbal noun حَثّ (ḥaṯṯ))",
+      "anlam": ["to hasten, to urge, to motivate"],
+      "okunus": ["ḥaṯṯa"],
+      "ipa": ["/ħaθ.θa/"],
+      "bag": "müştak",
+      "anlam_tr": ["acele ettirmek, teşvik etmek, saik olmak"]
+    },
+    {
+      "madde": "حث",
+      "tur": "noun",
+      "baslik": "حَثّ • (ḥaṯṯ) m",
+      "anlam": ["verbal noun of حَثَّ (ḥaṯṯa) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["حَثَّ"],
+      "okunus": ["ḥaṯṯ"],
+      "ipa": ["/ħaθθ/"],
+      "anlam_tr": ["حَثَّ (ḥaṯṯa) fiilinin (I. bab) masdarı"]
+    },
+    {
+      "madde": "استحث",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "اِسْتَحَثَّ • (istaḥaṯṯa) X (non-past يَسْتَحِثُّ (yastaḥiṯṯu), verbal noun اِسْتِحْثَاث (istiḥṯāṯ))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to urge, incite, prompt, goad, egg on, provoke, impel, prod, spur on"],
+      "okunus": ["istaḥaṯṯa"],
+      "anlam_tr": ["teşvik etmek, kışkırtmak, sevk etmek, dürtmek, tahrik etmek, mahmuzlamak"]
+    },
+    {
+      "madde": "أحث",
+      "tur": "verb",
+      "baslik": "أحث (form I)\n# أَحُثُّ (ʔaḥuṯṯu) /ʔa.ħuθ.θu/: first-person singular non-past active indicative of حَثَّ (ḥaṯṯa)\n# أُحَثُّ (ʔuḥaṯṯu) /ʔu.ħaθ.θu/: first-person singular non-past passive indicative of حَثَّ (ḥaṯṯa)\n# أَحُثَّ (ʔaḥuṯṯa) /ʔa.ħuθ.θa/: first-person singular non-past active subjunctive/jussive of حَثَّ (ḥaṯṯa)\n# أُحَثَّ (ʔuḥaṯṯa) /ʔu.ħaθ.θa/: first-person singular non-past passive subjunct",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḥuṯṯu", "ḥaṯṯa", "ʔuḥaṯṯu"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تحثث",
+      "tur": "verb",
+      "baslik": "تحثث (form I)\n# تَحْثُثْ (taḥṯuṯ) /taħ.θuθ/: inflection of حَثَّ (ḥaṯṯa):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُحْثَثْ (tuḥṯaṯ) /tuħ.θaθ/: inflection of حَثَّ (ḥaṯṯa):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḥṯuṯ", "ḥaṯṯa", "tuḥṯaṯ"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حثي",
+      "tur": "verb",
+      "baslik": "حُثِّي • (ḥuṯṯī) (form I) /ħuθ.θiː/\n# second-person feminine singular imperative of حَثَّ (ḥaṯṯa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥuṯṯī", "ḥaṯṯa"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "حثا",
+      "tur": "verb",
+      "baslik": "حثا (form I)\n# حَثَّا (ḥaṯṯā) /ħaθ.θaː/: third-person masculine dual past active of حَثَّ (ḥaṯṯa)\n# حُثَّا (ḥuṯṯā) /ħuθ.θaː/: inflection of حَثَّ (ḥaṯṯa):\n## third-person masculine dual past passive\n## second-person dual imperative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaṯṯā", "ḥaṯṯa", "ḥuṯṯā"],
+      "etimoloji": 1,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "حثثنا",
+      "tur": "verb",
+      "baslik": "حثثنا (form I)\n# حَثَثْنَا (ḥaṯaṯnā) /ħa.θaθ.naː/: first-person plural past active of حَثَّ (ḥaṯṯa)\n# حُثِثْنَا (ḥuṯiṯnā) /ħu.θiθ.naː/: first-person plural past passive of حَثَّ (ḥaṯṯa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḥaṯaṯnā", "ḥaṯṯa", "ḥuṯiṯnā"],
+      "etimoloji": 1,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "etymarab": {
+    "latin": "ḤṮː (ḤṮṮ)",
+    "kelime_maddeleri": [],
+    "kok_maddesi_tr": "❌Kütüphaneye dön EtymArab ḤṮː (ḤṮṮ) حثّ/حثث BP – • HDAL • © SG | 9Mar2023 √ ḤṮː (ḤṮṮ) “kök” ▪ ḤṮː (ḤṮṮ)_1 ‘...’ ↗ ... ▪ ḤṮː (ḤṮṮ)_2 ‘...’ ↗ ... ▪ ḤṮː (ḤṮṮ)_3 ‘...’ ↗ ... ❌✅♦ Klasik Arapçada semantik değer yelpazesi (BAH2008’e göre): ‘teşvik etmek, mahmuzlamak; süratli, gayretli olmak; heyecan, kargaşa; sürekli hareket’.✅❌ ▪ … – . . – – Kaynaklar ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;❌",
+    "temiz": "❌Back to library EtymArab ḤṮː (ḤṮṮ) حثّ/حثث BP – • HDAL • © SG | 9Mar2023 √ ḤṮː (ḤṮṮ) “root” ▪ ḤṮː (ḤṮṮ)_1 ‘...’ ↗ ... ▪ ḤṮː (ḤṮṮ)_2 ‘...’ ↗ ... ▪ ḤṮː (ḤṮṮ)_3 ‘...’ ↗ ... ❌✅♦ Semantic value spectrum in ClassAr (acc. to BAH2008): ‘to urge, spur on; to be fast, energetic; agitation; continuous motion’ –✅",
+    "anlam_tayfi_en": "to urge, spur on; to be fast, energetic; agitation; continuous motion"
+  },
+  "kuran": {
+    "gecis": 1,
+    "ilk": "7:54:19:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "حَثِيث": 1
+    },
+    "bicimler": {
+      "حَثِيثًا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "حَثِيث",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "حَثِيثًا",
+          "ilk": "7:54",
+          "adet": 1,
+          "tr": "hızlı"
+        }
+      ],
+      "tr": "hızlı",
+      "nasil": "tasğîr · sülâsî · fu'ayl",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "masdar · sülâsî mücerred",
+      3,
+      "fa'al",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "masdar · sülâsî mücerred",
+      13,
+      "fa'īl",
+      "semâî aday",
+      "حَثِيث",
+      "ḥaṯīṯ",
+      "Harîs olan kimse",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    [
+      "masdar · bâb X",
+      0,
+      "istif'āl",
+      "kıyâsî",
+      "اِسْتِحْثَاث",
+      "istiḥṯāṯ",
+      "ve Bunlar da kındırmak",
+      "lugat",
+      "Vikisözlük: masdar (bâb X): to urge, incite, prompt, goad, egg on, provoke, impel, prod, spur on · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      0,
+      "fa'īl",
+      "semâî aday",
+      "حَثِيث",
+      "ḥaṯīṯ",
+      "Harîs olan kimse",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      14,
+      "fa'il",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      21,
+      "fa'ul",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      28,
+      "fa'al",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    ["mübalağa", 52, "fa'īl", "semâî aday", "حَثِيث", "ḥaṯīṯ", "Harîs olan kimse", "lugat", "Kur'ân · Vankulu"],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      7,
+      "fa'al",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      10,
+      "fa'îl",
+      "semâî aday",
+      "حَثِيث",
+      "ḥaṯīṯ",
+      "Harîs olan kimse",
+      "lugat",
+      "Kur'ân · Vankulu"
+    ],
+    [
+      "cem‘-i mükesser (aday)",
+      14,
+      "fa'al",
+      "semâî aday",
+      "حَثّ",
+      "ḥaṯṯ",
+      "Bir kimseyi bir işe tergîb ve teşvîk edip kındırmak",
+      "lugat",
+      "Vikisözlük: verbal noun of حَثَّ (ḥaṯṯa) (form I) · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "arouse.v.01",
+    "orta": "verb.emotion",
+    "ust": "his ve nefis",
+    "dayanak_synset": "arouse.v.01",
+    "dayanak_tanim": "call forth (emotions, feelings, and responses)",
+    "synset_sayisi": 24
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 12,
+      "merkez_kok": "حلف",
+      "merkez_mana": "Hilf: yemin, ittifak; halef",
+      "boy": 124
+    },
+    "ince": {
+      "kume": 71,
+      "merkez_kok": "هين",
+      "merkez_mana": "",
+      "boy": 34
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "arouse.v.01",
+    "arouse.v.07",
+    "compress.v.02",
+    "encourage.v.02",
+    "encourage.v.03",
+    "harass.v.01",
+    "induce.v.01",
+    "induce.v.02",
+    "information.n.02",
+    "interest.v.01",
+    "persuade.v.02",
+    "precipitate.v.03",
+    "press.v.01",
+    "prod.v.02",
+    "raise.v.07",
+    "recommend.v.01",
+    "stimulate.v.01",
+    "stimulate.v.03",
+    "stimulate.v.04",
+    "talk_of.v.01",
+    "tempt.v.03",
+    "travel_rapidly.v.01"
+  ],
+  "muhassas": {
+    "kitap": "الأضداد",
+    "bab": "ما خالفت العامة فيه لغات العرب من الكلام",
+    "kok_gecis": 113.0,
+    "kitapta_gecis": 11.3,
+    "zenginlesme": 2.01
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

@@ -1,0 +1,918 @@
+{
+  "kok": "لحف",
+  "tur": "isim",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "örtün",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ل",
+    "fasil": "لح",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Lihaf: yorgan, örtü",
+  "esas_manalar": "sarınmak ve ayrılmamak{yorgan;ısrarla istemek, ilhaf}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "lahf",
+        "koken": "❌lâmın fethi ve hâ-yı mühmelenin sükûnuyla❌",
+        "yazilis": "اَللَّحْفُ",
+        "okunus": "el-lahf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir kimseyi yorgan makûlesiyle örtüp bürümek manâsınadır;✅❌ yukâlu: لَحَفَهُ لَحْفًا مِنَ الْبَابِ الثَّالِثِ إِذَا غَطَّاهُ بِاللِّحَافِ وَنَحْوِهِ ❌✅Ve yalamak manâsınadır;✅❌ yukâlu: لَحَفَهُ إِذَا لَحِسَهُ❌",
+            "misaller": [
+              ["لَحَفَهُ لَحْفًا مِنَ الْبَابِ الثَّالِثِ إِذَا غَطَّاهُ بِاللِّحَافِ وَنَحْوِهِ", ""],
+              ["لَحَفَهُ إِذَا لَحِسَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لَحْف"]
+      },
+      {
+        "madde": "lihf",
+        "koken": "❌lâmın kesriyle❌",
+        "yazilis": "اَللِّحْفُ",
+        "okunus": "el-lihf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Dağın köküne denir, أَصْلُ الْجَبَلِ [aslul-cebel] manâsına.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅Hemedân ve Nehâvend dağlarının diplerinde vâki bir nâhiye ve kutrun ismidir.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "❌Hicâzda bir vâdî ismidir ki üzerinde Cebele ve Sitâr nâm iki karye vardır.❌"
+          },
+          {
+            "no": 4,
+            "tanim": "✅لِحْفٌ [lihf] Dübürün bir şıkkına yanî bir kıynağına denir;✅❌ yukâlu: ضَرَبَ لِحْفَ اسْتِهِ أَيْ شِقَّهَا ❌✅[Ve] إِسْتٌ [ist] kelimesinin tenîsi عَجِزٌ [aciz] ve حَلْقَةٌ [halkat]-ı dübür ve أَلْيَةٌ [elyet] itibârıyladır.✅",
+            "misaller": [
+              ["ضَرَبَ لِحْفَ اسْتِهِ أَيْ شِقَّهَا", ""]
+            ]
+          },
+          {
+            "no": 5,
+            "tanim": "✅minhul-meselu: ✅❌“أَفْلَسُ مِنْ ضَارِبِ لِحْفِ اسِتْهِ” ❌✅Zîrâ müflis ve mendebur olan adam setr-i avret edecek nesne bulmamakla kıynağına elini vaz eder.✅"
+          }
+        ],
+        "kelime": ["لِحْف"]
+      },
+      {
+        "madde": "lihaf",
+        "koken": "❌كِتَابٌ [kitâb] vezninde❌",
+        "yazilis": "اَللِّحَافُ",
+        "okunus": "el-lihâf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bürünecek nesneye denir, yorgan ve çarşaf ve sâir nesne gibi, lâkin yorganda istimâli gâlib olmuştur, zîrâ Arablarda mukaddemâ yorgan mütearef değildir;✅❌ yukâlu: عَلَيْهِ لِحَافٌ وَهُوَ مَا يُلْتَحَفُ بِهِ ❌✅Ve bir adamın zevcesinden kinâye olur;✅❌ yukâlu: هَذِهِ لِحَافُهُ أَيْ زَوْجَتُهُ ❌✅Ve üstlük libâsa denir.✅",
+            "misaller": [
+              ["عَلَيْهِ لِحَافٌ وَهُوَ مَا يُلْتَحَفُ بِهِ", ""],
+              ["هَذِهِ لِحَافُهُ أَيْ زَوْجَتُهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["لِحَاف"]
+      },
+      {
+        "madde": "ilhaf",
+        "metin": "✅اَلْإِلْحَافُ [el-ilhâf]✅❌ (hemzenin kesriyle)❌✅ İbrâm eylemek manâsınadır;✅❌ yukâlu: أَلْحَفَ عَلَيْهِ إِذَا أَلَحَّ ❌✅Ve bir kimseye zarar ve ziyân eylemek manâsınadır;✅❌ yukâlu: أَلْحَفَ بِهِ إِذَا أَضَرَّ بِهِ ❌✅Ve tırnağı pek derin kesmek manâsınadır;✅❌ yukâlu: أَلْحَفَ ظُفُرَهُ إِذَا اسْتَأْصَلَهُ ❌✅Ve dağ dibini tutarak yürüyüp gitmek manâsınadır;✅❌ yukâlu: أَلْحَفَ الرَّجُلُ إِذَا مَشَى فِي لِحْفِ الْجَبَلِ ❌✅Ve fahr ve edâ ile eteklerini yere sürüyerek yürümek manâsınadır;✅❌ yukâlu: أَلْحَفَ الرَّجُلُ إِذَا جَرَّ إِزَارَهُ فِي الْأَرْضِ خُيَلاَءَ❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["إِلْحاف"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "lahf",
+        "koken": "❌lâmın fethi ve hânın sükûnuyla❌",
+        "yazilis": "اَللَّحْفُ",
+        "okunus": "el-lahf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir kimsenin üzerine bez bırakmak yâhûd bezle bürümek;✅❌ tekûlu: لَحَفْتُ الرَّجُلَ أَلْحَفُهُ لَحْفًا مِنَ الْبَابِ الثَّالِثِ إِذَا طَرَحْتَ عَلَيْهِ اللِّحَافَ أَوْ غَطَّيْتَهُ بِثَوْبٍ❌"
+          }
+        ],
+        "kelime": ["لَحْف"]
+      },
+      {
+        "madde": "lihaf",
+        "koken": "❌lâmın kesriyle❌",
+        "yazilis": "اَللِّحَافُ",
+        "okunus": "el-lihâf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Şol bezin ismidir ki onunla bürünürler.✅"
+          }
+        ],
+        "kelime": ["لِحَاف"]
+      },
+      {
+        "madde": "ilhaf",
+        "metin": "✅اَلْإِلْحَافُ [el-ilhâf]✅❌ (hemzenin kesriyle)❌✅ İbrâm manâsına;✅❌ yukâlu: أَلْحَفَ السَّائِلُ إِذَا أَلَحَّ❌",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["إِلْحاف"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "LİHAF",
+        "tur": "i.",
+        "koken": "✅Ar. liḥāf✅",
+        "yazilis": "ﻟﺤﺎﻒ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Örtünecek şey, yorgan✅",
+            "misaller": [
+              ["Dâmâd-ı pâdişeh Âlî Paşa-yı bî-adîl / Kim mihr yüz sürerse sezâdır lihâfına", "Nâbî"],
+              ["Bergi istiğnâ lihâfı nâzdır ol goncanın / Nâz-perverdir giyer esvâb esvâb üstüne", "Bayburtlu Zihni"],
+              ["Toprak ne revâ lihâfın olsun / Yok muydu ya başka örtecek hîç", "Abdülhak Hâmit"]
+            ]
+          },
+          {
+            "no": 2,
+            "etiket": "anat.",
+            "tanim": "✅Vücûdu örten deri, kıl vb✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅Tohumu saran zar veya kabuk✅",
+            "misaller": [
+              ["Lihâf-ı goncadan çıktı gül-i ter", "Câfer Çelebi"]
+            ]
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Lihâf-ı çeşm",
+            "tanim": "Göz kapağı"
+          }
+        ],
+        "kelime": ["لِحَاف"]
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "lihâf",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Yorgan✅"
+          }
+        ],
+        "kelime": ["لِحَاف"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "İlhâf",
+        "sayfa": 110,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["إِلْحاف"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "لَحَفَ",
+      "metin": "(لَحَفَ) اللَّامُ وَالْحَاءُ وَالْفَاءُ أَصْلٌ يَدُلُّ عَلَى اشْتِمَالٍ وَمُلَازَمَةٍ. يُقَالُ: الْتَحَفَ بِاللِّحَافِ يَلْتَحِفُ. وَلَاحَفَهُ: لَازَمَهُ. وَأَلْحَفَ السَّائِلَ: أَلَحَّ.",
+      "baslik_tr": "✅Lehafe (لَحَفَ)✅",
+      "metin_tr": "✅(Lehafe) Lâm, hâ ve fâ, kuşatmaya ve lüzumlu bağlılığa delâlet eden asıldır. ‘İltehafe bi’l-lihâf yeltehifü’: yorganına büründü denir. ‘Lâhafehû’: ona bağlı kaldı. ‘Elhafe’s-sâile’: ısrar etti.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "اللام والحاء",
+    "baslik": "لحف",
+    "mihveri": "شمول التغطية للظاهر به: كاللحاف المذكور، وقد \"لحفْتُ الرجلَ (مَنَعَ): غطيته، وألحفْتُه: جعلتُ له لحافًا \". (هذه كسقيته وأسقيته). ومن مجازه: \"لحُف في ماله- للمفعول: ذَهب منه شيءٌ (كأنما كُشط من ظاهره- إصابة) ولحُفَ القمر (الضبط من التاج): جاوز النِصف فنَقَصَ ضوءه عما كان عليه \". ومن هذا \"ألحفَ في المسألة \"قالوا أي (شَمِلَ بالمسألة وهو مُستغنٍ عنها. (يسأل كل الناس -كما يستعمل الآن يغطِّى بمعنى يشمل ويكفي - والمقصود أن هذا السائل لا يكتفي). والذي قاله [قر 3/ 342] \"ألحفَ وألحَّ وأحفَى سواء \"هو غير دقيق فالإلحاف شمول، والإلحاح لزوم المسئول، والإحفاء إنفادُ ما عنده.",
+    "tam_metin": "{تَعْرِفُهُمْ بِسِيمَاهُمْ لَا يَسْأَلُونَ النَّاسَ إِلْحَافًا} [البقرة: 273]\n\"اللِحاف -ككتاب، والمِلْحَف والمِلْحَفَة- بالكسر فيهما: اللِباس الذي فوق سائر اللباس من دِثار البرد ونحوه. وكل ما تغطيتَ به لحِافٌ \".\n° المعنى المحوري\nشمول التغطية للظاهر به: كاللحاف المذكور، وقد \"لحفْتُ الرجلَ (مَنَعَ): غطيته، وألحفْتُه: جعلتُ له لحافًا \". (هذه كسقيته وأسقيته).\nومن مجازه: \"لحُف في ماله- للمفعول: ذَهب منه شيءٌ (كأنما كُشط من ظاهره- إصابة) ولحُفَ القمر (الضبط من التاج): جاوز النِصف فنَقَصَ ضوءه عما كان عليه \". ومن هذا \"ألحفَ في المسألة \"قالوا أي (شَمِلَ بالمسألة وهو مُستغنٍ عنها. (يسأل كل الناس -كما يستعمل الآن يغطِّى بمعنى يشمل ويكفي - والمقصود أن هذا السائل لا يكتفي). والذي قاله [قر 3/ 342] \"ألحفَ وألحَّ وأحفَى سواء \"هو غير دقيق فالإلحاف شمول، والإلحاح لزوم المسئول، والإحفاء إنفادُ ما عنده.",
+    "fasil_ozeti": "° معنى الفصل المعجمي (لح): الالتحام وما يلزمه من عِرَض وامتداد كما يتمثل في لحح العين صُلاقها والتصاقها- في (لحح)، وفي التصاق لحاء الشجر به- في (لحو)، وفي عِرَض لوح الخشب ونحوه- في (لوح)، وفي لصوق اللحد في الجانب أو الجدار أي كونه داخلًا فيه لا في وسط الحفرة- في (لحد)، وفي عِرَض اللحاف ونحوه - في (لحف)، وفي لحاق الشيء بالشيء أي إدراكه إياه وهو كالالتصاق به من خلفه- في (لحق)، وفي تلاحم نسيج اللحم- في (لحم)، وفي امتداد الصوت أو اتصاله مع رقة ولطف- في (لحن).",
+    "mihveri_tr": "✅Zâhiri örtmede kapsamdır: zikredilen yorgan gibi; ‘lehaftü’r-racül✅❌ (mene‘a vezninde): ❌✅onu örttüm, ve elhaftühû: ona yorgan yaptım’. (Bu, ‘sekaytühû’ ve ‘eskaytühû’ gibidir.) Mecazından: ‘lühife fî mâlihî – meçhul: malından bir şey gitti (sanki zâhirinden kazınmıştır – isâbet); ve lühife’l-kamer (Tâc’dan zabt): yarıyı geçti de ışığı eskisinden eksildi’. Bundan ‘elhafe fi’l-mes’ele’; dediler ki: ihtiyacı olmadığı hâlde isteğiyle kuşattı. (Bütün insanlardan ister – şimdi ‘yağtı’ gibi kuşatmak ve yetmek mânâsında kullanılır – kastedilen bu isteyenin yetinmemesidir.) [Kurtubî 3/342]’nin söylediği “Elhafe, elahha ve ahfâ birdir” sözü ise kesin değildir; zira ‘ilhâf’ kapsamadır, ‘ilhâh’ istenene lüzumdur, ‘ihfâ’ ise elindekini tüketmektir.✅"
+  },
+  "zemahseri": {
+    "hakikat": "لحفه ثوباً وألحفه، والتحف به وتلحّف، وعليه ملحفة ولحاف وملاحف ولحف.",
+    "mecaz": "ألحف السائل إذا شمل بسؤاله وهو مستغن عنه. ولاحفت فلاناً: لازمته، يقال: فلان يضاجع السيف، ويلاحف الخوف. والتحفت الدابة بالسّمن ولحفت. قال الأغلب يصف فرساً:\nمن كلّ محبوك الأعالي قد لحف\nولحفني فضل لحافه: أعطاني فضل عطائه. ولحفته سهماً: أصبته به. ولحفه مجمع كفّه: ضربه. ولحفت النّار الحطب إذا ألقيته عليها. قال ابن مقبل:\nوتلحف النار جزلاً وهي بارزة ... ولا تلط وراء النار بالستر\nوأصابه جوع يلحف الكبد ويلحس الكبد ويعضّ بالشّراسيف. ولحفت عنه اللحم: سحوته كأنّه كان لحافً له فكشفته عنه. ولحف القمر: امتحق. وألحف ظفره وأحفاه: استأصله بالمقصّ، ويجوز أن يكون إلحاف السائل منه.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46139",
+      "arapca": [
+        "تَلاشَى",
+        "تَسَتُّرٌ",
+        "لَبِسَ",
+        "تَلَثَّمَ",
+        "لَجَأَ إلى",
+        "تَلَحَّفَ",
+        "تَلَحَّفَ ب",
+        "تَلَفَّفَ في",
+        "تَغَطَّى ب",
+        "غَمُضَ",
+        "غارَ",
+        "غارَ في",
+        "اِسْتَتَرَ",
+        "اِخْتَبَأَ",
+        "تَخَفَّى في",
+        "تَخَفَّى ل",
+        "تَدَثَّرَ",
+        "تَدَثَّرَ ب",
+        "تَبَرْقَعَ",
+        "تَنَقَّبَ",
+        "تَنَقَّبَ عن",
+        "تَنَكَّرَ",
+        "تَنَكَّرَ ل",
+        "تَقَنَّعَ",
+        "اِتَّقَى",
+        "اِتَّقَى ب",
+        "اِحْتَجَبَ",
+        "اِحْتَجَبَ ب",
+        "اِحْتَجَبَ عن",
+        "اِحْتَجَبَ في",
+        "تَحَجَّبَ",
+        "اِحْتَمى ب",
+        "اِحْتَمى عن",
+        "اِحْتَمى في",
+        "اِحْتَمى من",
+        "تَوَارَى",
+        "تَوَارَى ب",
+        "تَوَارَى عن",
+        "تَوَارَى في",
+        "تَسَتَّرَ",
+        "تَسَتَّرَ ب",
+        "تَسَتَّرَ على",
+        "خَفِيَ",
+        "خَفِيَ على",
+        "خَفِيَ عن",
+        "اِخْتَفى",
+        "اِخْتَفى عن",
+        "اِخْتَفى من",
+        "غَابَ3",
+        "غَابَ3 عن",
+        "غَابَ3 في"
+      ],
+      "ingilizce": [],
+      "tanim": "اختفى فلم يعد ظاهراً",
+      "misal": "بعدما كسر أحمد حوض السمك _ خوفاً من أن تضربه امه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Gizlendi, artık görünmez oldu.",
+      "misal_tr": "Ahmed, akvaryumu kırdıktan sonra annesi dövmesin diye ortadan kayboldu."
+    },
+    {
+      "id": "47220",
+      "arapca": ["لَجَّ", "لَجَّ في", "أَلَحَّ على", "أَلَحَّ في", "أَلْحَفَ", "أَلْحَفَ ب", "أَحْفَى", "أَصَرَّ على"],
+      "ingilizce": [],
+      "tanim": "عملية الطلب المتكرر والمستمر لأمر ما مع التأكيد والشدّة",
+      "misal": "_ كاظم على إكمال دراسته في الخارج",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir şeyi te’kîd ve şiddetle tekrar tekrar ve sürekli talep etme işlemi",
+      "misal_tr": "Kâzım, tahsilini yurt dışında tamamlamakta ısrar etti."
+    },
+    {
+      "id": "47782",
+      "arapca": ["جَزَّ", "أَلْحَفَ", "أَلْحَفَ ب", "قَصَّ", "قَرَضَ", "أَحْفَى", "حَلَقَ"],
+      "ingilizce": [],
+      "tanim": "قَطَعَ مِنْهُ وأزالَ من الجزء الخارجيّ فيه",
+      "misal": "_ الفلّاح صوفَ الخروف ليصنَعَ منه كِساءً",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Ondan kesti ve onun dış kısmını giderdi.",
+      "misal_tr": "Çiftçi, ondan bir örtü yapmak için koyunun yününü kırktı."
+    },
+    {
+      "id": "54483",
+      "arapca": ["لَجَّ", "لَجَّ في", "أَلَحَّ على", "أَلَحَّ في", "أَلْحَفَ", "أَلْحَفَ ب", "أَحْفَى", "أَصَرَّ على"],
+      "ingilizce": [],
+      "tanim": "فعل طلب الشيء أكثر من مرة",
+      "misal": "_ الطفل على ركوب الدراجة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir şeyi birden fazla talep etme fiili",
+      "misal_tr": "Çocuk bisiklete binmekte ısrar etti."
+    },
+    {
+      "id": "293401",
+      "arapca": ["سُلَحْفَاةٌ"],
+      "ingilizce": ["Turtle, Terrapin, Tortoise"],
+      "tanim": "كائن زاحف يغطي جسمه درعين: ظهري وبطني بحيث ينمو الدرع مع نمو الجسم",
+      "misal": "",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293400", "Reptile"]
+      ],
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "لحاف",
+      "tur": "noun",
+      "baslik": "لِحَاف • (liḥāf) m (plural لُحُف (luḥuf) or أَلْحِفَة (ʔalḥifa))",
+      "anlam": ["cover, wrap, blanket", "quilt, duvet", "wrapper", "woman", "armor, coat of mail"],
+      "okunus": ["liḥāf"],
+      "ipa": ["/li.ħaːf/"],
+      "torunlar": [
+        ["az", "lihaf", ""],
+        ["bal", "لَہێف", ""],
+        ["fa", "لحاف", "lehâf"],
+        ["ku", "", ""],
+        ["axm", "լեհեֆ", "lehef"],
+        ["ota", "لحاف", "lihaf"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["örtü, sargı, battaniye", "yorgan, nevresim", "sarıcı, örtü", "kadın", "zırh, çelik gömlek"]
+    },
+    {
+      "madde": "لحف",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "لَحَفَ • (laḥafa) I (non-past يَلْحَفُ (yalḥafu), verbal noun لَحْف (laḥf))",
+      "anlam": ["to cover, to wrap"],
+      "okunus": ["laḥafa"],
+      "bag": "müştak",
+      "anlam_tr": ["örtmek, sarmak"]
+    },
+    {
+      "madde": "لحف",
+      "tur": "noun",
+      "etim_no": "1.1",
+      "baslik": "لَحْف • (laḥf) m",
+      "anlam": ["verbal noun of لَحَفَ (laḥafa) (form I)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["لَحَفَ"],
+      "okunus": ["laḥf"],
+      "bag": "müştak",
+      "anlam_tr": ["لَحَفَ (laḥafa, bâb I) fiilinin masdarı"]
+    },
+    {
+      "madde": "لحف",
+      "tur": "noun",
+      "etim_no": "1.2",
+      "baslik": "لُحُف • (luḥuf) m pl",
+      "anlam": ["plural of لِحَاف (liḥāf)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["لِحَاف"],
+      "okunus": ["luḥuf"],
+      "bag": "müştak",
+      "anlam_tr": ["لِحَاف (liḥāf) kelimesinin cemisi"]
+    },
+    {
+      "madde": "لحف",
+      "tur": "noun",
+      "etim_no": "1.3",
+      "baslik": "لِحْف • (liḥf) m",
+      "anlam": ["foot, base (of a mountain)"],
+      "okunus": ["liḥf"],
+      "bag": "müştak",
+      "anlam_tr": ["(dağın) eteği, dibi"]
+    },
+    {
+      "madde": "ألحفة",
+      "tur": "noun",
+      "baslik": "لِحَاف • (liḥāf) m pl",
+      "anlam": ["plural of لِحَاف (liḥāf, “blanket; duvet”)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["لِحَاف"],
+      "okunus": ["liḥāf"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["لِحَاف (liḥāf, “battaniye; yorgan”) kelimesinin cemisi"]
+    },
+    {
+      "madde": "لحفت",
+      "tur": "verb",
+      "baslik": "لحفت (form I)\n# لَحَفْتُ (laḥaftu) /la.ħaf.tu/: first-person singular past active of لَحَفَ (laḥafa)\n# لَحَفْتَ (laḥafta) /la.ħaf.ta/: second-person masculine singular past active of لَحَفَ (laḥafa)\n# لَحَفْتِ (laḥafti) /la.ħaf.ti/: second-person feminine singular past active of لَحَفَ (laḥafa)\n# لَحَفَتْ (laḥafat) /la.ħa.fat/: third-person feminine singular past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥaftu", "laḥafa", "laḥafta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفتما",
+      "tur": "verb",
+      "baslik": "لَحَفْتُمَا • (laḥaftumā) (form I) /la.ħaf.tu.maː/\n# second-person dual past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥaftumā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفا",
+      "tur": "verb",
+      "baslik": "لَحَفَا • (laḥafā) (form I) /la.ħa.faː/\n# third-person masculine dual past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥafā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفتا",
+      "tur": "verb",
+      "baslik": "لَحَفَتَا • (laḥafatā) (form I) /la.ħa.fa.taː/\n# third-person feminine dual past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥafatā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفنا",
+      "tur": "verb",
+      "baslik": "لَحَفْنَا • (laḥafnā) (form I) /la.ħaf.naː/\n# first-person plural past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥafnā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفتم",
+      "tur": "verb",
+      "baslik": "لَحَفْتُمْ • (laḥaftum) (form I) /la.ħaf.tum/\n# second-person masculine plural past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥaftum", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفن",
+      "tur": "verb",
+      "baslik": "لَحَفْنَ • (laḥafna) (form I) /la.ħaf.na/\n# third-person feminine plural past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥafna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفتن",
+      "tur": "verb",
+      "baslik": "لَحَفْتُنَّ • (laḥaftunna) (form I) /la.ħaf.tun.na/\n# second-person feminine plural past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥaftunna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ألحف",
+      "tur": "verb",
+      "baslik": "ألحف (form I)\n# أَلْحَفُ (ʔalḥafu) /ʔal.ħa.fu/: first-person singular non-past active indicative of لَحَفَ (laḥafa)\n# أَلْحَفَ (ʔalḥafa) /ʔal.ħa.fa/: first-person singular non-past active subjunctive of لَحَفَ (laḥafa)\n# أَلْحَفْ (ʔalḥaf) /ʔal.ħaf/: first-person singular non-past active jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔalḥafu", "laḥafa", "ʔalḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "لحفوا",
+      "tur": "verb",
+      "baslik": "لَحَفُوا • (laḥafū) (form I) /la.ħa.fuː/\n# third-person masculine plural past active of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["laḥafū", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحف",
+      "tur": "verb",
+      "baslik": "تلحف (form I)\n# تَلْحَفُ (talḥafu) /tal.ħa.fu/: inflection of لَحَفَ (laḥafa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَلْحَفَ (talḥafa) /tal.ħa.fa/: inflection of لَحَفَ (laḥafa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَلْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafu", "laḥafa", "talḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحف",
+      "tur": "verb",
+      "baslik": "يلحف (form I)\n# يَلْحَفُ (yalḥafu) /jal.ħa.fu/: third-person masculine singular non-past active indicative of لَحَفَ (laḥafa)\n# يُلْحَفُ (yulḥafu) /jul.ħa.fu/: third-person masculine singular non-past passive indicative of لَحَفَ (laḥafa)\n# يَلْحَفَ (yalḥafa) /jal.ħa.fa/: third-person masculine singular non-past active subjunctive of لَحَفَ (laḥafa)\n# يُلْحَفَ (yulḥafa) /jul.ħa.fa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafu", "laḥafa", "yulḥafu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفان",
+      "tur": "verb",
+      "baslik": "تَلْحَفَانِ • (talḥafāni) (form I) /tal.ħa.faː.ni/\n# inflection of لَحَفَ (laḥafa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafāni", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفين",
+      "tur": "verb",
+      "baslik": "تَلْحَفِينَ • (talḥafīna) (form I) /tal.ħa.fiː.na/\n# second-person feminine singular non-past active indicative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafīna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحفان",
+      "tur": "verb",
+      "baslik": "يَلْحَفَانِ • (yalḥafāni) (form I) /jal.ħa.faː.ni/\n# third-person masculine dual non-past active indicative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafāni", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحفون",
+      "tur": "verb",
+      "baslik": "يَلْحَفُونَ • (yalḥafūna) (form I) /jal.ħa.fuː.na/\n# third-person masculine plural non-past active indicative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafūna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفون",
+      "tur": "verb",
+      "baslik": "تَلْحَفُونَ • (talḥafūna) (form I) /tal.ħa.fuː.na/\n# second-person masculine plural non-past active indicative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafūna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحفن",
+      "tur": "verb",
+      "baslik": "يَلْحَفْنَ • (yalḥafna) (form I) /jal.ħaf.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفن",
+      "tur": "verb",
+      "baslik": "تَلْحَفْنَ • (talḥafna) (form I) /tal.ħaf.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفي",
+      "tur": "verb",
+      "baslik": "تَلْحَفِي • (talḥafī) (form I) /tal.ħa.fiː/\n# second-person feminine singular non-past active subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafī", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفا",
+      "tur": "verb",
+      "baslik": "تَلْحَفَا • (talḥafā) (form I) /tal.ħa.faː/\n# inflection of لَحَفَ (laḥafa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تلحفوا",
+      "tur": "verb",
+      "baslik": "تَلْحَفُوا • (talḥafū) (form I) /tal.ħa.fuː/\n# second-person masculine plural non-past active subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["talḥafū", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحفا",
+      "tur": "verb",
+      "baslik": "يَلْحَفَا • (yalḥafā) (form I) /jal.ħa.faː/\n# third-person masculine dual non-past active subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نلحف",
+      "tur": "verb",
+      "baslik": "نلحف (form I)\n# نَلْحَفُ (nalḥafu) /nal.ħa.fu/: first-person plural non-past active indicative of لَحَفَ (laḥafa)\n# نَلْحَفَ (nalḥafa) /nal.ħa.fa/: first-person plural non-past active subjunctive of لَحَفَ (laḥafa)\n# نَلْحَفْ (nalḥaf) /nal.ħaf/: first-person plural non-past active jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nalḥafu", "laḥafa", "nalḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يلحفوا",
+      "tur": "verb",
+      "baslik": "يَلْحَفُوا • (yalḥafū) (form I) /jal.ħa.fuː/\n# third-person masculine plural non-past active subjunctive/jussive of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yalḥafū", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "الحفا",
+      "tur": "verb",
+      "baslik": "اِلْحَفَا • (ilḥafā) (form I) /il.ħa.faː/\n# second-person dual imperative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ilḥafā", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "الحفي",
+      "tur": "verb",
+      "baslik": "اِلْحَفِي • (ilḥafī) (form I) /il.ħa.fiː/\n# second-person feminine singular imperative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ilḥafī", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "الحفوا",
+      "tur": "verb",
+      "baslik": "اِلْحَفُوا • (ilḥafū) (form I) /il.ħa.fuː/\n# second-person masculine plural imperative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ilḥafū", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "الحفن",
+      "tur": "verb",
+      "baslik": "اِلْحَفْنَ • (ilḥafna) (form I) /il.ħaf.na/\n# second-person feminine plural imperative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ilḥafna", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "الحف",
+      "tur": "verb",
+      "baslik": "اِلْحَفْ • (ilḥaf) (form I) /il.ħaf/\n# second-person masculine singular imperative of لَحَفَ (laḥafa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ilḥaf", "laḥafa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سلاحف",
+      "tur": "noun",
+      "baslik": "سَلاحِف • (salāḥif) f pl",
+      "anlam": ["plural of سُلَحْفَاة (sulaḥfāh)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["سُلَحْفَاة"],
+      "okunus": ["salāḥif"],
+      "etimoloji": 2,
+      "bag": "ek"
+    },
+    {
+      "madde": "سلحفاة",
+      "tur": "noun",
+      "baslik": "سُلَحْفَاة • (sulaḥfāh) f (plural سَلَاحِف (salāḥif))",
+      "etim_sablon": [
+        ["bor", "Aramaic"],
+        ["cog", "Classical Syriac ܣܠܘܦܝܬܐ (sallōp̄īṯā)"],
+        ["der", "Akkadian 𒃻𒅮𒈾 (šeleppûm, “turtle, snake; a shell, egg, canister”)"],
+        ["ar-root", "س ل ح (s l ḥ)"],
+        ["ar-root", "س ل خ (s l ḵ)"],
+        ["ar-root", "ز ح ل (z ḥ l)"],
+        ["cog", "Russian берескле́т (beresklét, “spindle tree”)"]
+      ],
+      "anlam": ["turtle", "ellipsis of سُلَحْفَاة بَرِّيَّة (sulaḥfā(t) barriyya, “tortoise”)"],
+      "etiket": ["abbreviation", "alt-of", "ellipsis"],
+      "okunus": ["sulaḥfāh"],
+      "ipa": ["/su.laħ.faːh/"],
+      "torunlar": [
+        ["gdq", "salefḥōt", ""],
+        ["he", "שלחופה", ""]
+      ],
+      "etimoloji": 3,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Compare لَحَفَ (laḥafa, “to wrap”).",
+      "kognatlar": [
+        ["لَحَفَ", "لحف#Arabic"],
+        ["wrap", "wrap"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Probably derived from an unattested Aramaic form akin to Classical Syriac ܣܠܘܦܝܬܐ (sallōp̄īṯā), from Akkadian 𒃻𒅮𒈾 (šeleppûm, “turtle, snake; a shell, egg, canister”). Distortion of the Akkadian form in either Aramaic or Arabic after native roots such as س ل ح (s l ḥ), س ل خ (s l ḵ), and ز ح ل (z ḥ l) is likely, as with many terms for organisms encountered only at special occasions (see exemplarily Russian берескле́т (beresklét, “spindle tree”)); Arabic vernaculars offer forms like سُحَلْفَاة (suḥalfāh), زُلَحْفَاة (zulaḥfāh), زَحَلْفَة (zaḥalfa) and زِلَحْفَة (zilaḥfa). Compare the variants of سَرَطَان (saraṭān, “crab”) for a similar case.",
+      "kognatlar": [
+        ["ܣܠܘܦܝܬܐ", "ܣܠܘܦܝܬܐ#Classical_Syriac"],
+        ["𒃻𒅮𒈾", "šeleppûm#Akkadian"],
+        ["س ل ح", "Appendix:Arabic roots/س ل ح"],
+        ["س ل خ", "Appendix:Arabic roots/س ل خ"],
+        ["ز ح ل", "Appendix:Arabic roots/ز ح ل"],
+        ["берескле́т", "бересклет#Russian"],
+        ["سُحَلْفَاة", "سحلفاة#Arabic"],
+        ["زُلَحْفَاة", "زلحفاة#Arabic"],
+        ["زَحَلْفَة", "زحلفة#Arabic"],
+        ["زِلَحْفَة", "زلحفة#Arabic"],
+        ["سَرَطَان", "سرطان#Arabic"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "2:273:22:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {
+      "IV": 1
+    },
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "VN": 1
+    },
+    "lemmalar": {
+      "إِلْحَاف": 1
+    },
+    "bicimler": {
+      "إِلْحَافًا": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "إِلْحاف",
+      "hal": "isim",
+      "bab": "af'ale",
+      "bicimler": [
+        {
+          "kelime": "إِلْحَافًا",
+          "ilk": "2:273",
+          "adet": 1,
+          "tr": "ısrarla isteme"
+        }
+      ],
+      "tr": "ısrarla isteme",
+      "bab_no": "IV",
+      "nasil": "cem‘-i mükesser (aday) · ef'āl (yalnız aday eşleşme)",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "لَحْف",
+      "laḥf",
+      "Bir kimseyi yorgan makûlesiyle örtüp bürümek",
+      "lugat",
+      "Kamus"
+    ],
+    ["masdar · sülâsî mücerred", 1, "fi'l", "semâî aday", "لِحْف", "liḥf", "Dağın köküne denir", "lugat", "Kamus"],
+    ["masdar · sülâsî mücerred", 7, "fi'āl", "semâî aday", "لِحَاف", "liḥāf", "Yorgan", "lugat", "Luggat"],
+    ["masdar · bâb III", 1, "fi'āl", "kıyâsî", "لِحَاف", "liḥāf", "Yorgan", "lugat", "Luggat"],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "لَحْف",
+      "laḥf",
+      "Bir kimseyi yorgan makûlesiyle örtüp bürümek",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      2,
+      "fi'âl",
+      "semâî aday",
+      "لِحَاف",
+      "liḥāf",
+      "Yorgan",
+      "lugat",
+      "Luggat"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "لَحْف",
+      "laḥf",
+      "Bir kimseyi yorgan makûlesiyle örtüp bürümek",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "لِحْف",
+      "liḥf",
+      "Dağın köküne denir",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "لَحْف",
+      "laḥf",
+      "Bir kimseyi yorgan makûlesiyle örtüp bürümek",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      8,
+      "fi'l",
+      "semâî aday",
+      "لِحْف",
+      "liḥf",
+      "Dağın köküne denir",
+      "lugat",
+      "Kamus"
+    ],
+    ["cem‘-i mükesser (aday)", 6, "fi'āl", "semâî aday", "لِحَاف", "liḥāf", "Yorgan", "lugat", "Luggat"]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "cover.v.01",
+    "orta": "verb.contact",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "cover.v.01",
+    "dayanak_tanim": "provide with a covering or cause to be covered",
+    "dayanak_karsilik": "cover"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 18,
+      "merkez_kok": "ردم",
+      "merkez_mana": "Redm: kapatmak, doldurmak; sedd: set",
+      "boy": 49
+    },
+    "ince": {
+      "kume": 110,
+      "merkez_kok": "كتم",
+      "merkez_mana": "Ketm: gizlemek; kitmân: gizlilik",
+      "boy": 21
+    }
+  },
+  "muhassas": {
+    "kitap": "اللباس",
+    "bab": "المخطط من الثياب",
+    "kok_gecis": 48.0,
+    "kitapta_gecis": 22.0,
+    "zenginlesme": 30.35
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ألحف السائل إذا شمل بسؤاله وهو مستغن عنه. ولاحفت فلاناً: لازمته، يقال: فلان يضاجع السيف، ويلاحف الخوف. والتحفت الدابة بالسّمن ولحفت. قال الأغلب يصف فرساً:",
+        "prototipe_benzerlik": 0.6,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "من كلّ محبوك الأعالي قد لحف",
+        "prototipe_benzerlik": 0.624,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ولحفني فضل لحافه: أعطاني فضل عطائه. ولحفته سهماً: أصبته به. ولحفه مجمع كفّه: ضربه. ولحفت النّار الحطب إذا ألقيته عليها. قال ابن مقبل:",
+        "prototipe_benzerlik": 0.501,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وتلحف النار جزلاً وهي بارزة ... ولا تلط وراء النار بالستر",
+        "prototipe_benzerlik": 0.43,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وأصابه جوع يلحف الكبد ويلحس الكبد ويعضّ بالشّراسيف. ولحفت عنه اللحم: سحوته كأنّه كان لحافً له فكشفته عنه. ولحف القمر: امتحق. وألحف ظفره وأحفاه: استأصله بالمقصّ، ويجوز أن يكون إلحاف السائل منه.",
+        "prototipe_benzerlik": 0.743,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.58
+  },
+  "tr_ek": {
+    "الحافا": "ısrarla isteme"
+  }
+}

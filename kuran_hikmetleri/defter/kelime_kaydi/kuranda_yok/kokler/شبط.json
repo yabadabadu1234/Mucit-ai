@@ -1,0 +1,721 @@
+{
+  "kok": "شبط",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ش",
+    "fasil": "شب",
+    "mahrec": "şeceriyye",
+    "bolge": "dil"
+  },
+  "zemahseri": {
+    "hakikat": "قربوا إليهم شبابيط كالبرابط وهي سمك صغار الرءوس دقاق الأذناب عراض الأوساط، الواحد شبوط وشبه به البربط.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "53942",
+      "arapca": ["شُبَاطٌ", "فِبْراير"],
+      "ingilizce": [],
+      "tanim": "ثاني شهر من أشهر السنة الميلادية",
+      "misal": "_ هو أكثر شهر ماطر من أشهر السنة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "293601",
+      "arapca": ["شُبَاطٌ", "فِبْراير"],
+      "ingilizce": [],
+      "tanim": "شهر ميلاديّ يُرتّب الثّاني زمانيّاً من شهور السّنة الميلاديّة، ويليه شهر مارس / آذار",
+      "misal": "تتراوح مدّة شهر شباط ما بين 28-29 يوماً",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "293597", "شَهْرٌ مِيلاديّ"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "شباط",
+      "tur": "name",
+      "baslik": "شُبَاط • (šubāṭ) m",
+      "etim_sablon": [
+        ["bor", "Classical Syriac ܫܒܛ (šḇāṭ)"],
+        ["derived", "Akkadian 𒌚𒀾 (Šabāṭum)"],
+        ["cognate", "Hebrew שְׁבָט (sh'vat, “Shebat, the eleventh month of the Hebrew lunisolar calendar”)"]
+      ],
+      "anlam": ["February, the 2nd month of the Gregorian calendar"],
+      "etiket": ["Iraq", "Levantine"],
+      "okunus": ["šubāṭ"],
+      "torunlar": [
+        ["ku", "", ""],
+        ["ota", "شباط", "şubat"],
+        ["fa", "شباط", "šobât"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "شبوط",
+      "tur": "noun",
+      "etim_sablon": [
+        ["bor", "Aramaic שִׁבּוּטָא (šebbūṭā)"]
+      ],
+      "anlam": ["carp (any fish of the genus Cyprinus)", "Atlantic stargazer (Uranoscopus scaber)"],
+      "etiket": ["collective"],
+      "okunus": ["šabbūṭ"],
+      "ipa": ["/ʃab.buːtˤ/"],
+      "torunlar": [
+        ["axm", "շապպութ", "šapputʻ"],
+        ["axm", "շապութ", "šaputʻ"],
+        ["fa-cls", "شبوط", "šabūṭ, šabbūṭ, šubbūṭ"],
+        ["tr", "şıbıt", ""],
+        ["ca", "xaputa", ""],
+        ["ca", "saputa", ""],
+        ["pt", "xaputa", ""],
+        ["pt", "chaputa", ""],
+        ["es", "japuta", ""]
+      ],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "شبوطة",
+      "tur": "noun",
+      "etim_sablon": [
+        ["suffix", "شَبُّوط (šabbūṭ, “carp”) + ـَة (-a)"]
+      ],
+      "anlam": ["carp (any fish of the genus Cyprinus)"],
+      "etiket": ["singulative"],
+      "okunus": ["šabbūṭa"],
+      "ipa": ["/ʃab.buː.tˤa/"],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "شبط",
+      "tur": "verb",
+      "baslik": "شَبَطَ • (šabaṭa) I (non-past يَشْبِطُ (yašbiṭu), verbal noun شَبْط (šabṭ))",
+      "etim_sablon": [
+        ["inh", "Proto-Semitic *šabaṭ- (“to hit”)"]
+      ],
+      "anlam": ["to cut the skin or surface of"],
+      "okunus": ["šabaṭa"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "شبط",
+      "tur": "verb",
+      "baslik": "شَبَّطَ • (šabbaṭa) II (non-past يُشَبِّطُ (yušabbiṭu), verbal noun تَشْبِيط (tašbīṭ))",
+      "etim_sablon": [
+        ["inh", "Proto-Semitic *šabaṭ- (“to hit”)"]
+      ],
+      "anlam": ["to cut with a razor etc.", "to climb up, to escalade"],
+      "okunus": ["šabbaṭa"],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "شبطت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطت (form I)\n# شَبَطْتُ (šabaṭtu) /ʃa.batˤ.tu/: first-person singular past active of شَبَطَ (šabaṭa)\n# شَبَطْتَ (šabaṭta) /ʃa.batˤ.ta/: second-person masculine singular past active of شَبَطَ (šabaṭa)\n# شَبَطْتِ (šabaṭti) /ʃa.batˤ.ti/: second-person feminine singular past active of شَبَطَ (šabaṭa)\n# شَبَطَتْ (šabaṭat) /ʃa.ba.tˤat/: third-person feminine singular past active of شَبَطَ (šabaṭa)\n# شُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭtu", "šabaṭa", "šabaṭta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطت (form II)\n# شَبَّطْتُ (šabbaṭtu) /ʃab.batˤ.tu/: first-person singular past active of شَبَّطَ (šabbaṭa)\n# شَبَّطْتَ (šabbaṭta) /ʃab.batˤ.ta/: second-person masculine singular past active of شَبَّطَ (šabbaṭa)\n# شَبَّطْتِ (šabbaṭti) /ʃab.batˤ.ti/: second-person feminine singular past active of شَبَّطَ (šabbaṭa)\n# شَبَّطَتْ (šabbaṭat) /ʃab.ba.tˤat/: third-person feminine singular past active of ش",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭtu", "šabbaṭa", "šabbaṭta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطتما (form I)\n# شَبَطْتُمَا (šabaṭtumā) /ʃa.batˤ.tu.maː/: second-person dual past active of شَبَطَ (šabaṭa)\n# شُبِطْتُمَا (šubiṭtumā) /ʃu.bitˤ.tu.maː/: second-person dual past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭtumā", "šabaṭa", "šubiṭtumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطتما (form II)\n# شَبَّطْتُمَا (šabbaṭtumā) /ʃab.batˤ.tu.maː/: second-person dual past active of شَبَّطَ (šabbaṭa)\n# شُبِّطْتُمَا (šubbiṭtumā) /ʃub.bitˤ.tu.maː/: second-person dual past passive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭtumā", "šabbaṭa", "šubbiṭtumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطتا (form I)\n# شَبَطَتَا (šabaṭatā) /ʃa.ba.tˤa.taː/: third-person feminine dual past active of شَبَطَ (šabaṭa)\n# شُبِطَتَا (šubiṭatā) /ʃu.bi.tˤa.taː/: third-person feminine dual past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭatā", "šabaṭa", "šubiṭatā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطتا (form II)\n# شَبَّطَتَا (šabbaṭatā) /ʃab.ba.tˤa.taː/: third-person feminine dual past active of شَبَّطَ (šabbaṭa)\n# شُبِّطَتَا (šubbiṭatā) /ʃub.bi.tˤa.taː/: third-person feminine dual past passive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭatā", "šabbaṭa", "šubbiṭatā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطنا (form I)\n# شَبَطْنَا (šabaṭnā) /ʃa.batˤ.naː/: first-person plural past active of شَبَطَ (šabaṭa)\n# شُبِطْنَا (šubiṭnā) /ʃu.bitˤ.naː/: first-person plural past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭnā", "šabaṭa", "šubiṭnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطنا (form II)\n# شَبَّطْنَا (šabbaṭnā) /ʃab.batˤ.naː/: first-person plural past active of شَبَّطَ (šabbaṭa)\n# شُبِّطْنَا (šubbiṭnā) /ʃub.bitˤ.naː/: first-person plural past passive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭnā", "šabbaṭa", "šubbiṭnā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطتم (form I)\n# شَبَطْتُمْ (šabaṭtum) /ʃa.batˤ.tum/: second-person masculine plural past active of شَبَطَ (šabaṭa)\n# شُبِطْتُمْ (šubiṭtum) /ʃu.bitˤ.tum/: second-person masculine plural past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭtum", "šabaṭa", "šubiṭtum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطتم (form II)\n# شَبَّطْتُمْ (šabbaṭtum) /ʃab.batˤ.tum/: second-person masculine plural past active of شَبَّطَ (šabbaṭa)\n# شُبِّطْتُمْ (šubbiṭtum) /ʃub.bitˤ.tum/: second-person masculine plural past passive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭtum", "šabbaṭa", "šubbiṭtum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطا (form I)\n# شَبَطَا (šabaṭā) /ʃa.ba.tˤaː/: third-person masculine dual past active of شَبَطَ (šabaṭa)\n# شُبِطَا (šubiṭā) /ʃu.bi.tˤaː/: third-person masculine dual past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭā", "šabaṭa", "šubiṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطا (form II)\n# شَبَّطَا (šabbaṭā) /ʃab.ba.tˤaː/: third-person masculine dual past active of شَبَّطَ (šabbaṭa)\n# شُبِّطَا (šubbiṭā) /ʃub.bi.tˤaː/: third-person masculine dual past passive of شَبَّطَ (šabbaṭa)\n# شَبِّطَا (šabbiṭā) /ʃab.bi.tˤaː/: second-person dual imperative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭā", "šabbaṭa", "šubbiṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطن (form I)\n# شَبَطْنَ (šabaṭna) /ʃa.batˤ.na/: third-person feminine plural past active of شَبَطَ (šabaṭa)\n# شُبِطْنَ (šubiṭna) /ʃu.bitˤ.na/: third-person feminine plural past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭna", "šabaṭa", "šubiṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطن (form II)\n# شَبَّطْنَ (šabbaṭna) /ʃab.batˤ.na/: third-person feminine plural past active of شَبَّطَ (šabbaṭa)\n# شُبِّطْنَ (šubbiṭna) /ʃub.bitˤ.na/: third-person feminine plural past passive of شَبَّطَ (šabbaṭa)\n# شَبِّطْنَ (šabbiṭna) /ʃab.bitˤ.na/: second-person feminine plural imperative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭna", "šabbaṭa", "šubbiṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطوا (form I)\n# شَبَطُوا (šabaṭū) /ʃa.ba.tˤuː/: third-person masculine plural past active of شَبَطَ (šabaṭa)\n# شُبِطُوا (šubiṭū) /ʃu.bi.tˤuː/: third-person masculine plural past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭū", "šabaṭa", "šubiṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطوا (form II)\n# شَبَّطُوا (šabbaṭū) /ʃab.ba.tˤuː/: third-person masculine plural past active of شَبَّطَ (šabbaṭa)\n# شُبِّطُوا (šubbiṭū) /ʃub.bi.tˤuː/: third-person masculine plural past passive of شَبَّطَ (šabbaṭa)\n# شَبِّطُوا (šabbiṭū) /ʃab.bi.tˤuː/: second-person masculine plural imperative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭū", "šabbaṭa", "šubbiṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطين (form I)\n# تَشْبِطِينَ (tašbiṭīna) /taʃ.bi.tˤiː.na/: second-person feminine singular non-past active indicative of شَبَطَ (šabaṭa)\n# تُشْبَطِينَ (tušbaṭīna) /tuʃ.ba.tˤiː.na/: second-person feminine singular non-past passive indicative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭīna", "šabaṭa", "tušbaṭīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطين (form II)\n# تُشَبِّطِينَ (tušabbiṭīna) /tu.ʃab.bi.tˤiː.na/: second-person feminine singular non-past active indicative of شَبَّطَ (šabbaṭa)\n# تُشَبَّطِينَ (tušabbaṭīna) /tu.ʃab.ba.tˤiː.na/: second-person feminine singular non-past passive indicative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭīna", "šabbaṭa", "tušabbaṭīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبط",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبط (form I)\n# تَشْبِطُ (tašbiṭu) /taʃ.bi.tˤu/: inflection of شَبَطَ (šabaṭa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُشْبَطُ (tušbaṭu) /tuʃ.ba.tˤu/: inflection of شَبَطَ (šabaṭa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭu", "šabaṭa", "tušbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبط",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبط (form II)\n# تُشَبِّطُ (tušabbiṭu) /tu.ʃab.bi.tˤu/: inflection of شَبَّطَ (šabbaṭa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُشَبَّطُ (tušabbaṭu) /tu.ʃab.ba.tˤu/: inflection of شَبَّطَ (šabbaṭa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passiv",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭu", "šabbaṭa", "tušabbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "شبطتن (form I)\n# شَبَطْتُنَّ (šabaṭtunna) /ʃa.batˤ.tun.na/: second-person feminine plural past active of شَبَطَ (šabaṭa)\n# شُبِطْتُنَّ (šubiṭtunna) /ʃu.bitˤ.tun.na/: second-person feminine plural past passive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["šabaṭtunna", "šabaṭa", "šubiṭtunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "شبطتن (form II)\n# شَبَّطْتُنَّ (šabbaṭtunna) /ʃab.batˤ.tun.na/: second-person feminine plural past active of شَبَّطَ (šabbaṭa)\n# شُبِّطْتُنَّ (šubbiṭtunna) /ʃub.bitˤ.tun.na/: second-person feminine plural past passive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbaṭtunna", "šabbaṭa", "šubbiṭtunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبط",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبط (form I)\n# يَشْبِطُ (yašbiṭu) /jaʃ.bi.tˤu/: third-person masculine singular non-past active indicative of شَبَطَ (šabaṭa)\n# يُشْبَطُ (yušbaṭu) /juʃ.ba.tˤu/: third-person masculine singular non-past passive indicative of شَبَطَ (šabaṭa)\n# يَشْبِطَ (yašbiṭa) /jaʃ.bi.tˤa/: third-person masculine singular non-past active subjunctive of شَبَطَ (šabaṭa)\n# يُشْبَطَ (yušbaṭa) /juʃ.ba.tˤa/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭu", "šabaṭa", "yušbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبط",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبط (form II)\n# يُشَبِّطُ (yušabbiṭu) /ju.ʃab.bi.tˤu/: third-person masculine singular non-past active indicative of شَبَّطَ (šabbaṭa)\n# يُشَبَّطُ (yušabbaṭu) /ju.ʃab.ba.tˤu/: third-person masculine singular non-past passive indicative of شَبَّطَ (šabbaṭa)\n# يُشَبِّطَ (yušabbiṭa) /ju.ʃab.bi.tˤa/: third-person masculine singular non-past active subjunctive of شَبَّطَ (šabbaṭa)\n# يُشَبَّطَ (yušabba",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭu", "šabbaṭa", "yušabbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطان (form I)\n# تَشْبِطَانِ (tašbiṭāni) /taʃ.bi.tˤaː.ni/: inflection of شَبَطَ (šabaṭa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُشْبَطَانِ (tušbaṭāni) /tuʃ.ba.tˤaː.ni/: inflection of شَبَطَ (šabaṭa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭāni", "šabaṭa", "tušbaṭāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطان (form II)\n# تُشَبِّطَانِ (tušabbiṭāni) /tu.ʃab.bi.tˤaː.ni/: inflection of شَبَّطَ (šabbaṭa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُشَبَّطَانِ (tušabbaṭāni) /tu.ʃab.ba.tˤaː.ni/: inflection of شَبَّطَ (šabbaṭa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭāni", "šabbaṭa", "tušabbaṭāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبطان (form I)\n# يَشْبِطَانِ (yašbiṭāni) /jaʃ.bi.tˤaː.ni/: third-person masculine dual non-past active indicative of شَبَطَ (šabaṭa)\n# يُشْبَطَانِ (yušbaṭāni) /juʃ.ba.tˤaː.ni/: third-person masculine dual non-past passive indicative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭāni", "šabaṭa", "yušbaṭāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبطان (form II)\n# يُشَبِّطَانِ (yušabbiṭāni) /ju.ʃab.bi.tˤaː.ni/: third-person masculine dual non-past active indicative of شَبَّطَ (šabbaṭa)\n# يُشَبَّطَانِ (yušabbaṭāni) /ju.ʃab.ba.tˤaː.ni/: third-person masculine dual non-past passive indicative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭāni", "šabbaṭa", "yušabbaṭāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نشبط",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نشبط (form I)\n# نَشْبِطُ (našbiṭu) /naʃ.bi.tˤu/: first-person plural non-past active indicative of شَبَطَ (šabaṭa)\n# نُشْبَطُ (nušbaṭu) /nuʃ.ba.tˤu/: first-person plural non-past passive indicative of شَبَطَ (šabaṭa)\n# نَشْبِطَ (našbiṭa) /naʃ.bi.tˤa/: first-person plural non-past active subjunctive of شَبَطَ (šabaṭa)\n# نُشْبَطَ (nušbaṭa) /nuʃ.ba.tˤa/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["našbiṭu", "šabaṭa", "nušbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نشبط",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نشبط (form II)\n# نُشَبِّطُ (nušabbiṭu) /nu.ʃab.bi.tˤu/: first-person plural non-past active indicative of شَبَّطَ (šabbaṭa)\n# نُشَبَّطُ (nušabbaṭu) /nu.ʃab.ba.tˤu/: first-person plural non-past passive indicative of شَبَّطَ (šabbaṭa)\n# نُشَبِّطَ (nušabbiṭa) /nu.ʃab.bi.tˤa/: first-person plural non-past active subjunctive of شَبَّطَ (šabbaṭa)\n# نُشَبَّطَ (nušabbaṭa) /nu.ʃab.ba.tˤa/: first-person pl",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nušabbiṭu", "šabbaṭa", "nušabbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطن (form I)\n# تَشْبِطْنَ (tašbiṭna) /taʃ.bitˤ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of شَبَطَ (šabaṭa)\n# تُشْبَطْنَ (tušbaṭna) /tuʃ.batˤ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭna", "šabaṭa", "tušbaṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطن (form II)\n# تُشَبِّطْنَ (tušabbiṭna) /tu.ʃab.bitˤ.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# تُشَبَّطْنَ (tušabbaṭna) /tu.ʃab.batˤ.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭna", "šabbaṭa", "tušabbaṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطون (form I)\n# تَشْبِطُونَ (tašbiṭūna) /taʃ.bi.tˤuː.na/: second-person masculine plural non-past active indicative of شَبَطَ (šabaṭa)\n# تُشْبَطُونَ (tušbaṭūna) /tuʃ.ba.tˤuː.na/: second-person masculine plural non-past passive indicative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭūna", "šabaṭa", "tušbaṭūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطون (form II)\n# تُشَبِّطُونَ (tušabbiṭūna) /tu.ʃab.bi.tˤuː.na/: second-person masculine plural non-past active indicative of شَبَّطَ (šabbaṭa)\n# تُشَبَّطُونَ (tušabbaṭūna) /tu.ʃab.ba.tˤuː.na/: second-person masculine plural non-past passive indicative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭūna", "šabbaṭa", "tušabbaṭūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبطون (form I)\n# يَشْبِطُونَ (yašbiṭūna) /jaʃ.bi.tˤuː.na/: third-person masculine plural non-past active indicative of شَبَطَ (šabaṭa)\n# يُشْبَطُونَ (yušbaṭūna) /juʃ.ba.tˤuː.na/: third-person masculine plural non-past passive indicative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭūna", "šabaṭa", "yušbaṭūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبطون (form II)\n# يُشَبِّطُونَ (yušabbiṭūna) /ju.ʃab.bi.tˤuː.na/: third-person masculine plural non-past active indicative of شَبَّطَ (šabbaṭa)\n# يُشَبَّطُونَ (yušabbaṭūna) /ju.ʃab.ba.tˤuː.na/: third-person masculine plural non-past passive indicative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭūna", "šabbaṭa", "yušabbaṭūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبطن (form I)\n# يَشْبِطْنَ (yašbiṭna) /jaʃ.bitˤ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of شَبَطَ (šabaṭa)\n# يُشْبَطْنَ (yušbaṭna) /juʃ.batˤ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭna", "šabaṭa", "yušbaṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبطن (form II)\n# يُشَبِّطْنَ (yušabbiṭna) /ju.ʃab.bitˤ.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# يُشَبَّطْنَ (yušabbaṭna) /ju.ʃab.batˤ.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭna", "šabbaṭa", "yušabbaṭna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أشبط",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أشبط (form I)\n# أَشْبِطُ (ʔašbiṭu) /ʔaʃ.bi.tˤu/: first-person singular non-past active indicative of شَبَطَ (šabaṭa)\n# أُشْبَطُ (ʔušbaṭu) /ʔuʃ.ba.tˤu/: first-person singular non-past passive indicative of شَبَطَ (šabaṭa)\n# أَشْبِطَ (ʔašbiṭa) /ʔaʃ.bi.tˤa/: first-person singular non-past active subjunctive of شَبَطَ (šabaṭa)\n# أُشْبَطَ (ʔušbaṭa) /ʔuʃ.ba.tˤa/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔašbiṭu", "šabaṭa", "ʔušbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أشبط",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أشبط (form II)\n# أُشَبِّطُ (ʔušabbiṭu) /ʔu.ʃab.bi.tˤu/: first-person singular non-past active indicative of شَبَّطَ (šabbaṭa)\n# أُشَبَّطُ (ʔušabbaṭu) /ʔu.ʃab.ba.tˤu/: first-person singular non-past passive indicative of شَبَّطَ (šabbaṭa)\n# أُشَبِّطَ (ʔušabbiṭa) /ʔu.ʃab.bi.tˤa/: first-person singular non-past active subjunctive of شَبَّطَ (šabbaṭa)\n# أُشَبَّطَ (ʔušabbaṭa) /ʔu.ʃab.ba.tˤa/: first-per",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔušabbiṭu", "šabbaṭa", "ʔušabbaṭu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطي (form I)\n# تَشْبِطِي (tašbiṭī) /taʃ.bi.tˤiː/: second-person feminine singular non-past active subjunctive/jussive of شَبَطَ (šabaṭa)\n# تُشْبَطِي (tušbaṭī) /tuʃ.ba.tˤiː/: second-person feminine singular non-past passive subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭī", "šabaṭa", "tušbaṭī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطي (form II)\n# تُشَبِّطِي (tušabbiṭī) /tu.ʃab.bi.tˤiː/: second-person feminine singular non-past active subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# تُشَبَّطِي (tušabbaṭī) /tu.ʃab.ba.tˤiː/: second-person feminine singular non-past passive subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭī", "šabbaṭa", "tušabbaṭī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطوا (form I)\n# تَشْبِطُوا (tašbiṭū) /taʃ.bi.tˤuː/: second-person masculine plural non-past active subjunctive/jussive of شَبَطَ (šabaṭa)\n# تُشْبَطُوا (tušbaṭū) /tuʃ.ba.tˤuː/: second-person masculine plural non-past passive subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭū", "šabaṭa", "tušbaṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطوا (form II)\n# تُشَبِّطُوا (tušabbiṭū) /tu.ʃab.bi.tˤuː/: second-person masculine plural non-past active subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# تُشَبَّطُوا (tušabbaṭū) /tu.ʃab.ba.tˤuː/: second-person masculine plural non-past passive subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭū", "šabbaṭa", "tušabbaṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبطا (form I)\n# يَشْبِطَا (yašbiṭā) /jaʃ.bi.tˤaː/: third-person masculine dual non-past active subjunctive/jussive of شَبَطَ (šabaṭa)\n# يُشْبَطَا (yušbaṭā) /juʃ.ba.tˤaː/: third-person masculine dual non-past passive subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭā", "šabaṭa", "yušbaṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبطا (form II)\n# يُشَبِّطَا (yušabbiṭā) /ju.ʃab.bi.tˤaː/: third-person masculine dual non-past active subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# يُشَبَّطَا (yušabbaṭā) /ju.ʃab.ba.tˤaː/: third-person masculine dual non-past passive subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭā", "šabbaṭa", "yušabbaṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اشبطي",
+      "tur": "verb",
+      "baslik": "اِشْبِطِي • (išbiṭī) (form I) /iʃ.bi.tˤiː/\n# second-person feminine singular imperative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išbiṭī", "šabaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تشبطا (form I)\n# تَشْبِطَا (tašbiṭā) /taʃ.bi.tˤaː/: inflection of شَبَطَ (šabaṭa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُشْبَطَا (tušbaṭā) /tuʃ.ba.tˤaː/: inflection of شَبَطَ (šabaṭa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tašbiṭā", "šabaṭa", "tušbaṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تشبطا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تشبطا (form II)\n# تُشَبِّطَا (tušabbiṭā) /tu.ʃab.bi.tˤaː/: inflection of شَبَّطَ (šabbaṭa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُشَبَّطَا (tušabbaṭā) /tu.ʃab.ba.tˤaː/: inflection of شَبَّطَ (šabbaṭa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive su",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tušabbiṭā", "šabbaṭa", "tušabbaṭā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اشبط",
+      "tur": "verb",
+      "baslik": "اِشْبِطْ • (išbiṭ) (form I) /iʃ.bitˤ/\n# second-person masculine singular imperative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išbiṭ", "šabaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اشبطا",
+      "tur": "verb",
+      "baslik": "اِشْبِطَا • (išbiṭā) (form I) /iʃ.bi.tˤaː/\n# second-person dual imperative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išbiṭā", "šabaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اشبطوا",
+      "tur": "verb",
+      "baslik": "اِشْبِطُوا • (išbiṭū) (form I) /iʃ.bi.tˤuː/\n# second-person masculine plural imperative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išbiṭū", "šabaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يشبطوا (form I)\n# يَشْبِطُوا (yašbiṭū) /jaʃ.bi.tˤuː/: third-person masculine plural non-past active subjunctive/jussive of شَبَطَ (šabaṭa)\n# يُشْبَطُوا (yušbaṭū) /juʃ.ba.tˤuː/: third-person masculine plural non-past passive subjunctive/jussive of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yašbiṭū", "šabaṭa", "yušbaṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يشبطوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يشبطوا (form II)\n# يُشَبِّطُوا (yušabbiṭū) /ju.ʃab.bi.tˤuː/: third-person masculine plural non-past active subjunctive/jussive of شَبَّطَ (šabbaṭa)\n# يُشَبَّطُوا (yušabbaṭū) /ju.ʃab.ba.tˤuː/: third-person masculine plural non-past passive subjunctive/jussive of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yušabbiṭū", "šabbaṭa", "yušabbaṭū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اشبطن",
+      "tur": "verb",
+      "baslik": "اِشْبِطْنَ • (išbiṭna) (form I) /iʃ.bitˤ.na/\n# second-person feminine plural imperative of شَبَطَ (šabaṭa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["išbiṭna", "šabaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "شبطي",
+      "tur": "verb",
+      "baslik": "شَبِّطِي • (šabbiṭī) (form II) /ʃab.bi.tˤiː/\n# second-person feminine singular imperative of شَبَّطَ (šabbaṭa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["šabbiṭī", "šabbaṭa"],
+      "etimoloji": 4
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From Classical Syriac ܫܒܛ (šḇāṭ), ultimately from Akkadian 𒌚𒀾 (Šabāṭum). Cognate with Hebrew שְׁבָט (sh'vat, “Shebat, the eleventh month of the Hebrew lunisolar calendar”).",
+      "kognatlar": [
+        ["ܫܒܛ", "ܫܒܛ#Classical_Syriac"],
+        ["𒌚𒀾", "Šabāṭum#Akkadian"],
+        ["שְׁבָט", "שבט#Hebrew"],
+        ["Shebat", "Shebat"],
+        ["Hebrew lunisolar calendar", "w"]
+      ]
+    },
+    {
+      "metin": "Borrowing from Aramaic שִׁבּוּטָא (šebbūṭā), ܫܰܒܽܘܛܳܐ (šabbūṭā), from שְׁבַט (šḇaṭ), ܫܰܒܶܛ (šabeṭ, “to beat out; to straighten”).",
+      "kognatlar": [
+        ["שִׁבּוּטָא", "שבוטא#Aramaic"],
+        ["ܫܰܒܽܘܛܳܐ", "ܫܒܘܛܐ#Classical_Syriac"],
+        ["שְׁבַט", "שבט#Aramaic"],
+        ["ܫܰܒܶܛ", "ܫܒܛ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "Singulative noun composed of شَبُّوط (šabbūṭ, “carp”) + ـَة (-a).",
+      "kognatlar": [
+        ["شَبُّوط", "شبوط#Arabic"],
+        ["carp", "carp#English"],
+        ["ـَة", "ة#Arabic:_singulative"]
+      ]
+    },
+    {
+      "metin": "Irregularly inherited from Proto-Semitic *šabaṭ- (“to hit”).",
+      "kognatlar": [
+        ["*šabaṭ-", "Reconstruction:Proto-Semitic/šabaṭ-"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "biological_group.n.01",
+    "orta": "noun.animal",
+    "ust": "canlı ve beden",
+    "dayanak_synset": "cyprinidae.n.01",
+    "dayanak_tanim": "a family of fish including: carp; tench; roach; rudd; dace",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 17,
+      "merkez_kok": "حين",
+      "merkez_mana": "Hîn: zaman, bir süre",
+      "boy": 55
+    },
+    "ince": {
+      "kume": 109,
+      "merkez_kok": "شتو",
+      "merkez_mana": "Şitâ': kış; şâtî: kışlık",
+      "boy": 5
+    }
+  },
+  "wordnet": ["taxonomic_group.n.01", "time_period.n.01"],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "ما في البحر الصدف والحيتان ونحوه",
+    "kok_gecis": 4.0,
+    "kitapta_gecis": 2.0,
+    "zenginlesme": 4.03
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

@@ -1,0 +1,795 @@
+{
+  "kok": "نكل",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Yönelim",
+  "baz_ayrim": "caydır",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 5
+  },
+  "fiil": "caydır",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ن",
+    "fasil": "نك",
+    "mahrec": "zelakiyye",
+    "bolge": "dil"
+  },
+  "anlam": "Nekl: caydırmak, ibret vermek",
+  "esas_manalar": "caydırıcı ceza, ibret{bukağı;geri çekilmek}",
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "TENKİL",
+        "tur": "i.",
+        "koken": "✅Ar. nekle “ibret alınacak bir iş yapmak”tan tenkіl✅",
+        "yazilis": "ﺗﻨﻜﻴﻞ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Kovma, uzaklaştırma✅",
+            "misaller": [
+              ["Ey kamer, kıl şu sehâbı tenkîl / Çekil ey ebr-i siyeh-fâm çekil", "İsmâil Safâ"]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅Herkese örnek olacak şekilde cezâlandırma, cezâ verme✅",
+            "misaller": [
+              ["Bir orduyu bir er etti tenkil", "Muallim Nâci’den"],
+              [
+                "1609 târihlerinde Anadolu taraflarında Abaza Hüseyin Paşa avanesinden birtakım eşkıyâ zuhur etmesi ile tenkil ve istîsallerine vüzerâdan İsmâil Paşa memur edilir",
+                "Fâik Reşat"
+              ],
+              [
+                "Şimdiki nazariyyât-ı içtimâiyyeye göre gāye-i muhâribin imhâ-yı düşman değil tenkîl-i düşman veya temsîl-i düşmandır",
+                "Cenap Şahâbeddin"
+              ]
+            ]
+          },
+          {
+            "no": 3,
+            "tanim": "✅Topluca ortadan kaldırma, yok etme, tepeleme, kökünü kazıma✅"
+          }
+        ],
+        "kelime": ["تَنْكِيل"]
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "tenkil",
+        "koken": "❌تَفْعِيلٌ [tefîl] vezninde❌",
+        "yazilis": "اَلتَّنْكِيلُ",
+        "okunus": "et-tenkîl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir adama sâirlere medâr-ı havf u ibret olacak bir iş etmek manâsınadır; alâ-kavlin bir adamı kabûl-kerdesi olan nesneden bertaraf eylemek manâsınadır;✅❌ yukâlu: نَكَّلَ فُلَانًا إِذَا صَنَعَ بِهِ صَنِيعًا يُحَذِّرُ غَيْرَهُ أَوْ نَحَّاهُ عَمًّا قَبْلَهُ❌",
+            "misaller": [
+              ["نَكَّلَ فُلَانًا إِذَا صَنَعَ بِهِ صَنِيعًا يُحَذِّرُ غَيْرَهُ أَوْ نَحَّاهُ عَمًّا قَبْلَهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["تَنْكِيل"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "tenkil",
+        "koken": "❌alâ-vezni اَلتَّكْرِيم [et-tekrîm]❌",
+        "yazilis": "اَلتَّنْكِيلُ",
+        "okunus": "et-tenkîl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir kimseye ukûbet edip halka onu ibret etmek;✅❌ yukâlu: نَكَّلَهُ بِهِ تَنْكِيلًا إِذَا جَعَلَهُ نَكَالًا وَعِبْرَةً❌",
+            "misaller": [
+              ["نَكَّلَهُ بِهِ تَنْكِيلًا إِذَا جَعَلَهُ نَكَالًا وَعِبْرَةً", ""]
+            ]
+          }
+        ],
+        "kelime": ["تَنْكِيل"]
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "tenkîl",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Uzaklaştırma. Ortadan kaldırma. Cezalandırma✅"
+          }
+        ],
+        "kelime": ["تَنْكِيل"]
+      }
+    ]
+  },
+  "cebel": {
+    "fasil": "النون والكاف",
+    "baslik": "نكل",
+    "mihveri": "ضبط الشيء بشديد أو صُلب لمنعه من التسيب (إلى ما لا يريده مستعمِل الضابط): كالقيد في القدم، واللجام في فم الفرس، وعناج الدلو. وجمع النِكْل نكول وأنكال: {إِنَّ لَدَينَا أَنْكَالًا وَجَحِيمًا (12)} [المزمل: 12]. ومنه \"نكل عن اليمين والعدُوِّ (قعد وجلس): جَبُن (أمسك نفسه وحجزها)، وأنكلْتُه عن حاجته: دَفَعته عنها {فَجَعَلْنَاهَا نَكَالًا لِمَا بَينَ يَدَيهَا وَمَا خَلْفَهَا} [البقرة: 66] (عقوبة يُزجَر ويُردعَ بها غيرُهم عن ارتكاب مثل مما استحقوها به من ذنوب، ثم عممت في العقوبة الشديدة)، {فَأَخَذَهُ اللَّهُ نَكَال الْآخِرَةِ وَالْأُولَى (25)} [النازعات: 25] قولتيه: {مَا عَلِمْتُ لَكُمْ مِنْ إِلَهٍ غَيرِي} [القصص: 38] {أَنَا رَبُّكُمُ الْأَعْلَى (24)} [النازعات: 24] [بحر 8/ 414]، {فَاقْطَعُوا أَيدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ} [المائدة: 38] ونكّل به تنكيلًا: عاقبه في جُرْم عقوبةً تُنْكِل غَيره. ومنه آية التركيب \".",
+    "tam_metin": "{وَاللَّهُ أَشَدُّ بَأْسًا وَأَشَدُّ تَنْكِيلًا (84)} [النساء: 84]\n\"النِكل -بالكسر: القَيْدُ الشديدُ من أي شيء كان (أي في القدم- أخذًا من قولة سيدنا علي - رضي الله عنه - وكرم الله وجهه \"نِكْلٌ في قدم \"، واللجام / حديدة اللجام، وعِنَاجُ الدَلْو (العِناج: حبل يشد أسفلَ الدلو العظيمة إلى أذنيها دعمًا لها).\n(4/2260)\n° المعنى المحوري\nضبط الشيء بشديد أو صُلب لمنعه من التسيب (إلى ما لا يريده مستعمِل الضابط): كالقيد في القدم، واللجام في فم الفرس، وعناج الدلو. وجمع النِكْل نكول وأنكال: {إِنَّ لَدَينَا أَنْكَالًا وَجَحِيمًا (12)} [المزمل: 12]. ومنه \"نكل عن اليمين والعدُوِّ (قعد وجلس): جَبُن (أمسك نفسه وحجزها)، وأنكلْتُه عن حاجته: دَفَعته عنها {فَجَعَلْنَاهَا نَكَالًا لِمَا بَينَ يَدَيهَا وَمَا خَلْفَهَا} [البقرة: 66] (عقوبة يُزجَر ويُردعَ بها غيرُهم عن ارتكاب مثل مما استحقوها به من ذنوب، ثم عممت في العقوبة الشديدة)، {فَأَخَذَهُ اللَّهُ نَكَال الْآخِرَةِ وَالْأُولَى (25)} [النازعات: 25] قولتيه: {مَا عَلِمْتُ لَكُمْ مِنْ إِلَهٍ غَيرِي} [القصص: 38] {أَنَا رَبُّكُمُ الْأَعْلَى (24)} [النازعات: 24] [بحر 8/ 414]، {فَاقْطَعُوا أَيدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ} [المائدة: 38] ونكّل به تنكيلًا: عاقبه في جُرْم عقوبةً تُنْكِل غَيره. ومنه آية التركيب \".\n° \nمعنى الفصل المعجمي (نك)\n: الوصول إلى عمق الشيء بِجِدٍّ وتدقيق كما في نكنكة الغريم وإصلاح العمل- في (نكك)، وكما في كبّ ما في الإناء- في (نكب)، وكما في الوصول إلى الخيوط الأساسية للنسيج لنقضها- في (نكث)، وكما في وصول ماء المطر لعمق الأرض ومخالطة النعاس العين- في (نكح)، وكما في جفاف باطن الركية (والجفاف والجدّ من باب واحد) - في (نكد)، وكما في وجود القيح ونحوه (وهو حادّ الوقع على النفس في جفاء عليها) في عُمق الحولاء والبطن- في (نكر)، وكما في تنكيس الفرس رأسه وهو غئور وعود المريض في مرضه وهو رجوع كالغئور -في (نكس)، وكما في الرجوع إلى الخلف (وهو من جنس النزول إلى أسفل) - في (نكص)، وكما في الوصول إلى قاع البئر عند نزحها- في (نكف)، وكالنكل في القدم لا في اليد، واللجام- في عمق فم الفرس والعناج تحت الدلو- في (نكل).\n(4/2261)",
+    "fasil_ozeti": "° معنى الفصل المعجمي (نك) : الوصول إلى عمق الشيء بِجِدٍّ وتدقيق كما في نكنكة الغريم وإصلاح العمل- في (نكك)، وكما في كبّ ما في الإناء- في (نكب)، وكما في الوصول إلى الخيوط الأساسية للنسيج لنقضها- في (نكث)، وكما في وصول ماء المطر لعمق الأرض ومخالطة النعاس العين- في (نكح)، وكما في جفاف باطن الركية (والجفاف والجدّ من باب واحد) - في (نكد)، وكما في وجود القيح ونحوه (وهو حادّ الوقع على النفس في جفاء عليها) في عُمق الحولاء والبطن- في (نكر)، وكما في تنكيس الفرس رأسه وهو غئور وعود المريض في مرضه وهو رجوع كالغئور -في (نكس)، وكما في الرجوع إلى الخلف (وهو من جنس النزول إلى أسفل) - في (نكص)، وكما في الوصول إلى قاع البئر عند نزحها- في (نكف)، وكالنكل في القدم لا في اليد، واللجام- في عمق فم الفرس والعناج تحت الدلو- في (نكل).",
+    "mihveri_tr": "✅Bir şeyi, kullananın istemediği yere dağılıp gitmesin diye şiddetli yahut sert bir şeyle zaptetmek: ayaktaki bukağı, atın ağzındaki gem, kovanın kulbu gibi. «En-Nikl»in cem'i «nükûl» ve «enkâl»dir: {Katımızda ağır zincirler ve alevli cehennem vardır} [Müzzemmil: 12]. Bundandır «nekele ani'l-yemîn ve ani'l-aduvv»✅❌ (kuade ve celese vezninde): ❌✅korktu (kendini tuttu ve alıkoydu); «enkeltühû an hâcetihî»: onu ihtiyacından uzaklaştırdım {Onu, önündekilere ve arkasındakilere bir ibret (nekâl) yaptık} [Bakara: 66] (başkalarının, onların hak ettiği günahların benzerini işlemekten korkutulup caydırılmaları için verilen ceza; sonra şiddetli cezaya tamim edilmiştir), {Allah onu âhiretin ve dünyanın nekâliyle yakaladı} [Nâzi'ât: 25] — onun iki sözü: {Sizin için benden başka tanrı bildiğim yok} [Kasas: 38], {Ben sizin en yüce rabbinizim} [Nâzi'ât: 24] [Bahr 8/414], {Kazandıklarına karşılık Allah'tan bir ibret olarak ikisinin ellerini kesin} [Mâide: 38] ve «nekkele bihî tenkîlen»: bir cürümde ona, başkasını caydıran bir ceza verdi. Terkîb âyeti de bundandır.✅"
+  },
+  "zemahseri": {
+    "hakikat": "نكل عن اليمين وعن العدو نكولاً. ونكّلته عن كذا: فطمته. ونكّلت به: جعلت غيره ينكل أن يفعل مثل فعله، وهو النّكال.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "46090",
+      "arapca": [
+        "قَاصَصَ",
+        "أَدَّبَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "زَجَرَ",
+        "جَازَى",
+        "لامَ",
+        "اِنْتَقَدَ",
+        "اِنْتَقَمَ من",
+        "قَرَّعَ",
+        "اِقْتَصَّ",
+        "اِقْتَصَّ من",
+        "شَانَ",
+        "أَنَّبَ",
+        "عَاتَبَ",
+        "عَذَّبَ",
+        "عَذَلَ",
+        "عاقَبَ",
+        "عَابَ",
+        "وَبَّخَ",
+        "عَنَّفَ",
+        "نَهَرَ",
+        "خَطَّأَ",
+        "أَخَذَ",
+        "أَخَذَ ب",
+        "أَخَذَ على",
+        "آخَذَ",
+        "فَنَّدَ",
+        "بَكَّتَ"
+      ],
+      "ingilizce": [],
+      "tanim": "طبقّ مجموعة من الإجراءات الصارمة على شخص ما جزاءً لاقترافه عمل ما",
+      "misal": "_ المعلم أحمد لعدم أدائه لواجب الرياضيات",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir kimseye, işlediği bir fiile karşılık olarak bir dizi sert tedbir uygulamak",
+      "misal_tr": "Muallim Ahmed, matematik ödevini yapmadığı için _ edildi."
+    },
+    {
+      "id": "46093",
+      "arapca": [
+        "تَسْييجٌ",
+        "مَحْبَسَةٌ",
+        "تَطْوِيقٌ",
+        "تَقْيِيدٌ",
+        "مُحَاصَرَةٌ",
+        "إِحَاطَةٌ",
+        "صَفَدَ",
+        "حَظْرٌ",
+        "نِكْلٌ",
+        "غُلٌّ",
+        "غِلٌّ",
+        "أَصْفَادٌ",
+        "مُصَادَرَةٌ",
+        "كَبْلٌ1",
+        "وَثَاقٌ",
+        "وِثَاقٌ",
+        "حَجْزٌ",
+        "حَبْسٌ",
+        "اِعْتِقَالٌ",
+        "رِباطٌ1",
+        "حَصْرٌ",
+        "قَيْدٌ",
+        "مُعتَقَلٌ",
+        "سَجْنٌ",
+        "رَبْطٌ",
+        "مَحْبِسٌ",
+        "اِحْتِجَازٌ",
+        "عِقَالٌ",
+        "أَسْرٌ",
+        "سَبْيٌ",
+        "اِكْتِنَافٌ",
+        "تَوْقيفٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "سلب حرية الآخرين ومنعهم من الحركة أو من مغادرة المكان",
+      "misal": "قام الاحتلال بِ_ عند اعتقال الشباب الفلسطينيين",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Başkalarının hürriyetini almak ve onları hareketten yahut yerden ayrılmaktan men etmek",
+      "misal_tr": "İşgal, Filistinli gençleri tutuklarken _ yaptı."
+    },
+    {
+      "id": "46839",
+      "arapca": [
+        "أَرْجَعَ",
+        "أَرْجَعَ في",
+        "نَهَى",
+        "نَهَى إلى",
+        "نَهْنَهَ",
+        "اِنْتَهَزَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "نَكَّصَ",
+        "ثَبَّطَ",
+        "ثَنَى",
+        "زَجَرَ",
+        "أَلْجَمَ",
+        "أَبْطَأَ",
+        "أَبْطَأَ ب",
+        "أَبْطَأَ على",
+        "أَبْطَأَ عن",
+        "أَبْطَأَ في",
+        "بَطَّأَ",
+        "بَطَّأَ ب",
+        "بَطَّأَ في",
+        "أَبْطَلَ",
+        "نَحَّى",
+        "رَدَعَ",
+        "قَرَّعَ",
+        "أَحْبَطَ",
+        "عَدَا3 على",
+        "عَطَفَ",
+        "عَطَفَ إلى",
+        "عَطَفَ على",
+        "عاقَ2",
+        "عاقَ1",
+        "كَفَّ2",
+        "كَفَّ عن",
+        "قَبَضَ",
+        "قَبَضَ على",
+        "صَدَّ",
+        "حَجَرَ",
+        "حَجَرَ على",
+        "صَرَفَ",
+        "عَرْقَلَ",
+        "حَظَرَ",
+        "أَوْقَفَ",
+        "عَنَّفَ",
+        "حَجَمَ1",
+        "نَهَرَ",
+        "عَطَّلَ",
+        "رَدَّ",
+        "رَدَّ على",
+        "مَنَعَ",
+        "كَبَحَ",
+        "وَقَفَ2",
+        "أَبْعَدَ",
+        "أَبْعَدَ في",
+        "أَخَّرَ",
+        "أَعَاقَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل إبعاد ومنع الشخص بالقيام بعمل ما",
+      "misal": "_ الأب ولده عن اللعب تحت الشمس",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir kimseyi uzaklaştırma ve bir işi yapmaktan men etme fiili",
+      "misal_tr": "Baba, oğlunu güneş altında oynamaktan _ etti."
+    },
+    {
+      "id": "47072",
+      "arapca": [
+        "قَاصَصَ",
+        "أَدَّبَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "ثَأَرَ",
+        "ثَأَرَ ب",
+        "ثَأَرَ ل",
+        "ثَأَرَ من",
+        "جَازَى",
+        "لامَ",
+        "اِنْتَصَفَ",
+        "اِنْتَصَفَ من",
+        "اِنْتَقَدَ",
+        "اِنْتَقَمَ من",
+        "اِقْتَصَّ",
+        "اِقْتَصَّ من",
+        "عَذَّبَ",
+        "عاقَبَ",
+        "عَابَ",
+        "وَبَّخَ",
+        "آخَذَ"
+      ],
+      "ingilizce": [],
+      "tanim": "أخذ حقه من المعتدي بإيقاع الجزاء عليه نتيجة لما فعل",
+      "misal": "_ احمد جواد بسبب ضربه المبرح لأخيه الصغير",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Hakkını haksızlık edenden, yaptığına karşılık ona ceza vurarak almak",
+      "misal_tr": "Ahmed, küçük kardeşini şiddetle dövdüğü için Cevâd'ı _ etti."
+    },
+    {
+      "id": "47111",
+      "arapca": ["تَنْكِيلٌ", "سُورَةٌ", "بَأْسٌ", "اِعْتِداءٌ", "تَمْثِيلٌ", "عَذَابٌ", "سَطْوَةٌ"],
+      "ingilizce": [],
+      "tanim": "صفة الشخص الذي انفرجت شفتاه عن ثناياه ضاحكًا دون صوت",
+      "misal": "لم ينل الشعب الفلسطيني من الاحتلال سوى ال_ طوال السنين المنصرمة",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Dudakları sessizce gülerek ön dişlerinden aralanan kimsenin vasfı",
+      "misal_tr": "Filistin halkı, geçen yıllar boyunca işgalden _ dan başka bir şey görmedi."
+    },
+    {
+      "id": "47132",
+      "arapca": [
+        "نَهَى",
+        "نَهَى إلى",
+        "اِنْتَهَزَ",
+        "نَكَّلَ",
+        "نَكَّلَ ب",
+        "نَكَّصَ",
+        "ثَبَّطَ",
+        "زَجَرَ",
+        "صَدَمَ",
+        "أَلْجَمَ",
+        "دَرَأَ",
+        "دَرَأَ على",
+        "أَبْطَلَ",
+        "نَحَّى",
+        "رَدَعَ",
+        "عَطَفَ",
+        "عَطَفَ إلى",
+        "عَطَفَ على",
+        "عاقَ2",
+        "عاقَ1",
+        "زَجْرٌ",
+        "لَجْمٌ",
+        "كَفَّ2",
+        "كَفَّ عن",
+        "صَدَّ",
+        "حَجَرَ",
+        "حَجَرَ على",
+        "صَرَفَ",
+        "عَرْقَلَ",
+        "حَظَرَ",
+        "أَوْقَفَ",
+        "دَفَعَ",
+        "دَفَعَ عن",
+        "حَجَمَ1",
+        "عَطَّلَ",
+        "رَدَّ",
+        "رَدَّ على",
+        "مَنْعٌ",
+        "مَنَعَ",
+        "كَبَحَ",
+        "وَقَفَ2",
+        "أَبْعَدَ",
+        "أَبْعَدَ في",
+        "حَرَّمَ",
+        "أَعَاقَ",
+        "رَدْعٌ",
+        "نَهْيٌ",
+        "كَبَتَ"
+      ],
+      "ingilizce": [],
+      "tanim": "فعل منع إكمال عمل أو البدء به",
+      "misal": "_ الجندي السائق من إكمال طريقه",
+      "veri_kaynagi": "43",
+      "ust": [],
+      "tanim_tr": "Bir işin tamamlanmasını yahut başlanmasını men etme fiili",
+      "misal_tr": "Asker, sürücünün yoluna devam etmesini _."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "نيكل",
+      "tur": "noun",
+      "baslik": "نَيْكَل • (naykal) m",
+      "anlam": ["nickel"],
+      "okunus": ["naykal"],
+      "ipa": ["/naj.kal/"],
+      "bag": "müştak",
+      "etimoloji": 0,
+      "anlam_tr": ["nikel"]
+    },
+    {
+      "madde": "نكل",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نَكَّلَ • (nakkala) II (non-past يُنَكِّلُ (yunakkilu), verbal noun تَنْكِيل (tankīl))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to punish, maltreat, repel"],
+      "okunus": ["nakkala"],
+      "ipa": ["/nak.ka.la/"],
+      "anlam_tr": ["cezalandırmak, kötü muamele etmek, püskürtmek"]
+    },
+    {
+      "madde": "نكلتما",
+      "tur": "verb",
+      "baslik": "نكلتما (form II)\n# نَكَّلْتُمَا (nakkaltumā) /nak.kal.tu.maː/: second-person dual past active of نَكَّلَ (nakkala)\n# نُكِّلْتُمَا (nukkiltumā) /nuk.kil.tu.maː/: second-person dual past passive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkaltumā", "nakkala", "nukkiltumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلت",
+      "tur": "verb",
+      "baslik": "نكلت (form II)\n# نَكَّلْتُ (nakkaltu) /nak.kal.tu/: first-person singular past active of نَكَّلَ (nakkala)\n# نَكَّلْتَ (nakkalta) /nak.kal.ta/: second-person masculine singular past active of نَكَّلَ (nakkala)\n# نَكَّلْتِ (nakkalti) /nak.kal.ti/: second-person feminine singular past active of نَكَّلَ (nakkala)\n# نَكَّلَتْ (nakkalat) /nak.ka.lat/: third-person feminine singular past active of نَكَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkaltu", "nakkala", "nakkalta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلتا",
+      "tur": "verb",
+      "baslik": "نكلتا (form II)\n# نَكَّلَتَا (nakkalatā) /nak.ka.la.taː/: third-person feminine dual past active of نَكَّلَ (nakkala)\n# نُكِّلَتَا (nukkilatā) /nuk.ki.la.taː/: third-person feminine dual past passive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkalatā", "nakkala", "nukkilatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلا",
+      "tur": "verb",
+      "baslik": "نكلا (form II)\n# نَكَّلَا (nakkalā) /nak.ka.laː/: third-person masculine dual past active of نَكَّلَ (nakkala)\n# نُكِّلَا (nukkilā) /nuk.ki.laː/: third-person masculine dual past passive of نَكَّلَ (nakkala)\n# نَكِّلَا (nakkilā) /nak.ki.laː/: second-person dual imperative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkalā", "nakkala", "nukkilā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلتن",
+      "tur": "verb",
+      "baslik": "نكلتن (form II)\n# نَكَّلْتُنَّ (nakkaltunna) /nak.kal.tun.na/: second-person feminine plural past active of نَكَّلَ (nakkala)\n# نُكِّلْتُنَّ (nukkiltunna) /nuk.kil.tun.na/: second-person feminine plural past passive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkaltunna", "nakkala", "nukkiltunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلنا",
+      "tur": "verb",
+      "baslik": "نكلنا (form II)\n# نَكَّلْنَا (nakkalnā) /nak.kal.naː/: first-person plural past active of نَكَّلَ (nakkala)\n# نُكِّلْنَا (nukkilnā) /nuk.kil.naː/: first-person plural past passive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkalnā", "nakkala", "nukkilnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أنكل",
+      "tur": "verb",
+      "baslik": "أنكل (form II)\n# أُنَكِّلُ (ʔunakkilu) /ʔu.nak.ki.lu/: first-person singular non-past active indicative of نَكَّلَ (nakkala)\n# أُنَكَّلُ (ʔunakkalu) /ʔu.nak.ka.lu/: first-person singular non-past passive indicative of نَكَّلَ (nakkala)\n# أُنَكِّلَ (ʔunakkila) /ʔu.nak.ki.la/: first-person singular non-past active subjunctive of نَكَّلَ (nakkala)\n# أُنَكَّلَ (ʔunakkala) /ʔu.nak.ka.la/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔunakkilu", "nakkala", "ʔunakkalu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلن",
+      "tur": "verb",
+      "baslik": "نكلن (form II)\n# نَكَّلْنَ (nakkalna) /nak.kal.na/: third-person feminine plural past active of نَكَّلَ (nakkala)\n# نُكِّلْنَ (nukkilna) /nuk.kil.na/: third-person feminine plural past passive of نَكَّلَ (nakkala)\n# نَكِّلْنَ (nakkilna) /nak.kil.na/: second-person feminine plural imperative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkalna", "nakkala", "nukkilna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلتم",
+      "tur": "verb",
+      "baslik": "نكلتم (form II)\n# نَكَّلْتُمْ (nakkaltum) /nak.kal.tum/: second-person masculine plural past active of نَكَّلَ (nakkala)\n# نُكِّلْتُمْ (nukkiltum) /nuk.kil.tum/: second-person masculine plural past passive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkaltum", "nakkala", "nukkiltum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلوا",
+      "tur": "verb",
+      "baslik": "نكلوا (form II)\n# نَكَّلُوا (nakkalū) /nak.ka.luː/: third-person masculine plural past active of نَكَّلَ (nakkala)\n# نُكِّلُوا (nukkilū) /nuk.ki.luː/: third-person masculine plural past passive of نَكَّلَ (nakkala)\n# نَكِّلُوا (nakkilū) /nak.ki.luː/: second-person masculine plural imperative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkalū", "nakkala", "nukkilū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلين",
+      "tur": "verb",
+      "baslik": "تنكلين (form II)\n# تُنَكِّلِينَ (tunakkilīna) /tu.nak.ki.liː.na/: second-person feminine singular non-past active indicative of نَكَّلَ (nakkala)\n# تُنَكَّلِينَ (tunakkalīna) /tu.nak.ka.liː.na/: second-person feminine singular non-past passive indicative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilīna", "nakkala", "tunakkalīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكلان",
+      "tur": "verb",
+      "baslik": "ينكلان (form II)\n# يُنَكِّلَانِ (yunakkilāni) /ju.nak.ki.laː.ni/: third-person masculine dual non-past active indicative of نَكَّلَ (nakkala)\n# يُنَكَّلَانِ (yunakkalāni) /ju.nak.ka.laː.ni/: third-person masculine dual non-past passive indicative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilāni", "nakkala", "yunakkalāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكل",
+      "tur": "verb",
+      "baslik": "تنكل (form II)\n# تُنَكِّلُ (tunakkilu) /tu.nak.ki.lu/: inflection of نَكَّلَ (nakkala):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُنَكَّلُ (tunakkalu) /tu.nak.ka.lu/: inflection of نَكَّلَ (nakkala):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilu", "nakkala", "tunakkalu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكل",
+      "tur": "verb",
+      "baslik": "ينكل (form II)\n# يُنَكِّلُ (yunakkilu) /ju.nak.ki.lu/: third-person masculine singular non-past active indicative of نَكَّلَ (nakkala)\n# يُنَكَّلُ (yunakkalu) /ju.nak.ka.lu/: third-person masculine singular non-past passive indicative of نَكَّلَ (nakkala)\n# يُنَكِّلَ (yunakkila) /ju.nak.ki.la/: third-person masculine singular non-past active subjunctive of نَكَّلَ (nakkala)\n# يُنَكَّلَ (yunakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilu", "nakkala", "yunakkalu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلان",
+      "tur": "verb",
+      "baslik": "تنكلان (form II)\n# تُنَكِّلَانِ (tunakkilāni) /tu.nak.ki.laː.ni/: inflection of نَكَّلَ (nakkala):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُنَكَّلَانِ (tunakkalāni) /tu.nak.ka.laː.ni/: inflection of نَكَّلَ (nakkala):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilāni", "nakkala", "tunakkalāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلون",
+      "tur": "verb",
+      "baslik": "تنكلون (form II)\n# تُنَكِّلُونَ (tunakkilūna) /tu.nak.ki.luː.na/: second-person masculine plural non-past active indicative of نَكَّلَ (nakkala)\n# تُنَكَّلُونَ (tunakkalūna) /tu.nak.ka.luː.na/: second-person masculine plural non-past passive indicative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilūna", "nakkala", "tunakkalūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ننكل",
+      "tur": "verb",
+      "baslik": "ننكل (form II)\n# نُنَكِّلُ (nunakkilu) /nu.nak.ki.lu/: first-person plural non-past active indicative of نَكَّلَ (nakkala)\n# نُنَكَّلُ (nunakkalu) /nu.nak.ka.lu/: first-person plural non-past passive indicative of نَكَّلَ (nakkala)\n# نُنَكِّلَ (nunakkila) /nu.nak.ki.la/: first-person plural non-past active subjunctive of نَكَّلَ (nakkala)\n# نُنَكَّلَ (nunakkala) /nu.nak.ka.la/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nunakkilu", "nakkala", "nunakkalu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكلون",
+      "tur": "verb",
+      "baslik": "ينكلون (form II)\n# يُنَكِّلُونَ (yunakkilūna) /ju.nak.ki.luː.na/: third-person masculine plural non-past active indicative of نَكَّلَ (nakkala)\n# يُنَكَّلُونَ (yunakkalūna) /ju.nak.ka.luː.na/: third-person masculine plural non-past passive indicative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilūna", "nakkala", "yunakkalūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلن",
+      "tur": "verb",
+      "baslik": "تنكلن (form II)\n# تُنَكِّلْنَ (tunakkilna) /tu.nak.kil.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of نَكَّلَ (nakkala)\n# تُنَكَّلْنَ (tunakkalna) /tu.nak.kal.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilna", "nakkala", "tunakkalna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلي",
+      "tur": "verb",
+      "baslik": "تنكلي (form II)\n# تُنَكِّلِي (tunakkilī) /tu.nak.ki.liː/: second-person feminine singular non-past active subjunctive/jussive of نَكَّلَ (nakkala)\n# تُنَكَّلِي (tunakkalī) /tu.nak.ka.liː/: second-person feminine singular non-past passive subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilī", "nakkala", "tunakkalī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلا",
+      "tur": "verb",
+      "baslik": "تنكلا (form II)\n# تُنَكِّلَا (tunakkilā) /tu.nak.ki.laː/: inflection of نَكَّلَ (nakkala):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُنَكَّلَا (tunakkalā) /tu.nak.ka.laː/: inflection of نَكَّلَ (nakkala):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilā", "nakkala", "tunakkalā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نكلي",
+      "tur": "verb",
+      "baslik": "نَكِّلِي • (nakkilī) (form II) /nak.ki.liː/\n# second-person feminine singular imperative of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nakkilī", "nakkala"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكلن",
+      "tur": "verb",
+      "baslik": "ينكلن (form II)\n# يُنَكِّلْنَ (yunakkilna) /ju.nak.kil.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of نَكَّلَ (nakkala)\n# يُنَكَّلْنَ (yunakkalna) /ju.nak.kal.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilna", "nakkala", "yunakkalna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنكلوا",
+      "tur": "verb",
+      "baslik": "تنكلوا (form II)\n# تُنَكِّلُوا (tunakkilū) /tu.nak.ki.luː/: second-person masculine plural non-past active subjunctive/jussive of نَكَّلَ (nakkala)\n# تُنَكَّلُوا (tunakkalū) /tu.nak.ka.luː/: second-person masculine plural non-past passive subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tunakkilū", "nakkala", "tunakkalū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكلوا",
+      "tur": "verb",
+      "baslik": "ينكلوا (form II)\n# يُنَكِّلُوا (yunakkilū) /ju.nak.ki.luː/: third-person masculine plural non-past active subjunctive/jussive of نَكَّلَ (nakkala)\n# يُنَكَّلُوا (yunakkalū) /ju.nak.ka.luː/: third-person masculine plural non-past passive subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilū", "nakkala", "yunakkalū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "ينكلا",
+      "tur": "verb",
+      "baslik": "ينكلا (form II)\n# يُنَكِّلَا (yunakkilā) /ju.nak.ki.laː/: third-person masculine dual non-past active subjunctive/jussive of نَكَّلَ (nakkala)\n# يُنَكَّلَا (yunakkalā) /ju.nak.ka.laː/: third-person masculine dual non-past passive subjunctive/jussive of نَكَّلَ (nakkala)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yunakkilā", "nakkala", "yunakkalā"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Etymology tree\nAncient Greek νῑ́κη (nī́kē)\nProto-Hellenic *lāwós\nAncient Greek λᾱός (lāós)\nAncient Greek Νῑκόλᾱος (Nīkólāos)bor.\nLatin Nīcolāusbor.\nGerman Nikolaus\nGerman Nickelbor.\nEnglish nickelbor.\n▲\nGerman Nickelbor.\nFrench nickelbor.\nArabic نيكل\nBorrowed from English nickel and French nickel.",
+      "kognatlar": [
+        ["νῑ́κη", "νίκη#Ancient_Greek"],
+        ["*lāwós", "Reconstruction:Proto-Hellenic/lāwós"],
+        ["λᾱός", "λαός#Ancient_Greek"],
+        ["Νῑκόλᾱος", "Νικόλαος#Ancient_Greek"],
+        ["Nīcolāus", "Nicolaus#Latin"],
+        ["Nikolaus", "Nikolaus#German"],
+        ["Nickel", "Nickel#German"],
+        ["nickel", "nickel#English"],
+        ["Nickel", "Nickel#German"],
+        ["nickel", "nickel#French"],
+        ["nickel", "nickel#English"],
+        ["nickel", "nickel#French"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 5,
+    "ilk": "2:66:2:1",
+    "tur": {
+      "N": 5
+    },
+    "bab": {
+      "II": 1
+    },
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {
+      "VN": 1
+    },
+    "lemmalar": {
+      "نَكَٰل": 3,
+      "تَنكِيل": 1,
+      "أَنكَال": 1
+    },
+    "bicimler": {
+      "نَكَٰلًا": 2,
+      "تَنكِيلًا": 1,
+      "أَنكَالًا": 1,
+      "نَكَالَ": 1
+    },
+    "morfoloji_gecis": 5
+  },
+  "kelimeler": [
+    {
+      "lemma": "نَكال",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "نَكَٰلًا",
+          "ilk": "2:66",
+          "adet": 2,
+          "tr": "ibret cezası"
+        },
+        {
+          "kelime": "نَكَالَ",
+          "ilk": "79:25",
+          "adet": 1,
+          "tr": "ibret cezası"
+        }
+      ],
+      "tr": "ibret cezası",
+      "nasil": "masdar · bâb II · fi''āl ; masdar · bâb III · fi'āl",
+      "adet": 3
+    },
+    {
+      "lemma": "تَنكِيل",
+      "hal": "isim",
+      "bab": "fe''ale",
+      "bicimler": [
+        {
+          "kelime": "تَنكِيلًا",
+          "ilk": "4:84",
+          "adet": 1,
+          "tr": "cezalandırma"
+        }
+      ],
+      "tr": "cezalandırma",
+      "bab_no": "II",
+      "nasil": "masdar · bâb II · taf'īl",
+      "adet": 1
+    },
+    {
+      "lemma": "أَنكال",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "أَنكَالًا",
+          "ilk": "73:12",
+          "adet": 1,
+          "tr": "zincirler"
+        }
+      ],
+      "tr": "zincirler",
+      "nasil": "masdar · bâb IV · if'āl",
+      "adet": 1
+    }
+  ],
+  "tr_ek": {
+    "ناكل": "yedi",
+    "انكالا": "zincirler"
+  },
+  "mustak_kanit": [
+    [
+      "masdar · bâb II",
+      0,
+      "taf'īl",
+      "kıyâsî",
+      "تَنْكِيل",
+      "tankīl",
+      "Uzaklaştırma",
+      "lugat",
+      "Vikisözlük: masdar (bâb II): to punish, maltreat, repel · Luggat"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "part.n.01",
+    "orta": "noun.substance",
+    "ust": "tabiat",
+    "dayanak_synset": "nickel.n.01",
+    "dayanak_tanim": "a hard malleable ductile silvery metallic element that is resistant to corrosion; used in alloys; occurs in pentlandite and smaltite and garnierite and millerite",
+    "synset_sayisi": 1
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 8,
+      "merkez_kok": "سير",
+      "merkez_mana": "Seyr: gitmek, yürümek; sîre: hayat hikâyesi",
+      "boy": 262
+    },
+    "orta": {
+      "kume": 34,
+      "merkez_kok": "دبب",
+      "merkez_mana": "debbe: sürünmek, hareket / debbe: uğraşmak (?)",
+      "boy": 120
+    },
+    "ince": {
+      "kume": 207,
+      "merkez_kok": "نكل",
+      "merkez_mana": "Nekl: caydırmak, ibret vermek",
+      "boy": 15
+    }
+  },
+  "wordnet": ["substance.n.01"],
+  "muhassas": {
+    "kitap": "الأفعال والمصادر",
+    "bab": "فعلت وفعلت",
+    "kok_gecis": 26.0,
+    "kitapta_gecis": 6.0,
+    "zenginlesme": 2.99
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

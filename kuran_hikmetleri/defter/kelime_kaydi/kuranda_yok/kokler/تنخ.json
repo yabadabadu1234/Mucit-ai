@@ -1,0 +1,639 @@
+{
+  "kok": "تنخ",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ت",
+    "fasil": "تن",
+    "mahrec": "nit‘iyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "تَنَخَ",
+      "metin": "(تَنَخَ) التَّاءُ وَالنُّونُ وَالْخَاءُ كَلِمَةٌ وَاحِدَةٌ، وَهُوَ الْإِقَامَةُ. يُقَالَ تَنَخَ بِالْمَكَانِ تُنُوخًا، وَتَتَنَّخَ تَتَنُّخًا إِذَا أَقَامَ بِهِ، وَبِذَلِكَ سُمِّيَتْ تَنُوخُ، وَهِيَ أَحْيَاءٌ مِنَ الْعَرَبِ اجْتَمَعُوا وَتَحَالَفُوا، فَتَنَخُوا، أَيْ أَقَامُوا فِي مَوَاضِعِهِمْ."
+    }
+  ],
+  "zemahseri": {
+    "durum": "Esâsü'l-Belâğa'da madde yok"
+  },
+  "vikisozluk": [
+    {
+      "madde": "تناخ",
+      "tur": "noun",
+      "etim_no": "1",
+      "baslik": "اَلتَّنَاخ • (at-tanāḵ) m",
+      "anlam": ["Tanach, Bible"],
+      "etiket": ["Judaism"],
+      "okunus": ["at-tanāḵ"],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "تنخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَنَخَ • (tanaḵa) I (non-past يَتْنُخُ (yatnuḵu), verbal noun تُنُوخ (tunūḵ))",
+      "etim_sablon": [
+        ["ar-rootbox", ""]
+      ],
+      "anlam": ["to become settled"],
+      "okunus": ["tanaḵa"]
+    },
+    {
+      "madde": "تنخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنِخَ • (taniḵa) I (non-past يَتْنَخُ (yatnaḵu), verbal noun تَنَخ (tanaḵ))",
+      "anlam": ["to suffer indigestion"],
+      "okunus": ["taniḵa"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "تنخ",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تَنَّخَ • (tannaḵa) II (non-past يُتَنِّخُ (yutanniḵu), verbal noun تَتْنِيخ (tatnīḵ))",
+      "anlam": ["to stay, to bide, to take hold"],
+      "okunus": ["tannaḵa"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "تنخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنخن (form I)\n# تَنَخْنَ (tanaḵna) /ta.nax.na/: third-person feminine plural past active of تَنَخَ (tanaḵa)\n# تَنِخْنَ (taniḵna) /ta.nix.na/: third-person feminine plural past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵna", "tanaḵa", "taniḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تنخن (form II)\n# تَنَّخْنَ (tannaḵna) /tan.nax.na/: third-person feminine plural past active of تَنَّخَ (tannaḵa)\n# تَنِّخْنَ (tanniḵna) /tan.nix.na/: second-person feminine plural imperative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵna", "tannaḵa", "tanniḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنخنا (form I)\n# تَنَخْنَا (tanaḵnā) /ta.nax.naː/: first-person plural past active of تَنَخَ (tanaḵa)\n# تَنِخْنَا (taniḵnā) /ta.nix.naː/: first-person plural past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵnā", "tanaḵa", "taniḵnā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنَّخْنَا • (tannaḵnā) (form II) /tan.nax.naː/\n# first-person plural past active of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵnā", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنختما (form I)\n# تَنَخْتُمَا (tanaḵtumā) /ta.nax.tu.maː/: second-person dual past active of تَنَخَ (tanaḵa)\n# تَنِخْتُمَا (taniḵtumā) /ta.nix.tu.maː/: second-person dual past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵtumā", "tanaḵa", "taniḵtumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنَّخْتُمَا • (tannaḵtumā) (form II) /tan.nax.tu.maː/\n# second-person dual past active of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵtumā", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنخا (form I)\n# تَنَخَا (tanaḵā) /ta.na.xaː/: third-person masculine dual past active of تَنَخَ (tanaḵa)\n# تَنِخَا (taniḵā) /ta.ni.xaː/: third-person masculine dual past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵā", "tanaḵa", "taniḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنخا (form II)\n# تَنَّخَا (tannaḵā) /tan.na.xaː/: third-person masculine dual past active of تَنَّخَ (tannaḵa)\n# تَنِّخَا (tanniḵā) /tan.ni.xaː/: second-person dual imperative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵā", "tannaḵa", "tanniḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنختا (form I)\n# تَنَخَتَا (tanaḵatā) /ta.na.xa.taː/: third-person feminine dual past active of تَنَخَ (tanaḵa)\n# تَنِخَتَا (taniḵatā) /ta.ni.xa.taː/: third-person feminine dual past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵatā", "tanaḵa", "taniḵatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنَّخَتَا • (tannaḵatā) (form II) /tan.na.xa.taː/\n# third-person feminine dual past active of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵatā", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنختم (form I)\n# تَنَخْتُمْ (tanaḵtum) /ta.nax.tum/: second-person masculine plural past active of تَنَخَ (tanaḵa)\n# تَنِخْتُمْ (taniḵtum) /ta.nix.tum/: second-person masculine plural past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵtum", "tanaḵa", "taniḵtum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنَّخْتُمْ • (tannaḵtum) (form II) /tan.nax.tum/\n# second-person masculine plural past active of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵtum", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنخت (form I)\n# تَنَخْتُ (tanaḵtu) /ta.nax.tu/: first-person singular past active of تَنَخَ (tanaḵa)\n# تَنَخْتَ (tanaḵta) /ta.nax.ta/: second-person masculine singular past active of تَنَخَ (tanaḵa)\n# تَنَخْتِ (tanaḵti) /ta.nax.ti/: second-person feminine singular past active of تَنَخَ (tanaḵa)\n# تَنَخَتْ (tanaḵat) /ta.na.xat/: third-person feminine singular past active of تَنَخَ (tanaḵa)\n# تَنِخْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵtu", "tanaḵa", "tanaḵta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنخت (form II)\n# تَنَّخْتُ (tannaḵtu) /tan.nax.tu/: first-person singular past active of تَنَّخَ (tannaḵa)\n# تَنَّخْتَ (tannaḵta) /tan.nax.ta/: second-person masculine singular past active of تَنَّخَ (tannaḵa)\n# تَنَّخْتِ (tannaḵti) /tan.nax.ti/: second-person feminine singular past active of تَنَّخَ (tannaḵa)\n# تَنَّخَتْ (tannaḵat) /tan.na.xat/: third-person feminine singular past active of تَنَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵtu", "tannaḵa", "tannaḵta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أتنخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أتنخ (form I)\n# أَتْنُخُ (ʔatnuḵu) /ʔat.nu.xu/: first-person singular non-past active indicative of تَنَخَ (tanaḵa)\n# أَتْنُخَ (ʔatnuḵa) /ʔat.nu.xa/: first-person singular non-past active subjunctive of تَنَخَ (tanaḵa)\n# أَتْنُخْ (ʔatnuḵ) /ʔat.nux/: first-person singular non-past active jussive of تَنَخَ (tanaḵa)\n# أَتْنَخُ (ʔatnaḵu) /ʔat.na.xu/: first-person singular non-past active indicative of",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔatnuḵu", "tanaḵa", "ʔatnuḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أتنخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أتنخ (form II)\n# أُتَنِّخُ (ʔutanniḵu) /ʔu.tan.ni.xu/: first-person singular non-past active indicative of تَنَّخَ (tannaḵa)\n# أُتَنِّخَ (ʔutanniḵa) /ʔu.tan.ni.xa/: first-person singular non-past active subjunctive of تَنَّخَ (tannaḵa)\n# أُتَنِّخْ (ʔutanniḵ) /ʔu.tan.nix/: first-person singular non-past active jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔutanniḵu", "tannaḵa", "ʔutanniḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنختن (form I)\n# تَنَخْتُنَّ (tanaḵtunna) /ta.nax.tun.na/: second-person feminine plural past active of تَنَخَ (tanaḵa)\n# تَنِخْتُنَّ (taniḵtunna) /ta.nix.tun.na/: second-person feminine plural past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵtunna", "tanaḵa", "taniḵtunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنختن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَنَّخْتُنَّ • (tannaḵtunna) (form II) /tan.nax.tun.na/\n# second-person feminine plural past active of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵtunna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخين (form I)\n# تَتْنُخِينَ (tatnuḵīna) /tat.nu.xiː.na/: second-person feminine singular non-past active indicative of تَنَخَ (tanaḵa)\n# تَتْنَخِينَ (tatnaḵīna) /tat.na.xiː.na/: second-person feminine singular non-past active indicative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵīna", "tanaḵa", "tatnaḵīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخِينَ • (tutanniḵīna) (form II) /tu.tan.ni.xiː.na/\n# second-person feminine singular non-past active indicative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵīna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخ (form I)\n# تَتْنُخُ (tatnuḵu) /tat.nu.xu/: inflection of تَنَخَ (tanaḵa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتْنُخَ (tatnuḵa) /tat.nu.xa/: inflection of تَنَخَ (tanaḵa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active subjunctive\n# تَتْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵu", "tanaḵa", "tatnuḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تتنخ (form II)\n# تُتَنِّخُ (tutanniḵu) /tu.tan.ni.xu/: inflection of تَنَّخَ (tannaḵa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُتَنِّخَ (tutanniḵa) /tu.tan.ni.xa/: inflection of تَنَّخَ (tannaḵa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine singular non-past active s",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵu", "tannaḵa", "tutanniḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تنخوا (form I)\n# تَنَخُوا (tanaḵū) /ta.na.xuː/: third-person masculine plural past active of تَنَخَ (tanaḵa)\n# تَنِخُوا (taniḵū) /ta.ni.xuː/: third-person masculine plural past active of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tanaḵū", "tanaḵa", "taniḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تنخوا (form II)\n# تَنَّخُوا (tannaḵū) /tan.na.xuː/: third-person masculine plural past active of تَنَّخَ (tannaḵa)\n# تَنِّخُوا (tanniḵū) /tan.ni.xuː/: second-person masculine plural imperative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tannaḵū", "tannaḵa", "tanniḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخ (form I)\n# يَتْنُخُ (yatnuḵu) /jat.nu.xu/: third-person masculine singular non-past active indicative of تَنَخَ (tanaḵa)\n# يُتْنَخُ (yutnaḵu) /jut.na.xu/: third-person masculine singular non-past passive indicative of تَنَخَ (tanaḵa)\n# يَتْنُخَ (yatnuḵa) /jat.nu.xa/: third-person masculine singular non-past active subjunctive of تَنَخَ (tanaḵa)\n# يُتْنَخَ (yutnaḵa) /jut.na.xa/: third-person m",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵu", "tanaḵa", "yutnaḵu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يتنخ (form II)\n# يُتَنِّخُ (yutanniḵu) /ju.tan.ni.xu/: third-person masculine singular non-past active indicative of تَنَّخَ (tannaḵa)\n# يُتَنِّخَ (yutanniḵa) /ju.tan.ni.xa/: third-person masculine singular non-past active subjunctive of تَنَّخَ (tannaḵa)\n# يُتَنِّخْ (yutanniḵ) /ju.tan.nix/: third-person masculine singular non-past active jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵu", "tannaḵa", "yutanniḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخان (form I)\n# يَتْنُخَانِ (yatnuḵāni) /jat.nu.xaː.ni/: third-person masculine dual non-past active indicative of تَنَخَ (tanaḵa)\n# يَتْنَخَانِ (yatnaḵāni) /jat.na.xaː.ni/: third-person masculine dual non-past active indicative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵāni", "tanaḵa", "yatnaḵāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُتَنِّخَانِ • (yutanniḵāni) (form II) /ju.tan.ni.xaː.ni/\n# third-person masculine dual non-past active indicative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵāni", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخان (form I)\n# تَتْنُخَانِ (tatnuḵāni) /tat.nu.xaː.ni/: inflection of تَنَخَ (tanaḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَتْنَخَانِ (tatnaḵāni) /tat.na.xaː.ni/: inflection of تَنِخَ (taniḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵāni", "tanaḵa", "tatnaḵāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخَانِ • (tutanniḵāni) (form II) /tu.tan.ni.xaː.ni/\n# inflection of تَنَّخَ (tannaḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵāni", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نتنخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نتنخ (form I)\n# نَتْنُخُ (natnuḵu) /nat.nu.xu/: first-person plural non-past active indicative of تَنَخَ (tanaḵa)\n# نَتْنُخَ (natnuḵa) /nat.nu.xa/: first-person plural non-past active subjunctive of تَنَخَ (tanaḵa)\n# نَتْنُخْ (natnuḵ) /nat.nux/: first-person plural non-past active jussive of تَنَخَ (tanaḵa)\n# نَتْنَخُ (natnaḵu) /nat.na.xu/: first-person plural non-past active indicative of تَنِخَ ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["natnuḵu", "tanaḵa", "natnuḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نتنخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نتنخ (form II)\n# نُتَنِّخُ (nutanniḵu) /nu.tan.ni.xu/: first-person plural non-past active indicative of تَنَّخَ (tannaḵa)\n# نُتَنِّخَ (nutanniḵa) /nu.tan.ni.xa/: first-person plural non-past active subjunctive of تَنَّخَ (tannaḵa)\n# نُتَنِّخْ (nutanniḵ) /nu.tan.nix/: first-person plural non-past active jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nutanniḵu", "tannaḵa", "nutanniḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخن (form I)\n# تَتْنُخْنَ (tatnuḵna) /tat.nux.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of تَنَخَ (tanaḵa)\n# تَتْنَخْنَ (tatnaḵna) /tat.nax.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵna", "tanaḵa", "tatnaḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخْنَ • (tutanniḵna) (form II) /tu.tan.nix.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخون (form I)\n# تَتْنُخُونَ (tatnuḵūna) /tat.nu.xuː.na/: second-person masculine plural non-past active indicative of تَنَخَ (tanaḵa)\n# تَتْنَخُونَ (tatnaḵūna) /tat.na.xuː.na/: second-person masculine plural non-past active indicative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵūna", "tanaḵa", "tatnaḵūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخُونَ • (tutanniḵūna) (form II) /tu.tan.ni.xuː.na/\n# second-person masculine plural non-past active indicative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵūna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخون (form I)\n# يَتْنُخُونَ (yatnuḵūna) /jat.nu.xuː.na/: third-person masculine plural non-past active indicative of تَنَخَ (tanaḵa)\n# يَتْنَخُونَ (yatnaḵūna) /jat.na.xuː.na/: third-person masculine plural non-past active indicative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵūna", "tanaḵa", "yatnaḵūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُتَنِّخُونَ • (yutanniḵūna) (form II) /ju.tan.ni.xuː.na/\n# third-person masculine plural non-past active indicative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵūna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخن (form I)\n# يَتْنُخْنَ (yatnuḵna) /jat.nux.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of تَنَخَ (tanaḵa)\n# يَتْنَخْنَ (yatnaḵna) /jat.nax.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵna", "tanaḵa", "yatnaḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُتَنِّخْنَ • (yutanniḵna) (form II) /ju.tan.nix.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵna", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخي (form I)\n# تَتْنُخِي (tatnuḵī) /tat.nu.xiː/: second-person feminine singular non-past active subjunctive/jussive of تَنَخَ (tanaḵa)\n# تَتْنَخِي (tatnaḵī) /tat.na.xiː/: second-person feminine singular non-past active subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵī", "tanaḵa", "tatnaḵī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخِي • (tutanniḵī) (form II) /tu.tan.ni.xiː/\n# second-person feminine singular non-past active subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵī", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخا (form I)\n# تَتْنُخَا (tatnuḵā) /tat.nu.xaː/: inflection of تَنَخَ (tanaḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَتْنَخَا (tatnaḵā) /tat.na.xaː/: inflection of تَنِخَ (taniḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵā", "tanaḵa", "tatnaḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخَا • (tutanniḵā) (form II) /tu.tan.ni.xaː/\n# inflection of تَنَّخَ (tannaḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵā", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخا (form I)\n# يَتْنُخَا (yatnuḵā) /jat.nu.xaː/: third-person masculine dual non-past active subjunctive/jussive of تَنَخَ (tanaḵa)\n# يَتْنَخَا (yatnaḵā) /jat.na.xaː/: third-person masculine dual non-past active subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵā", "tanaḵa", "yatnaḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُتَنِّخَا • (yutanniḵā) (form II) /ju.tan.ni.xaː/\n# third-person masculine dual non-past active subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵā", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اتنخي",
+      "tur": "verb",
+      "baslik": "اتنخي (form I)\n# اُتْنُخِي (utnuḵī) /ut.nu.xiː/: second-person feminine singular imperative of تَنَخَ (tanaḵa)\n# اِتْنَخِي (itnaḵī) /it.na.xiː/: second-person feminine singular imperative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["utnuḵī", "tanaḵa", "itnaḵī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اتنخ",
+      "tur": "verb",
+      "baslik": "اتنخ (form I)\n# اُتْنُخْ (utnuḵ) /ut.nux/: second-person masculine singular imperative of تَنَخَ (tanaḵa)\n# اِتْنَخْ (itnaḵ) /it.nax/: second-person masculine singular imperative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["utnuḵ", "tanaḵa", "itnaḵ"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تتنخوا (form I)\n# تَتْنُخُوا (tatnuḵū) /tat.nu.xuː/: second-person masculine plural non-past active subjunctive/jussive of تَنَخَ (tanaḵa)\n# تَتْنَخُوا (tatnaḵū) /tat.na.xuː/: second-person masculine plural non-past active subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tatnuḵū", "tanaḵa", "tatnaḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تتنخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تُتَنِّخُوا • (tutanniḵū) (form II) /tu.tan.ni.xuː/\n# second-person masculine plural non-past active subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tutanniḵū", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يتنخوا (form I)\n# يَتْنُخُوا (yatnuḵū) /jat.nu.xuː/: third-person masculine plural non-past active subjunctive/jussive of تَنَخَ (tanaḵa)\n# يَتْنَخُوا (yatnaḵū) /jat.na.xuː/: third-person masculine plural non-past active subjunctive/jussive of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yatnuḵū", "tanaḵa", "yatnaḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يتنخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يُتَنِّخُوا • (yutanniḵū) (form II) /ju.tan.ni.xuː/\n# third-person masculine plural non-past active subjunctive/jussive of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yutanniḵū", "tannaḵa"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اتنخا",
+      "tur": "verb",
+      "baslik": "اتنخا (form I)\n# اُتْنُخَا (utnuḵā) /ut.nu.xaː/: second-person dual imperative of تَنَخَ (tanaḵa)\n# اِتْنَخَا (itnaḵā) /it.na.xaː/: second-person dual imperative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["utnuḵā", "tanaḵa", "itnaḵā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اتنخوا",
+      "tur": "verb",
+      "baslik": "اتنخوا (form I)\n# اُتْنُخُوا (utnuḵū) /ut.nu.xuː/: second-person masculine plural imperative of تَنَخَ (tanaḵa)\n# اِتْنَخُوا (itnaḵū) /it.na.xuː/: second-person masculine plural imperative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["utnuḵū", "tanaḵa", "itnaḵū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اتنخن",
+      "tur": "verb",
+      "baslik": "اتنخن (form I)\n# اُتْنُخْنَ (utnuḵna) /ut.nux.na/: second-person feminine plural imperative of تَنَخَ (tanaḵa)\n# اِتْنَخْنَ (itnaḵna) /it.nax.na/: second-person feminine plural imperative of تَنِخَ (taniḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["utnuḵna", "tanaḵa", "itnaḵna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تنخي",
+      "tur": "verb",
+      "baslik": "تَنِّخِي • (tanniḵī) (form II) /tan.ni.xiː/\n# second-person feminine singular imperative of تَنَّخَ (tannaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tanniḵī", "tannaḵa"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Borrowed from Hebrew תנ״ך (tanakh).",
+      "kognatlar": [
+        ["תנ״ך", "תנ״ך#Hebrew"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "settle.v.01",
+    "orta": "verb.motion",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "settle.v.01",
+    "dayanak_tanim": "settle into a position, usually on a surface or ground",
+    "dayanak_karsilik": "become settled"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 4,
+      "merkez_kok": "درك",
+      "merkez_mana": "Dirak: yetişmek, anlamak; derk: idrak",
+      "boy": 914
+    },
+    "orta": {
+      "kume": 10,
+      "merkez_kok": "قنع",
+      "merkez_mana": "Kana'at: yetinmek, memnun olmak",
+      "boy": 177
+    },
+    "ince": {
+      "kume": 57,
+      "merkez_kok": "وقل",
+      "merkez_mana": "",
+      "boy": 53
+    }
+  },
+  "muhassas": {
+    "kitap": "النخل",
+    "bab": "ترك الوزن والانتقاد",
+    "kok_gecis": 9.5,
+    "kitapta_gecis": 5.5,
+    "zenginlesme": 3.28
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

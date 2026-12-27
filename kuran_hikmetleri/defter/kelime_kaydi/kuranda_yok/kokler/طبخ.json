@@ -1,0 +1,981 @@
+{
+  "kok": "طبخ",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "ط",
+    "fasil": "طب",
+    "mahrec": "nit‘iyye",
+    "bolge": "dil"
+  },
+  "mekayis": [
+    {
+      "baslik": "طَبَخَ",
+      "metin": "(طَبَخَ) الطَّاءُ وَالْبَاءُ وَالْخَاءُ أَصْلٌ وَاحِدٌ، وَهُوَ الطَّبْخُ الْمَعْرُوفُ، يُقَالُ طَبَخْتُ الشَّيْءَ أَطْبُخُهُ طَبْخًا، وَأَنَا طَابِخٌ، وَالشَّيْءُ مَطْبُوخٌ وَطَبِيخٌ. وَالطُّبَّخُ: جَمْعُ الطَّابِخِ. وَقَوْلُ الْعَجَّاجِ:\nوَاللَّهِ لَوْلَا أَنْ تَحُشَّ الطُّبَّخُ\nأَرَادَ بِهِ الْمَلَائِكَةَ الْمُوَكَّلِينَ بِالنَّارِ. وَيُقَالُ لِسَمَائِمِ الْحَرِّ: طَبَائِخُهُ. وَطَابِخَةُ: لَقَبُ رَجُلٍ مِنَ الْعَرَبِ ; لِأَنَّهُ طَبَخَ طَبْخًا فَسُمِّيَ بِذَلِكَ. وَيُقَالُ الطُّبَاخَةُ: مَا فَارَ مِنْ رِغْوَةِ الْقِدْرِ إِذَا طَبَخَتْ، وَهِيَ الطُّفَاحَةُ وَالْفُوَارَةُ. وَيُقَالُ لِلْحُمَّى الصَّالِبِ: طَابِخٌ.\nوَمِمَّا يُحْمَلُ عَلَى هَذَا، وَلَعَلَّهُ أَنْ يَكُونَ مِنَ الْكَلَامِ الْمُوَلَّدِ، قَوْلُهُمْ: لَيْسَ بِهِ طُبَاخٌ، لِلشَّيْءِ لَا قُوَّةَ لَهُ، فَكَأَنَّهُمْ يُرِيدُونَ مَا تَنَاهَى بَعْدُ وَلَمْ يَنْضَجْ.\nوَمِمَّا شَذَّ عَنِ الْبَابِ قَوْلُهُمْ، وَهُوَ مِنْ صَحِيحِ الْكَلَامِ، لِفَرْخِ الضَّبِّ: مُطَبِّخٌ، وَذَلِكَ إِذَا قَوِيَ. يَقُولُونَ: هُوَ حِسْلٌ، ثُمَّ مُطَبِّخٌ، ثُمَّ خُضَرِمٌ، ثُمَّ ضَبٌّ."
+    }
+  ],
+  "zemahseri": {
+    "hakikat": "طبخ اللحم والمرق، وخبزة جيدة الطبخ، وآجرة جيدة الطبخ، ويقال: أتطبخون قديراً أم مليلاً، واطّبخ واشتوى لنفسه، وهذا مطّبخهم ومشتواهم، وما أطيب طبيخهم، وهو يشرب الطبيخ المنصف، وطبخ الصباغ البقم وغيره، وأخذ طباخة البقم فصبغ بها وطرح سائرها وهي اسم ما يحتاج إليه مما يطبخ كالصهارة والعصارة. وتطبخ الرجل: أكل البطيخ، وأكل الطبيخ: لغة أهل المدينة.",
+    "mecaz": "طبختهم الهواجر، وخرجوا في طبيخة الحرّ وطبائخه وهي سمائمه وقت الهجير. وطبخه الجدريّ والحصبة. قال:\nطبيخ نحاز أو طبيخ أميهة ... صغير العظام سيء القشم أملط\nومنه: الحمى الطابخ: الصالب. وما به طباخ: قوّة. وما في كلامه طباخ: فائدة وأصله اللحم الأعجف الذي ما فيه جدوى لطابخه. وهو أبيض المطبخ، وهم بيض المطابخ. وقال:\nأما الملوك فأنت اليوم ألأمهم ... لؤماً وأبيضهم سربال طباخ",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "47223",
+      "arapca": ["طَبَخَ", "طَجَنَ", "طَهَى", "طَهَا", "شَوَى1", "أَنْضَجَ"],
+      "ingilizce": [],
+      "tanim": "جعل الطعام جاهزاً وصالِحاً لِلْأَكْلِ بواسطة وضعه على مصدر حراري في الغالب بعد إعداده",
+      "misal": "_ الشيف أشهى المأكولات الفلسطينية",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47463",
+      "arapca": ["إِنْضَاجٌ", "سَلْقٌ1", "طَبْخٌ", "طَهْوٌ", "طَهْيٌ", "نُضْجٌ"],
+      "ingilizce": [],
+      "tanim": "عملية جعل الغذاء جاهزاً وقابلاً للأكل بتعريضه لمصدر حراري",
+      "misal": "قامت أمي ب_ الطعام باكراً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48924",
+      "arapca": ["طَبَّاخٌ", "طَاهٍ1", "طَاهٍ2", "شَوّاءٌ"],
+      "ingilizce": [],
+      "tanim": "دور يقوم على التعامل مع المواد الغذائية وطهيها و تحضِّير الوجبات منها",
+      "misal": "أعدَّ _ المطعم وجبة الغداء",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51828",
+      "arapca": ["طَبَخَ", "طَجَنَ", "طَهَى", "طَهَا", "شَوَى1", "أَنْضَجَ"],
+      "ingilizce": [],
+      "tanim": "جَعَلَ الطَّعامَ ً صالِحاً لِلْأَكْلِ بوضعه على النار فترة معينة من الزمن",
+      "misal": "_ عامل المطعم مئات الوجبات التي ستوزع على الفقراء في شهر رمضان",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "169943",
+      "arapca": ["مَطْبَخٌ"],
+      "ingilizce": ["kitchen"],
+      "tanim": "مشغل مخصص لممارسة عملية طبخ وإعداد الطعام",
+      "misal": "في دراسة تبين ان أكثر من ثلثي يوم المرأة العربية تقضيه في المطبخ",
+      "veri_kaynagi": "200",
+      "ust": [
+        ["alt_tur_of", "49323", "workshop"]
+      ]
+    },
+    {
+      "id": "303033612",
+      "arapca": ["طَبَّاخٌ"],
+      "ingilizce": [],
+      "tanim": "طاهي الطعام، من يُعِدّ الطعامَ من كثرة الطَّبّاخين شاطت الطبخة [مثل] \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "454352019", "Cook, All Other"]
+      ]
+    },
+    {
+      "id": "454351011",
+      "arapca": ["طَبَّاخٌ"],
+      "ingilizce": ["Chefs and Head Cook"],
+      "tanim": "NULL",
+      "misal": "",
+      "veri_kaynagi": "454",
+      "ust": [
+        ["alt_tur_of", "454351010", "supervisor of food preparation and serving worker"]
+      ]
+    },
+    {
+      "id": "454352000",
+      "arapca": ["طَبَّاخٌ", "طَاهٍ2"],
+      "ingilizce": ["cooks and food preparation worker"],
+      "tanim": "NULL",
+      "misal": "",
+      "veri_kaynagi": "454",
+      "ust": [
+        ["alt_tur_of", "454350000", "Food preparation and serving Related occupation"]
+      ]
+    },
+    {
+      "id": "454352019",
+      "arapca": ["طَبَّاخٌ"],
+      "ingilizce": ["Cook, All Other"],
+      "tanim": "NULL",
+      "misal": "",
+      "veri_kaynagi": "454",
+      "ust": [
+        ["alt_tur_of", "454352010", "cook"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "مطبخ",
+      "tur": "noun",
+      "baslik": "مَطْبَخ • (maṭbaḵ) m (plural مَطَابِخ (maṭābiḵ))",
+      "etim_sablon": [
+        ["ar-noun of place", "Noun of place"],
+        ["ar-root", "ط ب خ (ṭ b ḵ)"],
+        ["cog", "Hebrew מִטְבָּח (miṭbaḥ /⁠mitbákh⁠/)"]
+      ],
+      "anlam": ["kitchen", "cuisine, style of cooking"],
+      "okunus": ["maṭbaḵ"],
+      "ipa": ["/matˤ.bax/"],
+      "torunlar": [
+        ["mt", "matbaħ", ""],
+        ["mt", "mitbaħ", ""],
+        ["az", "mətbəx", ""],
+        ["lsd", "מטבך", "maṭbax"],
+        ["tr", "mutfak", ""]
+      ],
+      "etimoloji": 0
+    },
+    {
+      "madde": "مطابخ",
+      "tur": "noun",
+      "baslik": "مَطَابِخ • (maṭābiḵ) m pl",
+      "anlam": ["plural of مَطْبَخ (maṭbaḵ)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["مَطْبَخ"],
+      "okunus": ["maṭābiḵ"],
+      "ipa": ["/ma.tˤaː.bix/"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "طباخ",
+      "tur": "noun",
+      "baslik": "طَبَّاخ • (ṭabbāḵ) m (plural طَبَّاخُون (ṭabbāḵūn), feminine طَبَّاخَة (ṭabbāḵa))",
+      "etim_sablon": [
+        ["ar-root", "ط ب خ (ṭ b ḵ)"],
+        ["cog", "Hebrew טַבָּח (ṭabāḥ, “butcher, cook”)"]
+      ],
+      "anlam": ["cook"],
+      "okunus": ["ṭabbāḵ"],
+      "ipa": ["/tˤab.baːx/"],
+      "torunlar": [
+        ["afb", "طباخ", "ṭabbāḵ"],
+        ["ary", "طباخ", "ṭabbāḵ"],
+        ["ajp", "طباخ", "ṭabbāḵ"]
+      ],
+      "etimoloji": 2
+    },
+    {
+      "madde": "طبخ",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "طَبَخَ • (ṭabaḵa) I (non-past يَطْبُخُ (yaṭbuḵu), verbal noun طَبْخ (ṭabḵ))",
+      "etim_sablon": [
+        ["ar-root", "ط ب خ (ṭ b ḵ)"],
+        ["cog", "Hebrew טבח (tavákh, “to slaughter, to massacre, to butcher”)"]
+      ],
+      "esanlamli": ["طَهىٰ"],
+      "anlam": ["to cook"],
+      "etiket": ["transitive"],
+      "okunus": ["ṭabaḵa"],
+      "ipa": ["/tˤa.ba.xa/"],
+      "etimoloji": 3
+    },
+    {
+      "madde": "طبخ",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "طَبَّخَ • (ṭabbaḵa) II (non-past يُطَبِّخُ (yuṭabbiḵu), verbal noun تَطْبِيخ (taṭbīḵ))",
+      "anlam": ["to cook thoroughly"],
+      "etiket": ["transitive"],
+      "okunus": ["ṭabbaḵa"],
+      "ipa": ["/tˤab.ba.xa/"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "طبخ",
+      "tur": "noun",
+      "etim_no": "1.3",
+      "baslik": "طَبْخ • (ṭabḵ) m",
+      "anlam": ["verbal noun of طَبَخَ (ṭabaḵa) (form I)", "cooking", "cooked food", "celluloid"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["طَبَخَ"],
+      "okunus": ["ṭabḵ"],
+      "ipa": ["/tˤabx/"],
+      "torunlar": [
+        ["ajp", "طبخ", "ṭabaḵ"],
+        ["kmr", "tebax", ""]
+      ],
+      "bag": "asıl madde"
+    },
+    {
+      "madde": "يطبخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخ (form I)\n# يَطْبُخُ (yaṭbuḵu) /jatˤ.bu.xu/: third-person masculine singular non-past active indicative of طَبَخَ (ṭabaḵa)\n# يُطْبَخُ (yuṭbaḵu) /jutˤ.ba.xu/: third-person masculine singular non-past passive indicative of طَبَخَ (ṭabaḵa)\n# يَطْبُخَ (yaṭbuḵa) /jatˤ.bu.xa/: third-person masculine singular non-past active subjunctive of طَبَخَ (ṭabaḵa)\n# يُطْبَخَ (yuṭbaḵa) /jutˤ.ba.xa/: third-pers",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵu", "ṭabaḵa", "yuṭbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخ (form II)\n# يُطَبِّخُ (yuṭabbiḵu) /ju.tˤab.bi.xu/: third-person masculine singular non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخُ (yuṭabbaḵu) /ju.tˤab.ba.xu/: third-person masculine singular non-past passive indicative of طَبَّخَ (ṭabbaḵa)\n# يُطَبِّخَ (yuṭabbiḵa) /ju.tˤab.bi.xa/: third-person masculine singular non-past active subjunctive of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخَ (yuṭabba",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵu", "ṭabbaḵa", "yuṭabbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبخت (form I)\n# طَبَخْتُ (ṭabaḵtu) /tˤa.bax.tu/: first-person singular past active of طَبَخَ (ṭabaḵa)\n# طَبَخْتَ (ṭabaḵta) /tˤa.bax.ta/: second-person masculine singular past active of طَبَخَ (ṭabaḵa)\n# طَبَخْتِ (ṭabaḵti) /tˤa.bax.ti/: second-person feminine singular past active of طَبَخَ (ṭabaḵa)\n# طَبَخَتْ (ṭabaḵat) /tˤa.ba.xat/: third-person feminine singular past active of طَبَخَ (ṭabaḵa)\n# طُ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵtu", "ṭabaḵa", "ṭabaḵta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبخت (form II)\n# طَبَّخْتُ (ṭabbaḵtu) /tˤab.bax.tu/: first-person singular past active of طَبَّخَ (ṭabbaḵa)\n# طَبَّخْتَ (ṭabbaḵta) /tˤab.bax.ta/: second-person masculine singular past active of طَبَّخَ (ṭabbaḵa)\n# طَبَّخْتِ (ṭabbaḵti) /tˤab.bax.ti/: second-person feminine singular past active of طَبَّخَ (ṭabbaḵa)\n# طَبَّخَتْ (ṭabbaḵat) /tˤab.ba.xat/: third-person feminine singular past active of ط",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵtu", "ṭabbaḵa", "ṭabbaḵta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخ (form I)\n# تَطْبُخُ (taṭbuḵu) /tatˤ.bu.xu/: inflection of طَبَخَ (ṭabaḵa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُطْبَخُ (tuṭbaḵu) /tutˤ.ba.xu/: inflection of طَبَخَ (ṭabaḵa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passive indicative\n# تَ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵu", "ṭabaḵa", "tuṭbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخ (form II)\n# تُطَبِّخُ (tuṭabbiḵu) /tu.tˤab.bi.xu/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُطَبَّخُ (tuṭabbaḵu) /tu.tˤab.ba.xu/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person masculine singular non-past passive indicative\n## third-person feminine singular non-past passiv",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵu", "ṭabbaḵa", "tuṭabbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اطبخ",
+      "tur": "verb",
+      "baslik": "اُطْبُخْ • (uṭbuḵ) (form I) /utˤ.bux/\n# second-person masculine singular imperative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṭbuḵ", "ṭabaḵa"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخين (form I)\n# تَطْبُخِينَ (taṭbuḵīna) /tatˤ.bu.xiː.na/: second-person feminine singular non-past active indicative of طَبَخَ (ṭabaḵa)\n# تُطْبَخِينَ (tuṭbaḵīna) /tutˤ.ba.xiː.na/: second-person feminine singular non-past passive indicative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵīna", "ṭabaḵa", "tuṭbaḵīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخين (form II)\n# تُطَبِّخِينَ (tuṭabbiḵīna) /tu.tˤab.bi.xiː.na/: second-person feminine singular non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# تُطَبَّخِينَ (tuṭabbaḵīna) /tu.tˤab.ba.xiː.na/: second-person feminine singular non-past passive indicative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵīna", "ṭabbaḵa", "tuṭabbaḵīna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخي",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخي (form I)\n# تَطْبُخِي (taṭbuḵī) /tatˤ.bu.xiː/: second-person feminine singular non-past active subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# تُطْبَخِي (tuṭbaḵī) /tutˤ.ba.xiː/: second-person feminine singular non-past passive subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵī", "ṭabaḵa", "tuṭbaḵī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخي (form II)\n# تُطَبِّخِي (tuṭabbiḵī) /tu.tˤab.bi.xiː/: second-person feminine singular non-past active subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# تُطَبَّخِي (tuṭabbaḵī) /tu.tˤab.ba.xiː/: second-person feminine singular non-past passive subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵī", "ṭabbaḵa", "tuṭabbaḵī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اطبخي",
+      "tur": "verb",
+      "baslik": "اُطْبُخِي • (uṭbuḵī) (form I) /utˤ.bu.xiː/\n# second-person feminine singular imperative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṭbuḵī", "ṭabaḵa"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أطبخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أطبخ (form I)\n# أَطْبُخُ (ʔaṭbuḵu) /ʔatˤ.bu.xu/: first-person singular non-past active indicative of طَبَخَ (ṭabaḵa)\n# أُطْبَخُ (ʔuṭbaḵu) /ʔutˤ.ba.xu/: first-person singular non-past passive indicative of طَبَخَ (ṭabaḵa)\n# أَطْبُخَ (ʔaṭbuḵa) /ʔatˤ.bu.xa/: first-person singular non-past active subjunctive of طَبَخَ (ṭabaḵa)\n# أُطْبَخَ (ʔuṭbaḵa) /ʔutˤ.ba.xa/: first-person singular non-past passive s",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaṭbuḵu", "ṭabaḵa", "ʔuṭbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أطبخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أطبخ (form II)\n# أُطَبِّخُ (ʔuṭabbiḵu) /ʔu.tˤab.bi.xu/: first-person singular non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# أُطَبَّخُ (ʔuṭabbaḵu) /ʔu.tˤab.ba.xu/: first-person singular non-past passive indicative of طَبَّخَ (ṭabbaḵa)\n# أُطَبِّخَ (ʔuṭabbiḵa) /ʔu.tˤab.bi.xa/: first-person singular non-past active subjunctive of طَبَّخَ (ṭabbaḵa)\n# أُطَبَّخَ (ʔuṭabbaḵa) /ʔu.tˤab.ba.xa/: first-per",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuṭabbiḵu", "ṭabbaḵa", "ʔuṭabbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبخنا (form I)\n# طَبَخْنَا (ṭabaḵnā) /tˤa.bax.naː/: first-person plural past active of طَبَخَ (ṭabaḵa)\n# طُبِخْنَا (ṭubiḵnā) /tˤu.bix.naː/: first-person plural past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵnā", "ṭabaḵa", "ṭubiḵnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبخنا (form II)\n# طَبَّخْنَا (ṭabbaḵnā) /tˤab.bax.naː/: first-person plural past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخْنَا (ṭubbiḵnā) /tˤub.bix.naː/: first-person plural past passive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵnā", "ṭabbaḵa", "ṭubbiḵnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نطبخ",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نطبخ (form I)\n# نَطْبُخُ (naṭbuḵu) /natˤ.bu.xu/: first-person plural non-past active indicative of طَبَخَ (ṭabaḵa)\n# نُطْبَخُ (nuṭbaḵu) /nutˤ.ba.xu/: first-person plural non-past passive indicative of طَبَخَ (ṭabaḵa)\n# نَطْبُخَ (naṭbuḵa) /natˤ.bu.xa/: first-person plural non-past active subjunctive of طَبَخَ (ṭabaḵa)\n# نُطْبَخَ (nuṭbaḵa) /nutˤ.ba.xa/: first-person plural non-past passive subjuncti",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naṭbuḵu", "ṭabaḵa", "nuṭbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نطبخ",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نطبخ (form II)\n# نُطَبِّخُ (nuṭabbiḵu) /nu.tˤab.bi.xu/: first-person plural non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# نُطَبَّخُ (nuṭabbaḵu) /nu.tˤab.ba.xu/: first-person plural non-past passive indicative of طَبَّخَ (ṭabbaḵa)\n# نُطَبِّخَ (nuṭabbiḵa) /nu.tˤab.bi.xa/: first-person plural non-past active subjunctive of طَبَّخَ (ṭabbaḵa)\n# نُطَبَّخَ (nuṭabbaḵa) /nu.tˤab.ba.xa/: first-person pl",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuṭabbiḵu", "ṭabbaḵa", "nuṭabbaḵu"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبختم (form I)\n# طَبَخْتُمْ (ṭabaḵtum) /tˤa.bax.tum/: second-person masculine plural past active of طَبَخَ (ṭabaḵa)\n# طُبِخْتُمْ (ṭubiḵtum) /tˤu.bix.tum/: second-person masculine plural past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵtum", "ṭabaḵa", "ṭubiḵtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبختم (form II)\n# طَبَّخْتُمْ (ṭabbaḵtum) /tˤab.bax.tum/: second-person masculine plural past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخْتُمْ (ṭubbiḵtum) /tˤub.bix.tum/: second-person masculine plural past passive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵtum", "ṭabbaḵa", "ṭubbiḵtum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخون (form I)\n# تَطْبُخُونَ (taṭbuḵūna) /tatˤ.bu.xuː.na/: second-person masculine plural non-past active indicative of طَبَخَ (ṭabaḵa)\n# تُطْبَخُونَ (tuṭbaḵūna) /tutˤ.ba.xuː.na/: second-person masculine plural non-past passive indicative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵūna", "ṭabaḵa", "tuṭbaḵūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخون (form II)\n# تُطَبِّخُونَ (tuṭabbiḵūna) /tu.tˤab.bi.xuː.na/: second-person masculine plural non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# تُطَبَّخُونَ (tuṭabbaḵūna) /tu.tˤab.ba.xuː.na/: second-person masculine plural non-past passive indicative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵūna", "ṭabbaḵa", "tuṭabbaḵūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخوا (form I)\n# تَطْبُخُوا (taṭbuḵū) /tatˤ.bu.xuː/: second-person masculine plural non-past active subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# تُطْبَخُوا (tuṭbaḵū) /tutˤ.ba.xuː/: second-person masculine plural non-past passive subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵū", "ṭabaḵa", "tuṭbaḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخوا (form II)\n# تُطَبِّخُوا (tuṭabbiḵū) /tu.tˤab.bi.xuː/: second-person masculine plural non-past active subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# تُطَبَّخُوا (tuṭabbaḵū) /tu.tˤab.ba.xuː/: second-person masculine plural non-past passive subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵū", "ṭabbaḵa", "tuṭabbaḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اطبخوا",
+      "tur": "verb",
+      "baslik": "اُطْبُخُوا • (uṭbuḵū) (form I) /utˤ.bu.xuː/\n# second-person masculine plural imperative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṭbuḵū", "ṭabaḵa"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبخوا (form I)\n# طَبَخُوا (ṭabaḵū) /tˤa.ba.xuː/: third-person masculine plural past active of طَبَخَ (ṭabaḵa)\n# طُبِخُوا (ṭubiḵū) /tˤu.bi.xuː/: third-person masculine plural past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵū", "ṭabaḵa", "ṭubiḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبخوا (form II)\n# طَبَّخُوا (ṭabbaḵū) /tˤab.ba.xuː/: third-person masculine plural past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخُوا (ṭubbiḵū) /tˤub.bi.xuː/: third-person masculine plural past passive of طَبَّخَ (ṭabbaḵa)\n# طَبِّخُوا (ṭabbiḵū) /tˤab.bi.xuː/: second-person masculine plural imperative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵū", "ṭabbaḵa", "ṭubbiḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخون (form I)\n# يَطْبُخُونَ (yaṭbuḵūna) /jatˤ.bu.xuː.na/: third-person masculine plural non-past active indicative of طَبَخَ (ṭabaḵa)\n# يُطْبَخُونَ (yuṭbaḵūna) /jutˤ.ba.xuː.na/: third-person masculine plural non-past passive indicative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵūna", "ṭabaḵa", "yuṭbaḵūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخون (form II)\n# يُطَبِّخُونَ (yuṭabbiḵūna) /ju.tˤab.bi.xuː.na/: third-person masculine plural non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخُونَ (yuṭabbaḵūna) /ju.tˤab.ba.xuː.na/: third-person masculine plural non-past passive indicative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵūna", "ṭabbaḵa", "yuṭabbaḵūna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخوا (form I)\n# يَطْبُخُوا (yaṭbuḵū) /jatˤ.bu.xuː/: third-person masculine plural non-past active subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# يُطْبَخُوا (yuṭbaḵū) /jutˤ.ba.xuː/: third-person masculine plural non-past passive subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵū", "ṭabaḵa", "yuṭbaḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخوا (form II)\n# يُطَبِّخُوا (yuṭabbiḵū) /ju.tˤab.bi.xuː/: third-person masculine plural non-past active subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخُوا (yuṭabbaḵū) /ju.tˤab.ba.xuː/: third-person masculine plural non-past passive subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵū", "ṭabbaḵa", "yuṭabbaḵū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبختن (form I)\n# طَبَخْتُنَّ (ṭabaḵtunna) /tˤa.bax.tun.na/: second-person feminine plural past active of طَبَخَ (ṭabaḵa)\n# طُبِخْتُنَّ (ṭubiḵtunna) /tˤu.bix.tun.na/: second-person feminine plural past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵtunna", "ṭabaḵa", "ṭubiḵtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبختن (form II)\n# طَبَّخْتُنَّ (ṭabbaḵtunna) /tˤab.bax.tun.na/: second-person feminine plural past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخْتُنَّ (ṭubbiḵtunna) /tˤub.bix.tun.na/: second-person feminine plural past passive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵtunna", "ṭabbaḵa", "ṭubbiḵtunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخن (form I)\n# تَطْبُخْنَ (taṭbuḵna) /tatˤ.bux.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# تُطْبَخْنَ (tuṭbaḵna) /tutˤ.bax.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵna", "ṭabaḵa", "tuṭbaḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخن (form II)\n# تُطَبِّخْنَ (tuṭabbiḵna) /tu.tˤab.bix.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# تُطَبَّخْنَ (tuṭabbaḵna) /tu.tˤab.bax.na/: second-person feminine plural non-past passive indicative/subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵna", "ṭabbaḵa", "tuṭabbaḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اطبخن",
+      "tur": "verb",
+      "baslik": "اُطْبُخْنَ • (uṭbuḵna) (form I) /utˤ.bux.na/\n# second-person feminine plural imperative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṭbuḵna", "ṭabaḵa"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبخن (form I)\n# طَبَخْنَ (ṭabaḵna) /tˤa.bax.na/: third-person feminine plural past active of طَبَخَ (ṭabaḵa)\n# طُبِخْنَ (ṭubiḵna) /tˤu.bix.na/: third-person feminine plural past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵna", "ṭabaḵa", "ṭubiḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبخن (form II)\n# طَبَّخْنَ (ṭabbaḵna) /tˤab.bax.na/: third-person feminine plural past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخْنَ (ṭubbiḵna) /tˤub.bix.na/: third-person feminine plural past passive of طَبَّخَ (ṭabbaḵa)\n# طَبِّخْنَ (ṭabbiḵna) /tˤab.bix.na/: second-person feminine plural imperative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵna", "ṭabbaḵa", "ṭubbiḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخن (form I)\n# يَطْبُخْنَ (yaṭbuḵna) /jatˤ.bux.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# يُطْبَخْنَ (yuṭbaḵna) /jutˤ.bax.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵna", "ṭabaḵa", "yuṭbaḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخن (form II)\n# يُطَبِّخْنَ (yuṭabbiḵna) /ju.tˤab.bix.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخْنَ (yuṭabbaḵna) /ju.tˤab.bax.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵna", "ṭabbaḵa", "yuṭabbaḵna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخة",
+      "tur": "noun",
+      "baslik": "طَبْخَة • (ṭabḵa) f (plural طَبَخَات (ṭabaḵāt))",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-instance noun", "Instance noun"]
+      ],
+      "anlam": ["prepared food, meal, dish"],
+      "okunus": ["ṭabḵa"],
+      "ipa": ["/tˤab.xa/"],
+      "bag": "müştak",
+      "etimoloji": 5
+    },
+    {
+      "madde": "طباخان",
+      "tur": "noun",
+      "baslik": "طَبَّاخَانِ • (ṭabbāḵāni) m du",
+      "anlam": ["nominative dual of طَبَّاخٌ (ṭabbāḵun)"],
+      "etiket": ["dual", "form-of", "nominative"],
+      "form_of": ["طَبَّاخٌ"],
+      "okunus": ["ṭabbāḵāni"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "طباخون",
+      "tur": "noun",
+      "baslik": "طَبَّاخُونَ • (ṭabbāḵūna) m pl",
+      "anlam": ["nominative plural of طَبَّاخ (ṭabbāḵ)"],
+      "etiket": ["form-of", "nominative", "plural"],
+      "form_of": ["طَبَّاخ"],
+      "okunus": ["ṭabbāḵūna"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "طباخين",
+      "tur": "noun",
+      "baslik": "طَبَّاخَيْنِ • (ṭabbāḵayni) m du",
+      "anlam": ["accusative/genitive dual of طَبَّاخ (ṭabbāḵ)"],
+      "etiket": ["accusative", "dual", "form-of", "genitive"],
+      "form_of": ["طَبَّاخ"],
+      "okunus": ["ṭabbāḵayni"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "طباخين",
+      "tur": "noun",
+      "baslik": "طَبَّاخِينَ • (ṭabbāḵīna) m pl",
+      "anlam": ["accusative/genitive plural of طَبَّاخ (ṭabbāḵ)"],
+      "etiket": ["accusative", "form-of", "genitive", "plural"],
+      "form_of": ["طَبَّاخ"],
+      "okunus": ["ṭabbāḵīna"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "طباخة",
+      "tur": "noun",
+      "baslik": "طِبَاخَة • (ṭibāḵa) f (uncountable)",
+      "anlam": ["cookery"],
+      "etiket": ["uncountable"],
+      "okunus": ["ṭibāḵa"],
+      "bag": "müştak"
+    },
+    {
+      "madde": "طباخة",
+      "tur": "noun",
+      "baslik": "طَبَّاخَة • (ṭabbāḵa) f (plural طَبَّاخَات (ṭabbāḵāt), masculine طَبَّاخ (ṭabbāḵ))",
+      "anlam": ["female equivalent of طَبَّاخٌ (ṭabbāḵun)"],
+      "etiket": ["feminine", "form-of"],
+      "form_of": ["طَبَّاخٌ"],
+      "okunus": ["ṭabbāḵa"]
+    },
+    {
+      "madde": "طباخات",
+      "tur": "noun",
+      "baslik": "طَبَّاخَات • (ṭabbāḵāt) f pl",
+      "anlam": ["plural of طَبَّاخَة (ṭabbāḵa)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["طَبَّاخَة"],
+      "okunus": ["ṭabbāḵāt"],
+      "bag": "asıl madde",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبيخ",
+      "tur": "noun",
+      "baslik": "تَطْبِيخ • (taṭbīḵ) m",
+      "anlam": ["verbal noun of طَبَّخَ (ṭabbaḵa) (form II)"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["طَبَّخَ"],
+      "okunus": ["taṭbīḵ"]
+    },
+    {
+      "madde": "مطبوخ",
+      "tur": "adj",
+      "baslik": "مَطْبُوخ • (maṭbūḵ) (feminine مَطْبُوخَة (maṭbūḵa), masculine plural مَطْبُوخُون (maṭbūḵūn), feminine plural مَطْبُوخَات (maṭbūḵāt))",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["cooked, boiled down"],
+      "okunus": ["maṭbūḵ"],
+      "ipa": ["/matˤ.buːx/"],
+      "torunlar": [
+        ["ota", "مطبوخ", "matbûh"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 6
+    },
+    {
+      "madde": "طبختما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبختما (form I)\n# طَبَخْتُمَا (ṭabaḵtumā) /tˤa.bax.tu.maː/: second-person dual past active of طَبَخَ (ṭabaḵa)\n# طُبِخْتُمَا (ṭubiḵtumā) /tˤu.bix.tu.maː/: second-person dual past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵtumā", "ṭabaḵa", "ṭubiḵtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبختما (form II)\n# طَبَّخْتُمَا (ṭabbaḵtumā) /tˤab.bax.tu.maː/: second-person dual past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخْتُمَا (ṭubbiḵtumā) /tˤub.bix.tu.maː/: second-person dual past passive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵtumā", "ṭabbaḵa", "ṭubbiḵtumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبخا (form I)\n# طَبَخَا (ṭabaḵā) /tˤa.ba.xaː/: third-person masculine dual past active of طَبَخَ (ṭabaḵa)\n# طُبِخَا (ṭubiḵā) /tˤu.bi.xaː/: third-person masculine dual past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵā", "ṭabaḵa", "ṭubiḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبخا (form II)\n# طَبَّخَا (ṭabbaḵā) /tˤab.ba.xaː/: third-person masculine dual past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخَا (ṭubbiḵā) /tˤub.bi.xaː/: third-person masculine dual past passive of طَبَّخَ (ṭabbaḵa)\n# طَبِّخَا (ṭabbiḵā) /tˤab.bi.xaː/: second-person dual imperative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵā", "ṭabbaḵa", "ṭubbiḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخا (form I)\n# تَطْبُخَا (taṭbuḵā) /tatˤ.bu.xaː/: inflection of طَبَخَ (ṭabaḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُطْبَخَا (tuṭbaḵā) /tutˤ.ba.xaː/: inflection of طَبَخَ (ṭabaḵa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵā", "ṭabaḵa", "tuṭbaḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخا (form II)\n# تُطَبِّخَا (tuṭabbiḵā) /tu.tˤab.bi.xaː/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُطَبَّخَا (tuṭabbaḵā) /tu.tˤab.ba.xaː/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive su",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵā", "ṭabbaḵa", "tuṭabbaḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخان (form I)\n# يَطْبُخَانِ (yaṭbuḵāni) /jatˤ.bu.xaː.ni/: third-person masculine dual non-past active indicative of طَبَخَ (ṭabaḵa)\n# يُطْبَخَانِ (yuṭbaḵāni) /jutˤ.ba.xaː.ni/: third-person masculine dual non-past passive indicative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵāni", "ṭabaḵa", "yuṭbaḵāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخان (form II)\n# يُطَبِّخَانِ (yuṭabbiḵāni) /ju.tˤab.bi.xaː.ni/: third-person masculine dual non-past active indicative of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخَانِ (yuṭabbaḵāni) /ju.tˤab.ba.xaː.ni/: third-person masculine dual non-past passive indicative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵāni", "ṭabbaḵa", "yuṭabbaḵāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "طبختا (form I)\n# طَبَخَتَا (ṭabaḵatā) /tˤa.ba.xa.taː/: third-person feminine dual past active of طَبَخَ (ṭabaḵa)\n# طُبِخَتَا (ṭubiḵatā) /tˤu.bi.xa.taː/: third-person feminine dual past passive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ṭabaḵatā", "ṭabaḵa", "ṭubiḵatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبختا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "طبختا (form II)\n# طَبَّخَتَا (ṭabbaḵatā) /tˤab.ba.xa.taː/: third-person feminine dual past active of طَبَّخَ (ṭabbaḵa)\n# طُبِّخَتَا (ṭubbiḵatā) /tˤub.bi.xa.taː/: third-person feminine dual past passive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbaḵatā", "ṭabbaḵa", "ṭubbiḵatā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تطبخان (form I)\n# تَطْبُخَانِ (taṭbuḵāni) /tatˤ.bu.xaː.ni/: inflection of طَبَخَ (ṭabaḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُطْبَخَانِ (tuṭbaḵāni) /tutˤ.ba.xaː.ni/: inflection of طَبَخَ (ṭabaḵa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taṭbuḵāni", "ṭabaḵa", "tuṭbaḵāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تطبخان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تطبخان (form II)\n# تُطَبِّخَانِ (tuṭabbiḵāni) /tu.tˤab.bi.xaː.ni/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُطَبَّخَانِ (tuṭabbaḵāni) /tu.tˤab.ba.xaː.ni/: inflection of طَبَّخَ (ṭabbaḵa):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuṭabbiḵāni", "ṭabbaḵa", "tuṭabbaḵāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يطبخا (form I)\n# يَطْبُخَا (yaṭbuḵā) /jatˤ.bu.xaː/: third-person masculine dual non-past active subjunctive/jussive of طَبَخَ (ṭabaḵa)\n# يُطْبَخَا (yuṭbaḵā) /jutˤ.ba.xaː/: third-person masculine dual non-past passive subjunctive/jussive of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaṭbuḵā", "ṭabaḵa", "yuṭbaḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يطبخا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يطبخا (form II)\n# يُطَبِّخَا (yuṭabbiḵā) /ju.tˤab.bi.xaː/: third-person masculine dual non-past active subjunctive/jussive of طَبَّخَ (ṭabbaḵa)\n# يُطَبَّخَا (yuṭabbaḵā) /ju.tˤab.ba.xaː/: third-person masculine dual non-past passive subjunctive/jussive of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuṭabbiḵā", "ṭabbaḵa", "yuṭabbaḵā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "طبخي",
+      "tur": "verb",
+      "baslik": "طَبِّخِي • (ṭabbiḵī) (form II) /tˤab.bi.xiː/\n# second-person feminine singular imperative of طَبَّخَ (ṭabbaḵa)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ṭabbiḵī", "ṭabbaḵa"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "اطبخا",
+      "tur": "verb",
+      "baslik": "اُطْبُخَا • (uṭbuḵā) (form I) /utˤ.bu.xaː/\n# second-person dual imperative of طَبَخَ (ṭabaḵa)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uṭbuḵā", "ṭabaḵa"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Noun of place from the verb طَبَخَ (ṭabaḵa), from the root ط ب خ (ṭ b ḵ). Compare with Hebrew מִטְבָּח (miṭbaḥ /⁠mitbákh⁠/)",
+      "kognatlar": [
+        ["طَبَخَ", "طبخ#Arabic"],
+        ["ط ب خ", "Appendix:Arabic roots/ط ب خ"],
+        ["מִטְבָּח", "מטבח#Hebrew"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "From the root ط ب خ (ṭ b ḵ). Cognate with Hebrew טַבָּח (ṭabāḥ, “butcher, cook”).",
+      "kognatlar": [
+        ["ط ب خ", "Appendix:Arabic roots/ط ب خ"],
+        ["טַבָּח", "טבח#Hebrew"]
+      ]
+    },
+    {
+      "metin": "From the root ط ب خ (ṭ b ḵ). Cognate with Hebrew טבח (tavákh, “to slaughter, to massacre, to butcher”).",
+      "kognatlar": [
+        ["ط ب خ", "Appendix:Arabic roots/ط ب خ"],
+        ["טבח", "טבח#Hebrew"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Instance noun of طَبَخَ (ṭabaḵa, “to cook”).",
+      "kognatlar": [
+        ["طَبَخَ", "طبخ#Arabic"],
+        ["cook", "cook"]
+      ]
+    },
+    {
+      "metin": "Derived from the passive participle of طَبَخَ (ṭabaḵa, “to cook”)",
+      "kognatlar": [
+        ["طَبَخَ", "طبخ#Arabic"],
+        ["cook", "cook"]
+      ]
+    }
+  ],
+  "etymarab": {
+    "latin": "ṬBḪ",
+    "kok_maddesi": "Back to library EtymArab ṬBḪ طبخ BP – • HDAL • © SG | 15Feb2021 √ṬBḪ “root” ▪ ṬBḪ_1 ‘to cook’ ↗ ṭabaḫa ▪ ṬBḪ_2 ‘…’ ↗ … ▪ ṬBḪ_3 ‘…’ ↗ … ▪ … ▪ … ▪ … ▪ … … … … Sources ; meta ; gram ; engl ; conc ; hist ; cogn ; disc ; west ; deriv ;",
+    "kelime_maddeleri": []
+  },
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "cook.v.03",
+    "orta": "verb.change",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "cook.v.03",
+    "dayanak_tanim": "transform and make suitable for consumption by heating",
+    "synset_sayisi": 9
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 44,
+      "merkez_kok": "خبز",
+      "merkez_mana": "Habz: ekmek yapmak, ekmek",
+      "boy": 22
+    },
+    "ince": {
+      "kume": 294,
+      "merkez_kok": "طبخ",
+      "merkez_mana": "kitchen",
+      "boy": 8
+    }
+  },
+  "wordnet": [
+    "act.n.02",
+    "artifact.n.01",
+    "cook.v.01",
+    "cook.v.02",
+    "cook.v.03",
+    "cook.v.05",
+    "cooked.a.01",
+    "culinary.a.01"
+  ],
+  "muhassas": {
+    "kitap": "الحشرات",
+    "kok_gecis": 102.0,
+    "kitapta_gecis": 9.0,
+    "zenginlesme": 9.16
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "طبختهم الهواجر، وخرجوا في طبيخة الحرّ وطبائخه وهي سمائمه وقت الهجير. وطبخه الجدريّ والحصبة. قال:",
+        "prototipe_benzerlik": 0.196,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "طبيخ نحاز أو طبيخ أميهة ... صغير العظام سيء القشم أملط",
+        "prototipe_benzerlik": 0.347,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ومنه: الحمى الطابخ: الصالب. وما به طباخ: قوّة. وما في كلامه طباخ: فائدة وأصله اللحم الأعجف الذي ما فيه جدوى لطابخه. وهو أبيض المطبخ، وهم بيض المطابخ. وقال:",
+        "prototipe_benzerlik": 0.703,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أما الملوك فأنت اليوم ألأمهم ... لؤماً وأبيضهم سربال طباخ",
+        "prototipe_benzerlik": 0.536,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.445
+  },
+  "lugat": {
+    "Kubbealtı Lügati": [
+      {
+        "madde": "TIBÂHAT – TABÂHAT",
+        "metin": "✅( ﻃﺒﺎﺧﺖ ) i. (Ar. tabḫ “yemek pişirmek”ten ṭibāḫat ) Ahçılık.✅",
+        "arapca": ["طباخت"],
+        "eslesme": "başlığa bakılarak elle doğru köke yerleştirildi"
+      }
+    ]
+  }
+}

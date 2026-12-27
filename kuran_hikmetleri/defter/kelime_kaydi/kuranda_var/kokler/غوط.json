@@ -1,0 +1,581 @@
+{
+  "kok": "غوط",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Aktarım",
+  "baz_ayrim": "derine in",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 2
+  },
+  "fiil": "derine in",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "kural",
+  "sinif": "ecvef",
+  "ses": {
+    "harf": "غ",
+    "fasil": "غط",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "anlam": "Gavt: çukur, batak; gavt: derine inmek",
+  "esas_manalar": "alçak ve derin yer{ihtiyaç yeri, ova;çukur}",
+  "lugat": {
+    "Vankulu": [
+      {
+        "madde": "gait",
+        "koken": "❌hemzenin kesriyle❌",
+        "yazilis": "اَلْغَائِطُ",
+        "okunus": "el-gâit",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅İnsândan hurûc eden necâset ve kavluhum: أَتَى فُلَانٌ اَلْغَائِطَ Yanî “Kazâ-yı hâcete geldi.” Ve bunun aslı budur ki غَائِطٌ [gâit] manâ-yı aslîsinde çukur yer demek olur.✅",
+            "misaller": [
+              ["أَتَى فُلَانٌ اَلْغَائِطَ", ""]
+            ]
+          }
+        ],
+        "kelime": ["غَائِط"]
+      },
+      {
+        "madde": "gait",
+        "metin": "✅اَلْغَائِطُ [el-gâit]✅❌ (hemzenin kesriyle)❌✅ İnsândan hurûc eden necâset ve kavluhum: أَتَى فُلَانٌ اَلْغَائِطَ Yanî “Kazâ-yı hâcete geldi.” Ve bunun aslı budur ki غَائِطٌ [gâit] manâ-yı aslîsinde çukur yer demek olur.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["غائِط"]
+      }
+    ],
+    "Kamus": [
+      {
+        "madde": "gait",
+        "metin": "✅اَلْغَاطُ [el-gât] ve اَلْغَائِطُ [el-gâit] Bunlar da obruk olarak düz ve geniş arza denir. Cemleri غُوطٌ [gût] gelir✅❌ gaynın zammıyla ve ❌✅أَغْوَاطٌ [agvât] ve غِيطَانٌ [gîtân] gelir ve غِيَاطٌ [giyât] gelir gaynların✅❌ kesriyle.❌✅ Ve غَاطٌ [gât] Cemâate denir; zâhiren maklûbdur. Ve غَائِطٌ [gâit] İnsânın necisinden kinâye olur. Bedevîler ekser sahrâda çukurlara oturur oldukları alâkasıyla ıtlâk olundu.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["غائِط"]
+      },
+      {
+        "madde": "gat",
+        "metin": "❌اَلْغَاطُ [el-gât] ve اَلْغَائِطُ [el-gâit] Bunlar da obruk olarak düz ve geniş arza denir. Cemleri غُوطٌ [gût] gelir gaynın zammıyla ve أَغْوَاطٌ [agvât] ve غِيطَانٌ [gîtân] gelir ve غِيَاطٌ [giyât] gelir gaynların kesriyle. Ve غَاطٌ [gât] Cemâate denir; zâhiren maklûbdur. Ve غَائِطٌ [gâit] İnsânın necisinden kinâye olur. Bedevîler ekser sahrâda çukurlara oturur oldukları alâkasıyla ıtlâk olundu.❌",
+        "eslesme": "başlığın kök harfleri bu kökle uyuştu (başka köke düşmüştü, yeniden yerleştirildi)"
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "gait",
+        "sayfa": 962,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["غائِط"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "GĀİTA – GĀİT",
+        "metin": "✅( ﻏﺎﺋﻂ – ﻏﺎﺋﻄﻪ ) i. (Ar. ġā’iṭa <> ġā’iṭ ) İnsan pisliği, dışkı, kazurat.✅",
+        "arapca": [" غاءط", "غاءطه"],
+        "eslesme": "arapça yazılış kökle uyuştu",
+        "kelime": ["غائِط"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "غَوَطَ",
+      "metin": "(غَوَطَ) الْغَيْنُ وَالْوَاوُ وَالطَّاءُ أَصْلٌ صَحِيحٌ يَدُلُّ عَلَى اطْمِئْنَانٍ وَغَوْرٍ. مِنْ ذَلِكَ الْغَائِطُ: الْمُطْمَئِنُّ مِنَ الْأَرْضِ، وَالْجَمْعُ غِيطَانٌ وَأَغْوَاطٌ. وَغُوطَةُ دِمَشْقَ يُقَالُ إِنَّهَا مِنْ هَذَا، كَأَنَّهَا أَرْضٌ مُنْخَفِضَةٌ. وَرُبَّمَا قَالُوا: انْغَاطَ الْعُودُ، إِذَا تَثَنَّى، وَإِذَا تَثَنَّى فَقَدِ انْخَفَضَ، وَقِيَاسُهُ صَحِيحٌ.",
+      "baslik_tr": "✅Gavata (غَوَطَ)✅",
+      "metin_tr": "✅(غَوَطَ) Gayn, vâv ve tâ harfleri, alçaklık (çukur olma) ve derinliğe (gavr) delâlet eden sahih bir asıldır. 'El-gâit' bundandır; yerin çukur ve alçak kısmı demektir; çoğulu 'gîtân' ve 'egvât' gelir. Şam'daki Gûta'nın da bundan olduğu söylenir; sanki alçak ve çukur bir arazi gibidir. Bazan da değnek eğilip büküldüğü zaman 'ingâta'l-ûdu' derler; zira eğilip büküldüğünde alçalmış olur ve bunun kıyası da sahihtir.✅"
+    }
+  ],
+  "cebel": {
+    "fasil": "الغين والطاء",
+    "baslik": "غوط",
+    "mihveri": "غئور في شيء غليظ (كالأرض) منبسط عَرْضًا أو طولًا: كالغَوْطة والغائط الموصوفين. ومنه: \"غاط يغوط: حَفَر (أخفض). ويقال أغوِطْ بئرك: أَبْعِدْ قَعْرها. وهي بئر غويطة: بعيدة القعر. وغاط الرجل في الطين \" (غاص) (مع التجاوز عن الانبساط الأفقي في كلٍّ). ومن الغائط: الوادي المنخفض عُبِّر في {أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ} عن الانتهاء من عملية الإخراج، حيث كانوا يقصدون الوديان لذلك لأنها أَسْتَر.",
+    "tam_metin": "{أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ} [المائدة: 6]\n\"الغَوْطة -بالفتح: الوَهْدة في الأرض المطمئنة. والغائط: المتسع من الأرض مع طمأنينة. وقال رجل: \"قل لأهل الغائط يحسنوا مخالطتي \"أراد أهل الوادي، \"وربما كان فرسخًا وكانت به الرياض \".\n° المعنى المحوري\nغئور في شيء غليظ (كالأرض) منبسط عَرْضًا أو طولًا: كالغَوْطة والغائط الموصوفين. ومنه: \"غاط يغوط: حَفَر (أخفض). ويقال أغوِطْ بئرك: أَبْعِدْ قَعْرها. وهي بئر غويطة: بعيدة القعر. وغاط الرجل في الطين \" (غاص) (مع التجاوز عن الانبساط الأفقي في كلٍّ). ومن الغائط: الوادي المنخفض عُبِّر في {أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ} عن الانتهاء من عملية الإخراج، حيث كانوا يقصدون الوديان لذلك لأنها أَسْتَر.",
+    "fasil_ozeti": "° معنى الفصل المعجمي (غط) : هو دس الشيء في أثناء شيء فيُغَطَّي. كغط الشيء في الماء غَمْسه فيه -في (غطط)، وكالغطاء الذي يغطّي به الشيء فيستره -في (غطو غطى)، وكالغَوْطة الوهدة في الأرض المطمئنة -في (غوط) - والاستتار لازم لمعنى الانخفاض؛ لأن ما يكون في المنخفَضَ يستتر.",
+    "mihveri_tr": "✅Yeryüzü gibi kalın bir şeyde enine veya boyuna yayvan biçimde derinleşmektir; vasıflandırılan 'gavta' ve 'gâit' gibi. Bundan olmak üzere: 'Gâta yegûtu: Kazdı (derinleştirdi/alçalttı). Kuyunu egvit denilir; yani dibini derinleştir. Derin kuyuya bi'run gavîta (dibi uzak kuyu) denilir. Ve adam çamura gâta (battı/daldı)' (bütün bunlarda yatay yayvanlık kaydından tecavüz edilerek). Çukur vadi manasındaki 'el-gâit'ten kinâye olarak {Yahut sizden biriniz gâitten (abdest bozma yerinden) gelirse} [Nisâ: 43, Mâide: 6] âyetinde def-i hâcet ameliyesinden çıkma hâli tabir olunmuştur; zira onlar daha örtülü olduğu için bu iş için vadilere giderlerdi.✅"
+  },
+  "zemahseri": {
+    "hakikat": "تقول: إذا نمنم في قرطاسه المشق، فكأنا في غوطة دمشق.",
+    "mecaz": "فلان يضرب الغائط.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46689",
+      "arapca": [
+        "مَقْطَنَةٌ",
+        "مُسْتَنْبَتٌ",
+        "فِرْدَوْسٌ",
+        "حَدِيقَةٌ",
+        "بُستانٌ",
+        "غُوطَةٌ",
+        "غَيْطٌ1",
+        "مَزْرَعَةٌ",
+        "قَصَبَةٌ",
+        "مَقْصَبَةٌ",
+        "جُنَيْنَةٌ",
+        "ضَيْعَةٌ",
+        "جَنَّةٌ",
+        "رِيفٌ",
+        "حَقْلٌ",
+        "أيْكَةٌ",
+        "مَرْجٌ",
+        "مَرَجٌ",
+        "رَوْضٌ",
+        "خَمِيلَةٌ 1",
+        "رَوْضَةٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "مكان فيه الزَرْع والخِصْبيحيط بها الشجر والنخيل",
+      "misal": "لدى أبو خالدٍ _ وزرع فيها أزهاراً وأشجاراً كثيرة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47515",
+      "arapca": ["بِرَازٌ", "سَلْحٌ", "غَائِطٌ1", "نَجْوٌ", "خَرْءٌ", "خُرْءٌ"],
+      "ingilizce": [],
+      "tanim": "الفضلات التي تخرج من جسم الكائن الحي وتكون ناتجة عن عمليات الأيض في جسمه ولا يستخدمها الجسم",
+      "misal": "_ مما ينقض الطهارة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48529",
+      "arapca": ["تَغَوَّطَ", "خَرِئَ", "تَبَرَّزَ"],
+      "ingilizce": [],
+      "tanim": "قام بقضاء حاجته",
+      "misal": "ذهب عمرو لدورة المياه ل_",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Def-i hâcet eyledi (büyük abdest bozdu).",
+      "misal": "Amr, _ için helâya gitti."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "تغوط",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَغَوَّطَ • (taḡawwaṭa) V (non-past يَتَغَوَّطُ (yataḡawwaṭu), verbal noun تَغَوُّط (taḡawwuṭ))",
+      "esanlamli": ["تَبَرَّزَ"],
+      "anlam": ["to defecate"],
+      "okunus": ["taḡawwaṭa"],
+      "ipa": ["/ta.ɣaw.wa.tˤa/"],
+      "bag": "müştak",
+      "anlam_tr": ["def-i hâcet etmek, büyük abdest bozmak"]
+    },
+    {
+      "madde": "تغوط",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "تَغَوُّط • (taḡawwuṭ) m",
+      "anlam": ["verbal noun of تَغَوَّطَ (taḡawwaṭa) (form V)", "defecation"],
+      "etiket": ["form-of", "noun-from-verb"],
+      "form_of": ["تَغَوَّطَ"],
+      "okunus": ["taḡawwuṭ"],
+      "ipa": ["/ta.ɣaw.wutˤ/"],
+      "bag": "müştak",
+      "etimoloji": 1,
+      "anlam_tr": ["تَغَوَّطَ (taḡawwaṭa) fiilinin mastarı (V. bâb)", "def-i hâcet etme, büyük abdest bozma"]
+    },
+    {
+      "madde": "غائط",
+      "tur": "noun",
+      "baslik": "غَائِط • (ḡāʔiṭ) m",
+      "etim_sablon": [
+        ["if-ar-lect", ""],
+        ["ar-active participle", "Derived from the active participle"]
+      ],
+      "anlam": ["wide, depressed ground", "feces, excrement"],
+      "etiket": ["obsolete"],
+      "okunus": ["ḡāʔiṭ"],
+      "ipa": ["/ɣaː.ʔitˤ/"],
+      "rl": ["Arabic terms for"],
+      "bag": "müştak",
+      "etimoloji": 2,
+      "anlam_tr": ["geniş, çukur arazi", "gâit, dışkı, kazurat"]
+    },
+    {
+      "madde": "غويط",
+      "tur": "adj",
+      "baslik": "غَوِيط • (ḡawīṭ) (elative أَغْوَط (ʔaḡwaṭ))",
+      "etim_sablon": [
+        ["ar-active participle", "derived from the active participle"]
+      ],
+      "anlam": ["deep (having its bottom far down)"],
+      "okunus": ["ḡawīṭ"],
+      "ipa": ["/ɣa.wiːtˤ/"],
+      "bag": "müştak",
+      "etimoloji": 3,
+      "anlam_tr": ["derin (dibi aşağıda ve uzak olan)"]
+    },
+    {
+      "madde": "تغوطتما",
+      "tur": "verb",
+      "baslik": "تَغَوَّطْتُمَا • (taḡawwaṭtumā) (form V) /ta.ɣaw.watˤ.tu.maː/\n# second-person dual past active of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭtumā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطا",
+      "tur": "verb",
+      "baslik": "تَغَوَّطَا • (taḡawwaṭā) (form V) /ta.ɣaw.wa.tˤaː/\n# inflection of تَغَوَّطَ (taḡawwaṭa):\n## third-person masculine dual past active\n## second-person dual imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطت",
+      "tur": "verb",
+      "baslik": "تغوطت (form V)\n# تَغَوَّطْتُ (taḡawwaṭtu) /ta.ɣaw.watˤ.tu/: first-person singular past active of تَغَوَّطَ (taḡawwaṭa)\n# تَغَوَّطْتَ (taḡawwaṭta) /ta.ɣaw.watˤ.ta/: second-person masculine singular past active of تَغَوَّطَ (taḡawwaṭa)\n# تَغَوَّطْتِ (taḡawwaṭti) /ta.ɣaw.watˤ.ti/: second-person feminine singular past active of تَغَوَّطَ (taḡawwaṭa)\n# تَغَوَّطَتْ (taḡawwaṭat) /ta.ɣaw.wa.tˤat/: third-p",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭtu", "taḡawwaṭa", "taḡawwaṭta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطتم",
+      "tur": "verb",
+      "baslik": "تَغَوَّطْتُمْ • (taḡawwaṭtum) (form V) /ta.ɣaw.watˤ.tum/\n# second-person masculine plural past active of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭtum", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطتا",
+      "tur": "verb",
+      "baslik": "تَغَوَّطَتَا • (taḡawwaṭatā) (form V) /ta.ɣaw.wa.tˤa.taː/\n# third-person feminine dual past active of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭatā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطنا",
+      "tur": "verb",
+      "baslik": "تَغَوَّطْنَا • (taḡawwaṭnā) (form V) /ta.ɣaw.watˤ.naː/\n# first-person plural past active of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭnā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطتن",
+      "tur": "verb",
+      "baslik": "تَغَوَّطْتُنَّ • (taḡawwaṭtunna) (form V) /ta.ɣaw.watˤ.tun.na/\n# second-person feminine plural past active of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭtunna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطوا",
+      "tur": "verb",
+      "baslik": "تَغَوَّطُوا • (taḡawwaṭū) (form V) /ta.ɣaw.wa.tˤuː/\n# inflection of تَغَوَّطَ (taḡawwaṭa):\n## third-person masculine plural past active\n## second-person masculine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭū", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أتغوط",
+      "tur": "verb",
+      "baslik": "أتغوط (form V)\n# أَتَغَوَّطُ (ʔataḡawwaṭu) /ʔa.ta.ɣaw.wa.tˤu/: first-person singular non-past active indicative of تَغَوَّطَ (taḡawwaṭa)\n# أَتَغَوَّطَ (ʔataḡawwaṭa) /ʔa.ta.ɣaw.wa.tˤa/: first-person singular non-past active subjunctive of تَغَوَّطَ (taḡawwaṭa)\n# أَتَغَوَّطْ (ʔataḡawwaṭ) /ʔa.ta.ɣaw.watˤ/: first-person singular non-past active jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["ʔataḡawwaṭu", "taḡawwaṭa", "ʔataḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطن",
+      "tur": "verb",
+      "baslik": "تَغَوَّطْنَ • (taḡawwaṭna) (form V) /ta.ɣaw.watˤ.na/\n# inflection of تَغَوَّطَ (taḡawwaṭa):\n## third-person feminine plural past active\n## second-person feminine plural imperative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوط",
+      "tur": "verb",
+      "baslik": "تتغوط (form V)\n# تَتَغَوَّطُ (tataḡawwaṭu) /ta.ta.ɣaw.wa.tˤu/: inflection of تَغَوَّطَ (taḡawwaṭa):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَتَغَوَّطَ (tataḡawwaṭa) /ta.ta.ɣaw.wa.tˤa/: inflection of تَغَوَّطَ (taḡawwaṭa):\n## second-person masculine singular non-past active subjunctive\n## third-person feminine si",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭu", "taḡawwaṭa", "tataḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطان",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطَانِ • (tataḡawwaṭāni) (form V) /ta.ta.ɣaw.wa.tˤaː.ni/\n# inflection of تَغَوَّطَ (taḡawwaṭa):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭāni", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطين",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطِينَ • (tataḡawwaṭīna) (form V) /ta.ta.ɣaw.wa.tˤiː.na/\n# second-person feminine singular non-past active indicative of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭīna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوط",
+      "tur": "verb",
+      "baslik": "يتغوط (form V)\n# يَتَغَوَّطُ (yataḡawwaṭu) /ja.ta.ɣaw.wa.tˤu/: third-person masculine singular non-past active indicative of تَغَوَّطَ (taḡawwaṭa)\n# يَتَغَوَّطَ (yataḡawwaṭa) /ja.ta.ɣaw.wa.tˤa/: third-person masculine singular non-past active subjunctive of تَغَوَّطَ (taḡawwaṭa)\n# يَتَغَوَّطْ (yataḡawwaṭ) /ja.ta.ɣaw.watˤ/: third-person masculine singular non-past active jussive of تَغَوَّطَ (taḡaw",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭu", "taḡawwaṭa", "yataḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نتغوط",
+      "tur": "verb",
+      "baslik": "نتغوط (form V)\n# نَتَغَوَّطُ (nataḡawwaṭu) /na.ta.ɣaw.wa.tˤu/: first-person plural non-past active indicative of تَغَوَّطَ (taḡawwaṭa)\n# نَتَغَوَّطَ (nataḡawwaṭa) /na.ta.ɣaw.wa.tˤa/: first-person plural non-past active subjunctive of تَغَوَّطَ (taḡawwaṭa)\n# نَتَغَوَّطْ (nataḡawwaṭ) /na.ta.ɣaw.watˤ/: first-person plural non-past active jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["nataḡawwaṭu", "taḡawwaṭa", "nataḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوطان",
+      "tur": "verb",
+      "baslik": "يَتَغَوَّطَانِ • (yataḡawwaṭāni) (form V) /ja.ta.ɣaw.wa.tˤaː.ni/\n# third-person masculine dual non-past active indicative of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭāni", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطن",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطْنَ • (tataḡawwaṭna) (form V) /ta.ta.ɣaw.watˤ.na/\n# second-person feminine plural non-past active indicative/subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطون",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطُونَ • (tataḡawwaṭūna) (form V) /ta.ta.ɣaw.wa.tˤuː.na/\n# second-person masculine plural non-past active indicative of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭūna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوطون",
+      "tur": "verb",
+      "baslik": "يَتَغَوَّطُونَ • (yataḡawwaṭūna) (form V) /ja.ta.ɣaw.wa.tˤuː.na/\n# third-person masculine plural non-past active indicative of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭūna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطي",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطِي • (tataḡawwaṭī) (form V) /ta.ta.ɣaw.wa.tˤiː/\n# second-person feminine singular non-past active subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭī", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطا",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطَا • (tataḡawwaṭā) (form V) /ta.ta.ɣaw.wa.tˤaː/\n# inflection of تَغَوَّطَ (taḡawwaṭa):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تتغوطوا",
+      "tur": "verb",
+      "baslik": "تَتَغَوَّطُوا • (tataḡawwaṭū) (form V) /ta.ta.ɣaw.wa.tˤuː/\n# second-person masculine plural non-past active subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["tataḡawwaṭū", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوطن",
+      "tur": "verb",
+      "baslik": "يَتَغَوَّطْنَ • (yataḡawwaṭna) (form V) /ja.ta.ɣaw.watˤ.na/\n# third-person feminine plural non-past active indicative/subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭna", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوطا",
+      "tur": "verb",
+      "baslik": "يَتَغَوَّطَا • (yataḡawwaṭā) (form V) /ja.ta.ɣaw.wa.tˤaː/\n# third-person masculine dual non-past active subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭā", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تغوطي",
+      "tur": "verb",
+      "baslik": "تَغَوَّطِي • (taḡawwaṭī) (form V) /ta.ɣaw.wa.tˤiː/\n# second-person feminine singular imperative of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["taḡawwaṭī", "taḡawwaṭa"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يتغوطوا",
+      "tur": "verb",
+      "baslik": "يَتَغَوَّطُوا • (yataḡawwaṭū) (form V) /ja.ta.ɣaw.wa.tˤuː/\n# third-person masculine plural non-past active subjunctive/jussive of تَغَوَّطَ (taḡawwaṭa)",
+      "etiket": ["form-v", "no-gloss"],
+      "okunus": ["yataḡawwaṭū", "taḡawwaṭa"],
+      "etimoloji": 4
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "Verbal noun of تَغَوَّطَ (taḡawwaṭa, “to defecate”).",
+      "kognatlar": [
+        ["تَغَوَّطَ", "تغوط#Arabic"],
+        ["defecate", "defecate"]
+      ]
+    },
+    {
+      "metin": "Derived from the active participle of غَاطَ (ḡāṭa, “to sink”)",
+      "kognatlar": [
+        ["غَاطَ", "غاط#Arabic"]
+      ]
+    },
+    {
+      "metin": "فَعِيل (faʕīl)-type stative-verb derived from the active participle from the verb غَاطَ (ḡāṭa, “to sink”).",
+      "kognatlar": [
+        ["غَاطَ", "غاط#Arabic"],
+        ["sink", "sink"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 2,
+    "ilk": "4:43:31:2",
+    "tur": {
+      "N": 2
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "غَآئِط": 2
+    },
+    "bicimler": {
+      "غَآئِطِ": 2
+    },
+    "morfoloji_gecis": 2
+  },
+  "kelimeler": [
+    {
+      "lemma": "غائِط",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "ٱلْغَآئِطِ",
+          "ilk": "4:43",
+          "adet": 2,
+          "tr": "tuvalet, çukur"
+        }
+      ],
+      "tr": "tuvalet, çukur",
+      "nasil": "ism-i fâil · sülâsî · fâ'il",
+      "adet": 2
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "ism-i fâil · sülâsî",
+      0,
+      "fâ'il",
+      "kıyâsî · ilal",
+      "غَائِط",
+      "ğāʾiṭ",
+      "İnsândan hurûc eden necâset ve kavluhum",
+      "lugat",
+      "Vankulu"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb IV", "if'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i merre · bâb X", "istif'āl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "die.v.01",
+    "orta": "verb.change",
+    "ust": "fiil ve hadise",
+    "dayanak_synset": "die.v.01",
+    "dayanak_tanim": "pass from physical life and lose all bodily attributes and functions necessary to sustain life",
+    "synset_sayisi": 13
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 7,
+      "merkez_kok": "حدق",
+      "merkez_mana": "Hadak: göz bebeği; hadaka: bakmak",
+      "boy": 986
+    },
+    "orta": {
+      "kume": 28,
+      "merkez_kok": "بتك",
+      "merkez_mana": "Betk: yarmak, kesmek",
+      "boy": 135
+    },
+    "ince": {
+      "kume": 169,
+      "merkez_kok": "بتك",
+      "merkez_mana": "Betk: yarmak, kesmek",
+      "boy": 57
+    }
+  },
+  "wordnet": [
+    "authorize.v.01",
+    "communicate.v.01",
+    "die.v.01",
+    "elapse.v.01",
+    "evanesce.v.01",
+    "gesticulate.v.01",
+    "happen.v.01",
+    "pass.v.01",
+    "pass.v.05",
+    "pass.v.22",
+    "spend.v.01",
+    "substance.n.01",
+    "travel_by.v.01"
+  ],
+  "muhassas": {
+    "kitap": "الطعام",
+    "bab": "التحسي",
+    "kok_gecis": 33.5,
+    "kitapta_gecis": 11.5,
+    "zenginlesme": 6.61
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "فلان يضرب الغائط.",
+        "prototipe_benzerlik": 0.311,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.311
+  }
+}

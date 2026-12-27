@@ -1,0 +1,613 @@
+{
+  "kok": "سدي",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "baz_fiil": "Hükmetme",
+  "baz_ayrim": "ver",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 1
+  },
+  "fiil": "ver",
+  "fiil_kaynak": "elle",
+  "fiil_guven": "orta",
+  "sinif": "nâkıs",
+  "ses": {
+    "harf": "س",
+    "fasil": "سد",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "anlam": "Sedî: dağınık, boş",
+  "esas_manalar": "başıboş bırakılmış, ihmal edilmiş|dokumanın arışı",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "isda",
+        "koken": "❌hemzenin kesriyle❌",
+        "yazilis": "اَلْإِسْدَاءُ",
+        "okunus": "el-isdâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Cullâh beze arış yapmak manâsınadır;✅❌ yukâlu: أَسْدَى الثَّوْبَ إِذَا أَقَامَ سَدَاهُ ❌✅Ve deveyi ve sâiri müseyyeb ve mühmel eylemek manâsınadır;✅❌ yukâlu: أَسْدَاهُ إِذَا أَهْمَلَهُ❌✅Ve miyâne-i nâsı ıslâh eylemek manâsına müstameldir;✅❌ yukâlu: أَسْدَى بَيْنَهُمَا إِذَا أَصْلَحَ ❌✅Ve ihsân eylemek manâsınadır;✅❌ yukâlu: أَسْدَى إِلَيْهِ إِذَا أَحْسَنَ ❌✅Ve hurmâ salkımlarının çöpleri salkılanmak manâsınadır;✅❌ yukâlu: أَسْدَى النَّخْلُ إِذَا سَدِيَ بُسْرُهُ❌",
+            "misaller": [
+              ["أَسْدَى الثَّوْبَ إِذَا أَقَامَ سَدَاهُ", ""],
+              ["أَسْدَاهُ إِذَا أَهْمَلَهُ", ""],
+              ["أَسْدَى بَيْنَهُمَا إِذَا أَصْلَحَ", ""],
+              ["أَسْدَى إِلَيْهِ إِذَا أَحْسَنَ", ""],
+              ["أَسْدَى النَّخْلُ إِذَا سَدِيَ بُسْرُهُ", ""]
+            ]
+          }
+        ],
+        "kelime": ["إِسْدَاء"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "isda",
+        "koken": "❌hemzenin kesri ve elifin meddiyle❌",
+        "yazilis": "اَلْإِسْدَاءُ",
+        "okunus": "el-isdâ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bezin arışın çözmek;✅❌ tekûlu: أَسْدَيْتُ الثَّوْبَ وَأَسْتَيْتُهُ ❌✅Ve إِسْدَاءٌ [isdâ] Hurmâ ağacının koruğu ter olup müsterhî olmağa dahi derler.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅إِسْدَاءٌ [isdâ] Bir nesneyi taleb ederken bulmağa dahi derler;✅❌ tekûlu: طَلَبْتُ أَمْرًا فَأَسْدَيْتُهُ إِذَا أَصَبْتَهُ وَإِنْ لَمْ تُصِبْهُ قُلْتَ أَعْمَسْتُهُ ❌✅Ve أَسْدَاهُمَا لَهُ dahi derler;✅❌ tekûlu: أَسْدَيْتُ الْإِبِلَ إِذَا أَهْمَلْتَهَا❌"
+          }
+        ],
+        "kelime": ["إِسْدَاء"]
+      },
+      {
+        "madde": "suda",
+        "metin": "✅اَلسُّدَى [es-sudâ]✅❌ (sînin zammı ve elifin kasrıyla)❌✅ İhmâl olunan nesne;✅❌ yukâlu: إِبِلٌ سُدًى أَيْ مُهْمَلَةٌ ❌✅Ve bazılar feth-i sîni dahi câiz görmüşlerdir.✅",
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["سُدًى"]
+      }
+    ],
+    "Kamus-u Türki": [
+      {
+        "madde": "suda",
+        "sayfa": 821,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["سُدًى"]
+      }
+    ],
+    "Lugat-ı Remzi": [
+      {
+        "madde": "Sudâ'",
+        "sayfa": 752,
+        "eslesme": "başlık tam (Arapça kaynaklı sözlük)",
+        "kelime": ["سُدًى"]
+      }
+    ],
+    "Kubbealtı Lügati": []
+  },
+  "cebel": {
+    "fasil": "السين والدال",
+    "baslik": "سدو - سدى",
+    "mihveri": "امتداد يقوم به الشيء ويتخذ هيئته، كما يمتد سدَى الثوب أذرعًا عِدَّةً، حسب ما يريد الناسج، ويصير باللُحْمة ثوبًا، وكندى الليل يحيى الزرع. وشماريخ البلح المسترخية ببلحها نُظِرَ إلى تغذيتها البلح، أو إلى أن ذلك الأخضر مرحلة توصل إلى النضج. ومنه \"السَدْو: مَدُّ الإبل في سيرها بأيديها وتذرُّعها في المشي واتساع خطوها. ناقة سَدُوّ - فعول: تَمُدُّ يديها في سَدْوها وتطرحهما \" (وبالمدّ يَقْرُب بلوغ غاية السير) ومنه: \"السَّدْو: ركوب الإبل والخيل رأسَها في سيرها (تطّرد في سيرها إلى حيث تريد هي، لا تنقاد لأحد) {أَيَحْسَبُ الْإِنْسَانُ أَنْ يُتْرَكَ سُدًى} (سادرًا مسترسلًا في ارتكاب ما يشاء باستغلاظ، لا يقيّدُه أو يضبطُه أمرٌ أو نَهْيٌ أو حساب) أي مُهْمَلًا. ومن ذلك الامتداد يقال: \"أسدى بين اثنين: أصلح (وَصَل ما بينهما) وأسدى إليه معروفًا (أوصله إليه). وسَدّى وتَسَدَّى الحارية: علاها (افترشها)، وفلانًا: قهره \".",
+    "tam_metin": "{أَيَحْسَبُ الْإِنْسَانُ أَنْ يُتْرَكَ سُدًى} [القيامة: 36].\n\"سَدَى الثوب وسَدَاته، وكأُدْحِيّ: خلافُ لُحمَته ... وهو ما مُدَّ طولًا (عند النسْج) .. والسَدَى - كفَتَى: نَدَى الليل وهو حياة الزرع، والبلحُ الأخضر بشماريخه. وبلح سَدٍ - كعَمٍ: مُسْتَرخِي الثَفاريق \".\n° المعنى المحوري\nامتداد يقوم به الشيء ويتخذ هيئته، كما يمتد سدَى الثوب أذرعًا عِدَّةً، حسب ما يريد الناسج، ويصير باللُحْمة ثوبًا، وكندى الليل يحيى الزرع. وشماريخ البلح المسترخية ببلحها نُظِرَ إلى تغذيتها البلح، أو إلى أن ذلك الأخضر مرحلة توصل إلى النضج.\nومنه \"السَدْو: مَدُّ الإبل في سيرها بأيديها وتذرُّعها في المشي واتساع خطوها. ناقة سَدُوّ - فعول: تَمُدُّ يديها في سَدْوها وتطرحهما \" (وبالمدّ يَقْرُب بلوغ غاية السير) ومنه: \"السَّدْو: ركوب الإبل والخيل رأسَها في سيرها (تطّرد في سيرها إلى حيث تريد هي، لا تنقاد لأحد) {أَيَحْسَبُ الْإِنْسَانُ أَنْ يُتْرَكَ سُدًى} (سادرًا مسترسلًا في ارتكاب ما يشاء باستغلاظ، لا يقيّدُه أو يضبطُه أمرٌ أو نَهْيٌ أو حساب) أي مُهْمَلًا.\nومن ذلك الامتداد يقال: \"أسدى بين اثنين: أصلح (وَصَل ما بينهما) وأسدى إليه معروفًا (أوصله إليه). وسَدّى وتَسَدَّى الحارية: علاها (افترشها)، وفلانًا: قهره \".",
+    "fasil_ozeti": "° معنى الفصل المعجمي (سد): مادة جامدة أو كثيفة تقوم معترضة أو متراكمة، كالسد - في (سدد)، وكسَدى الثوب، والندى الذى يعم - في (سدو)، وكالسَوْد: سفح الجبل، والسواد: جماعة النخل والشجر - في (سود/ سيد) وكالسدير: النهر والسَّدِر: البحر - في (سدر)، وكالسُدوس وهو نوع من الأكسية. وفي [تاج كسو] ما يؤخذ منه أن الكساء ثوب صوفي كثيف النسج عريض يُغَطى، وكذلك النيل كثيف بلونه وتركز مادته) - في (سدس). __________ (1) في [تاج] أن النيل - بكسر النون: نبات العِظْلِم ومنه يُتَّخَذ النِيلَج. ويؤخذ من وصفه أنه أَزْرق أو هو مادة الزرقة، أما النيلَنج - بزيادة نون فقال عنه إنه \"دُخان الشحم يعالَج به الوَشْم ليخضر \". وقد فسر السُدوس بالنيلنج أيضًا."
+  },
+  "zemahseri": {
+    "hakikat": "جمل سدّي، وإبل سدًى: مهملة، وقوم سدًى، وأرض سدًى: لا تعمر. ووقع الندى والسدى وهو ما يقع بالليل. وهذا الثوب سداه حرير، وأسديته، وأسدى الحائك الثوب وسداه.",
+    "mecaz": "قد أسديت فألحم، وأسرجت فألجم، وأسدى إليه معروفاً. وسدى منطقاً حسناً. وسدى عليه الوشاة. قال عمر بن أبي ربيعة:\nوإنا لمحقوقون أن لا تردنا ... أقاويل ما سدوا علينا ولصقوا\nويقال: أمر مبرم، مسدى ملحم. قال أبو النجم:\nرام بها أمراً مسدًى ملحماً\nوأسدى بين القوم: أصلح وما أنت بلحمة ولا سداة: لا تضر ولا تنفع. والريح تسدي المعالم وتنيرها. قال عمر بن أبي ربيعة:\nلمن الديار كأنه سطورتسدي معالمها الصبا وتنير وتسدّاه: علاه وأخذه من فوقه كما يفعل سدى الليل. قال:\nوما أبو ضمرة بالرث ألوان ... يوم تسدّى الحكم بن مروان\nوذلك أنه أخذ بناصيته وهو على فرس.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46728",
+      "arapca": ["هَبَاءٌ", "سُدَىً"],
+      "ingilizce": [],
+      "tanim": "وصف للشيء عديم الفائدة الذي لا ناتج يرتجى منه",
+      "misal": "ذهبت جهودهم _ لأنهم لم يدرسو العواقب الممكنة الحدوث",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52480",
+      "arapca": ["نَدَىً", "طَلٌّ", "سَدًى2", "قَطْرٌ 2"],
+      "ingilizce": [],
+      "tanim": "بُخارُ الماءِ المُتَكاثِفُ البادي عَلى النَّباتِ وَأوْراقِ الشَّجَرِ في الصَّباحِ",
+      "misal": "يتكون _ على أوراق النباتات في الصباح الباكر",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Kendisinden hiçbir netice ve semere ümit olunmayan, faideden ârî şey hakkında kullanılan bir tavsiftir.",
+      "misal": "Vukuu muhtemel olan avakıbı derpiş ve tetkik etmediklerinden dolayı mesaileri _ gitti."
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "مسدى",
+      "tur": "verb",
+      "anlam": ["passive participle of أَسْدَى (ʔasdā)"],
+      "etiket": ["form-iv", "form-of", "participle", "passive"],
+      "form_of": ["أَسْدَى"],
+      "okunus": ["musdan"],
+      "ipa": ["/mus.dan/", "/mus.daː/"],
+      "torunlar": [
+        ["es", "almoceda", ""]
+      ],
+      "anlam_tr": ["أَسْدَى (ʔasdā) fiilinin ism-i mef'ûlü"]
+    },
+    {
+      "madde": "أسدى",
+      "tur": "verb",
+      "baslik": "أَسْدَى • (ʔasdā) IV (non-past يُسْدِي (yusdī), verbal noun إِسْدَاء (ʔisdāʔ))",
+      "anlam": ["to offer, to render, to grant", "to abandon, to neglect", "to weave (a story)", "to reconcile"],
+      "etiket": ["transitive"],
+      "okunus": ["ʔasdā"],
+      "ipa": ["/ʔas.daː/"],
+      "anlam_tr": [
+        "arz ve takdim etmek, eda etmek, ihsan etmek",
+        "terk etmek, ihmal etmek",
+        "(bir hikâye veya kıssayı) nescetmek, telif etmek",
+        "islah-ı beyn etmek, telif etmek"
+      ]
+    },
+    {
+      "madde": "استدانا",
+      "tur": "verb",
+      "baslik": "اِسْتَدَانَا • (istadānā) (form X) /is.ta.daː.naː/\n# third-person masculine dual past active of اِسْتَدَانَ (istadāna)",
+      "etiket": ["form-x", "no-gloss"],
+      "okunus": ["istadānā", "istadāna"],
+      "etimoloji": 1,
+      "bag": "belirsiz"
+    },
+    {
+      "madde": "أسد",
+      "tur": "verb",
+      "etim_no": "4",
+      "baslik": "أسد (form IV)\n# أُسْدِ (ʔusdi) /ʔus.di/: first-person singular non-past active jussive of أَسْدَى (ʔasdā)\n# أُسْدَ (ʔusda) /ʔus.da/: first-person singular non-past passive jussive of أَسْدَى (ʔasdā)\n# أَسْدِ (ʔasdi) /ʔas.di/: second-person masculine singular imperative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔusdi", "ʔasdā", "ʔusda"]
+    },
+    {
+      "madde": "يسد",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يسد (form IV)\n# يُسْدِ (yusdi) /jus.di/: third-person masculine singular non-past active jussive of أَسْدَى (ʔasdā)\n# يُسْدَ (yusda) /jus.da/: third-person masculine singular non-past passive jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdi", "ʔasdā", "yusda"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسد",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تسد (form IV)\n# تُسْدِ (tusdi) /tus.di/: inflection of أَسْدَى (ʔasdā):\n## second-person masculine singular non-past active jussive\n## third-person feminine singular non-past active jussive\n# تُسْدَ (tusda) /tus.da/: inflection of أَسْدَى (ʔasdā):\n## second-person masculine singular non-past passive jussive\n## third-person feminine singular non-past passive jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdi", "ʔasdā", "tusda"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسدين",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تسدين (form IV)\n# تُسْدِينَ (tusdīna) /tus.diː.na/: inflection of أَسْدَى (ʔasdā):\n## second-person feminine singular/plural non-past active indicative\n## second-person feminine plural non-past active subjunctive/jussive\n# تُسْدَيْنَ (tusdayna) /tus.daj.na/: inflection of أَسْدَى (ʔasdā):\n## second-person feminine singular/plural non-past passive indicative\n## second-person feminine plural non-pas",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdīna", "ʔasdā", "tusdayna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسدي",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تسدي (form IV)\n# تُسْدِي (tusdī) /tus.diː/: inflection of أَسْدَى (ʔasdā):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n## second-person feminine singular non-past active subjunctive/jussive\n# تُسْدِيَ (tusdiya) /tus.di.ja/: inflection of أَسْدَى (ʔasdā):\n## second-person masculine singular non-past active subjunctive\n#",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdī", "ʔasdā", "tusdiya"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نسد",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "نسد (form IV)\n# نُسْدِ (nusdi) /nus.di/: first-person plural non-past active jussive of أَسْدَى (ʔasdā)\n# نُسْدَ (nusda) /nus.da/: first-person plural non-past passive jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nusdi", "ʔasdā", "nusda"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسدون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تسدون (form IV)\n# تُسْدُونَ (tusdūna) /tus.duː.na/: second-person masculine plural non-past active indicative of أَسْدَى (ʔasdā)\n# تُسْدَوْنَ (tusdawna) /tus.daw.na/: second-person masculine plural non-past passive indicative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdūna", "ʔasdā", "tusdawna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسدوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تسدوا (form IV)\n# تُسْدُوا (tusdū) /tus.duː/: second-person masculine plural non-past active subjunctive/jussive of أَسْدَى (ʔasdā)\n# تُسْدَوْا (tusdaw) /tus.daw/: second-person masculine plural non-past passive subjunctive/jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdū", "ʔasdā", "tusdaw"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسدون",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يسدون (form IV)\n# يُسْدُونَ (yusdūna) /jus.duː.na/: third-person masculine plural non-past active indicative of أَسْدَى (ʔasdā)\n# يُسْدَوْنَ (yusdawna) /jus.daw.na/: third-person masculine plural non-past passive indicative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdūna", "ʔasdā", "yusdawna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسدوا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "يسدوا (form IV)\n# يُسْدُوا (yusdū) /jus.duː/: third-person masculine plural non-past active subjunctive/jussive of أَسْدَى (ʔasdā)\n# يُسْدَوْا (yusdaw) /jus.daw/: third-person masculine plural non-past passive subjunctive/jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdū", "ʔasdā", "yusdaw"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَسْدَتْ • (ʔasdat) (form IV) /ʔas.dat/\n# third-person feminine singular past active of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdat", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أسدوا (form IV)\n# أَسْدَوْا (ʔasdaw) /ʔas.daw/: third-person masculine plural past active of أَسْدَى (ʔasdā)\n# أُسْدُوا (ʔusdū) /ʔus.duː/: third-person masculine plural past passive of أَسْدَى (ʔasdā)\n# أَسْدُوا (ʔasdū) /ʔas.duː/: second-person masculine plural imperative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaw", "ʔasdā", "ʔusdū"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أَسْدَتَا • (ʔasdatā) (form IV) /ʔas.da.taː/\n# third-person feminine dual past active of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdatā", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدي",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أسدي (form IV)\n# أُسْدِيَ (ʔusdiya) /ʔus.di.ja/: inflection of أَسْدَى (ʔasdā):\n## third-person masculine singular past passive\n## first-person singular non-past active subjunctive\n# أُسْدِي (ʔusdī) /ʔus.diː/: first-person singular non-past active indicative of أَسْدَى (ʔasdā)\n# أَسْدِي (ʔasdī) /ʔas.diː/: second-person feminine singular imperative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔusdiya", "ʔasdā", "ʔusdī"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديت",
+      "tur": "verb",
+      "baslik": "أسديت (form IV)\n# أَسْدَيْتُ (ʔasdaytu) /ʔas.daj.tu/: first-person singular past active of أَسْدَى (ʔasdā)\n# أَسْدَيْتَ (ʔasdayta) /ʔas.daj.ta/: second-person masculine singular past active of أَسْدَى (ʔasdā)\n# أَسْدَيْتِ (ʔasdayti) /ʔas.daj.ti/: second-person feminine singular past active of أَسْدَى (ʔasdā)\n# أُسْدِيتُ (ʔusdītu) /ʔus.diː.tu/: first-person singular past passive of أَسْدَى (ʔasdā)\n",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaytu", "ʔasdā", "ʔasdayta"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديتما",
+      "tur": "verb",
+      "baslik": "أسديتما (form IV)\n# أَسْدَيْتُمَا (ʔasdaytumā) /ʔas.daj.tu.maː/: second-person dual past active of أَسْدَى (ʔasdā)\n# أُسْدِيتُمَا (ʔusdītumā) /ʔus.diː.tu.maː/: second-person dual past passive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaytumā", "ʔasdā", "ʔusdītumā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدينا",
+      "tur": "verb",
+      "baslik": "أسدينا (form IV)\n# أَسْدَيْنَا (ʔasdaynā) /ʔas.daj.naː/: first-person plural past active of أَسْدَى (ʔasdā)\n# أُسْدِينَا (ʔusdīnā) /ʔus.diː.naː/: first-person plural past passive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaynā", "ʔasdā", "ʔusdīnā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديا",
+      "tur": "verb",
+      "baslik": "أسديا (form IV)\n# أَسْدَيَا (ʔasdayā) /ʔas.da.jaː/: third-person masculine dual past active of أَسْدَى (ʔasdā)\n# أُسْدِيَا (ʔusdiyā) /ʔus.di.jaː/: third-person masculine dual past passive of أَسْدَى (ʔasdā)\n# أَسْدِيَا (ʔasdiyā) /ʔas.di.jaː/: second-person dual imperative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdayā", "ʔasdā", "ʔusdiyā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديتم",
+      "tur": "verb",
+      "baslik": "أسديتم (form IV)\n# أَسْدَيْتُمْ (ʔasdaytum) /ʔas.daj.tum/: second-person masculine plural past active of أَسْدَى (ʔasdā)\n# أُسْدِيتُمْ (ʔusdītum) /ʔus.diː.tum/: second-person masculine plural past passive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaytum", "ʔasdā", "ʔusdītum"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديتا",
+      "tur": "verb",
+      "baslik": "أُسْدِيَتَا • (ʔusdiyatā) (form IV) /ʔus.di.ja.taː/\n# third-person feminine dual past passive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔusdiyatā", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسديان",
+      "tur": "verb",
+      "baslik": "تسديان (form IV)\n# تُسْدِيَانِ (tusdiyāni) /tus.di.jaː.ni/: inflection of أَسْدَى (ʔasdā):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُسْدَيَانِ (tusdayāni) /tus.da.jaː.ni/: inflection of أَسْدَى (ʔasdā):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdiyāni", "ʔasdā", "tusdayāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسدي",
+      "tur": "verb",
+      "baslik": "يسدي (form IV)\n# يُسْدِي (yusdī) /jus.diː/: third-person masculine singular non-past active indicative of أَسْدَى (ʔasdā)\n# يُسْدِيَ (yusdiya) /jus.di.ja/: third-person masculine singular non-past active subjunctive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdī", "ʔasdā", "yusdiya"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسديان",
+      "tur": "verb",
+      "baslik": "يسديان (form IV)\n# يُسْدِيَانِ (yusdiyāni) /jus.di.jaː.ni/: third-person masculine dual non-past active indicative of أَسْدَى (ʔasdā)\n# يُسْدَيَانِ (yusdayāni) /jus.da.jaː.ni/: third-person masculine dual non-past passive indicative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdiyāni", "ʔasdā", "yusdayāni"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نسدي",
+      "tur": "verb",
+      "baslik": "نسدي (form IV)\n# نُسْدِي (nusdī) /nus.diː/: first-person plural non-past active indicative of أَسْدَى (ʔasdā)\n# نُسْدِيَ (nusdiya) /nus.di.ja/: first-person plural non-past active subjunctive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nusdī", "ʔasdā", "nusdiya"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسدين",
+      "tur": "verb",
+      "baslik": "يسدين (form IV)\n# يُسْدِينَ (yusdīna) /jus.diː.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of أَسْدَى (ʔasdā)\n# يُسْدَيْنَ (yusdayna) /jus.daj.na/: third-person feminine plural non-past passive indicative/subjunctive/jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdīna", "ʔasdā", "yusdayna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسدى",
+      "tur": "verb",
+      "baslik": "تُسْدَى • (tusdā) (form IV) /tus.daː/\n# inflection of أَسْدَى (ʔasdā):\n## second-person masculine singular non-past passive indicative/subjunctive\n## third-person feminine singular non-past passive indicative/subjunctive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdā", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسدى",
+      "tur": "verb",
+      "baslik": "يُسْدَى • (yusdā) (form IV) /jus.daː/\n# third-person masculine singular non-past passive indicative/subjunctive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdā", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "نسدى",
+      "tur": "verb",
+      "baslik": "نُسْدَى • (nusdā) (form IV) /nus.daː/\n# first-person plural non-past passive indicative/subjunctive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["nusdā", "ʔasdā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "تسديا",
+      "tur": "verb",
+      "baslik": "تسديا (form IV)\n# تُسْدِيَا (tusdiyā) /tus.di.jaː/: inflection of أَسْدَى (ʔasdā):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُسْدَيَا (tusdayā) /tus.da.jaː/: inflection of أَسْدَى (ʔasdā):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subjunctive/jussive",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["tusdiyā", "ʔasdā", "tusdayā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسديتن",
+      "tur": "verb",
+      "baslik": "أسديتن (form IV)\n# أَسْدَيْتُنَّ (ʔasdaytunna) /ʔas.daj.tun.na/: second-person feminine plural past active of أَسْدَى (ʔasdā)\n# أُسْدِيتُنَّ (ʔusdītunna) /ʔus.diː.tun.na/: second-person feminine plural past passive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdaytunna", "ʔasdā", "ʔusdītunna"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "يسديا",
+      "tur": "verb",
+      "baslik": "يسديا (form IV)\n# يُسْدِيَا (yusdiyā) /jus.di.jaː/: third-person masculine dual non-past active subjunctive/jussive of أَسْدَى (ʔasdā)\n# يُسْدَيَا (yusdayā) /jus.da.jaː/: third-person masculine dual non-past passive subjunctive/jussive of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["yusdiyā", "ʔasdā", "yusdayā"],
+      "etimoloji": 1
+    },
+    {
+      "madde": "أسدين",
+      "tur": "verb",
+      "baslik": "أسدين (form IV)\n# أَسْدَيْنَ (ʔasdayna) /ʔas.daj.na/: third-person feminine plural past active of أَسْدَى (ʔasdā)\n# أُسْدِينَ (ʔusdīna) /ʔus.diː.na/: third-person feminine plural past passive of أَسْدَى (ʔasdā)\n# أَسْدِينَ (ʔasdīna) /ʔas.diː.na/: second-person feminine plural imperative of أَسْدَى (ʔasdā)",
+      "etiket": ["form-iv", "no-gloss"],
+      "okunus": ["ʔasdayna", "ʔasdā", "ʔusdīna"],
+      "etimoloji": 1
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    }
+  ],
+  "kuran": {
+    "gecis": 1,
+    "ilk": "75:36:5:1",
+    "tur": {
+      "N": 1
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "سُدًى": 1
+    },
+    "bicimler": {
+      "سُدًى": 1
+    },
+    "morfoloji_gecis": 1
+  },
+  "kelimeler": [
+    {
+      "lemma": "سُدًى",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "سُدًى",
+          "ilk": "75:36",
+          "adet": 1,
+          "tr": "boş"
+        }
+      ],
+      "tr": "boş",
+      "nasil": "tasğîr · sülâsî · fu'ayl",
+      "adet": 1
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · bâb IV",
+      0,
+      "if'āl",
+      "kıyâsî · ilal",
+      "إِسْدَاء",
+      "ʾisdāʾ",
+      "Cullâh beze arış yapmak",
+      "lugat",
+      "Vikisözlük: masdar (bâb IV): to offer, to render, to grant · Kamus"
+    ]
+  ],
+  "reddedilen": [
+    ["ism-i merre · bâb II", "taf'īl + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb II", "mufa''al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb III", "mufā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IV", "muf'al + müennes", "r3"],
+    ["ism-i merre · bâb V", "tafa''ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb V", "mutafa''al + müennes", "r3"],
+    ["ism-i merre · bâb VI", "tafā'ul + tâ", "r3"],
+    ["ism-i mef‘ûl · bâb VI", "mutafā'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VII", "munfa'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb VIII", "muftaʿal + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb X", "mustaf'al + müennes", "r3"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["sıfat-ı müşebbehe", "fa'al + müennes", "r3"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'al + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fi'al + tâ (tekili)", "r3"],
+    ["cem‘-i mükesser (aday)", "fu'alā'", "r5"],
+    ["cem‘-i mükesser (aday)", "fe'âil", "r5"]
+  ],
+  "mana": {
+    "ince": "offer.v.01",
+    "orta": "verb.possession",
+    "ust": "insan ve toplum",
+    "dayanak_synset": "offer.v.01",
+    "dayanak_tanim": "make available or accessible, provide or furnish",
+    "dayanak_karsilik": "offer"
+  },
+  "mana_yontem": "m2",
+  "gomme": {
+    "ust": {
+      "kume": 5,
+      "merkez_kok": "خون",
+      "merkez_mana": "Hıyânet: ihanet etmek; hâin: hain",
+      "boy": 566
+    },
+    "orta": {
+      "kume": 14,
+      "merkez_kok": "بءس",
+      "merkez_mana": "Be'es: azap, şiddet, zorluk",
+      "boy": 158
+    },
+    "ince": {
+      "kume": 81,
+      "merkez_kok": "قفر",
+      "merkez_mana": "to trace, to track",
+      "boy": 23
+    }
+  },
+  "muhassas": {
+    "kitap": "المقصور والممدود",
+    "bab": "ما يقصر فيكون له معنى فإذا مد كان له معنى آخر",
+    "kok_gecis": 33.5,
+    "kitapta_gecis": 13.2,
+    "zenginlesme": 2.65
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Zemahşerî hakîkat kolu",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "قد أسديت فألحم، وأسرجت فألجم، وأسدى إليه معروفاً. وسدى منطقاً حسناً. وسدى عليه الوشاة. قال عمر بن أبي ربيعة:",
+        "prototipe_benzerlik": 0.394,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وإنا لمحقوقون أن لا تردنا ... أقاويل ما سدوا علينا ولصقوا",
+        "prototipe_benzerlik": 0.361,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ويقال: أمر مبرم، مسدى ملحم. قال أبو النجم:",
+        "prototipe_benzerlik": 0.343,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "رام بها أمراً مسدًى ملحماً",
+        "prototipe_benzerlik": 0.296,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وأسدى بين القوم: أصلح وما أنت بلحمة ولا سداة: لا تضر ولا تنفع. والريح تسدي المعالم وتنيرها. قال عمر بن أبي ربيعة:",
+        "prototipe_benzerlik": 0.133,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "لمن الديار كأنه سطورتسدي معالمها الصبا وتنير وتسدّاه: علاه وأخذه من فوقه كما يفعل سدى الليل. قال:",
+        "prototipe_benzerlik": 0.541,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وما أبو ضمرة بالرث ألوان ... يوم تسدّى الحكم بن مروان",
+        "prototipe_benzerlik": 0.236,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وذلك أنه أخذ بناصيته وهو على فرس.",
+        "prototipe_benzerlik": 0.243,
+        "halka": "uzak"
+      }
+    ],
+    "ortalama_benzerlik": 0.318
+  }
+}

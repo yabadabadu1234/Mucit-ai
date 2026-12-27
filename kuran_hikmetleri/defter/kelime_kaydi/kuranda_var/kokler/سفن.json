@@ -1,0 +1,1413 @@
+{
+  "kok": "سفن",
+  "tur": "fiil",
+  "tur_guven": "orta",
+  "tur_dayanak": ["lugat-fiil"],
+  "lugat_fiil": true,
+  "baz_fiil": "Temas",
+  "baz_ayrim": "kazı",
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 4
+  },
+  "fiil": "kazı",
+  "fiil_kaynak": "fiil",
+  "fiil_guven": "orta",
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "س",
+    "fasil": "سف",
+    "mahrec": "esaliyye",
+    "bolge": "dil"
+  },
+  "anlam": "sefîne: gemi / sefn: kazımak, oymak (?)",
+  "anlam_ihtimal": ["sefîne: gemi", "sefn: kazımak, oymak (?)"],
+  "anlam_varlik": "varlığı meçhul",
+  "esas_manalar": "bir şeyi bir şeyin yüzünden kazımak{oymak;gemi}",
+  "lugat": {
+    "Kamus": [
+      {
+        "madde": "sefn",
+        "koken": "❌دَفْنٌ [defn] vezninde❌",
+        "yazilis": "اَلسَّفْنُ",
+        "okunus": "es-sefn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesnenin kabuğunu soymak manâsınadır;✅❌ yukâlu: سَفَنَ الشَّيْءَ سَفْنًا مِنَ الْبَابِ الثَّانِي إِذَا قَشَرَهُ ❌✅[Ve] سَفِينَةٌ [sefînet] bundan mehûzdur.✅",
+            "misaller": [
+              ["سَفَنَ الشَّيْءَ سَفْنًا مِنَ الْبَابِ الثَّانِي إِذَا قَشَرَهُ", ""]
+            ]
+          },
+          {
+            "no": 2,
+            "tanim": "✅yel yeryüzünü sıyırmak manâsınadır;✅❌ yukâlu: سَفَنَتِ الرِّيحُ وَسَفِنَتْ سَفْنًا مِنَ الْبَابِ الْأَوَّلِ وَالرَّابِعِ إِذَا ذَهَبَتْ عَلَى وَجْهِ الْأَرْضِ❌",
+            "misaller": [
+              [
+                "سَفَنَتِ الرِّيحُ وَسَفِنَتْ سَفْنًا مِنَ الْبَابِ الْأَوَّلِ وَالرَّابِعِ إِذَا ذَهَبَتْ عَلَى وَجْهِ الْأَرْضِ",
+                ""
+              ]
+            ]
+          }
+        ],
+        "kelime": ["سَفْن"]
+      },
+      {
+        "madde": "sefen",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَلسَّفَنُ",
+        "okunus": "es-sefen",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Pek sert deriye denir, keler derisi gibi.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅nesne yonup yumuşatacak taşa yâhûd mutlakan nesne yonacak âlete denir, keser gibi.✅"
+          },
+          {
+            "no": 3,
+            "tanim": "✅şol törpü gibi sert balık yâ keler ve timsâh derisine denir ki okları yonduktan sonra onu sürüp nâ-hemvârlarını ve yonuk eserlerini giderip düz ve musaykal ederler.✅"
+          }
+        ],
+        "kelime": ["سَفَن"]
+      },
+      {
+        "madde": "es-sifânet",
+        "koken": "❌كِتَابَةٌ [kitâbet] vezninde❌",
+        "yazilis": "اَلسِّفَانَةُ",
+        "okunus": "es-sifânet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Marangozluğa denir.✅"
+          }
+        ],
+        "kelime": ["سِفَانَة"]
+      },
+      {
+        "madde": "es-sefînet",
+        "koken": "❌دَفِينَةٌ [defînet] vezninde❌",
+        "yazilis": "اَلسَّفِينَةُ",
+        "okunus": "es-sefînet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemiye denir, suyun yüzünü kaşr eylemekle ıtlâk olundu, فَعِيلَةٌ [faîlet] bi-manâ فَاعِلَةٌ [fâilet]tir. Cemi سَفَائِنُ [sefâin] ve سُفُنٌ [sufun] gelir✅❌ zammeteynle❌✅ ve سَفِينٌ [sefîn] gelir✅❌, أَمِيرٌ [emîr] vezninde.❌"
+          }
+        ],
+        "kelime": ["سَفِينَة"]
+      },
+      {
+        "madde": "Sefinet",
+        "koken": "❌دَفِينَةٌ [defînet] vezninde❌",
+        "yazilis": "سَفِينَةُ",
+        "okunus": "Sefînet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Nebiyy-i ekrem sallallâhu aleyhi ve sellem hazretlerinin yâhûd Ummu Seleme cenâblarının kölesi lakabıdır ki ismi Mihrân idi.✅"
+          }
+        ],
+        "kelime": ["سَفِينَة"]
+      },
+      {
+        "madde": "Seffan",
+        "koken": "❌شَدَّادٌ [şeddâd] vezninde❌",
+        "yazilis": "سَفَّانٌ",
+        "okunus": "Seffân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Nasîbîn ile Cezîre-i İbn Ömer beyninde bir nâhiye adıdır.✅"
+          },
+          {
+            "no": 2,
+            "tanim": "✅Necîb b. Meymûn el-Vâsitî es-Seffânî muhaddistir.✅"
+          }
+        ],
+        "kelime": ["سَفَّان"]
+      },
+      {
+        "madde": "seffan",
+        "koken": "❌شَدَّادٌ [şeddâd] vezninde❌",
+        "yazilis": "اَلسَّفَّانُ",
+        "okunus": "es-seffân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemi yapana denir, marangoz tabîr olunur.✅"
+          }
+        ],
+        "kelime": ["سَفَّان"]
+      }
+    ],
+    "Vankulu": [
+      {
+        "madde": "sefn",
+        "koken": "❌sînin fethi ve fânın sükûnuyla❌",
+        "yazilis": "اَلسَّفْنُ",
+        "okunus": "es-sefn",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Bir nesnenin kabın soymak;✅❌ yukâlu: سَفَنْتُ الشَّيْءَ سَفْنًا مِنَ الْبَابِ الثَّانِي إِذَا قَشَرْتَهُ ❌✅Ve سَفْنٌ [sefn] Yel toprağı yeryüzünden soymağa dahi derler;✅❌ yukâlu: سَفَنَتِ الرِّيحُ التُّرَابَ عَنْ وَجْهِ الْأَرْضِ❌",
+            "misaller": [
+              ["سَفَنْتُ الشَّيْءَ سَفْنًا مِنَ الْبَابِ الثَّانِي إِذَا قَشَرْتَهُ", ""],
+              ["سَفَنَتِ الرِّيحُ التُّرَابَ عَنْ وَجْهِ الْأَرْضِ", ""]
+            ]
+          }
+        ],
+        "kelime": ["سَفْن"]
+      },
+      {
+        "madde": "sefen",
+        "koken": "❌fethateynle❌",
+        "yazilis": "اَلسَّفَنُ",
+        "okunus": "es-sefen",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Ağaç yonacak âlet.✅"
+          }
+        ],
+        "kelime": ["سَفَن"]
+      },
+      {
+        "madde": "es-sefînet",
+        "koken": "❌sînin fethi ve fânın kesri ve meddiyle❌",
+        "yazilis": "اَلسَّفِينَةُ",
+        "okunus": "es-sefînet",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemi, keştî manâsına.✅"
+          }
+        ],
+        "kelime": ["سَفِينَة"]
+      },
+      {
+        "madde": "seffan",
+        "koken": "❌sînin fethi ve fânın teşdîdiyle❌",
+        "yazilis": "اَلسَّفَّانُ",
+        "okunus": "es-seffân",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemi sâhibi olan kimse.✅"
+          }
+        ],
+        "kelime": ["سَفَّان"]
+      }
+    ],
+    "Kubbealtı Lügati": [
+      {
+        "madde": "SÜFÜN",
+        "tur": "i.",
+        "koken": "✅Ar. sefіne ’nin çoğul şekli sufun✅",
+        "yazilis": "ﺳﻔﻦ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemiler✅"
+          }
+        ],
+        "kelime": ["سُفُن"]
+      },
+      {
+        "madde": "SEFÎNE",
+        "tur": "i.",
+        "koken": "✅Ar. sefіne✅",
+        "yazilis": "ﺳﻔﻴﻨﻪ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemi✅",
+            "misaller": [
+              ["Çıkmak diler sefîne-i ten cünbişiyle can / Deryâ-yı aşktan ki ademdir kenâresi", "Fuzûlî"],
+              [
+                "Haliç üzerinde bir büyük tersâne yaptırarak üç yüz sefînenin birden inşâ olunmasını emreyledi",
+                "Nâmık Kemal"
+              ],
+              [
+                "Yoksa bize bugün mektep gemisi vazîfesini gören bu târihî sefînemiz çoktan elimizden gitmiş olacaktı",
+                "Refik H. Karay"
+              ]
+            ]
+          },
+          {
+            "no": 2,
+            "etiket": "mec.",
+            "tanim": "✅Çeşitli konuları içine alan ansiklopedik mâhiyette eser✅",
+            "misaller": [
+              [" Sefîne-i evliyâ : Velîler kitabı.", ""],
+              [" Sefînetü’ş-şuârâ : Şâirler kitabı.", ""]
+            ]
+          }
+        ],
+        "deyimler": [
+          {
+            "deyim": "Sefînehâ-yı top",
+            "tanim": "Top gemileri",
+            "misaller": [
+              [
+                "Bunu müteâkip defterde sefînehâ-yı top denilen on adet gemilerin mevcut eski azepleri ile yeni alınan ve âlâtciyân-ı cedîd denilen yeni azepleri zikrediliyor",
+                "İsmâil H. Uzunçarşılı"
+              ]
+            ]
+          },
+          {
+            "deyim": "Sefîne-i Nuh gibi",
+            "tanim": "Nuh’un gemisi gibi çok kalabalık ve dopdolu",
+            "misaller": [
+              ["Kadıköy-Haydarpaşa vapurları sefîne-i Nuh gibi birer mahşer kesiliyor", "Yahyâ Kemal"],
+              ["● Sefîne-kârî", "ﺳﻔﻴﻨﻪ ﻛﺎﺭﻯ"],
+              ["tür. i", "Fars. -kār > -kārі ile"]
+            ]
+          }
+        ],
+        "kelime": ["سَفِينَة"]
+      },
+      {
+        "madde": "SEFÂİN",
+        "tur": "i.",
+        "koken": "✅Ar. sefіne ’nin çoğul şekli sefā’in✅",
+        "yazilis": "ﺳﻔﺎﺋﻦ",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemiler, sefîneler✅",
+            "misaller": [
+              ["Her taraftan zahîre gelmekte / Pür sefâin ile leb-i deryâ", "Osmanzâde Tâib"],
+              [
+                "Bulgarlar’ın ettiği hücûmu def için Osmanlı sefâin-i harbiyyesinden Çekmece ve Terkos gölleri önünde atılan toplar…",
+                "Süleyman Nazif"
+              ],
+              ["Alman limanları Alman sefâin-i ticâriyyesine dar geliyor", "Cenap Şahâbeddin"]
+            ]
+          }
+        ],
+        "kelime": ["سَفَائِن"]
+      }
+    ],
+    "Luggat": [
+      {
+        "madde": "süfün",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemiler✅"
+          }
+        ],
+        "kelime": ["سُفُن"]
+      },
+      {
+        "madde": "sefîne",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemi. Şiir mecmuası✅"
+          }
+        ],
+        "kelime": ["سَفِينَة"]
+      },
+      {
+        "madde": "sefâin",
+        "manalar": [
+          {
+            "no": 1,
+            "tanim": "✅Gemiler✅"
+          }
+        ],
+        "kelime": ["سَفَائِن"]
+      }
+    ]
+  },
+  "mekayis": [
+    {
+      "baslik": "سَفَنَ",
+      "metin": "(سَفَنَ) السِّينُ وَالْفَاءُ وَالنُّونُ أَصْلٌ وَاحِدٌ يَدُلُّ عَلَى تَنْحِيَةِ الشَّيْءِ\nعَنْ وَجْهِ الشَّيْءِ، كَالْقَشْرِ، قَالَ ابْنُ دُرَيْدٍ: السَّفِينَةُ فَعَيْلَةٌ بِمَعْنَى فَاعِلَةٍ، لِأَنَّهَا تَسْفِنُ الْمَاءَ، كَأَنَّهَا تَقْشِرُهُ. وَالسَّفَّانُ: مَلَّاحُ السَّفِينَةِ. وَأَصْلُ الْبَابِ السَّفْنُ، وَهُوَ الْقِشْرُ، يُقَالُ سَفَنْتُ الْعُودَ أَسْفِنُهُ سَفْنًا. قَالَ امْرُؤُ الْقَيْسِ:\nفَجَاءَ خَفِيَّا يَسْفِنُ الْأَرْضَ بَطْنُهُ ... تَرَى التُّرْبَ مِنْهُ لَاصِقًا غَيْرَ مَلْصَقِ\nوَالسَّفَنُ: الْحَدِيدَةُ الَّتِي يُنْحَتُ بِهَا. قَالَ الْأَعْشَى:\nوَفِي كُلِّ عَامٍ لَهُ غَزْوَةٌ ... تَحُكُّ الدَّوَابِرَ حَكَّ السَّفَنْ\nوَسَفَنَتِ الرِّيحُ التُّرَابَ عَنْ وَجْهِ الْأَرْضِ.",
+      "baslik_tr": "✅Sefene (سَفَنَ)✅",
+      "metin_tr": "✅(سَفَنَ - Sefene) Sîn, fâ ve nûn harfleri bir şe'yi diğer bir şe'yin yüzünden (üzerinden) izâle etmek ve gidermek manasına delâlet eden tek bir asıldır; soymak (kaşr) gibi. İbn Düreyd dedi ki: «es-Sefîne» (السَّفِينَةُ / gemi), «fâile» manasında «feîle»✅❌ (فَعَيْلَة) veznindedir; ❌✅zira suyu yarıp geçer (تَسْفِنُ الْمَاءَ), sanki onu soyar gibidir. «es-Seffân» (السَّفَّانُ): Geminin mellâhı (kaptanı, gemicisi) demektir. Bu bâbın aslı «es-sefn» (السَّفْنُ) olup soymak (kışr) manasındadır; «سَفَنْتُ الْعُودَ أَسْفِنُهُ سَفْنًا» (Ağacı/dalı soydum, yonttum) denilir. İmru'l-Kays şöyle demiştir:\\n«فَجَاءَ خَفِيَّا يَسْفِنُ الْأَرْضَ بَطْنُهُ ... تَرَى التُّرْبَ مِنْهُ لَاصِقًا غَيْرَ مَلْصَقِ»\\n(Karnı yeri sıyırıp soyarak gizlice geldi; toprağın ona yapışmaksızın yapışmış gibi olduğunu görürsün.)\\n«es-Sefen» (السَّفَنُ): Kendisiyle yontma ve rendeleme yapılan demir âlet (rende, törpü) demektir. el-✅❌A'şâ şöyle demiştir:\\n«وَفِي كُلِّ عَامٍ لَهُ غَزْوَةٌ ... تَحُكُّ الدَّوَابِرَ حَكَّ السَّفَنْ»\\n(Her yıl onun bir gazvesi vardır ki, atların tırnaklarını törpünün/rendenin kazıması gibi aşındırır.)\\nVe «سَفَنَتِ الرِّيحُ التُّرَابَ عَنْ وَجْهِ الْأَرْضِ» (Rüzgâr toprağı yerin yüzünden sıyırıp süpürdü) tabiri de bu asıldandır.❌"
+    }
+  ],
+  "cebel": {
+    "fasil": "السين والفاء",
+    "baslik": "سفن",
+    "mihveri": "النحت من ظاهر الشيء باتجاه باطنه للتسوية، أو لصنع فجوة في ذلك الظاهر: كنحت القدوم جِرْمَ الخشب، وتسوية ظاهر القِدْح بالسفَن (: السنفرة) وكشفِ التراب عن وجه الأرض. ومنه: \"السفينة؛ لأنها تقشر وجه الماء (تغوص فيه وتزيحه حين جريها). وعلى هذا فلفظ سفينة فعيل بمعنى فاعل، أو لأنها خشب نُحت وصُنع \" [ل] (فتكون بمعنى مفعول) [ل] وهذا الأخير أقرب وأولى؛ إذ إن من السفن البدائية ما كان يُصنع بنحت فجوة مستطيلة في وَجْه من جذع شجرة؛ فيصير الجذع بذلك كالقارب يجلس راكبه في هذه الفجوة المستطيلة. ويسمى بالإنجليزية Canoe وقد كاد يقول هذا في [ل]، إذ قال: \"ويكون (لفظ السفينة) مأخوذًا من السَفَن، وهو الفأس التي يَنحت بها النجّار \"ثم قال: \"والسَفَن - محركة: الفأس العظيمة/ قدوم تُقشَر به الأجذاع \". {أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ} [الكهف: 79].",
+    "tam_metin": "{فَأَنْجَيْنَاهُ وَأَصْحَابَ السَّفِينَةِ وَجَعَلْنَاهَا آيَةً لِلْعَالَمِينَ} [العنكبوت: 15]\n\"السَفَن - بالتحريك وكمِنْجَل: ما يُنحت به الشيء من قَدُوم أو نحوه. والسفَن - بالتحريك: حجر يُنحت به ويليَّن (= يَنعَّم)، وقطعة خَشْناء من جلدِ ضبٍّ أو جلد سمكة، يُسحج بها القِدْح حتى تذهب عنه آثار المِبراة. سَفَن الشيء (ضرب): قشره، وسَفَنت الريحُ التراب عن وجه الأرض \".\n° المعنى المحوري\nالنحت من ظاهر الشيء باتجاه باطنه للتسوية، أو لصنع فجوة في ذلك الظاهر: كنحت القدوم جِرْمَ الخشب، وتسوية ظاهر القِدْح بالسفَن (: السنفرة) وكشفِ التراب عن وجه الأرض.\nومنه: \"السفينة؛ لأنها تقشر وجه الماء (تغوص فيه وتزيحه حين جريها). وعلى هذا فلفظ سفينة فعيل بمعنى فاعل، أو لأنها خشب نُحت وصُنع \" [ل] (فتكون بمعنى مفعول) [ل] وهذا الأخير أقرب وأولى؛ إذ إن من السفن البدائية ما كان يُصنع بنحت فجوة مستطيلة في وَجْه من جذع شجرة؛ فيصير الجذع بذلك كالقارب يجلس راكبه في هذه الفجوة المستطيلة. ويسمى بالإنجليزية  Canoe  وقد كاد يقول هذا في [ل]، إذ قال: \"ويكون (لفظ السفينة) مأخوذًا من السَفَن، وهو الفأس التي يَنحت بها النجّار \"ثم قال: \"والسَفَن - محركة: الفأس العظيمة/ قدوم تُقشَر به الأجذاع \". {أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ} [الكهف: 79].",
+    "fasil_ozeti": "° معنى الفصل المعجمي (سف): نفاذ دقاق جافة من أثناء مع ظهورها. ويتمثل ذلك - في (سفف) في مرور الدقيق من المنخل والغبار في أثناء الهواء، وفي (سوف) في شم الجمل والدليل تراب وجه الأرض، ونفاذ المدماك ممتدًّا في أثناء البناء، وفي (أسف) يتمثل في نفاذ الندى والخصوبة من الأرض أي خلوها منهما، وكذلك نفاذ السِمَن من البدن والرقة من جلد الكف. وفي (سفر) يتمثل في زوال ما يعرو وجه الأرض كنسًا أو سفَرًا، وفي (سفع) يتمثل في لصوق السواد ونحوه بظاهر الحجارة",
+    "mihveri_tr": "✅Bir şe'yin zâhirinden (dış yüzeyinden) bâtınına doğru tesviye etmek (düzeltmek) yahut o zâhirde bir oyuk (fecve) açmak maksadıyla yontmaktır: Keserin (kudûm) ahşap gövdeyi yontması, ok çubuğunun (kıdh) dış yüzünün «sefen» (zımpara/törpü) ile tesviye edilmesi ve toprağın yerin yüzünden sıyrılıp açılması gibi. «Sefîne» (gemi) lafzı da bundandır; zira o, suyun yüzünü soyar (seyri esnasında suya dalar ve onu yarıp öteye iter). Bu itibarla «sefîne» lafzı «fâil» manasında✅❌ «feîl» veznindedir; ❌✅yahut yontulup imal edilmiş ahşap olmasından dolayıdır [Lisanü'l-Arab] (ki bu takdirde «mef'ûl» manasında olur) [Lisanü'l-Arab]. Şu son vecih hakikate daha yakın ve evlâdır; zira ibtidaî gemilerden bazıları, bir ağaç gövdesinin bir yüzüne müstatil (uzunca) bir oyuk yontulmak suretiyle imal edilir, böylece gövde, binicisinin bu uzunca oyukta oturduğu bir kayık hâlini alırdı. Buna İngilizcede «Canoe» (kano) tesmiye olunur. [Lisanü'l-Arab]'da da neredeyse bunu ifade edecek şekilde şöyle denilmiştir: «(Sefîne lafzı) marangozun kendisiyle yontma yaptığı balta demek olan 'es-sefen'den me'huz olur.» Sonra da: «es-Sefen (fetha harekelerle): Büyük balta / ağaç gövdelerinin kendisiyle soyulduğu keserdir» demiştir. {أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ} [Kehf: 79] (O gemiye gelince, denizde çalışan bir takım yoksullara aitti).✅"
+  },
+  "zemahseri": {
+    "hakikat": "سفنت الريح التراب عن وجه الأرض. وسفن العود: قشره. قال امرؤ القيس:\nفجاء خفياً يسفن الأرض صدره ... ترى الترب منه لاصقاً كل ملصق\nوبرى العود بالسفن وهو مبراة السهام. قال الأعشى:\nوفي كل عام له غزوةتحك الدوابر حك السفن ومنه السفينة لأنها تسفن الماء كما تمخره، والجمع سفين وسفن وسفائن. وقائم سيفه مغشّى بالسفن وهو جلد سمك أخشن يسفن به الخشب\nفيلين. و\" أجود من أبي سفانة \" وهو حاتم.",
+    "mecaz": "الإبل سفائن البرّ. وقال ذو الرمة:\nطروقاً وجلب الرحل مشدودة به ... سفينة بر تحت خدي زمامها\nس\nف\nهـ\nفيه سفه وسفاه وسفاهة، وقد سفه الرجل فهو سفيه، وهم سفهاء، وسفه عليّ وتسافه. قال شتيم بن خويلد:\nوما خير عيش يرتجى إن تسافهت ... عديّ ولم يعطف من الحلم عازب\nوسفهه. نسبه إلى السفه، وسافهه مسافهة. وفي مثل \" سفيه لم يجد مسافهاً \" ويقال: سفه حلمه ورأيه ونفسه.\nومن المجاز: ثوب سفيه. رديء النسج كما يقال: سخيف. وزمام سفيه: مضطرب وذلك لمرح الناقة ومنازعتها إياه. قال ذو الرمة:\nوأبيض موشى القميص نصبته ... إلى جنب مقلاق سفيه جديلها\nوناقة سفيهة الزمام. وسفهت أحلامهم. والناقة تسافه الطريق إذا أقبلت عليه بسير شديد. قال:\nأحدو مطيّات وقوماً تعساً ... مسافهات معملاً موعساً\nوسافه الشراب: شربه جزافاً بغير تقدير. قال الشماخ:\nفبت كأنني سافهت صرفاً ... معتقة حمياها تدور\nوطعام مسفهة: يبعث على كثرة شرب الماء. وسفهت الطعنة: أسرع منها الدم وخف. وفي مثل \" قرارة تسفهت قراراً \" وهي الضأن. وتسفهت الرياح الغصون: تفيأتها. قال ذو الرمة:\nمشين كما اهتزت رماح تسفهت ... أعاليها مر الرياح النواسم\nس ف\nوبغلة سفواء: بيّنة السفا وهو خفة الناصية وهو محمود في البغال والحمير، مذموم في الخيل. قال:\nجاءت به معتجرا في برده ... سفواء تخدى بنسيج وحده\nوقال سلامة:\nليس بأسفى ولا أقنى ولا سفل\nوطار سفا السنبل وهو شوكه. والريح تسفي التراب والورق: تذروه، وسفت عليه الرياح، ولعبت به السوافي. وتراب ساف كعيشة راضية. وقال أبو بكر الصديق رضي الله تعالى عنه:\nأو يهلكوا كهلاك عاد قبلهم ... بهبوب ريح ذات ساف حاصب\nومن المجاز: ريح سفواء: من السفا وهو السفه كما قيل: ريح هوجاء. قال:\nسفواء هوجاء نؤوج الغدوه\nوقولهم: بغلة سفواء: يحمل على هذا بمعنى السريعة المرّ كالريح.",
+    "mecaz_var": true
+  },
+  "ontoloji": [
+    {
+      "id": "46307",
+      "arapca": [
+        "مَاخِرَةٌ",
+        "مَرْكَبٌ",
+        "مَرْكِبٌ",
+        "زَوْرَقٌ",
+        "طَرَّادٌ",
+        "طَوْفٌ",
+        "سَفِينَةٌ",
+        "قَارِبٌ",
+        "خَلِيَّةٌ",
+        "بَاخِرَةٌ",
+        "فُلْكٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "مَرْكَبَ انسيابي مخصص للتنقل فوق الماء وحمل الموجودات المادية عليه",
+      "misal": "تعتبر ال_ من أرخص وسائل النَّقل",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "50624",
+      "arapca": ["سَفَنٌ"],
+      "ingilizce": [],
+      "tanim": "نسيج صناعي خشن يستخدم لتنعيم الأسطح الخشنة",
+      "misal": "يستخدم النجار _ لتنعيم أسطح الخشب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51401",
+      "arapca": ["فَلَقَ بإسفين", "سَفَّن", "ثَبَّت بإسفين"],
+      "ingilizce": [],
+      "tanim": "قام بتثبيت الأدوات باستخدام إسفين",
+      "misal": "استخدم النجار الإسفين و _ به الخشب",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "51616",
+      "arapca": ["سَفِينٌ", "سَانِدَةٌ", "خَابُورٌ", "إِزْمِيلٌ", "إِسْفِينٌ", "دِسَارٌ", "وَتَدٌ", "وَتِدٌ"],
+      "ingilizce": ["drift"],
+      "tanim": "قطعة مسطّحة مستدقة أو شبه مخروطية مسلوبة من الصلب تستخدم لنزع جذع المثقب أو عدد القطع المستدقة من مواسكها",
+      "misal": "استقدم عمرو _ لتثبيت حبال الخيمة",
+      "veri_kaynagi": "43",
+      "ust": []
+    }
+  ],
+  "ontoloji_tr": [
+    {
+      "tanim": "Suyun üzerinde seyrüsefer etmek ve maddî eşyayı taşımak üzere tahsis edilmiş akıcı hatlı (hidrodinamik) deniz vasıtası",
+      "misal": "_ en ucuz nakliye vasıtalarından biri addolunur"
+    },
+    {
+      "tanim": "Pürüzlü yüzeyleri düzeltmek ve tesviye etmek için istimal olunan sert sanayi dokusu (zımpara)",
+      "misal": "Marangoz ahşap yüzeyleri düzeltmek için _ istimal eder"
+    },
+    {
+      "tanim": "Âletleri kama (isfîn) istimal ederek tespit etti",
+      "misal": "Marangoz kamayı kullandı ve ahşabı onunla _"
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "سفينة",
+      "tur": "noun",
+      "baslik": "سَفِينَة • (safīna) f (plural سُفُن (sufun) or سَفَائِن (safāʔin))",
+      "etim_sablon": [
+        ["ar-rootbox", ""],
+        ["bor", "Aramaic סְפינִתָּא"]
+      ],
+      "esanlamli": ["فُلْك"],
+      "anlam": ["ship, vessel"],
+      "okunus": ["safīna"],
+      "ipa": ["/sa.fiː.na/", "/səˈfiː.nə/"],
+      "torunlar": [
+        ["afb", "سَفِينَة", "safīna"],
+        ["ajp", "سَفِينَة", "safīne"],
+        ["fa-cls", "سفینه", "safīna"],
+        ["inc-hnd", "", ""],
+        ["ku", "", ""],
+        ["ota", "سفینه", "sefîne"],
+        ["sw", "safina", ""]
+      ],
+      "etimoloji": 0,
+      "anlam_tr": ["gemi, sefine"]
+    },
+    {
+      "madde": "سفن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سَفَنَ • (safana) I (non-past يَسْفِنُ (yasfinu) or يَسْفُنُ (yasfunu), verbal noun سَفْن (safn) or سُفُون (sufūn))",
+      "esanlamli": ["قَشَرَ", "قَشَرَ"],
+      "anlam": [
+        "to skin, to peel, to strip; to scrape off the surface of",
+        "to plane, to pare, to smooth (wood)",
+        "to skin, to peel, to strip; to scrape off the surface of",
+        "to graze, to brush along (the ground)",
+        "to sweep the surface of the ground, blowing the dust off it or grinding it fine"
+      ],
+      "okunus": ["safana"],
+      "ipa": ["/sa.fa.na/"],
+      "bag": "müştak",
+      "anlam_tr": [
+        "derisini yüzmek, kabuğunu soymak, sıyırmak; bir şe'yin yüzünü kazımak",
+        "(ahşabı) rendelemek, yontmak, tesviye edip düzeltmek",
+        "derisini yüzmek, kabuğunu soymak, sıyırmak; bir şe'yin yüzünü kazımak",
+        "(yere) sürtünerek geçmek, sıyırmak",
+        "yerin yüzünü süpürmek, tozunu savurmak yahut ince ince öğütmek"
+      ]
+    },
+    {
+      "madde": "سفن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سَفَّنَ • (saffana) II (non-past يُسَفِّنُ (yusaffinu), verbal noun تَسْفِين (tasfīn))",
+      "anlam": ["to smooth, to plane, to pare"],
+      "okunus": ["saffana"],
+      "ipa": ["/saf.fa.na/"],
+      "bag": "müştak",
+      "anlam_tr": ["düzeltmek, rendelemek, yontmak"]
+    },
+    {
+      "madde": "سفن",
+      "tur": "noun",
+      "etim_no": "1.4",
+      "baslik": "سَفَن • (safan) m",
+      "esanlamli": ["مِسْفَن"],
+      "anlam": ["adze, large axe; carpenter's plane", "something used to rub a surface smooth"],
+      "okunus": ["safan"],
+      "ipa": ["/sa.fan/"],
+      "bag": "müştak",
+      "anlam_tr": ["keser, büyük balta; marangoz rendesi", "bir yüzeyi sürterek düzeltmeye yarayan âlet (törpü, zımpara)"]
+    },
+    {
+      "madde": "سفن",
+      "tur": "noun",
+      "etim_no": "2",
+      "baslik": "سُفُن • (sufun) pl",
+      "anlam": ["plural of سَفِينَة (safīna)"],
+      "etiket": ["form-of", "plural"],
+      "form_of": ["سَفِينَة"],
+      "okunus": ["sufun"],
+      "ipa": ["/su.fun/"],
+      "bag": "asıl madde",
+      "anlam_tr": ["سَفِينَة (sefîne) kelimesinin cem'i"]
+    },
+    {
+      "madde": "سفائن",
+      "tur": "noun",
+      "baslik": "سَفَائِن • (safāʔin) f pl",
+      "anlam": ["plural of سَفِينَة (safīna)"],
+      "etiket": ["form-of", "plural", "rare"],
+      "form_of": ["سَفِينَة"],
+      "okunus": ["safāʔin"],
+      "bag": "asıl madde",
+      "etimoloji": 2,
+      "anlam_tr": ["سَفِينَة (sefîne) kelimesinin cem'i"]
+    },
+    {
+      "madde": "سفان",
+      "tur": "noun",
+      "baslik": "سَفَّان • (saffān) m (plural سَفَّانُون (saffānūn))",
+      "etim_sablon": [
+        ["ar-occupational noun", "Occupational noun"],
+        ["ar-root", "س ف ن (s f n)"]
+      ],
+      "anlam": ["shipbuilder, boatwright"],
+      "okunus": ["saffān"],
+      "etimoloji": 3,
+      "anlam_tr": ["gemi inşacısı, sefine ustası"]
+    },
+    {
+      "madde": "سفانة",
+      "tur": "noun",
+      "baslik": "سِفَانَة • (sifāna) f",
+      "esanlamli": ["مَلَّاحِيَّة"],
+      "anlam": ["shipbuilding, boatwright’s art"],
+      "okunus": ["sifāna"],
+      "anlam_tr": ["gemi inşası, sefine yapımcılığı sanatı"]
+    },
+    {
+      "madde": "سفنت",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنت (form I)\n# سَفَنْتُ (safantu) /sa.fan.tu/: first-person singular past active of سَفَنَ (safana)\n# سَفَنْتَ (safanta) /sa.fan.ta/: second-person masculine singular past active of سَفَنَ (safana)\n# سَفَنْتِ (safanti) /sa.fan.ti/: second-person feminine singular past active of سَفَنَ (safana)\n# سَفَنَتْ (safanat) /sa.fa.nat/: third-person feminine singular past active of سَفَنَ (safana)\n# سُفِنْ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safantu", "safana", "safanta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنت",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنت (form II)\n# سَفَّنْتُ (saffantu) /saf.fan.tu/: first-person singular past active of سَفَّنَ (saffana)\n# سَفَّنْتَ (saffanta) /saf.fan.ta/: second-person masculine singular past active of سَفَّنَ (saffana)\n# سَفَّنْتِ (saffanti) /saf.fan.ti/: second-person feminine singular past active of سَفَّنَ (saffana)\n# سَفَّنَتْ (saffanat) /saf.fa.nat/: third-person feminine singular past active of سَفَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffantu", "saffana", "saffanta"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أسفن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "أسفن (form I)\n# أَسْفِنُ (ʔasfinu) /ʔas.fi.nu/: first-person singular non-past active indicative of سَفَنَ (safana)\n# أَسْفُنُ (ʔasfunu) /ʔas.fu.nu/: first-person singular non-past active indicative of سَفَنَ (safana)\n# أُسْفَنُ (ʔusfanu) /ʔus.fa.nu/: first-person singular non-past passive indicative of سَفَنَ (safana)\n# أَسْفِنَ (ʔasfina) /ʔas.fi.na/: first-person singular non-past active subjunc",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔasfinu", "safana", "ʔasfunu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "أسفن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "أسفن (form II)\n# أُسَفِّنُ (ʔusaffinu) /ʔu.saf.fi.nu/: first-person singular non-past active indicative of سَفَّنَ (saffana)\n# أُسَفَّنُ (ʔusaffanu) /ʔu.saf.fa.nu/: first-person singular non-past passive indicative of سَفَّنَ (saffana)\n# أُسَفِّنَ (ʔusaffina) /ʔu.saf.fi.na/: first-person singular non-past active subjunctive of سَفَّنَ (saffana)\n# أُسَفَّنَ (ʔusaffana) /ʔu.saf.fa.na/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔusaffinu", "saffana", "ʔusaffanu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنين",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفنين (form I)\n# تَسْفِنِينَ (tasfinīna) /tas.fi.niː.na/: second-person feminine singular non-past active indicative of سَفَنَ (safana)\n# تَسْفُنِينَ (tasfunīna) /tas.fu.niː.na/: second-person feminine singular non-past active indicative of سَفَنَ (safana)\n# تُسْفَنِينَ (tusfanīna) /tus.fa.niː.na/: second-person feminine singular non-past passive indicative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinīna", "safana", "tasfunīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنين",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفنين (form II)\n# تُسَفِّنِينَ (tusaffinīna) /tu.saf.fi.niː.na/: second-person feminine singular non-past active indicative of سَفَّنَ (saffana)\n# تُسَفَّنِينَ (tusaffanīna) /tu.saf.fa.niː.na/: second-person feminine singular non-past passive indicative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinīna", "saffana", "tusaffanīna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفن (form I)\n# تَسْفِنُ (tasfinu) /tas.fi.nu/: inflection of سَفَنَ (safana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَسْفُنُ (tasfunu) /tas.fu.nu/: inflection of سَفَنَ (safana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَسْفِ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinu", "safana", "tasfunu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفن (form II)\n# تُسَفِّنُ (tusaffinu) /tu.saf.fi.nu/: inflection of سَفَّنَ (saffana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُسَفِّنَّ (tusaffinna) /tu.saf.fin.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of سَفَّنَ (saffana)\n# تُسَفَّنُ (tusaffanu) /tu.saf.fa.nu/: inflect",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinu", "saffana", "tusaffinna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "يسفن (form I)\n# يَسْفِنُ (yasfinu) /jas.fi.nu/: third-person masculine singular non-past active indicative of سَفَنَ (safana)\n# يَسْفُنُ (yasfunu) /jas.fu.nu/: third-person masculine singular non-past active indicative of سَفَنَ (safana)\n# يَسْفِنَّ (yasfinna) /jas.fin.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of سَفَنَ (safana)\n# يَسْفُنَّ (yasfunna) /jas.fu",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yasfinu", "safana", "yasfunu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يسفن (form II)\n# يُسَفِّنُ (yusaffinu) /ju.saf.fi.nu/: third-person masculine singular non-past active indicative of سَفَّنَ (saffana)\n# يُسَفِّنَّ (yusaffinna) /ju.saf.fin.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of سَفَّنَ (saffana)\n# يُسَفَّنُ (yusaffanu) /ju.saf.fa.nu/: third-person masculine singular non-past passive indicative of سَفَّنَ (saffana)\n# يُ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yusaffinu", "saffana", "yusaffinna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفني",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفني (form I)\n# تَسْفِنِي (tasfinī) /tas.fi.niː/: second-person feminine singular non-past active subjunctive/jussive of سَفَنَ (safana)\n# تَسْفُنِي (tasfunī) /tas.fu.niː/: second-person feminine singular non-past active subjunctive/jussive of سَفَنَ (safana)\n# تُسْفَنِي (tusfanī) /tus.fa.niː/: second-person feminine singular non-past passive subjunctive/jussive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinī", "safana", "tasfunī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفني",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفني (form II)\n# تُسَفِّنِي (tusaffinī) /tu.saf.fi.niː/: second-person feminine singular non-past active subjunctive/jussive of سَفَّنَ (saffana)\n# تُسَفَّنِي (tusaffanī) /tu.saf.fa.niː/: second-person feminine singular non-past passive subjunctive/jussive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinī", "saffana", "tusaffanī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسفن",
+      "tur": "verb",
+      "baslik": "اسفن (form I)\n# اِسْفِنْ (isfin) /is.fin/: second-person masculine singular imperative of سَفَنَ (safana)\n# اُسْفُنْ (usfun) /us.fun/: second-person masculine singular imperative of سَفَنَ (safana)\n# اِسْفِنَّ (isfinna) /is.fin.na/: second-person feminine plural imperative of سَفَنَ (safana)\n# اُسْفُنَّ (usfunna) /us.fun.na/: second-person feminine plural imperative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["isfin", "safana", "usfun"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسفني",
+      "tur": "verb",
+      "baslik": "اسفني (form I)\n# اِسْفِنِي (isfinī) /is.fi.niː/: second-person feminine singular imperative of سَفَنَ (safana)\n# اُسْفُنِي (usfunī) /us.fu.niː/: second-person feminine singular imperative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["isfinī", "safana", "usfunī"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتما",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنتما (form I)\n# سَفَنْتُمَا (safantumā) /sa.fan.tu.maː/: second-person dual past active of سَفَنَ (safana)\n# سُفِنْتُمَا (sufintumā) /su.fin.tu.maː/: second-person dual past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safantumā", "safana", "sufintumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتما",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنتما (form II)\n# سَفَّنْتُمَا (saffantumā) /saf.fan.tu.maː/: second-person dual past active of سَفَّنَ (saffana)\n# سُفِّنْتُمَا (suffintumā) /suf.fin.tu.maː/: second-person dual past passive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffantumā", "saffana", "suffintumā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنا (form I)\n# سَفَنَا (safanā) /sa.fa.naː/: third-person masculine dual past active of سَفَنَ (safana)\n# سَفَنَّا (safannā) /sa.fan.naː/: first-person plural past active of سَفَنَ (safana)\n# سُفِنَا (sufinā) /su.fi.naː/: third-person masculine dual past passive of سَفَنَ (safana)\n# سُفِنَّا (sufinnā) /su.fin.naː/: first-person plural past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safanā", "safana", "safannā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنا (form II)\n# سَفَّنَا (saffanā) /saf.fa.naː/: third-person masculine dual past active of سَفَّنَ (saffana)\n# سَفَّنَّا (saffannā) /saf.fan.naː/: first-person plural past active of سَفَّنَ (saffana)\n# سُفِّنَا (suffinā) /suf.fi.naː/: third-person masculine dual past passive of سَفَّنَ (saffana)\n# سُفِّنَّا (suffinnā) /suf.fin.naː/: first-person plural past passive of سَفَّنَ (saffana)\n# سَفِّنَ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffanā", "saffana", "saffannā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنتا (form I)\n# سَفَنَتَا (safanatā) /sa.fa.na.taː/: third-person feminine dual past active of سَفَنَ (safana)\n# سُفِنَتَا (sufinatā) /su.fi.na.taː/: third-person feminine dual past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safanatā", "safana", "sufinatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنتا (form II)\n# سَفَّنَتَا (saffanatā) /saf.fa.na.taː/: third-person feminine dual past active of سَفَّنَ (saffana)\n# سُفِّنَتَا (suffinatā) /suf.fi.na.taː/: third-person feminine dual past passive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffanatā", "saffana", "suffinatā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنان",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفنان (form I)\n# تَسْفِنَانِ (tasfināni) /tas.fi.naː.ni/: inflection of سَفَنَ (safana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تَسْفُنَانِ (tasfunāni) /tas.fu.naː.ni/: inflection of سَفَنَ (safana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُسْفَنَانِ (tusfanāni",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfināni", "safana", "tasfunāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنان",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفنان (form II)\n# تُسَفِّنَانِ (tusaffināni) /tu.saf.fi.naː.ni/: inflection of سَفَّنَ (saffana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُسَفَّنَانِ (tusaffanāni) /tu.saf.fa.naː.ni/: inflection of سَفَّنَ (saffana):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffināni", "saffana", "tusaffanāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنان",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "يسفنان (form I)\n# يَسْفِنَانِ (yasfināni) /jas.fi.naː.ni/: third-person masculine dual non-past active indicative of سَفَنَ (safana)\n# يَسْفُنَانِ (yasfunāni) /jas.fu.naː.ni/: third-person masculine dual non-past active indicative of سَفَنَ (safana)\n# يُسْفَنَانِ (yusfanāni) /jus.fa.naː.ni/: third-person masculine dual non-past passive indicative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yasfināni", "safana", "yasfunāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنان",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يسفنان (form II)\n# يُسَفِّنَانِ (yusaffināni) /ju.saf.fi.naː.ni/: third-person masculine dual non-past active indicative of سَفَّنَ (saffana)\n# يُسَفَّنَانِ (yusaffanāni) /ju.saf.fa.naː.ni/: third-person masculine dual non-past passive indicative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yusaffināni", "saffana", "yusaffanāni"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفنا (form I)\n# تَسْفِنَا (tasfinā) /tas.fi.naː/: inflection of سَفَنَ (safana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تَسْفُنَا (tasfunā) /tas.fu.naː/: inflection of سَفَنَ (safana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# ت",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinā", "safana", "tasfunā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفنا (form II)\n# تُسَفِّنَا (tusaffinā) /tu.saf.fi.naː/: inflection of سَفَّنَ (saffana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُسَفَّنَا (tusaffanā) /tu.saf.fa.naː/: inflection of سَفَّنَ (saffana):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinā", "saffana", "tusaffanā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "يسفنا (form I)\n# يَسْفِنَا (yasfinā) /jas.fi.naː/: third-person masculine dual non-past active subjunctive/jussive of سَفَنَ (safana)\n# يَسْفُنَا (yasfunā) /jas.fu.naː/: third-person masculine dual non-past active subjunctive/jussive of سَفَنَ (safana)\n# يُسْفَنَا (yusfanā) /jus.fa.naː/: third-person masculine dual non-past passive subjunctive/jussive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yasfinā", "safana", "yasfunā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يسفنا (form II)\n# يُسَفِّنَا (yusaffinā) /ju.saf.fi.naː/: third-person masculine dual non-past active subjunctive/jussive of سَفَّنَ (saffana)\n# يُسَفَّنَا (yusaffanā) /ju.saf.fa.naː/: third-person masculine dual non-past passive subjunctive/jussive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yusaffinā", "saffana", "yusaffanā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسفنا",
+      "tur": "verb",
+      "baslik": "اسفنا (form I)\n# اِسْفِنَا (isfinā) /is.fi.naː/: second-person dual imperative of سَفَنَ (safana)\n# اُسْفُنَا (usfunā) /us.fu.naː/: second-person dual imperative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["isfinā", "safana", "usfunā"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتم",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنتم (form I)\n# سَفَنْتُمْ (safantum) /sa.fan.tum/: second-person masculine plural past active of سَفَنَ (safana)\n# سُفِنْتُمْ (sufintum) /su.fin.tum/: second-person masculine plural past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safantum", "safana", "sufintum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتم",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنتم (form II)\n# سَفَّنْتُمْ (saffantum) /saf.fan.tum/: second-person masculine plural past active of سَفَّنَ (saffana)\n# سُفِّنْتُمْ (suffintum) /suf.fin.tum/: second-person masculine plural past passive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffantum", "saffana", "suffintum"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنوا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنوا (form I)\n# سَفَنُوا (safanū) /sa.fa.nuː/: third-person masculine plural past active of سَفَنَ (safana)\n# سُفِنُوا (sufinū) /su.fi.nuː/: third-person masculine plural past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safanū", "safana", "sufinū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنوا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنوا (form II)\n# سَفَّنُوا (saffanū) /saf.fa.nuː/: third-person masculine plural past active of سَفَّنَ (saffana)\n# سُفِّنُوا (suffinū) /suf.fi.nuː/: third-person masculine plural past passive of سَفَّنَ (saffana)\n# سَفِّنُوا (saffinū) /saf.fi.nuː/: second-person masculine plural imperative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffanū", "saffana", "suffinū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "سفنتن (form I)\n# سَفَنْتُنَّ (safantunna) /sa.fan.tun.na/: second-person feminine plural past active of سَفَنَ (safana)\n# سُفِنْتُنَّ (sufintunna) /su.fin.tun.na/: second-person feminine plural past passive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["safantunna", "safana", "sufintunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفنتن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "سفنتن (form II)\n# سَفَّنْتُنَّ (saffantunna) /saf.fan.tun.na/: second-person feminine plural past active of سَفَّنَ (saffana)\n# سُفِّنْتُنَّ (suffintunna) /suf.fin.tun.na/: second-person feminine plural past passive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffantunna", "saffana", "suffintunna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نسفن",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "نسفن (form I)\n# نَسْفِنُ (nasfinu) /nas.fi.nu/: first-person plural non-past active indicative of سَفَنَ (safana)\n# نَسْفُنُ (nasfunu) /nas.fu.nu/: first-person plural non-past active indicative of سَفَنَ (safana)\n# نُسْفَنُ (nusfanu) /nus.fa.nu/: first-person plural non-past passive indicative of سَفَنَ (safana)\n# نَسْفِنَ (nasfina) /nas.fi.na/: first-person plural non-past active subjunctive of ",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["nasfinu", "safana", "nasfunu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "نسفن",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "نسفن (form II)\n# نُسَفِّنُ (nusaffinu) /nu.saf.fi.nu/: first-person plural non-past active indicative of سَفَّنَ (saffana)\n# نُسَفَّنُ (nusaffanu) /nu.saf.fa.nu/: first-person plural non-past passive indicative of سَفَّنَ (saffana)\n# نُسَفِّنَ (nusaffina) /nu.saf.fi.na/: first-person plural non-past active subjunctive of سَفَّنَ (saffana)\n# نُسَفَّنَ (nusaffana) /nu.saf.fa.na/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nusaffinu", "saffana", "nusaffanu"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنون",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفنون (form I)\n# تَسْفِنُونَ (tasfinūna) /tas.fi.nuː.na/: second-person masculine plural non-past active indicative of سَفَنَ (safana)\n# تَسْفُنُونَ (tasfunūna) /tas.fu.nuː.na/: second-person masculine plural non-past active indicative of سَفَنَ (safana)\n# تُسْفَنُونَ (tusfanūna) /tus.fa.nuː.na/: second-person masculine plural non-past passive indicative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinūna", "safana", "tasfunūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنون",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفنون (form II)\n# تُسَفِّنُونَ (tusaffinūna) /tu.saf.fi.nuː.na/: second-person masculine plural non-past active indicative of سَفَّنَ (saffana)\n# تُسَفَّنُونَ (tusaffanūna) /tu.saf.fa.nuː.na/: second-person masculine plural non-past passive indicative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinūna", "saffana", "tusaffanūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنون",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "يسفنون (form I)\n# يَسْفِنُونَ (yasfinūna) /jas.fi.nuː.na/: third-person masculine plural non-past active indicative of سَفَنَ (safana)\n# يَسْفُنُونَ (yasfunūna) /jas.fu.nuː.na/: third-person masculine plural non-past active indicative of سَفَنَ (safana)\n# يُسْفَنُونَ (yusfanūna) /jus.fa.nuː.na/: third-person masculine plural non-past passive indicative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yasfinūna", "safana", "yasfunūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنون",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يسفنون (form II)\n# يُسَفِّنُونَ (yusaffinūna) /ju.saf.fi.nuː.na/: third-person masculine plural non-past active indicative of سَفَّنَ (saffana)\n# يُسَفَّنُونَ (yusaffanūna) /ju.saf.fa.nuː.na/: third-person masculine plural non-past passive indicative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yusaffinūna", "saffana", "yusaffanūna"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنوا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "تسفنوا (form I)\n# تَسْفِنُوا (tasfinū) /tas.fi.nuː/: second-person masculine plural non-past active subjunctive/jussive of سَفَنَ (safana)\n# تَسْفُنُوا (tasfunū) /tas.fu.nuː/: second-person masculine plural non-past active subjunctive/jussive of سَفَنَ (safana)\n# تُسْفَنُوا (tusfanū) /tus.fa.nuː/: second-person masculine plural non-past passive subjunctive/jussive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["tasfinū", "safana", "tasfunū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "تسفنوا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "تسفنوا (form II)\n# تُسَفِّنُوا (tusaffinū) /tu.saf.fi.nuː/: second-person masculine plural non-past active subjunctive/jussive of سَفَّنَ (saffana)\n# تُسَفَّنُوا (tusaffanū) /tu.saf.fa.nuː/: second-person masculine plural non-past passive subjunctive/jussive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tusaffinū", "saffana", "tusaffanū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنوا",
+      "tur": "verb",
+      "etim_no": "1.1",
+      "baslik": "يسفنوا (form I)\n# يَسْفِنُوا (yasfinū) /jas.fi.nuː/: third-person masculine plural non-past active subjunctive/jussive of سَفَنَ (safana)\n# يَسْفُنُوا (yasfunū) /jas.fu.nuː/: third-person masculine plural non-past active subjunctive/jussive of سَفَنَ (safana)\n# يُسْفَنُوا (yusfanū) /jus.fa.nuː/: third-person masculine plural non-past passive subjunctive/jussive of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yasfinū", "safana", "yasfunū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "يسفنوا",
+      "tur": "verb",
+      "etim_no": "1.2",
+      "baslik": "يسفنوا (form II)\n# يُسَفِّنُوا (yusaffinū) /ju.saf.fi.nuː/: third-person masculine plural non-past active subjunctive/jussive of سَفَّنَ (saffana)\n# يُسَفَّنُوا (yusaffanū) /ju.saf.fa.nuː/: third-person masculine plural non-past passive subjunctive/jussive of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yusaffinū", "saffana", "yusaffanū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "اسفنوا",
+      "tur": "verb",
+      "baslik": "اسفنوا (form I)\n# اِسْفِنُوا (isfinū) /is.fi.nuː/: second-person masculine plural imperative of سَفَنَ (safana)\n# اُسْفُنُوا (usfunū) /us.fu.nuː/: second-person masculine plural imperative of سَفَنَ (safana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["isfinū", "safana", "usfunū"],
+      "etimoloji": 2
+    },
+    {
+      "madde": "سفني",
+      "tur": "verb",
+      "baslik": "سَفِّنِي • (saffinī) (form II) /saf.fi.niː/\n# second-person feminine singular imperative of سَفَّنَ (saffana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["saffinī", "saffana"],
+      "etimoloji": 2
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "From Aramaic סְפינִתָּא / ܣܦܻܝܢܬܳܐ (sǝp̄īntā).",
+      "kognatlar": [
+        ["סְפינִתָּא", "ספינתא#Aramaic"],
+        ["ܣܦܻܝܢܬܳܐ", "ܣܦܝܢܬܐ#Classical_Syriac"]
+      ]
+    },
+    {
+      "metin": "",
+      "kognatlar": []
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Occupational noun from the root س ف ن (s f n).",
+      "kognatlar": [
+        ["س ف ن", "Appendix:Arabic roots/س ف ن"]
+      ]
+    }
+  ],
+  "kuran": {
+    "gecis": 4,
+    "ilk": "18:71:6:2",
+    "tur": {
+      "N": 4
+    },
+    "bab": {},
+    "zaman_kip": {},
+    "fiil_ismi_ozellikleri": {},
+    "lemmalar": {
+      "سَفِينَة": 4
+    },
+    "bicimler": {
+      "سَّفِينَةِ": 2,
+      "سَّفِينَةُ": 1,
+      "سَفِينَةٍ": 1
+    },
+    "morfoloji_gecis": 4
+  },
+  "kelimeler": [
+    {
+      "lemma": "سَفِينَة",
+      "hal": "isim",
+      "bicimler": [
+        {
+          "kelime": "ٱلسَّفِينَةِ",
+          "ilk": "18:71",
+          "adet": 2,
+          "tr": "gemi",
+          "jeffery": {
+            "kaynak": "Arthur Jeffery, The Foreign Vocabulary of the Qur'ān (Baroda 1938; Brill yeniden basımı, yazıya geçirilmiş metin; Arapça yazılar yazı tipi bozuk olduğundan alınmadı)",
+            "translit": "Safīna",
+            "ayet_atiflari": "xviii, 71, 79; xxix, 15",
+            "ilk_baslik_dilleri": ["Syriac", "Jewish", "Christian"],
+            "metin": "xviii, 71, 79; xxix, 15. A ship. 1 See Goldziher in ZDMG, xxxii, 347 n. Fraenkel, Fremdw, 247; Schwally, Idioticon, 64. In Safaite  means an inscription; cf. Littman, Semitic Inscriptions, 113, 124, 127. 3 Hübschmann, Arm. Gramm, i, 317, and see Müller, in WZKM, viii, 284. 4 Syriac Influence, 85; Horovitz, KU, 68, n., is in doubt whether it is of Jewish or Syrian origin. As a matter of fact the heavenly scribes occur just as frequently in Jewish as in Christian books, so that a decision from the use of the word is impossible. 5 RES, iii, No. 1739. 2 172 foreign vocabulary of the qurĀn The reference in xviii is to the boat used by Moses and al-Khidr , and in xxix to Noah’s ark. to peel or pare The lexicographers fancifully derive it from <(f< <Z (cf. LA, xvii, 72). This, however, is denominative from which itself is not an Arabic word but the Pers. (¤ f< <Z an adze, .Ã which passed into Arabic through W@'.1 Guidi, Della Sede, 601, called attention to the fact that JfZ is a loan-word in Arabic, and the Semitic root is doubt- less  to cover in, which we find in Akk. sapannu = concealment, Phon.  a roof,2 and Aram. ; Heb.  to cover. The form   occurs in Heb. in the story of Jonah (Jonah i, 5),3 and in the Talmud and Targums   and    are commonly used. Even more commonly used are the Syr. W-+ )W-+, and as both the al-Khidr and Nūh  stories of the Qurān seem to have developed under Christian influence we might suspect the word there to be a borrowing from Syriac. It occurs, however, in the old poetry, e.g. Imruul Qais xx, 4 (Ahlwardt, Divans, 128); Div. Hudh, xviii, 3, etc., so one cannot venture to say more than that it came from some Aram. source, as an early borrowing into Arabic.",
+            "arapca": "سفينة"
+          }
+        },
+        {
+          "kelime": "ٱلسَّفِينَةُ",
+          "ilk": "18:79",
+          "adet": 1,
+          "tr": "gemi"
+        },
+        {
+          "kelime": "سَفِينَةٍ",
+          "ilk": "18:79",
+          "adet": 1,
+          "tr": "gemi"
+        }
+      ],
+      "tr": "gemi",
+      "nasil": "tasğîr · sülâsî · fu'ayle",
+      "adet": 4
+    }
+  ],
+  "mustak_kanit": [
+    [
+      "masdar · sülâsî mücerred",
+      0,
+      "fa'l",
+      "semâî aday",
+      "سَفْن",
+      "safn",
+      "Bir nesnenin kabuğunu soymak",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "masdar · sülâsî mücerred",
+      3,
+      "fa'al",
+      "semâî aday",
+      "سَفَن",
+      "safan",
+      "Pek sert deriye denir, keler derisi gibi",
+      "lugat",
+      "Kamus"
+    ],
+    ["masdar · sülâsî mücerred", 5, "fu'ul", "semâî aday", "سُفُن", "sufun", "Gemiler", "lugat", "Luggat"],
+    [
+      "masdar · sülâsî mücerred",
+      12,
+      "fi'āle",
+      "semâî aday",
+      "سِفَانَة",
+      "sifāna",
+      "Marangozluğa denir",
+      "lugat",
+      "Vikisözlük: shipbuilding, boatwright’s art · Kamus"
+    ],
+    [
+      "ism-i merre · bâb III",
+      0,
+      "fi'āl + tâ",
+      "aday",
+      "سِفَانَة",
+      "sifāna",
+      "Marangozluğa denir",
+      "lugat",
+      "Vikisözlük: shipbuilding, boatwright’s art · Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      1,
+      "fa'īl + müennes",
+      "semâî aday",
+      "سَفِينَة",
+      "safīna",
+      "Gemi",
+      "lugat",
+      "Vikisözlük: ship, vessel · Luggat"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      28,
+      "fa'al",
+      "semâî aday",
+      "سَفَن",
+      "safan",
+      "Pek sert deriye denir, keler derisi gibi",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "sıfat-ı müşebbehe",
+      35,
+      "fa'l",
+      "semâî aday",
+      "سَفْن",
+      "safn",
+      "Bir nesnenin kabuğunu soymak",
+      "lugat",
+      "Kamus"
+    ],
+    ["sıfat-ı müşebbehe", 42, "fu'ul", "semâî aday", "سُفُن", "sufun", "Gemiler", "lugat", "Luggat"],
+    [
+      "mübalağa",
+      0,
+      "fa''āl",
+      "semâî aday",
+      "سَفَّان",
+      "saffān",
+      "Nasîbîn ile Cezîre-i İbn Ömer beyninde bir nâhiye adıdır",
+      "lugat",
+      "Vikisözlük: shipbuilder, boatwright · Kamus"
+    ],
+    [
+      "mübalağa",
+      53,
+      "fa'īl + müennes",
+      "semâî aday",
+      "سَفِينَة",
+      "safīna",
+      "Gemi",
+      "lugat",
+      "Vikisözlük: ship, vessel · Luggat"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      5,
+      "fi'âle",
+      "semâî aday",
+      "سِفَانَة",
+      "sifāna",
+      "Marangozluğa denir",
+      "lugat",
+      "Vikisözlük: shipbuilding, boatwright’s art · Kamus"
+    ],
+    [
+      "ism-i masdar (aday: fiilin harflerinden eksik, masdar manalı)",
+      7,
+      "fa'l",
+      "semâî aday",
+      "سَفْن",
+      "safn",
+      "Bir nesnenin kabuğunu soymak",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      6,
+      "fa'l",
+      "semâî aday",
+      "سَفْن",
+      "safn",
+      "Bir nesnenin kabuğunu soymak",
+      "lugat",
+      "Kamus"
+    ],
+    [
+      "ism-i cins · ifrâdî (aday)",
+      7,
+      "fa'al",
+      "semâî aday",
+      "سَفَن",
+      "safan",
+      "Pek sert deriye denir, keler derisi gibi",
+      "lugat",
+      "Kamus"
+    ],
+    ["ism-i cins · ifrâdî (aday)", 12, "fu'ul", "semâî aday", "سُفُن", "sufun", "Gemiler", "lugat", "Luggat"],
+    [
+      "ism-i cins · cem‘î ve tekili (+tâ)",
+      7,
+      "fa'îl + tâ (tekili)",
+      "semâî aday",
+      "سَفِينَة",
+      "safīna",
+      "Gemi",
+      "lugat",
+      "Vikisözlük: ship, vessel · Luggat"
+    ],
+    ["cem‘-i mükesser (aday)", 5, "fu'ul", "semâî aday", "سُفُن", "sufun", "Gemiler", "lugat", "Luggat"],
+    [
+      "cem‘-i mükesser (aday)",
+      14,
+      "fa'al",
+      "semâî aday",
+      "سَفَن",
+      "safan",
+      "Pek sert deriye denir, keler derisi gibi",
+      "lugat",
+      "Kamus"
+    ],
+    ["cem‘-i mükesser (aday)", 20, "fe'âil", "semâî aday", "سَفَائِن", "safāʾin", "Gemiler", "lugat", "Luggat"]
+  ],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "whole.n.02",
+    "orta": "noun.artifact",
+    "ust": "cisim ve eşya",
+    "dayanak_synset": "vessel.n.02",
+    "dayanak_tanim": "a craft designed for water transportation",
+    "synset_sayisi": 2
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 9,
+      "merkez_kok": "سفك",
+      "merkez_mana": "Safk: dökmek, akıtmak (kan)",
+      "boy": 622
+    },
+    "orta": {
+      "kume": 43,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 77
+    },
+    "ince": {
+      "kume": 283,
+      "merkez_kok": "زنر",
+      "merkez_mana": "to belt, to gird",
+      "boy": 16
+    }
+  },
+  "wordnet": ["artifact.n.01"],
+  "muhassas": {
+    "kitap": "الدهور والأزمنة والأهوية والرياح",
+    "bab": "السفينة",
+    "kok_gecis": 133.8,
+    "kitapta_gecis": 82.5,
+    "zenginlesme": 4.98
+  },
+  "prototip": {
+    "karsilastirma_prototipi": "Cebel mihverî mana",
+    "yayilim": [
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "الإبل سفائن البرّ. وقال ذو الرمة:",
+        "prototipe_benzerlik": 0.723,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "طروقاً وجلب الرحل مشدودة به ... سفينة بر تحت خدي زمامها",
+        "prototipe_benzerlik": 0.348,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "س",
+        "prototipe_benzerlik": 0.368,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ف",
+        "prototipe_benzerlik": 0.406,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "هـ",
+        "prototipe_benzerlik": 0.412,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "فيه سفه وسفاه وسفاهة، وقد سفه الرجل فهو سفيه، وهم سفهاء، وسفه عليّ وتسافه. قال شتيم بن خويلد:",
+        "prototipe_benzerlik": 0.641,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وما خير عيش يرتجى إن تسافهت ... عديّ ولم يعطف من الحلم عازب",
+        "prototipe_benzerlik": 0.277,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وسفهه. نسبه إلى السفه، وسافهه مسافهة. وفي مثل \" سفيه لم يجد مسافهاً \" ويقال: سفه حلمه ورأيه ونفسه.",
+        "prototipe_benzerlik": 0.65,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ومن المجاز: ثوب سفيه. رديء النسج كما يقال: سخيف. وزمام سفيه: مضطرب وذلك لمرح الناقة ومنازعتها إياه. قال ذو الرمة:",
+        "prototipe_benzerlik": 0.291,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وأبيض موشى القميص نصبته ... إلى جنب مقلاق سفيه جديلها",
+        "prototipe_benzerlik": 0.5,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وناقة سفيهة الزمام. وسفهت أحلامهم. والناقة تسافه الطريق إذا أقبلت عليه بسير شديد. قال:",
+        "prototipe_benzerlik": 0.595,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أحدو مطيّات وقوماً تعساً ... مسافهات معملاً موعساً",
+        "prototipe_benzerlik": 0.636,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وسافه الشراب: شربه جزافاً بغير تقدير. قال الشماخ:",
+        "prototipe_benzerlik": 0.584,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "فبت كأنني سافهت صرفاً ... معتقة حمياها تدور",
+        "prototipe_benzerlik": 0.452,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وطعام مسفهة: يبعث على كثرة شرب الماء. وسفهت الطعنة: أسرع منها الدم وخف. وفي مثل \" قرارة تسفهت قراراً \" وهي الضأن. وتسفهت الرياح الغصون: تفيأتها. قال ذو الرمة:",
+        "prototipe_benzerlik": 0.685,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "مشين كما اهتزت رماح تسفهت ... أعاليها مر الرياح النواسم",
+        "prototipe_benzerlik": 0.48,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "س ف",
+        "prototipe_benzerlik": 0.353,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وبغلة سفواء: بيّنة السفا وهو خفة الناصية وهو محمود في البغال والحمير، مذموم في الخيل. قال:",
+        "prototipe_benzerlik": 0.496,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "جاءت به معتجرا في برده ... سفواء تخدى بنسيج وحده",
+        "prototipe_benzerlik": 0.53,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وقال سلامة:",
+        "prototipe_benzerlik": 0.515,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ليس بأسفى ولا أقنى ولا سفل",
+        "prototipe_benzerlik": 0.315,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وطار سفا السنبل وهو شوكه. والريح تسفي التراب والورق: تذروه، وسفت عليه الرياح، ولعبت به السوافي. وتراب ساف كعيشة راضية. وقال أبو بكر الصديق رضي الله تعالى عنه:",
+        "prototipe_benzerlik": 0.226,
+        "halka": "uzak"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "أو يهلكوا كهلاك عاد قبلهم ... بهبوب ريح ذات ساف حاصب",
+        "prototipe_benzerlik": 0.414,
+        "halka": "orta"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "ومن المجاز: ريح سفواء: من السفا وهو السفه كما قيل: ريح هوجاء. قال:",
+        "prototipe_benzerlik": 0.684,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "سفواء هوجاء نؤوج الغدوه",
+        "prototipe_benzerlik": 0.54,
+        "halka": "yakın"
+      },
+      {
+        "kaynak": "Zemahşerî mecaz kolu",
+        "metin": "وقولهم: بغلة سفواء: يحمل على هذا بمعنى السريعة المرّ كالريح.",
+        "prototipe_benzerlik": 0.616,
+        "halka": "yakın"
+      }
+    ],
+    "ortalama_benzerlik": 0.49
+  }
+}

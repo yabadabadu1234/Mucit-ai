@@ -1,0 +1,798 @@
+{
+  "kok": "خمن",
+  "tur": "fiil",
+  "tur_guven": "zayıf",
+  "tur_dayanak": ["claude-hukmu"],
+  "lugat_fiil": true,
+  "tur_kuran": {
+    "fiil": 0,
+    "isim": 0
+  },
+  "sinif": "sâlim",
+  "ses": {
+    "harf": "خ",
+    "fasil": "خم",
+    "mahrec": "halkiyye",
+    "bolge": "halk"
+  },
+  "zemahseri": {
+    "hakikat": "قل فيه بالتخمين أي بالوهم والتقدير، وخمّن كذا إذا حزره، وخمنه يخنه خمناً.",
+    "mecaz_var": false
+  },
+  "ontoloji": [
+    {
+      "id": "45891",
+      "arapca": [
+        "ظَنَّ",
+        "ظَنَّ بـ",
+        "خَمَّنَ",
+        "خُيِّلَ إلى",
+        "خُيِّلَ ل",
+        "تَخَيَّلَ",
+        "تَخَيَّلَ ل",
+        "تَنَبَّأَ",
+        "تَنَبَّأَ ب",
+        "اِنْتَظَرَ",
+        "اِرْتَقَبَ",
+        "تَرَقَّبَ",
+        "تَوَهُّمٌ",
+        "تَوَهَّمَ",
+        "عَدَّ",
+        "تَوَقَّعَ",
+        "تَصَوَّرَ",
+        "تَصَوَّرَ ل",
+        "تَكَهَّنَ",
+        "تَكَهَّنَ ب",
+        "تَكَهَّنَ ل",
+        "شَكٌّ",
+        "شَكَّ",
+        "شَكَّ ب",
+        "شَكَّ في",
+        "قَدَّرَ",
+        "رَأَى3",
+        "حَسِبَ",
+        "اِعْتَقَدَ",
+        "اِعْتَقَدَ ب",
+        "رَجْمٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "توقّع حدوث شيء ما وانتظر حدوثه",
+      "misal": "لقد _ مركز الأرصاد الجوية بوصل منخفضٍ جوي شديد البرودة في ساعات الليل المتأخرة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46162",
+      "arapca": ["تَكَهُّنٌ", "تَخْمِينٌ", "تَقْدِيرٌ", "تَنْجِيمٌ", "نُبُوءَةٌ", "حَدْسٌ"],
+      "ingilizce": [],
+      "tanim": "عملية نفسيّة يتردّد معها الذِّهن بين الإثبات والنّفي، دون إصدار حكم أو بإصدار حكم غير ثابت",
+      "misal": "حين تقوم قارئة الأبراج ب_ لأحداث اليوم،  اقول في عقلي لو كان حقيقة لأصبح الكل عرّافا لمستقبله",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46258",
+      "arapca": [
+        "تَكَهُّنٌ",
+        "تَوَقُّعٌ",
+        "عَدٌّ",
+        "تَوَهُّمٌ",
+        "حُسْبَانٌ",
+        "حِسْبَانٌ",
+        "ظَنٌّ",
+        "تَخْمِينٌ",
+        "تَقْدِيرٌ",
+        "زَعْمٌ",
+        "شَكٌّ",
+        "رَجْمٌ",
+        "حَدْسٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "عملية تنبؤ نفسي قد يتعمد على معطيات ملموسة عن حدث لم يحدث بعد أو عن حدث انقضى",
+      "misal": "كانت نتائج المباراة عكس _ مدرب الفريق",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46417",
+      "arapca": [
+        "اِرْتِيَابٌ",
+        "تَكَهُّنٌ",
+        "ظَنَّ",
+        "ظَنَّ بـ",
+        "تَوَهُّمٌ",
+        "حُسْبَانٌ",
+        "حَزَرَ",
+        "رِيبَةٌ",
+        "رَيْبٌ",
+        "تَخْمِينٌ",
+        "اِلْتِبَاسٌ",
+        "ظِنَّةٌ",
+        "تَقْدِيرٌ",
+        "زَعْمٌ",
+        "شَكٌّ",
+        "رَجْمٌ",
+        "مُرْيَةٌ",
+        "مِرْيَةٌ",
+        "حَدْسٌ",
+        "اِدِّعَاءٌ"
+      ],
+      "ingilizce": [],
+      "tanim": "تمثَّل شيءٍ وتخيَّله ، سواء كان في الوجود أَو لم يكن",
+      "misal": "ال_ يوقع في الخلاف مع الآخرين",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "46938",
+      "arapca": ["ظَنَّ", "ظَنَّ بـ", "خَمَّنَ", "حَزَرَ", "حَدَسَ", "حَدَسَ ب", "حَدَسَ في", "قَدَّرَ", "حَسِبَ", "حَسَبَ"],
+      "ingilizce": [],
+      "tanim": "تملّكه شعور بخصوص أمر معين قبل وقوعه يقين تدبر وتفكير وليس يقين عيان",
+      "misal": "أعظم الإثم إذا رأى الإنسان فعلا _ السوء قبل الخير فيما رأى",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "47551",
+      "arapca": [
+        "ظَنَّ",
+        "ظَنَّ بـ",
+        "خَمَّنَ",
+        "خالَ2",
+        "خالَ على",
+        "تَخَيَّلَ",
+        "تَخَيَّلَ ل",
+        "تَوَهَّمَ",
+        "حَجا",
+        "عَدَّ",
+        "تَصَوَّرَ",
+        "تَصَوَّرَ ل",
+        "زَعَمَ",
+        "قَدَّرَ",
+        "حَسِبَ",
+        "اِعْتَقَدَ",
+        "اِعْتَقَدَ ب"
+      ],
+      "ingilizce": [],
+      "tanim": "عَلِمَ الشيء في ذهنه واعتَقَدَ حُدوثَهُ",
+      "misal": "_ الأمْرَ هَزْلاً",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48487",
+      "arapca": ["خَمَّنَ", "قَوَّمَ", "ثَمَّنَ", "سَعَّرَ", "قَدَّرَ"],
+      "ingilizce": [],
+      "tanim": "وَضَع سِعراً للشيء على سبيل الافتراض بناء على معطيات معينة",
+      "misal": "_ البائع ثمن البضاعة",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "48707",
+      "arapca": ["تَوَقُّعٌ", "عَدٌّ", "تَوَهُّمٌ", "حُسْبَانٌ", "حِسْبَانٌ", "ظَنٌّ", "تَخْمِينٌ", "زَعْمٌ", "اِعْتِبارٌ"],
+      "ingilizce": [],
+      "tanim": "مصدر لفعل توقع الشيء",
+      "misal": "أخطأ تامر في _ه بأن اليوم مشمس",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "52848",
+      "arapca": ["حَدْسِيَّةٌ", "تَخْمِينٌ", "تَقْدِيرٌ", "حِسَابٌ", "تَقْيِيمٌ"],
+      "ingilizce": [],
+      "tanim": "عملية تَوَقُّع كمية الشيء أو مقدار ناتجه",
+      "misal": "انتهى التاجر من _ حجم أرباحه لهذا العام",
+      "veri_kaynagi": "43",
+      "ust": []
+    },
+    {
+      "id": "303016053",
+      "arapca": ["خَمَّنَ"],
+      "ingilizce": [],
+      "tanim": "خمَّن الشَّيءَ:- قدَّره وثمَّنه خمَّن محصولاً/ سلعةً/ ضريبة \".\"",
+      "misal": "",
+      "veri_kaynagi": "303",
+      "ust": [
+        ["alt_tur_of", "455000346", "appraisal process"]
+      ]
+    }
+  ],
+  "vikisozluk": [
+    {
+      "madde": "خمن",
+      "tur": "verb",
+      "baslik": "خَمَّنَ • (ḵammana) II (non-past يُخَمِّنُ (yuḵamminu), verbal noun تَخْمِين (taḵmīn))",
+      "etim_sablon": [
+        ["ar-root", "خ م ل (ḵ m l)"]
+      ],
+      "anlam": ["to conjecture, to guess, to presume, to ween, to surmise"],
+      "okunus": ["ḵammana"],
+      "torunlar": [
+        ["aeb", "خمم", "ḵammem"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 0
+    },
+    {
+      "madde": "خميني",
+      "tur": "name",
+      "baslik": "خُمَيْنِيّ • (ḵumayniyy) m or f",
+      "anlam": ["a transliteration of the Persian surname خمینی (xomeyni)"],
+      "okunus": ["ḵumayniyy"],
+      "ipa": ["/xu.maj.nijj/"],
+      "bag": "müştak",
+      "etimoloji": 1
+    },
+    {
+      "madde": "تخميني",
+      "tur": "adj",
+      "baslik": "تَخْمِينِيّ • (taḵmīniyy) (feminine تَخْمِينِيَّة (taḵmīniyya), masculine plural تَخْمِينِيُّون (taḵmīniyyūn), feminine plural تَخْمِينِيَّات (taḵmīniyyāt))",
+      "anlam": ["speculative, presumptive"],
+      "okunus": ["taḵmīniyy"],
+      "ipa": ["/tax.miː.nijj/"],
+      "torunlar": [
+        ["az", "təxmini", ""],
+        ["fa", "تخمینی", ""],
+        ["ota", "تخمینی", ""],
+        ["uz", "taxminiy", ""]
+      ],
+      "bag": "müştak",
+      "etimoloji": 2
+    },
+    {
+      "madde": "مخمن",
+      "tur": "adj",
+      "baslik": "مُخَمَّن • (muḵamman)",
+      "etim_sablon": [
+        ["ar-passive participle", "Derived from the passive participle"]
+      ],
+      "anlam": ["estimated, guessed"],
+      "okunus": ["muḵamman"],
+      "ipa": ["/mu.xam.man/"],
+      "torunlar": [
+        ["fa", "مخمن", ""],
+        ["ota", "مخمن", "muhammen"]
+      ],
+      "bag": "müştak",
+      "etimoloji": 3
+    },
+    {
+      "madde": "تخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمن (form I)\n# تَخْمُنُ (taḵmunu) /tax.mu.nu/: inflection of خَمَنَ (ḵamana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تَخْمُنَّ (taḵmunna) /tax.mun.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of خَمَنَ (ḵamana)\n# تَخْمُنَ (taḵmuna) /tax.mu.na/: inflection of خَمَنَ (ḵamana):",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunu", "ḵamana", "taḵmunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمن",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تخمن (form II)\n# تُخَمِّنُ (tuḵamminu) /tu.xam.mi.nu/: inflection of خَمَّنَ (ḵammana):\n## second-person masculine singular non-past active indicative\n## third-person feminine singular non-past active indicative\n# تُخَمِّنَّ (tuḵamminna) /tu.xam.min.na/: second-person feminine plural non-past active indicative/subjunctive/jussive of خَمَّنَ (ḵammana)\n# تُخَمَّنُ (tuḵammanu) /tu.xam.ma.nu/: inflect",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminu", "ḵammana", "tuḵamminna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تَخْمُنَا • (taḵmunā) (form I) /tax.mu.naː/\n# inflection of خَمَنَ (ḵamana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunā", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنا",
+      "tur": "verb",
+      "etim_no": "3",
+      "baslik": "تخمنا (form II)\n# تُخَمِّنَا (tuḵamminā) /tu.xam.mi.naː/: inflection of خَمَّنَ (ḵammana):\n## second-person dual non-past active subjunctive/jussive\n## third-person feminine dual non-past active subjunctive/jussive\n# تُخَمَّنَا (tuḵammanā) /tu.xam.ma.naː/: inflection of خَمَّنَ (ḵammana):\n## second-person dual non-past passive subjunctive/jussive\n## third-person feminine dual non-past passive subj",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminā", "ḵammana", "tuḵammanā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتما",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خَمَنْتُمَا • (ḵamantumā) (form I) /xa.man.tu.maː/\n# second-person dual past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamantumā", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتما",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنتما (form II)\n# خَمَّنْتُمَا (ḵammantumā) /xam.man.tu.maː/: second-person dual past active of خَمَّنَ (ḵammana)\n# خُمِّنْتُمَا (ḵummintumā) /xum.min.tu.maː/: second-person dual past passive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammantumā", "ḵammana", "ḵummintumā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتم",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خَمَنْتُمْ • (ḵamantum) (form I) /xa.man.tum/\n# second-person masculine plural past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamantum", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتم",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنتم (form II)\n# خَمَّنْتُمْ (ḵammantum) /xam.man.tum/: second-person masculine plural past active of خَمَّنَ (ḵammana)\n# خُمِّنْتُمْ (ḵummintum) /xum.min.tum/: second-person masculine plural past passive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammantum", "ḵammana", "ḵummintum"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خَمَنَتَا • (ḵamanatā) (form I) /xa.ma.na.taː/\n# third-person feminine dual past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamanatā", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنتا (form II)\n# خَمَّنَتَا (ḵammanatā) /xam.ma.na.taː/: third-person feminine dual past active of خَمَّنَ (ḵammana)\n# خُمِّنَتَا (ḵumminatā) /xum.mi.na.taː/: third-person feminine dual past passive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammanatā", "ḵammana", "ḵumminatā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خمنا (form I)\n# خَمَنَا (ḵamanā) /xa.ma.naː/: third-person masculine dual past active of خَمَنَ (ḵamana)\n# خَمَنَّا (ḵamannā) /xa.man.naː/: first-person plural past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamanā", "ḵamana", "ḵamannā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنا (form II)\n# خَمَّنَا (ḵammanā) /xam.ma.naː/: third-person masculine dual past active of خَمَّنَ (ḵammana)\n# خَمَّنَّا (ḵammannā) /xam.man.naː/: first-person plural past active of خَمَّنَ (ḵammana)\n# خُمِّنَا (ḵumminā) /xum.mi.naː/: third-person masculine dual past passive of خَمَّنَ (ḵammana)\n# خُمِّنَّا (ḵumminnā) /xum.min.naː/: first-person plural past passive of خَمَّنَ (ḵammana)\n# خَمِّنَ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammanā", "ḵammana", "ḵammannā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنت",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خمنت (form I)\n# خَمَنْتُ (ḵamantu) /xa.man.tu/: first-person singular past active of خَمَنَ (ḵamana)\n# خَمَنْتَ (ḵamanta) /xa.man.ta/: second-person masculine singular past active of خَمَنَ (ḵamana)\n# خَمَنْتِ (ḵamanti) /xa.man.ti/: second-person feminine singular past active of خَمَنَ (ḵamana)\n# خَمَنَتْ (ḵamanat) /xa.ma.nat/: third-person feminine singular past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamantu", "ḵamana", "ḵamanta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنت",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنت (form II)\n# خَمَّنْتُ (ḵammantu) /xam.man.tu/: first-person singular past active of خَمَّنَ (ḵammana)\n# خَمَّنْتَ (ḵammanta) /xam.man.ta/: second-person masculine singular past active of خَمَّنَ (ḵammana)\n# خَمَّنْتِ (ḵammanti) /xam.man.ti/: second-person feminine singular past active of خَمَّنَ (ḵammana)\n# خَمَّنَتْ (ḵammanat) /xam.ma.nat/: third-person feminine singular past active of خَمَّ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammantu", "ḵammana", "ḵammanta"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خَمَنْتُنَّ • (ḵamantunna) (form I) /xa.man.tun.na/\n# second-person feminine plural past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamantunna", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنتن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنتن (form II)\n# خَمَّنْتُنَّ (ḵammantunna) /xam.man.tun.na/: second-person feminine plural past active of خَمَّنَ (ḵammana)\n# خُمِّنْتُنَّ (ḵummintunna) /xum.min.tun.na/: second-person feminine plural past passive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammantunna", "ḵammana", "ḵummintunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "خَمَنُوا • (ḵamanū) (form I) /xa.ma.nuː/\n# third-person masculine plural past active of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ḵamanū", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمنوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "خمنوا (form II)\n# خَمَّنُوا (ḵammanū) /xam.ma.nuː/: third-person masculine plural past active of خَمَّنَ (ḵammana)\n# خُمِّنُوا (ḵumminū) /xum.mi.nuː/: third-person masculine plural past passive of خَمَّنَ (ḵammana)\n# خَمِّنُوا (ḵamminū) /xam.mi.nuː/: second-person masculine plural imperative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵammanū", "ḵammana", "ḵumminū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يخمن (form I)\n# يَخْمُنُ (yaḵmunu) /jax.mu.nu/: third-person masculine singular non-past active indicative of خَمَنَ (ḵamana)\n# يَخْمُنَّ (yaḵmunna) /jax.mun.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of خَمَنَ (ḵamana)\n# يُخْمَنُ (yuḵmanu) /jux.ma.nu/: third-person masculine singular non-past passive indicative of خَمَنَ (ḵamana)\n# يَخْمُنَ (yaḵmuna) /jax.mu.",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵmunu", "ḵamana", "yaḵmunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخمن (form II)\n# يُخَمِّنُ (yuḵamminu) /ju.xam.mi.nu/: third-person masculine singular non-past active indicative of خَمَّنَ (ḵammana)\n# يُخَمِّنَّ (yuḵamminna) /ju.xam.min.na/: third-person feminine plural non-past active indicative/subjunctive/jussive of خَمَّنَ (ḵammana)\n# يُخَمَّنُ (yuḵammanu) /ju.xam.ma.nu/: third-person masculine singular non-past passive indicative of خَمَّنَ (ḵammana)\n# يُ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵamminu", "ḵammana", "yuḵamminna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "أخمن (form I)\n# أَخْمُنُ (ʔaḵmunu) /ʔax.mu.nu/: first-person singular non-past active indicative of خَمَنَ (ḵamana)\n# أَخْمُنَ (ʔaḵmuna) /ʔax.mu.na/: first-person singular non-past active subjunctive of خَمَنَ (ḵamana)\n# أَخْمُنْ (ʔaḵmun) /ʔax.mun/: first-person singular non-past active jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["ʔaḵmunu", "ḵamana", "ʔaḵmuna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "أخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "أخمن (form II)\n# أُخَمِّنُ (ʔuḵamminu) /ʔu.xam.mi.nu/: first-person singular non-past active indicative of خَمَّنَ (ḵammana)\n# أُخَمَّنُ (ʔuḵammanu) /ʔu.xam.ma.nu/: first-person singular non-past passive indicative of خَمَّنَ (ḵammana)\n# أُخَمِّنَ (ʔuḵammina) /ʔu.xam.mi.na/: first-person singular non-past active subjunctive of خَمَّنَ (ḵammana)\n# أُخَمَّنَ (ʔuḵammana) /ʔu.xam.ma.na/: first-person ",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ʔuḵamminu", "ḵammana", "ʔuḵammanu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَخْمُنَانِ • (yaḵmunāni) (form I) /jax.mu.naː.ni/\n# third-person masculine dual non-past active indicative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵmunāni", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخمنان (form II)\n# يُخَمِّنَانِ (yuḵammināni) /ju.xam.mi.naː.ni/: third-person masculine dual non-past active indicative of خَمَّنَ (ḵammana)\n# يُخَمَّنَانِ (yuḵammanāni) /ju.xam.ma.naː.ni/: third-person masculine dual non-past passive indicative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵammināni", "ḵammana", "yuḵammanāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنان",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخْمُنَانِ • (taḵmunāni) (form I) /tax.mu.naː.ni/\n# inflection of خَمَنَ (ḵamana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunāni", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنان",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمنان (form II)\n# تُخَمِّنَانِ (tuḵammināni) /tu.xam.mi.naː.ni/: inflection of خَمَّنَ (ḵammana):\n## second-person dual non-past active indicative\n## third-person feminine dual non-past active indicative\n# تُخَمَّنَانِ (tuḵammanāni) /tu.xam.ma.naː.ni/: inflection of خَمَّنَ (ḵammana):\n## second-person dual non-past passive indicative\n## third-person feminine dual non-past passive indicative",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵammināni", "ḵammana", "tuḵammanāni"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنين",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخْمُنِينَ • (taḵmunīna) (form I) /tax.mu.niː.na/\n# second-person feminine singular non-past active indicative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunīna", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنين",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمنين (form II)\n# تُخَمِّنِينَ (tuḵamminīna) /tu.xam.mi.niː.na/: second-person feminine singular non-past active indicative of خَمَّنَ (ḵammana)\n# تُخَمَّنِينَ (tuḵammanīna) /tu.xam.ma.niː.na/: second-person feminine singular non-past passive indicative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminīna", "ḵammana", "tuḵammanīna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نخمن",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "نخمن (form I)\n# نَخْمُنُ (naḵmunu) /nax.mu.nu/: first-person plural non-past active indicative of خَمَنَ (ḵamana)\n# نَخْمُنَ (naḵmuna) /nax.mu.na/: first-person plural non-past active subjunctive of خَمَنَ (ḵamana)\n# نَخْمُنْ (naḵmun) /nax.mun/: first-person plural non-past active jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["naḵmunu", "ḵamana", "naḵmuna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "نخمن",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "نخمن (form II)\n# نُخَمِّنُ (nuḵamminu) /nu.xam.mi.nu/: first-person plural non-past active indicative of خَمَّنَ (ḵammana)\n# نُخَمَّنُ (nuḵammanu) /nu.xam.ma.nu/: first-person plural non-past passive indicative of خَمَّنَ (ḵammana)\n# نُخَمِّنَ (nuḵammina) /nu.xam.mi.na/: first-person plural non-past active subjunctive of خَمَّنَ (ḵammana)\n# نُخَمَّنَ (nuḵammana) /nu.xam.ma.na/: first-person plural",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["nuḵamminu", "ḵammana", "nuḵammanu"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخْمُنُونَ • (taḵmunūna) (form I) /tax.mu.nuː.na/\n# second-person masculine plural non-past active indicative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunūna", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمنون (form II)\n# تُخَمِّنُونَ (tuḵamminūna) /tu.xam.mi.nuː.na/: second-person masculine plural non-past active indicative of خَمَّنَ (ḵammana)\n# تُخَمَّنُونَ (tuḵammanūna) /tu.xam.ma.nuː.na/: second-person masculine plural non-past passive indicative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminūna", "ḵammana", "tuḵammanūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنون",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَخْمُنُونَ • (yaḵmunūna) (form I) /jax.mu.nuː.na/\n# third-person masculine plural non-past active indicative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵmunūna", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنون",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخمنون (form II)\n# يُخَمِّنُونَ (yuḵamminūna) /ju.xam.mi.nuː.na/: third-person masculine plural non-past active indicative of خَمَّنَ (ḵammana)\n# يُخَمَّنُونَ (yuḵammanūna) /ju.xam.ma.nuː.na/: third-person masculine plural non-past passive indicative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵamminūna", "ḵammana", "yuḵammanūna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَخْمُنَا • (yaḵmunā) (form I) /jax.mu.naː/\n# third-person masculine dual non-past active subjunctive/jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵmunā", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخمنا (form II)\n# يُخَمِّنَا (yuḵamminā) /ju.xam.mi.naː/: third-person masculine dual non-past active subjunctive/jussive of خَمَّنَ (ḵammana)\n# يُخَمَّنَا (yuḵammanā) /ju.xam.ma.naː/: third-person masculine dual non-past passive subjunctive/jussive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵamminā", "ḵammana", "yuḵammanā"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخْمُنُوا • (taḵmunū) (form I) /tax.mu.nuː/\n# second-person masculine plural non-past active subjunctive/jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunū", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمنوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمنوا (form II)\n# تُخَمِّنُوا (tuḵamminū) /tu.xam.mi.nuː/: second-person masculine plural non-past active subjunctive/jussive of خَمَّنَ (ḵammana)\n# تُخَمَّنُوا (tuḵammanū) /tu.xam.ma.nuː/: second-person masculine plural non-past passive subjunctive/jussive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminū", "ḵammana", "tuḵammanū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمني",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "تَخْمُنِي • (taḵmunī) (form I) /tax.mu.niː/\n# second-person feminine singular non-past active subjunctive/jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["taḵmunī", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "تخمني",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "تخمني (form II)\n# تُخَمِّنِي (tuḵamminī) /tu.xam.mi.niː/: second-person feminine singular non-past active subjunctive/jussive of خَمَّنَ (ḵammana)\n# تُخَمَّنِي (tuḵammanī) /tu.xam.ma.niː/: second-person feminine singular non-past passive subjunctive/jussive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["tuḵamminī", "ḵammana", "tuḵammanī"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اخمن",
+      "tur": "verb",
+      "baslik": "اخمن (form I)\n# اُخْمُنْ (uḵmun) /ux.mun/: second-person masculine singular imperative of خَمَنَ (ḵamana)\n# اُخْمُنَّ (uḵmunna) /ux.mun.na/: second-person feminine plural imperative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḵmun", "ḵamana", "uḵmunna"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنوا",
+      "tur": "verb",
+      "etim_no": "1",
+      "baslik": "يَخْمُنُوا • (yaḵmunū) (form I) /jax.mu.nuː/\n# third-person masculine plural non-past active subjunctive/jussive of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["yaḵmunū", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "يخمنوا",
+      "tur": "verb",
+      "etim_no": "2",
+      "baslik": "يخمنوا (form II)\n# يُخَمِّنُوا (yuḵamminū) /ju.xam.mi.nuː/: third-person masculine plural non-past active subjunctive/jussive of خَمَّنَ (ḵammana)\n# يُخَمَّنُوا (yuḵammanū) /ju.xam.ma.nuː/: third-person masculine plural non-past passive subjunctive/jussive of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["yuḵamminū", "ḵammana", "yuḵammanū"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اخمني",
+      "tur": "verb",
+      "baslik": "اُخْمُنِي • (uḵmunī) (form I) /ux.mu.niː/\n# second-person feminine singular imperative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḵmunī", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اخمنا",
+      "tur": "verb",
+      "baslik": "اُخْمُنَا • (uḵmunā) (form I) /ux.mu.naː/\n# second-person dual imperative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḵmunā", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "اخمنوا",
+      "tur": "verb",
+      "baslik": "اُخْمُنُوا • (uḵmunū) (form I) /ux.mu.nuː/\n# second-person masculine plural imperative of خَمَنَ (ḵamana)",
+      "etiket": ["form-i", "no-gloss"],
+      "okunus": ["uḵmunū", "ḵamana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خمني",
+      "tur": "verb",
+      "baslik": "خَمِّنِي • (ḵamminī) (form II) /xam.mi.niː/\n# second-person feminine singular imperative of خَمَّنَ (ḵammana)",
+      "etiket": ["form-ii", "no-gloss"],
+      "okunus": ["ḵamminī", "ḵammana"],
+      "etimoloji": 4
+    },
+    {
+      "madde": "خامنئي",
+      "tur": "name",
+      "baslik": "خَامِنَئِيّ or خَامِنِئِيّ • (ḵāminaʔiyy or ḵāminiʔiyy) m or f",
+      "anlam": ["a transliteration of the Persian surname خامنهای (xâmene-i, “Khamenei”)"],
+      "okunus": ["ḵāminaʔiyy", "ḵāminiʔiyy"],
+      "ipa": ["/xaː.mi.ni.ʔijj/", "/xaː.mi.na.ʔijj/"],
+      "etimoloji": 5,
+      "bag": "ek"
+    }
+  ],
+  "vikisozluk_etimolojiler": [
+    {
+      "metin": "Apparently a variation of the root خ م ل (ḵ m l).",
+      "kognatlar": [
+        ["خ م ل", "Appendix:Arabic roots/خ م ل"]
+      ]
+    },
+    {
+      "metin": "Borrowed from Persian خمینی (xomeyni).",
+      "kognatlar": [
+        ["خمینی", "خمینی#Persian"]
+      ]
+    },
+    {
+      "metin": "Etymology tree\nArabic تَخْمِين (taḵmīn)\nProto-Afroasiatic\nProto-Semitic\nArabic ـِيّ (-iyy)\nArabic تخميني\nFrom تَخْمِين (taḵmīn, “guess”) + ـِيّ (-iyy).",
+      "kognatlar": [
+        ["تَخْمِين", "تخمين#Arabic"],
+        ["ـِيّ", "ي#Arabic:_nisba"],
+        ["guess", "guess"],
+        ["تَخْمِين", "تخمين#Arabic"],
+        ["guess", "guess"],
+        ["ـِيّ", "ي#Arabic:_nisba"]
+      ]
+    },
+    {
+      "metin": "Derived from the passive participle of خَمَّنَ (ḵammana, “to guess”).",
+      "kognatlar": [
+        ["خَمَّنَ", "خمن#Arabic"],
+        ["guess", "guess"]
+      ]
+    },
+    {
+      "metin": "See the etymology of the corresponding lemma form.",
+      "kognatlar": []
+    },
+    {
+      "metin": "Borrowed from Iranian Persian خامنهای (xâmene-i).",
+      "kognatlar": [
+        ["خامنهای", "خامنهای#Persian"]
+      ]
+    }
+  ],
+  "kuran": {
+    "morfoloji_gecis": 0
+  },
+  "mustak_kanit": [],
+  "reddedilen": [
+    ["ism-i mef‘ûl · bâb IX", "if'ilâl (renk/ayıp, lâzım)", "r1"],
+    ["ism-i mef‘ûl · bâb XI", "if'îlâl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XII", "if'iv'âl (lâzım)", "r2"],
+    ["ism-i mef‘ûl · bâb XIII", "if'ivvâl (lâzım)", "r2"],
+    ["rubâ‘î", "dört harfli bâblar", "r4"],
+    ["mübalağa", "fa''āle + müennes", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-ûn)", "r3"],
+    ["mübalağa", "fa''āle + cem‘-i sâlim müzekker (-în)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fa'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "fu'ala + tâ (tekili)", "r3"],
+    ["ism-i cins · cem‘î ve tekili (+tâ)", "uf'ûla + tâ (tekili)", "r3"]
+  ],
+  "mana": {
+    "ince": "speculate.v.01",
+    "orta": "verb.cognition",
+    "ust": "zihin ve ilim",
+    "dayanak_synset": "speculate.v.01",
+    "dayanak_tanim": "to believe especially on uncertain or tentative grounds",
+    "synset_sayisi": 9
+  },
+  "mana_yontem": "m1",
+  "gomme": {
+    "ust": {
+      "kume": 6,
+      "merkez_kok": "كفت",
+      "merkez_mana": "kefet: toplamak, yer / kefet: çekmek (?)",
+      "boy": 600
+    },
+    "orta": {
+      "kume": 19,
+      "merkez_kok": "جنب",
+      "merkez_mana": "Cenb: yan, yanbaşı; cünüp",
+      "boy": 209
+    },
+    "ince": {
+      "kume": 112,
+      "merkez_kok": "رجو",
+      "merkez_mana": "Recâ: umut, beklemek; recâ",
+      "boy": 10
+    }
+  },
+  "wordnet": [
+    "calculate.v.02",
+    "chew_over.v.01",
+    "estimate.v.01",
+    "guess.v.04",
+    "leader.n.01",
+    "measure.v.04",
+    "speculate.v.01",
+    "speculate.v.02",
+    "think.v.02"
+  ],
+  "muhassas": {
+    "kitap": "الغرائز",
+    "bab": "السر",
+    "kok_gecis": 4.5,
+    "kitapta_gecis": 1.0,
+    "zenginlesme": 4.63
+  },
+  "prototip": {
+    "durum": "prototip veya mecaz kolu yok"
+  }
+}

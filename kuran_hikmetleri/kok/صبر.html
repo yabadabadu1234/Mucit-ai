@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صبر · Kök sayfası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --zemin:#f5f1e8; --kart:#fff; --yazi:#1e293b; --sessiz:#64748b; --cizgi:#e2e8f0; --vurgu:#92400e; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:var(--zemin); color:var(--yazi); line-height:1.65; }
+.ust { background:#0f172a; padding:10px 16px; }
+.ust a { color:#fbbf24; text-decoration:none; font-weight:700; }
+main { max-width:920px; margin:0 auto; padding:18px 16px 70px; }
+.ar { font-family:'Amiri',serif; direction:rtl; }
+.kapsul { background:var(--kart); border:1px solid var(--cizgi); border-radius:14px; padding:22px 20px; text-align:center; }
+.harfler { font-family:'Amiri',serif; font-size:64pt; line-height:1.1; letter-spacing:.3em; direction:rtl; color:#0f172a; }
+.imge { font-size:19pt; font-weight:700; margin:6px 0 10px; color:var(--vurgu); }
+.kapsul p { max-width:640px; margin:6px auto; color:#334155; }
+.sayi { color:var(--sessiz); font-size:10pt; margin-top:10px; }
+h2 { font-size:15pt; margin:34px 0 10px; color:var(--vurgu); }
+h2 small { font-weight:400; color:var(--sessiz); font-size:10pt; }
+.sahne { background:#fffbeb; border-left:4px solid #d97706; padding:12px 16px; border-radius:6px; }
+.sahne b { color:var(--vurgu); }
+/* şecere */
+.agac { margin:0; padding:0; list-style:none; }
+.agac ul { list-style:none; margin:0 0 0 22px; padding:0 0 0 18px; border-left:2px solid #cbd5e1; }
+.dal { position:relative; margin:10px 0; }
+.dal::before { content:''; position:absolute; left:-18px; top:20px; width:18px; border-top:2px solid #cbd5e1; }
+.agac > .dal::before { display:none; }
+.dugum { background:var(--kart); border:2px solid var(--renk,#94a3b8); border-radius:10px; padding:8px 12px; cursor:pointer; }
+.dugum.tahmin { border-style:dashed; background:#f8fafc; }
+.dugum .ad { font-weight:700; }
+.dugum .rozet { font-size:8.5pt; padding:1px 7px; border-radius:99px; margin-left:6px; color:#fff; background:#15803d; white-space:nowrap; }
+.dugum.tahmin .rozet { background:#64748b; }
+.dugum .mana { font-size:10.5pt; color:#334155; }
+.dugum .ayrinti { display:none; margin-top:6px; font-size:10pt; color:#475569; border-top:1px solid var(--cizgi); padding-top:6px; }
+.dal.acik > .dugum .ayrinti { display:block; }
+.dugum .kelime { font-family:'Amiri',serif; font-size:14pt; direction:rtl; display:block; text-align:right; color:#0f172a; }
+.gosterge { font-size:9.5pt; color:var(--sessiz); margin:6px 0 12px; }
+.gosterge span { margin-right:14px; display:inline-block; }
+.gosterge i { display:inline-block; width:26px; height:0; border-top:2px solid #475569; vertical-align:middle; margin-right:5px; }
+.gosterge i.k { border-top-style:dashed; }
+/* âyet haritası */
+.ayetler { display:grid; gap:12px; }
+.ayet { background:var(--kart); border:1px solid var(--cizgi); border-right:6px solid var(--renk,#94a3b8); border-radius:10px; padding:12px 14px; }
+.ayet.vurgulu { box-shadow:0 0 0 3px var(--renk,#f59e0b); }
+.ayet .ayar { font-family:'Amiri',serif; font-size:20pt; line-height:2; direction:rtl; text-align:right; }
+.ayet .ayar mark { background:var(--zemin-renk,#fde68a); color:inherit; border-radius:5px; padding:0 3px; }
+.ayet .meal { color:#334155; font-size:11pt; }
+.ayet .etiket { font-size:9.5pt; color:var(--sessiz); margin-bottom:4px; }
+.ayet .etiket b { color:var(--renk,#334155); }
+/* komşular */
+.komsu { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+.komsu div { background:var(--kart); border:1px solid var(--cizgi); border-radius:10px; padding:10px 14px; }
+.komsu .kk { font-family:'Amiri',serif; font-size:20pt; direction:rtl; display:block; text-align:right; color:#0f172a; }
+/* sorular */
+details.soru { background:var(--kart); border:1px solid var(--cizgi); border-radius:8px; margin:8px 0; }
+details.soru > summary { cursor:pointer; padding:9px 14px; font-weight:600; }
+details.soru > div { padding:2px 14px 12px; color:#334155; }
+details.serh > summary { cursor:pointer; padding:10px 14px; font-weight:700; background:var(--kart); border:1px solid var(--cizgi); border-radius:8px; }
+details.serh .ic { background:var(--kart); border:1px solid var(--cizgi); border-top:0; padding:6px 18px 16px; }
+details.serh h2 { font-size:13pt; }
+.gecisler { display:flex; flex-wrap:wrap; gap:5px; margin-top:8px; }
+.gecisler span { font-size:9pt; background:#eef2f7; border-radius:6px; padding:2px 7px; color:#475569; }
+
+.cebir h3 { font-size:12.5pt; margin:22px 0 8px; color:var(--vurgu); }
+.cebir .giris { font-size:11.5pt; }
+.formul { background:var(--kart); border:1px solid var(--cizgi); border-radius:12px; padding:6px 14px; margin:12px 0; }
+.formul .satir { display:grid; grid-template-columns:78px minmax(150px,230px) 1fr; gap:12px; align-items:baseline; padding:9px 0; border-bottom:1px solid var(--cizgi); }
+.formul .satir:last-child { border-bottom:0; }
+.formul .ad { font-weight:700; color:var(--vurgu); font-size:10.5pt; }
+.formul .f { font-family:'Cambria Math','STIX Two Math',Georgia,serif; font-size:13.5pt; }
+.formul .a { color:var(--sessiz); font-size:10pt; }
+table.roller { width:100%; border-collapse:collapse; font-size:10pt; background:var(--kart); border:1px solid var(--cizgi); border-radius:10px; overflow:hidden; }
+table.roller th, table.roller td { padding:7px 9px; text-align:left; border-bottom:1px solid var(--cizgi); vertical-align:top; }
+table.roller th { background:#f1ede1; font-size:9.5pt; }
+table.roller tr.vur td { background:#fffbeb; }
+table.roller td:first-child { font-family:'Amiri',serif; font-size:13pt; white-space:nowrap; }
+table.roller td.y { color:#15803d; font-weight:700; } table.roller td.t { color:var(--sessiz); }
+svg.sema { width:100%; height:auto; margin:14px 0; background:var(--kart); border:1px solid var(--cizgi); border-radius:12px; color:var(--yazi); }
+svg.sema .bas { font:700 13px 'Plus Jakarta Sans',sans-serif; text-anchor:middle; fill:var(--vurgu); }
+svg.sema .e { font:12px Georgia,serif; text-anchor:middle; fill:currentColor; }
+svg.sema .eks { stroke:var(--cizgi); stroke-width:1.5; }
+svg.sema .p { fill:#0f766e; } svg.sema .x { fill:#b45309; }
+svg.sema .yay { fill:none; stroke:#475569; stroke-width:2; } svg.sema .yay.kopuk { stroke-dasharray:3 4; opacity:.55; }
+svg.sema .K { stroke:#b91c1c; stroke-width:2.4; color:#b91c1c; } svg.sema .don { fill:none; stroke:#0f766e; stroke-width:2.2; color:#0f766e; }
+svg.sema .eps { stroke:#64748b; stroke-width:1.5; stroke-dasharray:4 3; }
+ol.netice { padding-left:20px; } ol.netice li { margin:10px 0; }
+.sinir { background:#fffbeb; border-left:4px solid #d97706; padding:10px 14px; border-radius:6px; font-size:10.5pt; }
+@media (max-width:620px) { .formul .satir { grid-template-columns:1fr; gap:2px; } table.roller { font-size:9pt; } }
+@media (prefers-color-scheme:dark) { table.roller th { background:#1a2438; } table.roller tr.vur td { background:#1c1608; } .sinir { background:#1c1608; } svg.sema .K { stroke:#f87171; color:#f87171; } svg.sema .don { stroke:#34d399; color:#34d399; } }
+
+.gvtaban { display:flex; gap:14px; align-items:center; margin:12px 0; } .gvnot { color:var(--sessiz); font-size:10pt; }
+.gvizgara { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; margin:12px 0; }
+figure.gv { margin:0; background:#fff; border:1px solid var(--cizgi); border-radius:12px; padding:8px 8px 10px; }
+figure.gv .gvs svg { width:100%; height:auto; display:block; }
+figure.gv figcaption { text-align:center; padding-top:4px; color:#0f172a; }
+figure.gv .ar { font-family:'Amiri',serif; font-size:17pt; }
+.gvtaban .gvs { background:#fff; border:1px solid var(--cizgi); border-radius:12px; padding:8px; flex:0 1 210px; } .gvtaban .gvs svg { width:100%; height:auto; display:block; }
+.rz { font-size:8.5pt; padding:1px 8px; border-radius:99px; color:#fff; } .rz.y { background:#15803d; } .rz.t { background:#64748b; }
+pre.kod { white-space:pre-wrap; font-size:9pt; line-height:1.45; overflow:auto; }
+@media (max-width:560px) { .harfler { font-size:48pt; } .imge { font-size:15pt; } }
+@media (prefers-color-scheme:dark) {
+  :root { --zemin:#0b1220; --kart:#111a2c; --yazi:#e2e8f0; --sessiz:#94a3b8; --cizgi:#243247; --vurgu:#fbbf24; }
+  .harfler, .dugum .kelime, .komsu .kk { color:#f1f5f9; }
+  .dugum .mana, .ayet .meal, .kapsul p, details.soru > div { color:#cbd5e1; }
+  .dugum.tahmin { background:#0f172a; }
+  .sahne { background:#1c1608; }
+  .gecisler span { background:#1e293b; color:#cbd5e1; }
+}
+</style></head><body>
+<div class="ust"><a href="../kuran_hikmetleri_lugat.html">← Lugat</a></div>
+<main>
+<section class="kapsul">
+<div class="harfler">ص ب ر</div>
+<div class="imge">Kaçmasın diye bir şeyi yerinde tutmak.</div>
+<p>Arap, sabrı bir ipin gerginliği gibi düşündü: tutulan şey ya bir adam, ya bir yemin, ya da kişinin kendi nefsidir. Sabrın bütün kolları bu tek sahneden dallanır.</p>
+<div class="sayi">Kur&#x27;ân&#x27;da 103 geçiş, 93 âyet</div>
+</section>
+
+<h2>Gövde <small>kökün asıl sahnesi</small></h2>
+<div class="sahne"><b>Gövde: tutmak.</b> Sıhâh&#x27;ın ilk cümlesi: «الصَّبْرُ: حَبْسُ النَّفْسِ عَنِ الجَزَعِ». Fakat kelimenin maddî sahnesi daha serttir: «قُتِلَ صَبْراً», öldürülmek için bağlanıp bekletilen adam. Aynı kökte yemin için tutulan kişi de var, kefil olarak tutulan da. Sabır, bu sahnenin kişinin kendi içine çevrilmiş hâlidir: nefsi, feryada kaçmasın diye bağlı tutmak.</div>
+
+<h2>Mana cebiri <small>sabır neyin fonksiyonudur</small></h2><div class="cebir"><p class="giris">Soru şu: sabır ne <i>yapar</i>? Lügatin başa koyduğu sahne "tutmak"tır. Tutmanın bir <b>tutan</b>, bir <b>tutulan</b>, tutulanı götürmeye çalışan bir <b>kuvvet</b> ve tutulacağı bir <b>yer</b> vardır. Sabrın bütün mânâları bu dört rolün farklı doldurulmasından çıkar.</p>
+
+<div class="formul">
+<div class="satir"><span class="ad">Sahne</span><span class="f">Tut(<b>T</b>, <b>M</b>, <b>p</b>, <b>K</b>)</span><span class="a">T, M'yi p'de tutar; K, M'yi p'den uzaklaştırmak ister</span></div>
+<div class="satir"><span class="ad">Hareket</span><span class="f">ẋ = −λ(x − p) + K</span><span class="a">x tutulanın yeri; λ tutma kuvveti; K çeken kuvvet</span></div>
+<div class="satir"><span class="ad">Denge</span><span class="f">x* − p = K / λ</span><span class="a">tutulan, çekimin tutuşa oranı kadar yerinden kayar</span></div>
+<div class="satir"><span class="ad">Sabır</span><span class="f">‖x* − p‖ ≤ ε ⇔ λ ≥ K / ε</span><span class="a">hudut ε içinde kalmak; K &gt; 0 iken</span></div>
+<div class="satir"><span class="ad">Cez'</span><span class="f">‖x* − p‖ &gt; ε</span><span class="a">aynı kuvvet, yetmeyen tutuş: kopmak</span></div>
+</div>
+
+<h3>Her mânâ, dört rolün bir doldurulmasıdır</h3>
+<table class="roller">
+<thead><tr><th>Mânâ</th><th>T tutan</th><th>M tutulan</th><th>p yer</th><th>K çeken</th><th>bağ</th></tr></thead>
+<tbody>
+<tr><td>قُتِلَ صَبْراً</td><td>hâkim, hasım</td><td>adam</td><td>idam yeri</td><td>adamın kaçışı</td><td class="y">yazılı</td></tr>
+<tr><td>حَلَفَ صَبْراً</td><td>hâkim</td><td>kişi</td><td>yemin meclisi</td><td>kişinin dönmesi</td><td class="y">yazılı</td></tr>
+<tr><td>صَبِير (kefil)</td><td>kefil</td><td>borçlu, mal</td><td>teslim yeri</td><td>kaçma</td><td class="y">yazılı</td></tr>
+<tr class="vur"><td><b>صَبْر (sabır)</b></td><td><b>nefs</b></td><td><b>nefs</b></td><td>maksat, vazife</td><td>cez' (telaş, hüzün)</td><td class="y">yazılı</td></tr>
+<tr><td>صَبْرٌ جَمِيلٌ</td><td>nefs</td><td>şikâyet (dil)</td><td>Allah'a yönelmek</td><td>şikâyetin başkasına akması</td><td class="t">tahmin</td></tr>
+<tr><td>مُصَابَرَة</td><td>cemaat</td><td>saf, mevzi</td><td>mevzi</td><td>düşman baskısı</td><td class="t">tahmin</td></tr>
+<tr><td>اصْطَبِرْ</td><td>nefs</td><td>nefs</td><td>sürdürülecek ibadet</td><td>yorgunluk, ihmal</td><td class="t">tahmin</td></tr>
+</tbody></table>
+
+<p>Dördüncü satır kökün kalbidir: <b>T = M</b>. Hâkimin başkasına yaptığını kişi kendi nefsine yapar. Sabır, tutma fiilinin <b>yansımalı</b> hâlidir. Bu yüzden Kur'ân'da «نَفْسَكَ» (18:28) ile gelir: <i>iṣbir nefseke</i>, nefsini bağlı tut.</p>
+
+<svg viewBox="0 0 660 170" class="sema" role="img" aria-label="Üç hâl: sabır, cez', Allah'a şikâyet">
+<defs>
+ <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+</defs>
+<g class="panel" transform="translate(0,0)">
+ <text x="100" y="16" class="bas">sabır</text>
+ <line x1="20" y1="100" x2="190" y2="100" class="eks"/>
+ <circle cx="50" cy="100" r="7" class="p"/><text x="50" y="126" class="e">p</text>
+ <path d="M57 100 l6 -9 l10 18 l10 -18 l10 18 l6 -9" class="yay"/>
+ <circle cx="96" cy="100" r="9" class="x"/><text x="96" y="126" class="e">x</text>
+ <line x1="107" y1="100" x2="150" y2="100" class="K" marker-end="url(#ok)"/><text x="132" y="86" class="e">K</text>
+ <line x1="50" y1="144" x2="132" y2="144" class="eps"/><text x="91" y="160" class="e">‖x−p‖ ≤ ε</text>
+</g>
+<g class="panel" transform="translate(220,0)">
+ <text x="100" y="16" class="bas">cez'</text>
+ <line x1="20" y1="100" x2="190" y2="100" class="eks"/>
+ <circle cx="50" cy="100" r="7" class="p"/><text x="50" y="126" class="e">p</text>
+ <path d="M57 100 l4 -5 l6 10 l6 -10 l6 10 l4 -5" class="yay kopuk"/>
+ <circle cx="162" cy="100" r="9" class="x"/><text x="162" y="126" class="e">x</text>
+ <line x1="173" y1="100" x2="196" y2="100" class="K" marker-end="url(#ok)"/>
+ <line x1="50" y1="144" x2="162" y2="144" class="eps"/><text x="106" y="160" class="e">‖x−p‖ &gt; ε</text>
+</g>
+<g class="panel" transform="translate(440,0)">
+ <text x="100" y="16" class="bas">Allah'a şikâyet</text>
+ <line x1="20" y1="100" x2="190" y2="100" class="eks"/>
+ <circle cx="50" cy="100" r="7" class="p"/><text x="50" y="126" class="e">p</text>
+ <path d="M57 100 l6 -9 l10 18 l10 -18 l10 18 l6 -9" class="yay"/>
+ <circle cx="104" cy="100" r="9" class="x"/><text x="104" y="126" class="e">x</text>
+ <line x1="115" y1="100" x2="158" y2="100" class="K" marker-end="url(#ok)"/>
+ <path d="M104 78 C 90 56, 66 56, 54 76" class="don" marker-end="url(#ok)"/><text x="80" y="52" class="e">+μ(p−x)</text>
+ <line x1="50" y1="144" x2="104" y2="144" class="eps"/><text x="77" y="160" class="e">uzaklık azalır</text>
+</g>
+</svg>
+
+<h3>Bu şemadan çıkan dört netice</h3>
+<ol class="netice">
+<li><b>Sabır hüznün yokluğu değildir.</b> K = 0 ise tutmaya hâcet kalmaz; «sabır» denecek bir iş de kalmaz. Sabır K &gt; 0 iken ε içinde kalmaktır. Hüzün sabrı bozmaz. Sabrı bozan, tutuşun (λ) çekime yetmemesidir.</li>
+<li><b>Sabrın zıddı cez'dir ve ikisi aynı ölçüye bağlıdır.</b> Aynı K, aynı ε için ya ‖x*−p‖ ≤ ε (sabır) ya &gt; ε (cez'). Aralarında üçüncü bir hâl yoktur. Lügatin sabrı «حبس النفس عن الجزع» diye cez'e göre tarif etmesi bu ikiliğe uyar (yorum; lügat bu gerekçeyi yazmaz).</li>
+<li><b>Allah'a şikâyet sabrı bozmaz, başkasına şikâyet bozabilir.</b> Şikâyetin yönü p ise x'i p'ye yaklaştıran bir terim (+μ(p−x)) eklenir; uzaklık küçülür. Şikâyetin yönü p'den başkası ise x p'den uzaklaşır ve tutuşu eşiğin altına indirirse sabır kopar; eşiğin üstünde kalırsa kopmaz (aşağıdaki Lean kanıtı). Eyyûb'un «مَسَّنِيَ الضُّرُّ» duâsı (21:83) ile «صَابِرًا» övgüsünün (38:44) çelişmemesi budur. <small>(Bu, «şikâyeti Allah'tan başkasına yapmamak» tarifinin geometrik karşılığıdır; tarif Cürcânî'ye nisbet edilir, kesin değil.)</small></li>
+<li><b>Sabrın kaynağı kulda hazır bir mal değildir.</b> «وَمَا صَبْرُكَ إِلَّا بِاللَّهِ» (16:127): λ'nın kaynağı kulun dışındadır. «رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا» (2:250): λ ← λ + δ, yani dışarıdan eklenen tutuş. «Sabrım taştı» deyişi sabrı dolup taşan bir kap gibi gösterir. Model sabrı tükenen bir kap olarak değil, çekime karşı <i>desteklenen</i> bir tutuş olarak okur.</li>
+</ol>
+
+<p class="sinir"><b>Sınır.</b> Bu bir <i>düşünme aletidir</i>, hüküm değildir. Tablodaki «yazılı» satırlar lügatte açıkça geçer; «tahmin» satırları âyet bağlamından kuruldu. Formüllerdeki ε, λ, K ölçülmüş sayılar değildir; yalnız ilişkiyi gösterir. Asıl sınanacak şey, aynı rol şemasının başka köklerde de (cez', rızâ, şükür) bu kadar az kuralla işleyip işlemediğidir.</p>
+</div>
+
+<h2>Şema: tek graf, dokuz yeniden yazma <small>Graphviz · gvpr</small></h2><div class="cebir"><p class="giris">Aşağıdaki dokuz şeklin dokuzu de <b>aynı</b> sahne grafından çıkar. Graf bir kez çizildi; her mânâ onun <b>gvpr</b> ile yeniden yazılmasıdır. İki kural yeter: <b>(1) doldur</b>: dört rolün yerine o mânânın tutanı, tutulanı, yeri ve çekeni konur. <b>(2) birleştir</b>: tutan ile tutulan aynıysa iki düğüm tek düğüm olur ve «tutar» oku kendine döner. İşte sabır budur. <b>(3) kes</b>: tutma kenarı kesilir. Cez' budur: <i>sabır</i> grafına kesme kuralı uygulanmış hâli.</p><div class="gvtaban"><div class="gvs"><svg width="144pt" height="213pt"
+ viewBox="0.00 0.00 144.11 213.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 195)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-195 126.11,-195 126.11,18 -18,18"/>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<text text-anchor="middle" x="10.11" y="-165.8" font-family="Helvetica,sans-Serif" font-size="14.00">T</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<text text-anchor="middle" x="51.11" y="-84.8" font-family="Helvetica,sans-Serif" font-size="14.00">M</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M6.72,-161.92C2.48,-152.68 -3.47,-135.61 3.11,-123 9.73,-110.3 23.61,-101.43 34.75,-96.02"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="36.49,-99.08 44.26,-91.89 33.7,-92.66 36.49,-99.08"/>
+<text text-anchor="middle" x="17.11" y="-126.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<text text-anchor="middle" x="51.11" y="-3.8" font-family="Helvetica,sans-Serif" font-size="14.00">p</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge3" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M51.11,-80.76C51.11,-68.64 51.11,-42.79 51.11,-25.52"/>
+<polygon fill="#475569" stroke="#475569" points="54.61,-25.22 51.11,-15.22 47.61,-25.22 54.61,-25.22"/>
+<text text-anchor="middle" x="79.61" y="-45.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<text text-anchor="middle" x="93.11" y="-165.8" font-family="Helvetica,sans-Serif" font-size="14.00">K</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge2" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M89.53,-161.76C82.89,-149.29 68.54,-122.29 59.38,-105.05"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="62.46,-103.41 54.68,-96.22 56.28,-106.69 62.46,-103.41"/>
+<text text-anchor="middle" x="89.61" y="-126.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><div class="gvnot">Taban graf: boş sahne</div></div><div class="gvizgara"><figure class="gv"><div class="gvs"><svg width="266pt" height="377pt"
+ viewBox="0.00 0.00 265.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 247.5,-359 247.5,18 -18,18"/>
+<text text-anchor="start" x="39.25" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">ölüm için bağlamak</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<polygon fill="none" stroke="black" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<text text-anchor="start" x="8" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T</text>
+<text text-anchor="start" x="18" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutan</text>
+<polygon fill="none" stroke="black" points="0,-256 0,-287 68,-287 68,-256 0,-256"/>
+<text text-anchor="start" x="12.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">hâkim</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fde68a" stroke="transparent" points="61,-159 61,-190 147,-190 147,-159 61,-159"/>
+<polygon fill="none" stroke="black" points="61,-159 61,-190 147,-190 147,-159 61,-159"/>
+<text text-anchor="start" x="69" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">M</text>
+<text text-anchor="start" x="84" y="-171.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutulan</text>
+<polygon fill="none" stroke="black" points="61,-128 61,-159 147,-159 147,-128 61,-128"/>
+<text text-anchor="start" x="84" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">adam</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M50.77,-255.82C60.14,-238.96 71.92,-217.74 82.02,-199.56"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="85.33,-200.81 87.13,-190.37 79.21,-197.41 85.33,-200.81"/>
+<text text-anchor="middle" x="86" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="63,-31 63,-62 145,-62 145,-31 63,-31"/>
+<polygon fill="none" stroke="black" points="63,-31 63,-62 145,-62 145,-31 63,-31"/>
+<text text-anchor="start" x="85" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="95" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="63,0 63,-31 145,-31 145,0 63,0"/>
+<text text-anchor="start" x="71" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">idam yeri</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M104,-127.82C104,-111.27 104,-90.52 104,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="107.5,-72.37 104,-62.37 100.5,-72.37 107.5,-72.37"/>
+<text text-anchor="middle" x="132.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="119,-287 119,-318 230,-318 230,-287 119,-287"/>
+<polygon fill="none" stroke="black" points="119,-287 119,-318 230,-318 230,-287 119,-287"/>
+<text text-anchor="start" x="146" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="157" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="119,-256 119,-287 230,-287 230,-256 119,-256"/>
+<text text-anchor="start" x="127" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">adamın kaçışı</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M157.23,-255.82C147.86,-238.96 136.08,-217.74 125.98,-199.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="128.79,-197.41 120.87,-190.37 122.67,-200.81 128.79,-197.41"/>
+<text text-anchor="middle" x="156.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">قُتِلَ صَبْراً</span> <span class="rz y">yazılı</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="280pt" height="377pt"
+ viewBox="0.00 0.00 279.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 261.5,-359 261.5,18 -18,18"/>
+<text text-anchor="start" x="40.25" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">yemin için alıkoymak</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<polygon fill="none" stroke="black" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<text text-anchor="start" x="8" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T</text>
+<text text-anchor="start" x="18" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutan</text>
+<polygon fill="none" stroke="black" points="0,-256 0,-287 68,-287 68,-256 0,-256"/>
+<text text-anchor="start" x="12.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">hâkim</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fde68a" stroke="transparent" points="64,-159 64,-190 150,-190 150,-159 64,-159"/>
+<polygon fill="none" stroke="black" points="64,-159 64,-190 150,-190 150,-159 64,-159"/>
+<text text-anchor="start" x="72" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">M</text>
+<text text-anchor="start" x="87" y="-171.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutulan</text>
+<polygon fill="none" stroke="black" points="64,-128 64,-159 150,-159 150,-128 64,-128"/>
+<text text-anchor="start" x="95" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">kişi</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M51.49,-255.82C61.35,-238.8 73.77,-217.35 84.37,-199.06"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="87.42,-200.78 89.4,-190.37 81.36,-197.27 87.42,-200.78"/>
+<text text-anchor="middle" x="87" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="51,-31 51,-62 163,-62 163,-31 51,-31"/>
+<polygon fill="none" stroke="black" points="51,-31 51,-62 163,-62 163,-31 51,-31"/>
+<text text-anchor="start" x="88" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="98" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="51,0 51,-31 163,-31 163,0 51,0"/>
+<text text-anchor="start" x="59" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">yemin meclisi</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M107,-127.82C107,-111.27 107,-90.52 107,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="110.5,-72.37 107,-62.37 103.5,-72.37 110.5,-72.37"/>
+<text text-anchor="middle" x="135.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="119,-287 119,-318 244,-318 244,-287 119,-287"/>
+<polygon fill="none" stroke="black" points="119,-287 119,-318 244,-318 244,-287 119,-287"/>
+<text text-anchor="start" x="153" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="164" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="119,-256 119,-287 244,-287 244,-256 119,-256"/>
+<text text-anchor="start" x="127" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">kişinin dönmesi</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M163.28,-255.82C153.28,-238.8 140.68,-217.35 129.94,-199.06"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="132.92,-197.22 124.84,-190.37 126.88,-200.77 132.92,-197.22"/>
+<text text-anchor="middle" x="161.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">حَلَفَ صَبْراً</span> <span class="rz y">yazılı</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="228pt" height="377pt"
+ viewBox="0.00 0.00 227.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 209.5,-359 209.5,18 -18,18"/>
+<text text-anchor="start" x="52.75" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">kefil olmak</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<polygon fill="none" stroke="black" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<text text-anchor="start" x="8" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T</text>
+<text text-anchor="start" x="18" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutan</text>
+<polygon fill="none" stroke="black" points="0,-256 0,-287 68,-287 68,-256 0,-256"/>
+<text text-anchor="start" x="19.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">kefil</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fde68a" stroke="transparent" points="51,-159 51,-190 137,-190 137,-159 51,-159"/>
+<polygon fill="none" stroke="black" points="51,-159 51,-190 137,-190 137,-159 51,-159"/>
+<text text-anchor="start" x="59" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">M</text>
+<text text-anchor="start" x="74" y="-171.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutulan</text>
+<polygon fill="none" stroke="black" points="51,-128 51,-159 137,-159 137,-128 51,-128"/>
+<text text-anchor="start" x="72.5" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">borçlu</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M47.11,-255.97C52.52,-243.81 58.93,-229.67 65,-217 67.77,-211.22 70.76,-205.14 73.74,-199.2"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="76.99,-200.54 78.37,-190.04 70.74,-197.38 76.99,-200.54"/>
+<text text-anchor="middle" x="79" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="50,-31 50,-62 139,-62 139,-31 50,-31"/>
+<polygon fill="none" stroke="black" points="50,-31 50,-62 139,-62 139,-31 50,-31"/>
+<text text-anchor="start" x="75.5" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="85.5" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="50,0 50,-31 139,-31 139,0 50,0"/>
+<text text-anchor="start" x="58" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">teslim yeri</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M94,-127.82C94,-111.27 94,-90.52 94,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="97.5,-72.37 94,-62.37 90.5,-72.37 97.5,-72.37"/>
+<text text-anchor="middle" x="122.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="119,-287 119,-318 192,-318 192,-287 119,-287"/>
+<polygon fill="none" stroke="black" points="119,-287 119,-318 192,-318 192,-287 119,-287"/>
+<text text-anchor="start" x="127" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="138" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="119,-256 119,-287 192,-287 192,-256 119,-256"/>
+<text text-anchor="start" x="132.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">kaçma</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M140.39,-255.82C132.22,-238.96 121.95,-217.74 113.15,-199.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="116.21,-197.85 108.7,-190.37 109.91,-200.9 116.21,-197.85"/>
+<text text-anchor="middle" x="141.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">صَبِير</span> <span class="rz y">yazılı</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="224pt" height="377pt"
+ viewBox="0.00 0.00 223.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 205.5,-359 205.5,18 -18,18"/>
+<text text-anchor="start" x="13.75" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">sabır: T ile M birleşir</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="5.5,-159 5.5,-190 67.5,-190 67.5,-159 5.5,-159"/>
+<polygon fill="none" stroke="black" points="5.5,-159 5.5,-190 67.5,-190 67.5,-159 5.5,-159"/>
+<text text-anchor="start" x="13.5" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T = M</text>
+<polygon fill="none" stroke="black" points="5.5,-128 5.5,-159 67.5,-159 67.5,-128 5.5,-128"/>
+<text text-anchor="start" x="21" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">nefs</text>
+</g>
+<!-- T&#45;&gt;T -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;T</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M67.67,-169.38C92.27,-173.4 117.5,-169.94 117.5,-159 117.5,-149.56 98.69,-145.69 77.73,-147.39"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="77.17,-143.93 67.67,-148.62 78.02,-150.88 77.17,-143.93"/>
+<text text-anchor="middle" x="152.5" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">kendini tutar</text>
+</g>
+<!-- p -->
+<g id="node2" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="2.5,-31 2.5,-62 70.5,-62 70.5,-31 2.5,-31"/>
+<polygon fill="none" stroke="black" points="2.5,-31 2.5,-62 70.5,-62 70.5,-31 2.5,-31"/>
+<text text-anchor="start" x="17.5" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="27.5" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="2.5,0 2.5,-31 70.5,-31 70.5,0 2.5,0"/>
+<text text-anchor="start" x="10.5" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">maksat</text>
+</g>
+<!-- T&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>T&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M36.5,-127.82C36.5,-111.27 36.5,-90.52 36.5,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="40,-72.37 36.5,-62.37 33,-72.37 40,-72.37"/>
+<text text-anchor="middle" x="65" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node3" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="0.5,-287 0.5,-318 73.5,-318 73.5,-287 0.5,-287"/>
+<polygon fill="none" stroke="black" points="0.5,-287 0.5,-318 73.5,-318 73.5,-287 0.5,-287"/>
+<text text-anchor="start" x="8.5" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="19.5" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="0.5,-256 0.5,-287 73.5,-287 73.5,-256 0.5,-256"/>
+<text text-anchor="start" x="23" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">cez&#39;</text>
+</g>
+<!-- K&#45;&gt;T -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M36.5,-255.82C36.5,-239.27 36.5,-218.52 36.5,-200.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="40,-200.37 36.5,-190.37 33,-200.37 40,-200.37"/>
+<text text-anchor="middle" x="52" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">صَبْر</span> <span class="rz y">yazılı</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="352pt" height="377pt"
+ viewBox="0.00 0.00 352.00 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 334,-359 334,18 -18,18"/>
+<text text-anchor="start" x="8" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">cez&#39;: sabır grafı, tutma kenarı kesilmiş</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="81.75,-159 81.75,-190 143.75,-190 143.75,-159 81.75,-159"/>
+<polygon fill="none" stroke="black" points="81.75,-159 81.75,-190 143.75,-190 143.75,-159 81.75,-159"/>
+<text text-anchor="start" x="89.75" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T = M</text>
+<polygon fill="none" stroke="black" points="81.75,-128 81.75,-159 143.75,-159 143.75,-128 81.75,-128"/>
+<text text-anchor="start" x="97.25" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">nefs</text>
+</g>
+<!-- T&#45;&gt;T -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5,2" d="M143.92,-169.38C168.52,-173.4 193.75,-169.94 193.75,-159 193.75,-149.56 174.94,-145.69 153.98,-147.39"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="153.42,-143.93 143.92,-148.62 154.27,-150.88 153.42,-143.93"/>
+<text text-anchor="middle" x="216.75" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">tutamaz</text>
+</g>
+<!-- p -->
+<g id="node2" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="78.75,-31 78.75,-62 146.75,-62 146.75,-31 78.75,-31"/>
+<polygon fill="none" stroke="black" points="78.75,-31 78.75,-62 146.75,-62 146.75,-31 78.75,-31"/>
+<text text-anchor="start" x="93.75" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="103.75" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="78.75,0 78.75,-31 146.75,-31 146.75,0 78.75,0"/>
+<text text-anchor="start" x="86.75" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">maksat</text>
+</g>
+<!-- T&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>T&#45;&gt;p</title>
+<path fill="none" stroke="#b91c1c" stroke-dasharray="1,5" d="M112.75,-127.82C112.75,-111.27 112.75,-90.52 112.75,-72.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="116.25,-72.37 112.75,-62.37 109.25,-72.37 116.25,-72.37"/>
+<text text-anchor="middle" x="145.75" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">p&#39;den ayrılır</text>
+</g>
+<!-- K -->
+<g id="node3" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="76.75,-287 76.75,-318 149.75,-318 149.75,-287 76.75,-287"/>
+<polygon fill="none" stroke="black" points="76.75,-287 76.75,-318 149.75,-318 149.75,-287 76.75,-287"/>
+<text text-anchor="start" x="84.75" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="95.75" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="76.75,-256 76.75,-287 149.75,-287 149.75,-256 76.75,-256"/>
+<text text-anchor="start" x="99.25" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">cez&#39;</text>
+</g>
+<!-- K&#45;&gt;T -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M112.75,-255.82C112.75,-239.27 112.75,-218.52 112.75,-200.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="116.25,-200.37 112.75,-190.37 109.25,-200.37 116.25,-200.37"/>
+<text text-anchor="middle" x="128.25" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">جَزَع</span> <span class="rz y">yazılı</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="360pt" height="377pt"
+ viewBox="0.00 0.00 360.00 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 342,-359 342,18 -18,18"/>
+<text text-anchor="start" x="101" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">şikâyeti tutmak</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<polygon fill="none" stroke="black" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<text text-anchor="start" x="8" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T</text>
+<text text-anchor="start" x="18" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutan</text>
+<polygon fill="none" stroke="black" points="0,-256 0,-287 68,-287 68,-256 0,-256"/>
+<text text-anchor="start" x="18.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">nefs</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fde68a" stroke="transparent" points="84,-159 84,-190 170,-190 170,-159 84,-159"/>
+<polygon fill="none" stroke="black" points="84,-159 84,-190 170,-190 170,-159 84,-159"/>
+<text text-anchor="start" x="92" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">M</text>
+<text text-anchor="start" x="107" y="-171.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutulan</text>
+<polygon fill="none" stroke="black" points="84,-128 84,-159 170,-159 170,-128 84,-128"/>
+<text text-anchor="start" x="102.5" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">şikâyet</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M56.28,-255.82C68.95,-238.65 84.96,-216.96 98.54,-198.56"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="101.46,-200.49 104.58,-190.37 95.83,-196.34 101.46,-200.49"/>
+<text text-anchor="middle" x="98" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="60,-31 60,-62 195,-62 195,-31 60,-31"/>
+<polygon fill="none" stroke="black" points="60,-31 60,-62 195,-62 195,-31 60,-31"/>
+<text text-anchor="start" x="108.5" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="118.5" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="60,0 60,-31 195,-31 195,0 60,0"/>
+<text text-anchor="start" x="68" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">Allah&#39;a yönelmek</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M121.8,-127.81C120.29,-115.76 119.22,-101.74 120,-89 120.33,-83.53 120.85,-77.77 121.45,-72.12"/>
+<polygon fill="#475569" stroke="#475569" points="124.93,-72.45 122.6,-62.11 117.98,-71.64 124.93,-72.45"/>
+<text text-anchor="middle" x="148.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge3" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M166.55,-127.76C174.05,-119.94 180.85,-110.9 185,-101 189.63,-89.95 186.31,-79.34 179.37,-69.89"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="181.96,-67.54 172.79,-62.24 176.66,-72.11 181.96,-67.54"/>
+<text text-anchor="middle" x="238.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">şikâyet p&#39;ye döner</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="118,-287 118,-318 324,-318 324,-287 118,-287"/>
+<polygon fill="none" stroke="black" points="118,-287 118,-318 324,-318 324,-287 118,-287"/>
+<text text-anchor="start" x="192.5" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="203.5" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="118,-256 118,-287 324,-287 324,-256 118,-256"/>
+<text text-anchor="start" x="126" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">şikâyetin başkasına akması</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge4" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M198.48,-255.82C185.67,-238.65 169.49,-216.96 155.77,-198.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="158.44,-196.29 149.66,-190.37 152.83,-200.48 158.44,-196.29"/>
+<text text-anchor="middle" x="191.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">صَبْرٌ جَمِيلٌ</span> <span class="rz t">tahmin</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="280pt" height="377pt"
+ viewBox="0.00 0.00 279.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 261.5,-359 261.5,18 -18,18"/>
+<text text-anchor="start" x="16.25" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">düşman karşısında durmak</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<polygon fill="none" stroke="black" points="0,-287 0,-318 68,-318 68,-287 0,-287"/>
+<text text-anchor="start" x="8" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T</text>
+<text text-anchor="start" x="18" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutan</text>
+<polygon fill="none" stroke="black" points="0,-256 0,-287 68,-287 68,-256 0,-256"/>
+<text text-anchor="start" x="8" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">cemaat</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fde68a" stroke="transparent" points="63,-159 63,-190 151,-190 151,-159 63,-159"/>
+<polygon fill="none" stroke="black" points="63,-159 63,-190 151,-190 151,-159 63,-159"/>
+<text text-anchor="start" x="72" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">M</text>
+<text text-anchor="start" x="87" y="-171.8" font-family="Helvetica,sans-Serif" font-size="14.00"> tutulan</text>
+<polygon fill="none" stroke="black" points="63,-128 63,-159 151,-159 151,-128 63,-128"/>
+<text text-anchor="start" x="71" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">saf, mevzi</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M51.49,-255.82C61.35,-238.8 73.77,-217.35 84.37,-199.06"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="87.42,-200.78 89.4,-190.37 81.36,-197.27 87.42,-200.78"/>
+<text text-anchor="middle" x="87" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">tutar</text>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="78,-31 78,-62 136,-62 136,-31 78,-31"/>
+<polygon fill="none" stroke="black" points="78,-31 78,-62 136,-62 136,-31 78,-31"/>
+<text text-anchor="start" x="88" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="98" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="78,0 78,-31 136,-31 136,0 78,0"/>
+<text text-anchor="start" x="86" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">mevzi</text>
+</g>
+<!-- M&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M107,-127.82C107,-111.27 107,-90.52 107,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="110.5,-72.37 107,-62.37 103.5,-72.37 110.5,-72.37"/>
+<text text-anchor="middle" x="135.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="119,-287 119,-318 244,-318 244,-287 119,-287"/>
+<polygon fill="none" stroke="black" points="119,-287 119,-318 244,-318 244,-287 119,-287"/>
+<text text-anchor="start" x="153" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="164" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="119,-256 119,-287 244,-287 244,-256 119,-256"/>
+<text text-anchor="start" x="127" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">düşman baskısı</text>
+</g>
+<!-- K&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;M</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M163.28,-255.82C153.28,-238.8 140.68,-217.35 129.94,-199.06"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="132.92,-197.22 124.84,-190.37 126.88,-200.77 132.92,-197.22"/>
+<text text-anchor="middle" x="161.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">مُصَابَرَة</span> <span class="rz t">tahmin</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="265pt" height="377pt"
+ viewBox="0.00 0.00 264.50 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 246.5,-359 246.5,18 -18,18"/>
+<text text-anchor="start" x="71.75" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">sürdürmek</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="46.5,-159 46.5,-190 108.5,-190 108.5,-159 46.5,-159"/>
+<polygon fill="none" stroke="black" points="46.5,-159 46.5,-190 108.5,-190 108.5,-159 46.5,-159"/>
+<text text-anchor="start" x="54.5" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T = M</text>
+<polygon fill="none" stroke="black" points="46.5,-128 46.5,-159 108.5,-159 108.5,-128 46.5,-128"/>
+<text text-anchor="start" x="62" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">nefs</text>
+</g>
+<!-- T&#45;&gt;T -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;T</title>
+<path fill="none" stroke="#0f766e" stroke-width="2.2" d="M108.67,-169.38C133.27,-173.4 158.5,-169.94 158.5,-159 158.5,-149.56 139.69,-145.69 118.73,-147.39"/>
+<polygon fill="#0f766e" stroke="#0f766e" stroke-width="2.2" points="118.17,-143.93 108.67,-148.62 119.02,-150.88 118.17,-143.93"/>
+<text text-anchor="middle" x="193.5" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#0f766e">kendini tutar</text>
+</g>
+<!-- p -->
+<g id="node2" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="0.5,-31 0.5,-62 155.5,-62 155.5,-31 0.5,-31"/>
+<polygon fill="none" stroke="black" points="0.5,-31 0.5,-62 155.5,-62 155.5,-31 0.5,-31"/>
+<text text-anchor="start" x="59" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="69" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="0.5,0 0.5,-31 155.5,-31 155.5,0 0.5,0"/>
+<text text-anchor="start" x="8.5" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">sürdürülecek ibadet</text>
+</g>
+<!-- T&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>T&#45;&gt;p</title>
+<path fill="none" stroke="#475569" stroke-dasharray="5,2" d="M77.5,-127.82C77.5,-111.27 77.5,-90.52 77.5,-72.56"/>
+<polygon fill="#475569" stroke="#475569" points="81,-72.37 77.5,-62.37 74,-72.37 81,-72.37"/>
+<text text-anchor="middle" x="106" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#475569">p&#39;de durur</text>
+</g>
+<!-- K -->
+<g id="node3" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="34.5,-287 34.5,-318 120.5,-318 120.5,-287 34.5,-287"/>
+<polygon fill="none" stroke="black" points="34.5,-287 34.5,-318 120.5,-318 120.5,-287 34.5,-287"/>
+<text text-anchor="start" x="49" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="60" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="34.5,-256 34.5,-287 120.5,-287 120.5,-256 34.5,-256"/>
+<text text-anchor="start" x="42.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">yorgunluk</text>
+</g>
+<!-- K&#45;&gt;T -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M77.5,-255.82C77.5,-239.27 77.5,-218.52 77.5,-200.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="81,-200.37 77.5,-190.37 74,-200.37 81,-200.37"/>
+<text text-anchor="middle" x="93" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">اصْطَبِرْ</span> <span class="rz t">tahmin</span></figcaption></figure><figure class="gv"><div class="gvs"><svg width="294pt" height="377pt"
+ viewBox="0.00 0.00 294.00 377.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 359)">
+<title>sahne</title>
+<polygon fill="#ffffff" stroke="transparent" points="-18,18 -18,-359 276,-359 276,18 -18,18"/>
+<text text-anchor="start" x="31" y="-326.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">şikâyet başkasına akınca</text>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="66,-159 66,-190 128,-190 128,-159 66,-159"/>
+<polygon fill="none" stroke="black" points="66,-159 66,-190 128,-190 128,-159 66,-159"/>
+<text text-anchor="start" x="74" y="-171.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">T = M</text>
+<polygon fill="none" stroke="black" points="66,-128 66,-159 128,-159 128,-128 66,-128"/>
+<text text-anchor="start" x="81.5" y="-139.8" font-family="Helvetica,sans-Serif" font-size="14.00">nefs</text>
+</g>
+<!-- T&#45;&gt;T -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5,2" d="M128.17,-169.38C152.77,-173.4 178,-169.94 178,-159 178,-149.56 159.19,-145.69 138.23,-147.39"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="137.67,-143.93 128.17,-148.62 138.52,-150.88 137.67,-143.93"/>
+<text text-anchor="middle" x="201" y="-156.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">tutamaz</text>
+</g>
+<!-- p -->
+<g id="node2" class="node">
+<title>p</title>
+<polygon fill="#e2e8f0" stroke="transparent" points="0,-31 0,-62 68,-62 68,-31 0,-31"/>
+<polygon fill="none" stroke="black" points="0,-31 0,-62 68,-62 68,-31 0,-31"/>
+<text text-anchor="start" x="15" y="-43.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">p</text>
+<text text-anchor="start" x="25" y="-43.8" font-family="Helvetica,sans-Serif" font-size="14.00"> yer</text>
+<polygon fill="none" stroke="black" points="0,0 0,-31 68,-31 68,0 0,0"/>
+<text text-anchor="start" x="8" y="-11.8" font-family="Helvetica,sans-Serif" font-size="14.00">maksat</text>
+</g>
+<!-- T&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>T&#45;&gt;p</title>
+<path fill="none" stroke="#b91c1c" stroke-dasharray="1,5" d="M65.71,-139.23C52.72,-129.59 39.06,-116.59 32,-101 27.96,-92.09 26.7,-81.84 26.86,-72.02"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="30.36,-72.21 27.48,-62.01 23.37,-71.78 30.36,-72.21"/>
+<text text-anchor="middle" x="65" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">p&#39;den ayrılır</text>
+</g>
+<!-- O -->
+<g id="node3" class="node">
+<title>O</title>
+<polygon fill="#fecaca" stroke="transparent" points="119,-15 119,-46 202,-46 202,-15 119,-15"/>
+<polygon fill="none" stroke="black" points="119,-15 119,-46 202,-46 202,-15 119,-15"/>
+<text text-anchor="start" x="127" y="-27.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">o</text>
+<text text-anchor="start" x="137" y="-27.8" font-family="Helvetica,sans-Serif" font-size="14.00"> başkası</text>
+</g>
+<!-- T&#45;&gt;O -->
+<g id="edge3" class="edge">
+<title>T&#45;&gt;O</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M112.09,-127.82C123.1,-105.8 137.83,-76.35 148.03,-55.94"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="151.3,-57.23 152.64,-46.72 145.04,-54.09 151.3,-57.23"/>
+<text text-anchor="middle" x="194.5" y="-92.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">şikâyet başkasına akar</text>
+</g>
+<!-- K -->
+<g id="node4" class="node">
+<title>K</title>
+<polygon fill="#fecaca" stroke="transparent" points="61,-287 61,-318 134,-318 134,-287 61,-287"/>
+<polygon fill="none" stroke="black" points="61,-287 61,-318 134,-318 134,-287 61,-287"/>
+<text text-anchor="start" x="69" y="-299.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">K</text>
+<text text-anchor="start" x="80" y="-299.8" font-family="Helvetica,sans-Serif" font-size="14.00"> çeken</text>
+<polygon fill="none" stroke="black" points="61,-256 61,-287 134,-287 134,-256 61,-256"/>
+<text text-anchor="start" x="83.5" y="-267.8" font-family="Helvetica,sans-Serif" font-size="14.00">cez&#39;</text>
+</g>
+<!-- K&#45;&gt;T -->
+<g id="edge4" class="edge">
+<title>K&#45;&gt;T</title>
+<path fill="none" stroke="#b91c1c" stroke-width="2.2" d="M97,-255.82C97,-239.27 97,-218.52 97,-200.56"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2" points="100.5,-200.37 97,-190.37 93.5,-200.37 100.5,-200.37"/>
+<text text-anchor="middle" x="112.5" y="-220.2" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#b91c1c">çeker</text>
+</g>
+</g>
+</svg>
+</div><figcaption><span class="ar">شِكَايَة</span> <span class="rz t">tahmin</span></figcaption></figure></div><p class="sinir">Her şeklin altındaki işaret, o bağın lügatte yazılı mı yoksa âyet bağlamından kurulmuş bir tahmin mi olduğunu söyler. Şekiller elle çizilmedi; <code>gvpr</code> programı tabana uygulanıp <code>dot</code> ile yerleştirildi.</p><details class="serh"><summary>Yeniden yazma programını göster (gvpr)</summary><div class="ic"><pre class="kod">BEGIN {
+  string t, m, y, k, kes, sik, ad;
+  node_t nt, nm;
+  edge_t e, f, ne;
+  node_t d;
+}
+BEG_G {
+  t = gsub(gsub(ARGV[0], &quot;_&quot;, &quot; &quot;), &quot;~&quot;, &quot;&#x27;&quot;);
+  m = gsub(gsub(ARGV[1], &quot;_&quot;, &quot; &quot;), &quot;~&quot;, &quot;&#x27;&quot;);
+  y = gsub(gsub(ARGV[2], &quot;_&quot;, &quot; &quot;), &quot;~&quot;, &quot;&#x27;&quot;);
+  k = gsub(gsub(ARGV[3], &quot;_&quot;, &quot; &quot;), &quot;~&quot;, &quot;&#x27;&quot;);
+  kes = ARGV[4];
+  sik = ARGV[5];
+  ad = gsub(gsub(ARGV[6], &quot;_&quot;, &quot; &quot;), &quot;~&quot;, &quot;&#x27;&quot;);
+  $G.label = html($G, sprintf(&quot;&lt;B&gt;%s&lt;/B&gt;&quot;, ad));
+  $G.labelloc = &quot;t&quot;;
+  $G.fontname = &quot;Helvetica&quot;;
+  nt = isNode($G, &quot;T&quot;);
+  nm = isNode($G, &quot;M&quot;);
+  nt.label = html($G, sprintf(&quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#ccfbf1\&quot;&gt;&lt;B&gt;T&lt;/B&gt; tutan&lt;/TD&gt;&lt;/TR&gt;&lt;TR&gt;&lt;TD&gt;%s&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;, t));
+  nm.label = html($G, sprintf(&quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#fde68a\&quot;&gt;&lt;B&gt;M&lt;/B&gt; tutulan&lt;/TD&gt;&lt;/TR&gt;&lt;TR&gt;&lt;TD&gt;%s&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;, m));
+  d = isNode($G, &quot;p&quot;);
+  d.label = html($G, sprintf(&quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#e2e8f0\&quot;&gt;&lt;B&gt;p&lt;/B&gt; yer&lt;/TD&gt;&lt;/TR&gt;&lt;TR&gt;&lt;TD&gt;%s&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;, y));
+  d = isNode($G, &quot;K&quot;);
+  d.label = html($G, sprintf(&quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#fecaca\&quot;&gt;&lt;B&gt;K&lt;/B&gt; çeken&lt;/TD&gt;&lt;/TR&gt;&lt;TR&gt;&lt;TD&gt;%s&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;, k));
+  if (t == m) {
+    for (e = fstin(nm); e; e = f) {
+      f = nxtin(e);
+      if (e.tail.name != &quot;T&quot;) { ne = edge(e.tail, nt, &quot;&quot;); copyA(e, ne); }
+    }
+    for (e = fstout(nm); e; e = f) {
+      f = nxtout(e);
+      ne = edge(nt, e.head, &quot;&quot;); copyA(e, ne);
+    }
+    e = isEdge(nt, nm, &quot;&quot;);
+    if (e) { ne = edge(nt, nt, &quot;&quot;); copyA(e, ne); ne.label = &quot;kendini tutar&quot;; }
+    delete($G, nm);
+    nt.label = html($G, sprintf(&quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#ccfbf1\&quot;&gt;&lt;B&gt;T = M&lt;/B&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;TR&gt;&lt;TD&gt;%s&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;, t));
+  }
+  nt = isNode($G, &quot;T&quot;);
+  nm = isNode($G, &quot;M&quot;);
+  if (!nm) nm = nt;
+  if (kes == &quot;1&quot;) {
+    for (e = fstout(nt); e; e = nxtout(e)) {
+      if (e.head == nm &amp;&amp; e.label == &quot;tutar&quot;) { e.style = &quot;dashed&quot;; e.color = &quot;#b91c1c&quot;; e.fontcolor = &quot;#b91c1c&quot;; e.label = &quot;tutamaz&quot;; }
+      if (e.head == nm &amp;&amp; e.label == &quot;kendini tutar&quot;) { e.style = &quot;dashed&quot;; e.color = &quot;#b91c1c&quot;; e.fontcolor = &quot;#b91c1c&quot;; e.label = &quot;tutamaz&quot;; }
+    }
+    d = isNode($G, &quot;p&quot;);
+    for (e = fstout(nm); e; e = nxtout(e)) {
+      if (e.head == d) { e.label = &quot;p&#x27;den ayrılır&quot;; e.color = &quot;#b91c1c&quot;; e.fontcolor = &quot;#b91c1c&quot;; e.style = &quot;dotted&quot;; }
+    }
+  }
+  if (sik == &quot;p&quot;) {
+    d = isNode($G, &quot;p&quot;);
+    e = edge(nm, d, &quot;sikayet&quot;);
+    e.label = &quot;şikâyet p&#x27;ye döner&quot;; e.color = &quot;#0f766e&quot;; e.fontcolor = &quot;#0f766e&quot;; e.penwidth = 2.2; e.constraint = &quot;false&quot;;
+  }
+  if (sik == &quot;o&quot;) {
+    d = node($G, &quot;O&quot;);
+    d.shape = &quot;plain&quot;;
+    d.label = html($G, &quot;&lt;TABLE BORDER=\&quot;0\&quot; CELLBORDER=\&quot;1\&quot; CELLSPACING=\&quot;0\&quot; CELLPADDING=\&quot;7\&quot;&gt;&lt;TR&gt;&lt;TD BGCOLOR=\&quot;#fecaca\&quot;&gt;&lt;B&gt;o&lt;/B&gt; başkası&lt;/TD&gt;&lt;/TR&gt;&lt;/TABLE&gt;&quot;);
+    e = edge(nm, d, &quot;sikayet&quot;);
+    e.label = &quot;şikâyet başkasına akar&quot;; e.color = &quot;#b91c1c&quot;; e.fontcolor = &quot;#b91c1c&quot;; e.penwidth = 2.2;
+  }
+}
+</pre></div></details></div>
+
+<h2>Kanıt <small>Lean 4: modelin iddiaları makineye denetletildi</small></h2><div class="cebir"><p class="giris">Şimdiye kadar iddiaları <i>söyledik</i>, şekillerle gösterdik. Burada iddialar <b>teorem</b> olarak yazıldı ve bir <b>kanıt yardımcısı</b> (Lean 4) her adımı denetledi. Yanlış bir iddia derlenmez. Üç yanlış iddia denendi ve üçü de reddedildi (aşağıdaki günlükte).</p><table class="roller"><thead><tr><th>İddia</th><th>Lean teoremi</th><th>durum</th></tr></thead><tbody><tr><td>Her durumda ya sabır vardır ya cez&#x27;.</td><td><code>sabir_veya_cez</code></td><td class="y">kanıtlandı</td></tr><tr><td>Sabır ve cez&#x27; aynı anda olamaz.</td><td><code>sabir_cez_dislar</code></td><td class="y">kanıtlandı</td></tr><tr><td>Cez&#x27;, sabrın yokluğundan başka bir şey değildir.</td><td><code>cez_sabrin_yoklugu</code></td><td class="y">kanıtlandı</td></tr><tr><td>Dışarıdan tutuş eklenirse sabır bozulmaz (2:250).</td><td><code>destek_sabri_korur</code></td><td class="y">kanıtlandı</td></tr><tr><td>Allah&#x27;a şikâyet sabrı bozmaz.</td><td><code>sikayet_p_sabri_korur</code></td><td class="y">kanıtlandı</td></tr><tr><td>Başkasına şikâyetten sonra sabır duruyorsa, şikâyetten önce de vardı.</td><td><code>sikayet_baska_geri</code></td><td class="y">kanıtlandı</td></tr><tr><td>Başkasına şikâyet sabrı bozabilir.</td><td><code>sikayet_baska_sabri_bozabilir</code></td><td class="y">kanıtlandı</td></tr><tr><td>Çekimin artışı sabrı bozabilir.</td><td><code>cekim_artisi_bozabilir</code></td><td class="y">kanıtlandı</td></tr><tr><td>Sabır, çekimin artışına karşı kendiliğinden güvenceli değildir.</td><td><code>cekim_artisi_garanti_degil</code></td><td class="y">kanıtlandı</td></tr><tr><td>Çekim ne kadar büyük olursa olsun, yeterli tutuşla sabır mümkündür.</td><td><code>huzunle_sabir_mumkun</code></td><td class="y">kanıtlandı</td></tr><tr><td>Çekim yoksa her tutuş yeter: sabır denecek iş kalmaz.</td><td><code>cekimsiz_sabir_bos</code></td><td class="y">kanıtlandı</td></tr><tr><td>Tutuş kesilince çekim varsa cez&#x27; kaçınılmazdır.</td><td><code>kesilince_cez</code></td><td class="y">kanıtlandı</td></tr><tr><td>Birleştirme, tutan ile tutulanı aynı yapar.</td><td><code>birlestir_yansimali</code></td><td class="y">kanıtlandı</td></tr><tr><td>Birleştirmeyi iki kere uygulamak bir kereden farklı değildir.</td><td><code>birlestir_idempotent</code></td><td class="y">kanıtlandı</td></tr><tr><td>Kesmeyi iki kere uygulamak bir kereden farklı değildir.</td><td><code>kes_idempotent</code></td><td class="y">kanıtlandı</td></tr><tr><td>Birleştir ve kes kuralları sıradan bağımsızdır.</td><td><code>kes_birlestir_degisir</code></td><td class="y">kanıtlandı</td></tr><tr><td>Kesme, yansımalılığı bozmaz.</td><td><code>kes_yansimaliyi_korur</code></td><td class="y">kanıtlandı</td></tr><tr><td>Tutulan ne olursa olsun, nefsle birleşip kesilen sahne cez&#x27; sahnesidir.</td><td><code>cez_tutulan_ne_olursa_olsun</code></td><td class="y">kanıtlandı</td></tr><tr><td>Sabır sahnesi yansımalıdır.</td><td><code>sabir_sahnesi_yansimali</code></td><td class="y">kanıtlandı</td></tr></tbody></table><p class="sinir"><b>Ne kanıtlandı, ne kanıtlanmadı.</b> Kanıtlanan, <i>modelin kendi içinde</i> doğru olduğudur: tanımlar verilince bu iddialar zorunlu olarak çıkar. Modelin sabrı doğru yakaladığı bu yolla kanıtlanamaz; o hüküm lügat ve âyet metnine bağlıdır. Tutuş, çekim ve hudut burada doğal sayıdır (ölçüm değil). Bu sadeleştirme, ilişkinin biçimini tutar, sayıların büyüklüğünü iddia etmez.</p><p><b>Kanıtın bize öğrettiği.</b> Önceki bölümde «başkasına şikâyet sabrı bozar» yazmıştık. Bu iddiayı Lean’e kanıtlatmayı denedik ve <i>kanıtlanamadı</i> (<code>sikayet_baska_hep_bozar</code>, günlükte reddedilenler arasında; çünkü şikâyet kuvveti sıfırsa sabır bozulmaz): doğrusu «bozabilir» (<code>sikayet_baska_sabri_bozabilir</code>) ve ters yönde «başkasına şikâyetten sonra sabır duruyorsa şikâyetten önce de vardı» (<code>sikayet_baska_geri</code>). Yani şikâyetin yönü sabrı garanti kesmez; tutuşu eşiğin altına indirirse keser. Metni bu hâle düzelttik.</p><details class="serh"><summary>Lean kaynağını göster</summary><div class="ic"><pre class="kod">namespace Sabir
+
+structure Durum where
+  lam : Nat
+  cek : Nat
+  hudut : Nat
+
+def Sabir (d : Durum) : Prop := d.cek ≤ d.hudut * d.lam
+
+def Cez (d : Durum) : Prop := d.hudut * d.lam &lt; d.cek
+
+instance (d : Durum) : Decidable (Sabir d) := inferInstanceAs (Decidable (d.cek ≤ d.hudut * d.lam))
+
+instance (d : Durum) : Decidable (Cez d) := inferInstanceAs (Decidable (d.hudut * d.lam &lt; d.cek))
+
+theorem sabir_veya_cez (d : Durum) : Sabir d ∨ Cez d :=
+  (Nat.lt_or_ge (d.hudut * d.lam) d.cek).symm
+
+theorem sabir_cez_dislar (d : Durum) : ¬ (Sabir d ∧ Cez d) :=
+  fun ⟨h1, h2⟩ =&gt; absurd h1 (Nat.not_le.mpr h2)
+
+theorem cez_sabrin_yoklugu (d : Durum) : Cez d ↔ ¬ Sabir d :=
+  ⟨fun h1 h2 =&gt; sabir_cez_dislar d ⟨h2, h1⟩, fun h =&gt; Nat.not_le.mp h⟩
+
+def destekle (d : Durum) (delta : Nat) : Durum := { d with lam := d.lam + delta }
+
+theorem destek_sabri_korur (d : Durum) (delta : Nat) : Sabir d → Sabir (destekle d delta) :=
+  fun h =&gt; Nat.le_trans h (Nat.mul_le_mul_left _ (Nat.le_add_right _ _))
+
+def sikayet_p (d : Durum) (mu : Nat) : Durum := destekle d mu
+
+def sikayet_baska (d : Durum) (mu : Nat) : Durum := { d with lam := d.lam - mu }
+
+theorem sikayet_p_sabri_korur (d : Durum) (mu : Nat) : Sabir d → Sabir (sikayet_p d mu) :=
+  destek_sabri_korur d mu
+
+theorem sikayet_baska_geri (d : Durum) (mu : Nat) : Sabir (sikayet_baska d mu) → Sabir d :=
+  fun h =&gt; Nat.le_trans h (Nat.mul_le_mul_left _ (Nat.sub_le _ _))
+
+theorem sikayet_baska_sabri_bozabilir :
+    ∃ (d : Durum) (mu : Nat), Sabir d ∧ Cez (sikayet_baska d mu) :=
+  ⟨⟨1, 1, 1⟩, 1, by decide, by decide⟩
+
+theorem cekim_artisi_bozabilir :
+    ∃ (d : Durum) (delta : Nat), Sabir d ∧ Cez { d with cek := d.cek + delta } :=
+  ⟨⟨1, 1, 1⟩, 1, by decide, by decide⟩
+
+theorem cekim_artisi_garanti_degil :
+    ¬ (∀ (d : Durum) (delta : Nat), Sabir d → Sabir { d with cek := d.cek + delta }) := by
+  intro h
+  have := h ⟨1, 1, 1⟩ 1 (by decide)
+  exact absurd this (by decide)
+
+theorem huzunle_sabir_mumkun (cek hudut : Nat) (h : 0 &lt; hudut) : Sabir ⟨cek, cek, hudut⟩ :=
+  Nat.le_mul_of_pos_left cek h
+
+theorem cekimsiz_sabir_bos (d : Durum) (h : d.cek = 0) : Sabir d := by
+  unfold Sabir; rw [h]; exact Nat.zero_le _
+
+theorem kesilince_cez (d : Durum) (h : 0 &lt; d.cek) : Cez { d with lam := 0 } := by
+  unfold Cez; simpa using h
+
+structure Sahne where
+  tutan : String
+  tutulan : String
+  yer : String
+  ceken : String
+  tutma : Bool
+
+def Sahne.yansimali (s : Sahne) : Prop := s.tutan = s.tutulan
+
+def birlestir (s : Sahne) : Sahne := { s with tutulan := s.tutan }
+
+def kes (s : Sahne) : Sahne := { s with tutma := false }
+
+theorem birlestir_yansimali (s : Sahne) : (birlestir s).yansimali := rfl
+
+theorem birlestir_idempotent (s : Sahne) : birlestir (birlestir s) = birlestir s := rfl
+
+theorem kes_idempotent (s : Sahne) : kes (kes s) = kes s := rfl
+
+theorem kes_birlestir_degisir (s : Sahne) : kes (birlestir s) = birlestir (kes s) := rfl
+
+theorem kes_yansimaliyi_korur (s : Sahne) : s.yansimali → (kes s).yansimali := id
+
+def sabir_sahnesi : Sahne := ⟨&quot;nefs&quot;, &quot;nefs&quot;, &quot;maksat&quot;, &quot;cez&#x27;&quot;, true⟩
+
+def cez_sahnesi : Sahne := kes sabir_sahnesi
+
+theorem cez_tutulan_ne_olursa_olsun (m : String) :
+    kes (birlestir ⟨&quot;nefs&quot;, m, &quot;maksat&quot;, &quot;cez&#x27;&quot;, true⟩) = cez_sahnesi := rfl
+
+theorem sabir_sahnesi_yansimali : sabir_sahnesi.yansimali := rfl
+
+end Sabir
+
+#print axioms Sabir.sabir_veya_cez
+#print axioms Sabir.sabir_cez_dislar
+#print axioms Sabir.destek_sabri_korur
+#print axioms Sabir.sikayet_baska_sabri_bozabilir
+#print axioms Sabir.cekim_artisi_garanti_degil
+#print axioms Sabir.cez_tutulan_ne_olursa_olsun
+</pre></div></details><details class="serh"><summary>Doğrulama günlüğü (araç sürümü, çıktı, reddedilen yanlış iddialar)</summary><div class="ic"><pre class="kod">araç: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+komut: lean Sabir.lean
+
+&#x27;Sabir.sabir_veya_cez&#x27; does not depend on any axioms
+&#x27;Sabir.sabir_cez_dislar&#x27; does not depend on any axioms
+&#x27;Sabir.destek_sabri_korur&#x27; does not depend on any axioms
+&#x27;Sabir.sikayet_baska_sabri_bozabilir&#x27; does not depend on any axioms
+&#x27;Sabir.cekim_artisi_garanti_degil&#x27; does not depend on any axioms
+&#x27;Sabir.cez_tutulan_ne_olursa_olsun&#x27; does not depend on any axioms
+
+reddedilen üç yanlış iddia (aynı tanımlar üzerinde; her satır bir kanıt denemesinin hatasıdır):
+  sabir_cez_birlikte: Sabır ve cez&#x27; aynı anda var
+  sikayet_baska_hep_bozar: başkasına şikâyet sabrı her zaman bozar
+  cekim_hep_bozar: çekimin her artışı sabrı bozar
+
+yanlis.lean:24:18: error: omega could not prove the goal:
+yanlis.lean:25:16: error: omega could not prove the goal:
+yanlis.lean:29:55: error: omega could not prove the goal:
+yanlis.lean:33:41: error: omega could not prove the goal:
+</pre></div></details></div>
+
+<h2>Şecere <small>bir dala dokun: kelimeyi, kaynağı ve âyetini gör</small></h2>
+<div class="gosterge"><span><i></i>lügatte yazılı bağ</span><span><i class="k"></i>tahmin ya da yazılı olmayan bağ</span></div>
+<ul class="agac"><li class="dal" data-id="d1"><div class="dugum" style="--renk:#b45309"><div><span class="ad">Ölüm için bağlamak</span><span class="rozet">yazılı</span></div><div class="mana">Birini öldürülmek üzere bağlayıp alıkoymak.</div><div class="ayrinti"><span class="kelime">قُتِلَ صَبْراً · اصْبِرُوا الصَّابِرَ</span>Kaynak: Sıhâh; hadis: «اقتلوا القاتل واصبروا الصابر»</div></div></li><li class="dal" data-id="d2"><div class="dugum" style="--renk:#7c3aed"><div><span class="ad">Yemin için alıkoymak</span><span class="rozet">yazılı</span></div><div class="mana">Yemin ettirmek için tutmak; «حلف صبراً» = yemine bağlanarak yemin etti.</div><div class="ayrinti"><span class="kelime">صَبَرْتُ الرجلَ · الصَّبْرُ في الأَيْمان</span>Kaynak: Sıhâh; Ayn</div></div></li><li class="dal" data-id="d3"><div class="dugum" style="--renk:#0f766e"><div><span class="ad">Nefsi tutmak</span><span class="rozet">yazılı</span></div><div class="mana">Nefsi cez&#x27;den (feryat, telaş) alıkoymak. Kökün Kur&#x27;ân&#x27;daki ana kolu.</div><div class="ayrinti"><span class="kelime">صَبَرَ · صَابِر · اصْبِرْ</span>Kaynak: Sıhâh: «حبس النفس عن الجزع»; Antere beyti</div></div><ul><li class="dal" data-id="d3a"><div class="dugum tahmin" style="--renk:#0f766e"><div><span class="ad">Şikâyeti tutmak</span><span class="rozet">tahmin</span></div><div class="mana">İçinde şikâyet karışığı olmayan sabra «sabr-ı cemîl» denir.</div><div class="ayrinti"><span class="kelime">فَصَبْرٌ جَمِيلٌ</span>Kaynak: Tarif Cürcânî&#x27;ye nisbet edilir; kesin değil</div></div></li><li class="dal" data-id="d3b"><div class="dugum" style="--renk:#0f766e"><div><span class="ad">Düşman karşısında durmak</span><span class="rozet">yazılı</span></div><div class="mana">Yerinden kıpırdamamak, sebat; karşılıklı sabırda yarışmak.</div><div class="ayrinti"><span class="kelime">مُصَابَرَة · صَابِرُوا · صَابِرَة</span>Kaynak: Müfâale bâbının mânâsı; 8:65-66, 3:200</div></div></li><li class="dal" data-id="d3c"><div class="dugum" style="--renk:#0f766e"><div><span class="ad">Allah&#x27;tan gelen destek</span><span class="rozet">yazılı</span></div><div class="mana">Sabır kulda hazır bir mal değil; istenen ve dökülen bir kuvvet.</div><div class="ayrinti"><span class="kelime">أَفْرِغْ عَلَيْنَا صَبْراً · وَمَا صَبْرُكَ إِلَّا بِاللَّهِ</span>Kaynak: Âyetin kendi ifadesi (2:250; 16:127)</div></div></li><li class="dal" data-id="d3d"><div class="dugum" style="--renk:#0f766e"><div><span class="ad">Kendini zorlayıp sürdürmek</span><span class="rozet">yazılı</span></div><div class="mana">İftiâl bâbı: sabrı kendine yüklenip müdavemet etmek.</div><div class="ayrinti"><span class="kelime">وَاصْطَبِرْ</span>Kaynak: İftiâl bâbının mânâsı; 19:65, 20:132, 54:27</div></div></li></ul></li><li class="dal" data-id="d4"><div class="dugum" style="--renk:#1d4ed8"><div><span class="ad">Kefil olmak</span><span class="rozet">yazılı</span></div><div class="mana">Birine kefil olmak; «الصَّبِيرُ» kefildir.</div><div class="ayrinti"><span class="kelime">صَبَرْتُ أَصْبُرُ صَبَارَةً</span>Kaynak: Sıhâh</div></div></li><li class="dal" data-id="d5"><div class="dugum tahmin" style="--renk:#6b7280"><div><span class="ad">Aynı maddede anılan ayrı şeyler</span><span class="rozet">tahmin</span></div><div class="mana">Acı ilaç (الصَّبِر), üst üste yığın (الصُّبْرَة), kabın kenarları (أَصْبَار), sert taş (الصُّبَارَة).</div><div class="ayrinti"><span class="kelime">الصَّبِر · الصُّبْرَة · أَصْبَار · صُبَارَة</span>Kaynak: Sıhâh, Ayn: aynı başlıkta anılır; kök ile bağı lügatlerde yazılı değildir</div></div></li></ul>
+
+<h2>Âyet haritası <small>renk, dalın rengidir; âyete dokununca dalına gidilir</small></h2>
+<div class="ayetler"><div class="ayet" data-dal="d3" style="--renk:#0f766e"><div class="etiket"><b>18:28</b> · Nefsi tutmak</div><div class="ayar"><mark>وَٱصْبِرْ</mark> نَفْسَكَ مَعَ ٱلَّذِينَ يَدْعُونَ رَبَّهُم بِٱلْغَدَوٰةِ وَٱلْعَشِىِّ يُرِيدُونَ وَجْهَهُۥ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا وَلَا تُطِعْ مَنْ أَغْفَلْنَا قَلْبَهُۥ عَن ذِكْرِنَا وَٱتَّبَعَ هَوَىٰهُ وَكَانَ أَمْرُهُۥ فُرُطًا</div><div class="meal">Sabah akşam Rablerine, O’nun rızasını dileyerek dua edenlerle birlikte candan sebat et. Dünya hayatının süsünü isteyerek gözlerini onlardan çevirme. Kalbini bizi anmaktan gafil kıldığımız, kötü arzularına uymuş ve işi gücü aşırılık olan kimseye boyun eğme.</div></div><div class="ayet" data-dal="d3" style="--renk:#0f766e"><div class="etiket"><b>14:21</b> · Nefsi tutmak</div><div class="ayar">وَبَرَزُوا۟ لِلَّهِ جَمِيعًا فَقَالَ ٱلضُّعَفَٰٓؤُا۟ لِلَّذِينَ ٱسْتَكْبَرُوٓا۟ إِنَّا كُنَّا لَكُمْ تَبَعًا فَهَلْ أَنتُم مُّغْنُونَ عَنَّا مِنْ عَذَابِ ٱللَّهِ مِن شَىْءٍ قَالُوا۟ لَوْ هَدَىٰنَا ٱللَّهُ لَهَدَيْنَٰكُمْ سَوَآءٌ عَلَيْنَآ أَجَزِعْنَآ أَمْ <mark>صَبَرْنَا</mark> مَا لَنَا مِن مَّحِيصٍ</div><div class="meal">(Kıyamet gününde) hepsi Allah’ın huzuruna çıkacak ve zayıflar o büyüklük taslayanlara diyecekler ki: «Biz sizin tâbilerinizdik. Şimdi siz, Allah’ın azabından herhangi bir şeyi bizden savabilir misiniz?» Onlar da diyecekler ki: «(Ne yapalım) Allah bizi hidayete erdirseydi biz de sizi doğru yola iletirdik. Şimdi sızlansak da sabretsek de birdir. Çünkü bizim için sığınacak bir yer yoktur.»</div></div><div class="ayet" data-dal="d3" style="--renk:#0f766e"><div class="etiket"><b>2:153</b> · Nefsi tutmak</div><div class="ayar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ <mark>بِٱلصَّبْرِ</mark> وَٱلصَّلَوٰةِ إِنَّ ٱللَّهَ مَعَ <mark>ٱلصَّٰبِرِينَ</mark></div><div class="meal">Ey iman edenler! Sabır ve namaz ile Allah’tan yardım isteyin. Çünkü Allah muhakkak sabredenlerle beraberdir.</div></div><div class="ayet" data-dal="d3" style="--renk:#0f766e"><div class="etiket"><b>2:155</b> · Nefsi tutmak</div><div class="ayar">وَلَنَبْلُوَنَّكُم بِشَىْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ وَبَشِّرِ <mark>ٱلصَّٰبِرِينَ</mark></div><div class="meal">Andolsun ki sizi biraz korku ve açlık; mallardan, canlardan ve ürünlerden biraz azaltma (fakirlik) ile deneriz. (Ey Peygamber!) Sabredenleri müjdele!</div></div><div class="ayet" data-dal="d3" style="--renk:#0f766e"><div class="etiket"><b>39:10</b> · Nefsi tutmak</div><div class="ayar">قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ إِنَّمَا يُوَفَّى <mark>ٱلصَّٰبِرُونَ</mark> أَجْرَهُم بِغَيْرِ حِسَابٍ</div><div class="meal">(Resûlüm!) Söyle: Ey inanan kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlara iyilik vardır. Allah’ın (yarattığı) yeryüzü geniştir. Yalnız sabredenlere, mükâfatları hesapsız ödenecektir.</div></div><div class="ayet" data-dal="d3a" style="--renk:#0f766e"><div class="etiket"><b>12:18</b> · Şikâyeti tutmak</div><div class="ayar">وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا <mark>فَصَبْرٌ</mark> جَمِيلٌ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ</div><div class="meal">Gömleğinin üstünde sahte bir kan ile geldiler. (Ya’kub) dedi ki: Bilakis nefisleriniz size (kötü) bir işi güzel gösterdi. Artık (bana düşen) hakkıyla sabretmektir. Anlattığınız karşısında (bana) yardım edecek olan, ancak Allah’tır.</div></div><div class="ayet" data-dal="d3a" style="--renk:#0f766e"><div class="etiket"><b>70:5</b> · Şikâyeti tutmak</div><div class="ayar"><mark>فَٱصْبِرْ</mark> <mark>صَبْرًا</mark> جَمِيلًا</div><div class="meal">(Resûlüm!) Şimdi sen güzelce sabret.</div></div><div class="ayet" data-dal="d3b" style="--renk:#0f766e"><div class="etiket"><b>3:200</b> · Düşman karşısında durmak</div><div class="ayar">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ <mark>ٱصْبِرُوا۟</mark> <mark>وَصَابِرُوا۟</mark> وَرَابِطُوا۟ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ</div><div class="meal">Ey iman edenler! Sabredin; (düşman karşısında) sebat gösterin; (cihad için) hazırlıklı ve uyanık bulunun ve Allah’tan korkun ki başarıya erişebilesiniz.</div></div><div class="ayet" data-dal="d3b" style="--renk:#0f766e"><div class="etiket"><b>8:66</b> · Düşman karşısında durmak</div><div class="ayar">ٱلْـَٰٔنَ خَفَّفَ ٱللَّهُ عَنكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا فَإِن يَكُن مِّنكُم مِّا۟ئَةٌ <mark>صَابِرَةٌ</mark> يَغْلِبُوا۟ مِا۟ئَتَيْنِ وَإِن يَكُن مِّنكُمْ أَلْفٌ يَغْلِبُوٓا۟ أَلْفَيْنِ بِإِذْنِ ٱللَّهِ وَٱللَّهُ مَعَ <mark>ٱلصَّٰبِرِينَ</mark></div><div class="meal">Şimdi Allah, yükünüzü hafifletti; sizde zayıflık olduğunu bildi. O halde sizden sabırlı yüz kişi bulunursa, (onlardan) ikiyüz kişiye galip gelir. Ve eğer sizden bin kişi olursa, Allah’ın izniyle (onlardan) ikibin kişiye galip gelirler. Allah sabredenlerle beraberdir.</div></div><div class="ayet" data-dal="d3c" style="--renk:#0f766e"><div class="etiket"><b>2:250</b> · Allah&#x27;tan gelen destek</div><div class="ayar">وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا <mark>صَبْرًا</mark> وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ</div><div class="meal">Câlût ve askerleriyle savaşa tutuştuklarında: Ey Rabbimiz! Yüreğimizi sabırla doldur; bize direnme gücü ver; kâfir kavme karşı bize yardım et, dediler.</div></div><div class="ayet" data-dal="d3c" style="--renk:#0f766e"><div class="etiket"><b>16:127</b> · Allah&#x27;tan gelen destek</div><div class="ayar"><mark>وَٱصْبِرْ</mark> وَمَا <mark>صَبْرُكَ</mark> إِلَّا بِٱللَّهِ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ</div><div class="meal">Sabret! Senin sabrın da ancak Allah’ın yardımı iledir. Onlardan dolayı kederlenme; kurmakta oldukları tuzaktan kaygı duyma!</div></div><div class="ayet" data-dal="d3d" style="--renk:#0f766e"><div class="etiket"><b>19:65</b> · Kendini zorlayıp sürdürmek</div><div class="ayar">رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا فَٱعْبُدْهُ <mark>وَٱصْطَبِرْ</mark> لِعِبَٰدَتِهِۦ هَلْ تَعْلَمُ لَهُۥ سَمِيًّا</div><div class="meal">(O) göklerin, yerin ve ikisi arasındaki şeylerin Rabbidir. Şu halde O’na kulluk et; O’na kulluk etmek için sabırlı ve metânetli ol. O’nun bir adaşı (benzeri) olduğunu biliyor musun? (Asla benzeri yoktur).</div></div></div>
+
+<h2>Komşu kökler <small>fark, karışmayı önler</small></h2>
+<div class="komsu"><div><span class="kk">جزع</span>Sabrın zıddı: tutamayıp kopmak. Sabır hüznün yokluğu değil, hüzne rağmen bağlı kalmaktır. <small>(14:21)</small></div><div><span class="kk">رضا</span>Sabır şikâyeti tutar; rızâ kazadan gönlün razı olmasıdır. Sabır her kulun harcı, rızâ daha yüksek bir hâl.</div><div><span class="kk">شكر</span>Kur&#x27;ân sabrı şükürle çift tutar: «صَبَّارٍ شَكُورٍ». Biri sıkıntıda, öteki nimette bağlılık. <small>(14:5)</small></div><div><span class="kk">تقوى</span>Sabır ile takvâ yan yana gelir: ikisi birlikte düşmanın hilesine karşı korur. <small>(3:120)</small></div></div>
+
+<h2>Önce kendin hatırla</h2>
+<details class="soru"><summary>Sabrın maddî sahnesi neydi?</summary><div>Bir şeyi (adamı, yemini, nefsi) kaçmasın diye bağlayıp yerinde tutmak.</div></details><details class="soru"><summary>«Sabır» ile «cez&#x27;» arasındaki fark nedir?</summary><div>Sabır hüzne rağmen bağlı kalmaktır; cez&#x27; hüznün insanı koparıp savurmasıdır.</div></details><details class="soru"><summary>Neden «Allah&#x27;tan gelen bir kuvvet» diyoruz?</summary><div>Çünkü 16:127 «sabrın ancak Allah&#x27;ladır» der, 2:250 de sabrın dökülmesini ister.</div></details>
+
+<h2>Tam şerh</h2>
+<details class="serh"><summary>Kaynak nakilleriyle uzun şerhi aç</summary><div class="ic"><h2 id="asl-mana">Asıl mana</h2>
+<p>ص ب ر kökünün Arapların dilindeki ilk, maddî karşılığı <strong>حبس</strong>, yani <em>tutmak, yerinden kıpırdatmamak, alıkoymak</em>tır. Sıhâh sahibi Cevherî ve Râzî'nin <em>Muhtâr</em>'ı bu mânâyı başa koyar: «الصَّبْرُ حَبْسُ النَّفْسِ عَنِ الجَزَعِ». Maddî kullanımı ise pek somuttur: Sıhâh'a göre «كل ذي روح يصبر حياً ثم يرمى حتى يقتل فقد قتل صبراً»: ruh sahibinin <strong>diri diri bağlanıp sonra öldürülmesi</strong> buradandır. Nitekim hadiste «اقتلوا القاتل واصبروا الصابر» buyurulmuş, «الصابر» yani adamı ölüme bağlayan, onun için onu alıkoyan kişi, idam edilinceye kadar hapsedilmekle emredilmiştir. Buradan «قُتِلَ صَبْرًا» tabiri doğmuştur: öldürülmek üzere bağlanıp alıkonulan kimse. Aynı ölçüyle insan kendi nefsini istediği bir işe bağladığında «صبرتُ نفسي» der; Antere'nin harb kasîdesindeki «فَصَبَرْتُ عارفةً لذلك حُرَّةً» mısraı da «nefsimi o işe bağladım, onu zaptettim» demektir.</p>
+<p>Görülüyor ki adlandırmanın sebebi <em>durmak</em> değil, <strong>zıddına meyledecek şeyi zorla yerinde tutmaktır</strong>. Bu yüzden lügatlerde aynı madde başlığında «الصَّبِر» (acı ilaç, bitki özü), «الصُّبْرَة» (ölçüsüz, tartısız üst üste konmuş tahıl yığını) gibi kelimeler de anılır; bunların kök mânâsıyla rabtı —acı ve sert şeyin ağızda tutulması, yığının bir arada durması — üzerinde lügatçiler sarih hüküm vermez; ben de kesin hüküm kurmuyorum. «الصَّنَوْبَر» ise nûn fazlalığıyla mücerred üçlüye benzeyen bir kelimedir, bu köke katmak doğru olmaz.</p>
+<h2 id="manadan-manaya-gecis">Manadan manaya geçiş</h2>
+<p>Geçiş bir <strong>kinâye</strong> ile başlar: nefsi cüz'î, maddî bir hapisten (bağlanmak) alıp <em>nefsi feryat ve telaşa</em> yani جَزَع'e teslim etmemek mânâsına çevirirler. Sabr ile cezâ arasında <em>bağlı kalmak / kopmak</em> mukabelesi kurulur (kesin değil, mantıkî bir yorumdur); sabır, insanı maksadından koparan hüznün ipi kesmesine izin vermemektir. Nitekim Kur'ân-ı Kerîm ikisini yan yana getirir: «سَوَاءٌ عَلَيْنَا أَجَزِعْنَا أَمْ صَبَرْنَا» (14:21).</p>
+<p>Sonra kinâye <strong>istiareye</strong> döner: tutulan şey dil ve şikâyet olur; bu yüzden sabır, «acı bir musibetin şikâyetini Allah'tan başkasına yapmamak» diye tarif edilir (kesin değil, Cürcânî'ye nisbet edilen bir tarif) ve Eyyûb aleyhisselâmın «إِنَّا وَجَدْنَاهُ صَابِرًا» medhi ile «أَنِّي مَسَّنِيَ الضُّرُّ» duâsının çelişmediğini söyler. Bir başka istiare, sabrı <em>dökülen bir su</em> gibi tasavvur etmektir: «رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا» (2:250) — yüreğimizi sabırla doldur. İçinde şikâyet karışığı olmayan sabra da «صَبْرٌ جَمِيلٌ» denir (12:18; 12:83).</p>
+<h2 id="mustaklar">Müştaklar</h2>
+<ul>
+<li><strong>صَبْر</strong> — masdar (فَعْل kalıbı; باب ضرب): sabır, dayanma; nefsin cüz'ini zıddına karşı tutulması.</li>
+<li><strong>صَابِر</strong> — ism-i fâil (فاعِل): sabreden, direnen kimse.</li>
+<li><strong>صَابِرُون / الصَّابِرُون</strong> — ism-i fâilin cemi-i müzekker-i sâlimi: sabırla sebat edenler topluluğu.</li>
+<li><strong>صَابِرَة</strong> — ism-i fâilin müennesi: sabırla direnen (topluluk/kişi); 8:66'da «مِائَةٌ صَابِرَةٌ».</li>
+<li><strong>صَبَّار</strong> — mübalağalı ism-i fâil (فَعَّال): çok sabreden; Kur'ân'da daima şükürle birlikte «صَبَّارٍ شَكُورٍ».</li>
+<li><strong>صَبُور</strong> — mübalağalı ism-i fâil (فَعُول): sabra devam eden, yumuşak huylu, uzun müsamahalı; lügatlerde صَبَّار ile birlikte zikredilir.</li>
+<li><strong>صَبَرَ</strong> — mâzî fiil (babı fe'ale): sabretti, katlandı, dayandı.</li>
+<li><strong>اِصْبِرْ / اِصْبِرُوا</strong> — emir sigası: sabret, diren; imtihan ve tebliğ yükü altında vazife buyruğu.</li>
+<li><strong>اِصْطَبِرْ</strong> — bab-ı iftiâl: sabrı kendine yüklenmek, sabra zorlanmak; tekellüf ve müdâveme ifâde eder.</li>
+<li><strong>مُصَابَرَة / صَابِرُوا</strong> — bab-ı müfâale: düşman karşısında sabırla durmak, sabırda yarışmak; 3:200'de «اصْبِرُوا وَصَابِرُوا».</li>
+<li><strong>تَصْبِير</strong> (صَبَّرَ) — bab-ı tef'îl: başkasını sabra alıştırmak, sevâb ümidiyle teselli etmek; başsağlığı verme budur.</li>
+<li><strong>تَصَبُّر</strong> — bab-ı tefa'ul: sabrı kendine zorla yaptırmak, sabredermiş gibi görünmek; lügatlerde «تَكَلُّفُ الصَّبْرِ» diye geçer.</li>
+</ul>
+<h2 id="kurandaki-kullanm">Kur'ân'daki kullanımı</h2>
+<p><strong>صَبَرَ fiili</strong> (mâzî ve muzâri/emir, listede en kalabalık grup) Kur'ân'da ekseriya <em>fiilî bir direniş</em> taşır: peygamberlerin yalanlanıp eziyet görmesine karşı duruşu (6:34), «فَاصْبِرْ كَمَا صَبَرَ أُولُو الْعَزْمِ مِنَ الرُّسُلِ» (46:35), «إِنْ تَصْبِرُوا وَتَتَّقُوا» (3:120). Burada sabır, olan bitene katlanmak değil, yolda kalmaktır.</p>
+<p><strong>صَابِر / الصَّابِرِين</strong> (ism-i fâil) bir <em>vasıf ve kimlik</em> hâline gelir: imtihan haberinden hemen sonra «وَبَشِّرِ الصَّابِرِينَ» (2:155) ve «إِنَّ اللَّهَ مَعَ الصَّابِرِينَ» (2:153). Mükâfat isme bağlanır: «إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ» (39:10).</p>
+<p><strong>صَبْر</strong> (masdar) ise <em>mâhiyeti ve kaynağı</em> anlatır: yardım istenen iki şeyden biri «وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ» (2:45); talep edilen bir mevhibe «أَفْرِغْ عَلَيْنَا صَبْرًا»; ve kaydı «وَاصْبِرْ وَمَا صَبْرُكَ إِلَّا بِاللَّهِ» (16:127) — sabır kulun elinde bir sabit mal değil, Allah'tan gelen bir kuvvettir.</p>
+<p><strong>صَبَّار</strong> mübalağa kalıbıyla deniz ve rüzgâr âyetlerinde ibret alacak tarafı tarif eder: «لِكُلِّ صَبَّارٍ شَكُورٍ» (14:5; 31:31; 34:19; 42:33) — sabır ile şükür bir madalyonun iki yüzü.</p>
+<p><strong>اِصْطَبِرْ</strong> üç yerde (19:65; 20:132; 54:27) gelir ve iftiâl babının iktizâsıyla <em>kendine sabrı yük edip devam etme</em> mânâsı öne çıkar: kullukta ve namazda müdâveme.</p>
+<h2 id="osmanlca-ve-turkcedeki-emsal">Osmanlıca ve Türkçedeki emsal</h2>
+<p>Osmanlıcaya asıl geçenler <strong>sabr</strong> (masdar; «sabr-ı cemîl», «sabr u kanaat», «sabr eylemek»), <strong>sâbır/sabûr</strong> (kişi adı olarak canlı), <strong>sabrettirmek</strong> ve <strong>sabr-ı cemîl</strong> tabiridir; tasavvuf lügatinde «sabr-ı cemîl» şikâyet karışığı olmayan sabırdır. Türkçede mana kayması iki yönlü: birincisi, Arapçadaki <em>sebat, düşman karşısında durmak, yolda kalmak</em> mânâsı zayıflayıp yerini pasif bir «katlanma, beklemeye tahammül»e bırakmıştır. İkincisi, «sabrım taştı», «sabrım kalmadı» gibi deyimlerde sabır bir <em>kap</em> gibi tasavvur edilip tükenen bir şeye indirilmiştir; hâlbuki Kur'ânî kullanımda o, tükenmekle biten bir tahammül değil, Allah'tan istenen bir destektir. Bir de ihtâr: «sebr» (س ب ر: sınamak, hâlini yoklamak) ayrı köktendir.</p>
+<h2 id="sk-karstrlanlar">Sık karıştırılanlar</h2>
+<p><strong>جَزَع</strong>: Sabrın lügatçe zıddıdır. Cezâ, taşıdığı şeye dayanamayıp kopmak, insanı peşinde olduğu şeyden ayıran bir hüzündür; hüzün umumî, cezâ ise onu kesip atan husûsî bir hâldir. Sabır hüznün yokluğu değil, hüzne rağmen bağlı kalmaktır.</p>
+<p><strong>رِضَا</strong>: Rızâ, kaza olunana gönlün razı olmasıdır (kesin değil; Cürcânî'ye nisbet edilen «kalbin acı kazadan sürûr duyması» tabiri); sabır ise şikâyeti tutmaktır. Sabır farz ve medhedilmiş bir ahlâk olarak her kulun harcıdır; rızâ ise makamı yüksek, her sabredene lâzım olmayan bir hâl sayılmıştır. Nitekim Eyyûb aleyhisselâm «صَابِرًا» diye övülürken belânın kaldırılmasını duâ etmiştir; demek ki sabır, şikâyetin Allah'tan <em>başkasına</em> yapılmasıyla bozulur; duâ ile bozulmaz.</p></div></details>
+
+<h2>Kur'ân'daki bütün geçişler <small>93 âyet</small></h2>
+<div class="gecisler"><span>2:45</span><span>2:61</span><span>2:153</span><span>2:155</span><span>2:175</span><span>2:177</span><span>2:249</span><span>2:250</span><span>3:17</span><span>3:120</span><span>3:125</span><span>3:142</span><span>3:146</span><span>3:186</span><span>3:200</span><span>4:25</span><span>6:34</span><span>7:87</span><span>7:126</span><span>7:128</span><span>7:137</span><span>8:46</span><span>8:65</span><span>8:66</span><span>10:109</span><span>11:11</span><span>11:49</span><span>11:115</span><span>12:18</span><span>12:83</span><span>12:90</span><span>13:22</span><span>13:24</span><span>14:5</span><span>14:12</span><span>14:21</span><span>16:42</span><span>16:96</span><span>16:110</span><span>16:126</span><span>16:127</span><span>18:28</span><span>18:67</span><span>18:68</span><span>18:69</span><span>18:72</span><span>18:75</span><span>18:78</span><span>18:82</span><span>19:65</span><span>20:130</span><span>20:132</span><span>21:85</span><span>22:35</span><span>23:111</span><span>25:20</span><span>25:42</span><span>25:75</span><span>28:54</span><span>28:80</span><span>29:59</span><span>30:60</span><span>31:17</span><span>31:31</span><span>32:24</span><span>33:35</span><span>34:19</span><span>37:102</span><span>38:6</span><span>38:17</span><span>38:44</span><span>39:10</span><span>40:55</span><span>40:77</span><span>41:24</span><span>41:35</span><span>42:33</span><span>42:43</span><span>46:35</span><span>47:31</span><span>49:5</span><span>50:39</span><span>52:16</span><span>52:48</span><span>54:27</span><span>68:48</span><span>70:5</span><span>73:10</span><span>74:7</span><span>76:12</span><span>76:24</span><span>90:17</span><span>103:3</span></div>
+</main>
+<script>
+document.querySelectorAll('.dugum').forEach(function(d){
+  d.addEventListener('click', function(){
+    var dal = d.parentElement; dal.classList.toggle('acik');
+    var id = dal.getAttribute('data-id');
+    document.querySelectorAll('.ayet').forEach(function(a){
+      a.classList.toggle('vurgulu', dal.classList.contains('acik') && a.getAttribute('data-dal') === id);
+    });
+    var ilk = document.querySelector('.ayet.vurgulu');
+    if (ilk && dal.classList.contains('acik')) ilk.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+});
+document.querySelectorAll('.ayet').forEach(function(a){
+  a.addEventListener('click', function(){
+    var id = a.getAttribute('data-dal');
+    var dal = document.querySelector('.dal[data-id="' + id + '"]');
+    if (dal) { dal.classList.toggle('acik'); if (dal.classList.contains('acik')) dal.scrollIntoView({behavior:'smooth', block:'center'}); }
+  });
+});
+</script>
+</body></html>
