@@ -48,6 +48,56 @@ Kullanıcı şöyle buyurdu: "Şerhler berbat oluyor, hiç şerh ve not yazılma
 - Yerel nüsha: /home/claude/mucit-ai/tercume/.
 - Ortak proje klasöründe yedek: /mnt/project-files/tercume/.
 
+
+### Kullanıcının 1 Kasım 2026 tarihli dördüncü ilâve kaidesi (zaviye değişikliği)
+
+Kullanıcı şöyle buyurdu: "Diğer kitapları da kapsıyor. Lakin Şaheser deyince niye klasik olanı algılıyorsun, en modern, en güncel olanlardan en şaheseri kastediyorum, lütfen zaviyeni değiştir ve o tip eserlere yönel." Buna göre:
+
+- "İznim var" sözü bütün karışık hâldeki eserleri kapsar; onlar da tercüme edilebilir.
+- Öncelik en güncel, asrî şaheserlerdedir. Şaheser iş parçacığı yeni bir asrî sıra hazırlıyor; o gelinceye kadar açık lisanslı asrî kaynaklara (OpenStax, PubMed Central'ın açık kısmı ve benzerleri) öncelik verilir.
+- Telifli asrî eserlerin yalnız nüsha yeri ve telif hâli kaydedilir.
+- Klasik eserler (Virchow, Harvey ve diğerleri) terk edilmedi, sıranın gerisine alındı.
+
+## Yeni çalışma yeri (2 numaralı oturum, tam ağ izniyle)
+
+- Bu oturumda ağ açıktır: Project Gutenberg, Internet Archive, OpenStax ve GitHub erişilebilir.
+- Depo dalı: claude/project-thread-6eiib2 (tip-piri/tercume dalının üstüne kurulmuştur; bu oturuma yalnız bu dala itme izni verilmiştir).
+- Asıl nüshaların düz metni tercume/_nushalar/ klasöründedir.
+
+## Asrî eser 1: OpenStax, Anatomy and Physiology, ikinci tâb (2022)
+
+- Nüsha: github.com/openstax/osbooks-anatomy-physiology, collections/anatomy-and-physiology-2e.collection.xml; yüz doksan sekiz modül.
+- Telif hâli: Creative Commons Atıf-Gayriticarî-AynıLisanslaPaylaş 4.0 (CC BY-NC-SA 4.0). Tercümeye izin verir; şartları: müellife ve kaynağa atıf, ticarî olmayan kullanım, tercümenin aynı lisansla neşri.
+- Usul: Her modül düz metne çevrilir (betik: modül numarası sırasıyla 001 ilâ 198), sonra bütünüyle tercüme edilir. Şekiller resim olarak alınmaz, şekil yazıları tercüme edilir. Bab sonundaki hulâsa, sualler, cevaplar ve lügatçe de tercüme edilir; hiçbir şey eksiltilmez.
+- Dosyalar: tercume/openstax_anatomi_fizyoloji/NNN_modulnumarasi.md
+- Düz metne çevirme betiği: tercume/_betikler/cnxml_metin.py (kullanılışı: python3 -I cnxml_metin.py <osbooks-anatomy-physiology klonu> <çıktı klasörü>).
+- Istılah kararları (bu tercümede tutarlı kullanılır): anatomy teşrîh; physiology menâfi'-i a'zâ ilmi (şüpheli, lügate soruldu); homeostasis hıfz-ı i'tidâl; cell hüceyre; organelle hüceyre uzuvcuğu; cytoplasm hüceyre hamîresi; tissue nesîc (cem'i ensice); organ uzuv (cem'i a'zâ); organ system uzuv cihazı; organism canlı mahlûk; atom cevher-i ferd; molecule mürekkeb zerre; ion yüklü zerre; element unsur; energy kudret; metabolism istihâle; anabolism terkîbî istihâle; catabolism tahlîlî istihâle; microscope hurdebîn; hormone usâre-i dâhiliyye; gland gudde; membrane gışâ; adenosine triphosphate adenozin üç fosfat (kısaltma yazılmaz).
+- Kaldığı yer: Birinci bab (modül 002 ilâ 009) tamamen tercüme edildi; sıradaki 010_m45996 (İkinci bab, Introduction).
+
+## Virchow, Hüceyrevî İlm-i Emrâz
+
+- Nüsha: Project Gutenberg 44921 (Almanca asıl, dördüncü tâb, 1871); düz metin tercume/_nushalar/ klasöründe.
+- Tercüme edilen: kaynak satırı 30 ilâ 627 (unvan, üç mukaddime, şekiller fihristi): tercume/virchow_hucre_patolojisi/00_unvan_mukaddimeler_ve_sekiller_fihristi.md
+- Kaldığı yer: kaynak satırı 628, Birinci Fasıl.
+
+## Harvey, De Motu Cordis
+
+- Nüsha indirildi: Project Gutenberg 67065, tercume/_nushalar/ klasöründe. Tercüme başlamadı.
+
+
+## Eser eser tamlık hâli (kullanıcının 1 Kasım 2026 tarihli şikâyeti üzerine)
+
+Kaide: Bir eserin tercümesine, asıldaki bab listesi tercümedekiyle karşılaştırılıp kelime nisbeti yazılmadan "bitti" denmez. Eksik her bab "eksik" diye görünür. Oturum bitince "şu baba kadar tercüme edildi, kalanı şunlar" diye kayıt düşülür.
+
+| Eser | Asıldaki birim | Tercüme edilen | Eksik | Hâli |
+|---|---|---|---|---|
+| OpenStax, Anatomy and Physiology 2e | 198 modül, takriben 595 bin kelime | Modül 001 ilâ 009 (mukaddime ve birinci babın tamamı) | Modül 010 ilâ 198 | Devam ediyor; modül modül cedvel: tercume/openstax_anatomi_fizyoloji_ilerleme_cedveli.md (betik: tercume/_betikler/ilerleme_olc.py) |
+| Virchow, Die Cellularpathologie (1871) | Unvan, üç mukaddime, şekil fihristi ve yirmi fasıl; 21 626 satır | Satır 30 ilâ 627 (unvan, mukaddimeler, fihrist) | Yirmi faslın hepsi (satır 628 ilâ sonu) | Bitmedi; asrî eserlerin gerisine alındı |
+| Harvey, De Motu Cordis (Willis tercümesi) | Bütün eser | Hiçbir kısım | Bütün eser | Başlanmadı |
+| Cannon, The Wisdom of the Body | Bütün eser | Hiçbir kısım (eski oturumda yazılan şerh tercüme değildir ve terk edilmiştir) | Bütün eser | Başlanmadı; nüsha ağ üzerinden alınacak |
+
+Hiçbir eser için "bitti" denmemiştir.
+
 ## Ameliyat notları (engeller)
 
 - 1 Kasım 2026: Bu muhitin ağ siyaseti komut satırından şu adreslere erişimi kapatıyor: archive.org, en.wikisource.org, www.gutenberg.org, openstax.org, pmc.ncbi.nlm.nih.gov, gallica.bnf.fr, biodiversitylibrary.org, wellcomecollection.org. Açık olan yalnız GitHub.
