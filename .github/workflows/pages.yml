@@ -2,7 +2,7 @@ name: Pages
 
 on:
   push:
-    branches: [claude/kuran-hikmetleri]
+    branches: [main]
     paths-ignore:
       - 'kuran_hikmetleri/menba/lugat_ajan_ciktisi/kirp/**'
       - 'kuran_hikmetleri/menba/lugat_ajan_ciktisi/tercume/**'
@@ -65,23 +65,18 @@ jobs:
       - name: LoRa ders sitesini /lora-ders/ altına ekle (başarısız olursa kitap yayını etkilenmez)
         continue-on-error: true
         run: |
-          git fetch --depth 1 origin claude/restore-lost-code-wlcust
-          git worktree add --detach "$RUNNER_TEMP/ders" FETCH_HEAD
-          cd "$RUNNER_TEMP/ders/lora_projesi/ders"
+          cd elektronik/lora_projesi/ders
           python3 uret.py
           mkdir -p "$GITHUB_WORKSPACE/_site/lora-ders"
           cp -r site/. "$GITHUB_WORKSPACE/_site/lora-ders/"
-          rm -rf "$GITHUB_WORKSPACE/lora-ders"
-          mkdir -p "$GITHUB_WORKSPACE/lora-ders"
-          cp -r site/. "$GITHUB_WORKSPACE/lora-ders/"
 
       - name: Zübde uygulamasını /zubde/ altına ekle
         run: |
           mkdir -p _site/zubde/misal
-          cp zubde/ZUBDE.html _site/zubde/index.html
-          cp zubde/uygulama.html _site/zubde/uygulama.html
-          cp zubde/ZUBDE.zbd _site/zubde/
-          cp zubde/misal/*.html zubde/misal/*.zbd _site/zubde/misal/
+          cp risale/zubde/ZUBDE.html _site/zubde/index.html
+          cp risale/zubde/uygulama.html _site/zubde/uygulama.html
+          cp risale/zubde/ZUBDE.zbd _site/zubde/
+          cp risale/zubde/misal/*.html risale/zubde/misal/*.zbd _site/zubde/misal/
 
       - name: Her sayfaya sürüm damgası ve sürüm bekçisi (eski nüsha gösterilmez)
         run: python3 .github/surum_damgala.py _site "${GITHUB_SHA}"

@@ -1,0 +1,33 @@
+name: tertip
+on:
+  pull_request_target:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  tertip:
+    name: tertip
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kök dizini ve nizam dosyalarını main ile karşılaştır
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPO: ${{ github.repository }}
+          ASIL: ${{ github.event.pull_request.base.sha }}
+          TEKLIF: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$DEPO/git/trees/$ASIL" > asil.json
+          gh api "repos/$DEPO/git/trees/$TEKLIF" > teklif.json
+          gh api "repos/$DEPO/contents/TERTIP.json?ref=$ASIL" -H 'Accept: application/vnd.github.raw+json' > izin.json
+          python3 -I - <<'PY'
+          import json, sys
+          agac = lambda f: {e['path']: (e['type'], e['sha']) for e in json.load(open(f))['tree']}
+          asil, teklif = agac('asil.json'), agac('teklif.json')
+          izin = set(json.load(open('izin.json'))['kok'])
+          kusur = ['listede olmayan kök adı: ' + a for a in sorted(set(teklif) - izin)]
+          kusur += ['nizam dosyası değişmiş: ' + a for a in ('.github', 'TERTIP.json', 'CLAUDE.md', 'AGENTS.md')
+                    if teklif.get(a) != asil.get(a)]
+          print('\n'.join(kusur) or 'tertip tamam')
+          sys.exit(1 if kusur else 0)
+          PY

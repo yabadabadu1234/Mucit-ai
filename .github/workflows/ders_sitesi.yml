@@ -7,9 +7,9 @@
 name: ders-sitesi
 on:
   push:
-    branches: [claude/restore-lost-code-wlcust]
+    branches: [main]
     paths:
-      - 'lora_projesi/ders/**'
+      - 'elektronik/lora_projesi/ders/**'
       - '.github/workflows/ders_sitesi.yml'
   workflow_dispatch:
 permissions:
@@ -25,9 +25,9 @@ jobs:
           python-version: '3.12'
       - name: Siteyi uret (semalar baglanti listesiyle denetlenir; hata varsa burada durur)
         run: |
-          cd lora_projesi/ders
+          cd elektronik/lora_projesi/ders
           python3 uret.py
       - name: Yayin is akisini tetikle (kuran dalindaki pages.yml)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run pages.yml --ref claude/kuran-hikmetleri --repo "$GITHUB_REPOSITORY"
+        run: gh workflow run pages.yml --ref main --repo "$GITHUB_REPOSITORY"
